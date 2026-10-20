@@ -25,9 +25,13 @@ Read this before designing any new money-making experiment. Every number here co
 8. **Crypto events** (408 Binance announcements since 2023, short the perp after the event):
    - New perps: +1.6% to +3.2% per event, t ≤ 1.33. Confirming that would take about 1,000 events, roughly 7 years.
    - Delisting short, 7 days: +11% and 71% wins on development (48 events), then −8.3% on the 6-month hold-out (15 events). The pattern flipped in 2026, with squeezes after delisting notices.
-9. **Polymarket** (`polymarket/`, its own session):
-   - Arm B (Black-Scholes on DVOL vs BTC/ETH daily ladders) failed its retro test: ROI −1.9% (CI −40% … +50%), and the market's Brier score was slightly better.
-   - Arm A (Opus 5.5 max forecaster, forward test) is still running; verdict around 2026-11-11.
+9. **Polymarket, separate experiment, Oct 20-21** (`polymarket/`; stopped and merged into `agent/` on 2026-10-21, because it overlapped the agent's own Polymarket idea and competed for the same budget):
+   - Arm B (Black-Scholes on Deribit DVOL vs BTC/ETH daily "above $K" ladders) failed its retro test: 179 days, 214 bets, ROI −1.9% (CI −40% … +50%), below one of 3 placebos. The market's Brier (0.0387) beat the model's (0.0390).
+   - Arm A (blind LLM forecaster): 15 forecasts and 1 paper bet, none resolved, so no verdict. It switched from haiku to Opus 5.5 max on Daniel's instruction.
+   - Haiku cost about 430k tokens for 15 forecasts.
+   - **Lessons:**
+     - **"Blind" forecasts leak.** Web search finds the market's own odds (polymarket.com, kalshi.com, bookmaker pages), and the model copies them. Block those domains in searches and flag forecasts whose sources cite odds.
+     - **Multi-outcome events invert answers.** The rules text describes the whole event, so name the specific outcome being asked about, or the model may answer the opposite one. Haiku did, on a Hormuz market.
 
 **Bottom line:** price-pattern and announcement rules on liquid crypto carry real but tiny signal, smaller than costs, and unstable across time. Nothing reached even break-even with confidence.
 

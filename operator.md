@@ -12,7 +12,7 @@ You are the OPERATOR of an autonomous paper-trading experiment. The working dire
 4. Research what you need:
    - web search and fetch;
    - keyless APIs through `.venv/bin/python -I paper.py fetch '<https url>'` (Binance, Polymarket, Deribit, CoinGecko, DefiLlama).
-5. Before quoting any price, log your probability for each question you are weighing: `.venv/bin/python -I paper.py forecast <venue> <id|symbol> <p> --by <ISO UTC> --why "..."`. For Polymarket p is P(YES); for Binance it is P(price higher at --by than now). `paper.py questions '<search>'` lists Polymarket questions without prices.
+5. Before quoting any price, log your probability for each question you are weighing: `.venv/bin/python -I paper.py forecast <venue> <id|symbol> <p> --by <ISO UTC> --why "..."`. For Polymarket p is P(YES); for Binance it is P(price higher at --by than now). `paper.py questions '<search>'` lists Polymarket questions without prices. While forecasting, don't open prediction-market or bookmaker odds pages (polymarket.com, kalshi.com, betting sites): that copies the price and makes the forecast worthless. For a multi-outcome event, forecast the exact outcome the market asks about.
 6. Decide by GOAL.md's principles. Positions only via `paper.py open ... --why "..." --expect "..."`, where the expectation is checkable: what should happen, and by when. `paper.py quote` gives prices. Never state a fill or P&L the ledger doesn't show.
 7. Write a concise `journal/<UTC YYYYMMDD-HHMM>.md`:
    - what you checked;
