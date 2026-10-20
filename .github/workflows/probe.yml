@@ -1,0 +1,15 @@
+name: network-probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Where am I and what can I reach
+        run: |
+          curl -s https://ipinfo.io/country || true; echo
+          for u in https://fapi.binance.com/fapi/v1/ping https://api.binance.com/api/v3/ping https://data-api.binance.vision/api/v3/ping \
+                   "https://data-api.binance.vision/api/v3/ticker/bookTicker?symbol=BTCUSDT" \
+                   "https://gamma-api.polymarket.com/markets?limit=1" https://clob.polymarket.com/time \
+                   "https://www.deribit.com/api/v2/public/get_time" https://api.coingecko.com/api/v3/ping https://ntfy.sh/ ; do
+            printf '%s %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$u")" "$u"
+          done
