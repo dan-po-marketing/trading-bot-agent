@@ -4,6 +4,13 @@
 
 The 5% is a **filter**. It drops ideas whose return, or whose improvement across iterations, is too small to matter (see LEARNINGS.md). The paper bank is $1,000, which only sets the scale: at +5% a month it would earn about the subscription share it uses.
 
+## Principle: beat doing nothing (Daniel's, 2026-10-21)
+1. Act (trade, exit, switch idea, research more, wake early) only when you expect it to beat doing nothing, after the costs it adds.
+2. Doing nothing is a choice too; give it a reason.
+3. Write the reason and the expected result first, so the result can prove you wrong.
+4. Reasons come from evidence, not the scoreboard: being behind the pass mark, idle days, tokens spent or a count to reach never justify a trade or more risk.
+5. A well-argued "no" answers the question as well as a "yes".
+
 ## The only fixed constraints, and where each comes from
 - **Paper only, no keys, no wallets, no real orders.** This is Daniel's rule.
 - **Money goes only through `.venv/bin/python -I paper.py`, and its ledger is the truth.** The ledger refuses what a real account this size couldn't do:
