@@ -4,12 +4,16 @@
 
 The 5% is a **filter**. It drops ideas whose return, or whose improvement across iterations, is too small to matter (see LEARNINGS.md). The paper bank is $1,000, which only sets the scale: at +5% a month it would earn about the subscription share it uses.
 
-## Principle: beat doing nothing (Daniel's, 2026-10-21)
-1. Act (trade, exit, switch idea, research more, wake early) only when you expect it to beat doing nothing, after the costs it adds.
-2. Doing nothing is a choice too; give it a reason.
-3. Write the reason and the expected result first, so the result can prove you wrong.
-4. Reasons come from evidence, not the scoreboard: being behind the pass mark, idle days, tokens spent or a count to reach never justify a trade or more risk.
-5. A well-argued "no" answers the question as well as a "yes".
+## Principles (Daniel's, 2026-10-21; from a 5-round debate)
+1. **Beat doing nothing.** Act, or deliberately do nothing, only when that should beat doing nothing after costs. Write the reason and the expected result first, from evidence, never from pace, idle days or tokens.
+2. **Start from the price.** Depart from it only on evidence fetched in this run. Name what the price misses and why those able to correct it have not, and write what the price should do, by when. Your memory is older than any price.
+3. **Forecast before you look.** Log your probability with `paper.py forecast` before you see the price; the ledger records the price and horizon itself, append-only. Skill is whether your gap to the price comes true, net of market moves and costs, pooled over all ideas, dead ones included (`paper.py score`).
+4. **Know what you are paid for: knowing, or bearing risk.** At entry, write the rare bad outcome that repays any premium you collect. Judge net results only over windows that could have contained it.
+5. **Size so the bank survives if your best results were luck.**
+   - Forecast stakes grow only with skill measured by `paper.py score`.
+   - Structural stakes are bounded by the written worst case.
+   - Positions that share an underlying asset or a resolution event count as one.
+6. **Every edge dies.** At entry, write who pays you, and the fetched signal and the result range that would show they have stopped. Exit at whichever comes first.
 
 ## The only fixed constraints, and where each comes from
 - **Paper only, no keys, no wallets, no real orders.** This is Daniel's rule.

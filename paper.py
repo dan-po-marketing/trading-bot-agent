@@ -9,6 +9,10 @@ Keyless public data only: Binance USD-M perps (fapi) and Polymarket (gamma). Not
   paper.py mark          # settle stops/targets/expiries/resolutions, then print the account
   paper.py report        # account summary (no settling)
   paper.py fetch 'https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=30'   # allowlisted public APIs
+  paper.py questions 'election'                       # Polymarket questions WITHOUT prices (forecast blind)
+  paper.py forecast polymarket <id> 0.62 --by 2026-11-03T00:00Z --why "..."   # p = P(YES); append-only
+  paper.py forecast binance SOLUSDT 0.40 --by 2026-10-28T12:00Z --why "..."   # p = P(price higher at --by)
+  paper.py score         # score due forecasts; your Brier vs the market's, and skill slope (share of your gap that came true)
 """
 from __future__ import annotations
 
@@ -70,6 +74,8 @@ def db() -> sqlite3.Connection:
     CREATE TABLE IF NOT EXISTS pos (id INTEGER PRIMARY KEY, venue TEXT, instrument TEXT, side TEXT, usd REAL,
       qty REAL, entry REAL, opened_ms INTEGER, stop REAL, target REAL, expiry_ms INTEGER, why TEXT, expect TEXT,
       status TEXT DEFAULT 'OPEN', exit REAL, closed_ms INTEGER, pnl REAL, close_why TEXT, checked_ms INTEGER);""")
+    c.execute("""CREATE TABLE IF NOT EXISTS fc (id INTEGER PRIMARY KEY, logged_ms INTEGER, venue TEXT, instrument TEXT,
+      p REAL, by_ms INTEGER, why TEXT, market_p REAL, ref_price REAL, outcome REAL, scored_ms INTEGER)""")
     if "lev" not in [r[1] for r in c.execute("PRAGMA table_info(pos)")]:
         c.execute("ALTER TABLE pos ADD COLUMN lev REAL DEFAULT 1")
     return c
@@ -261,6 +267,72 @@ def settle(c):
     c.commit()
 
 
+def cmd_forecast(c, a):
+    if not 0 < a.p < 1:
+        raise SystemExit("p must be strictly between 0 and 1")
+    by = int(datetime.fromisoformat(a.by.replace("Z", "+00:00")).timestamp() * 1000)
+    t = now_ms()
+    if by <= t:
+        raise SystemExit("--by must be in the future")
+    cur = c.execute("INSERT INTO fc (logged_ms,venue,instrument,p,by_ms,why) VALUES (?,?,?,?,?,?)",
+                    (t, a.venue, a.inst, a.p, by, a.why))
+    c.commit()  # the probability is on record before any price is fetched
+    if a.venue == "polymarket":
+        m = pm_market(a.inst)
+        mp, ref = (float(m.get("bestBid") or 0) + float(m.get("bestAsk") or 1)) / 2, None
+    else:
+        bid, ask = binance_book(a.inst)
+        mp, ref = 0.5, (bid + ask) / 2
+    c.execute("UPDATE fc SET market_p=?, ref_price=? WHERE id=?", (mp, ref, cur.lastrowid))
+    c.commit()
+    print(f"forecast #{cur.lastrowid} logged: p={a.p:.2f} by {iso(by)}; market at logging: {mp:.3f}" + (f", price {ref:.6g}" if ref else ""))
+
+
+def cmd_questions(_c, a):
+    rows = get("https://gamma-api.polymarket.com/markets", active="true", closed="false", limit=500,
+               order="volume24hr", ascending="false")
+    q = a.search.lower()
+    for m in [m for m in rows if q in (m.get("question") or "").lower()][:40]:
+        print(f"{m['id']} | {m.get('question')} | ends {m.get('endDate')}")
+
+
+def cmd_score(c, _a=None):
+    t = now_ms()
+    for f in c.execute("SELECT * FROM fc WHERE outcome IS NULL").fetchall():
+        o = None
+        if f["venue"] == "polymarket":
+            m = pm_market(f["instrument"])
+            if m.get("closed") and m.get("umaResolutionStatus") == "resolved":
+                o = float(json.loads(m["outcomePrices"])[0])
+        elif t >= f["by_ms"] and f["ref_price"]:
+            k = get((FAPI if bmode() == "fapi" else SPOT) + "/klines", symbol=f["instrument"], interval="1m",
+                    startTime=f["by_ms"], limit=1)
+            if k:
+                o = 1.0 if float(k[0][1]) > f["ref_price"] else 0.0
+        if o is not None:
+            c.execute("UPDATE fc SET outcome=?, scored_ms=? WHERE id=?", (o, t, f["id"]))
+    c.commit()
+    rows = [dict(r) for r in c.execute("SELECT * FROM fc WHERE outcome IS NOT NULL AND market_p IS NOT NULL")]
+    pending = c.execute("SELECT COUNT(*) n FROM fc WHERE outcome IS NULL").fetchone()["n"]
+    print(f"forecasts scored {len(rows)}, pending {pending}")
+    for label, sel in (("all", rows), ("polymarket", [r for r in rows if r["venue"] == "polymarket"]),
+                       ("binance", [r for r in rows if r["venue"] == "binance"])):
+        if len(sel) < 2:
+            continue
+        n = len(sel)
+        b_you = sum((r["p"] - r["outcome"]) ** 2 for r in sel) / n
+        b_mkt = sum((r["market_p"] - r["outcome"]) ** 2 for r in sel) / n
+        xs = [r["p"] - r["market_p"] for r in sel]
+        ys = [r["outcome"] - r["market_p"] for r in sel]
+        mx, my = sum(xs) / n, sum(ys) / n
+        vx = sum((x - mx) ** 2 for x in xs) / n
+        slope = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / n / vx if vx else float("nan")
+        resid = [y - my - slope * (x - mx) for x, y in zip(xs, ys)] if vx else []
+        se = (sum(e * e for e in resid) / max(n - 2, 1) / (n * vx)) ** 0.5 if vx else float("nan")
+        print(f"  {label}: n={n} Brier you {b_you:.4f} vs market {b_mkt:.4f} | skill slope {slope:+.2f} +- {se:.2f} "
+              f"(1 = your whole gap to the price comes true, 0 = none)")
+
+
 def cmd_report(c, _a=None):
     eq, realized, cash = equity(c)
     first = c.execute("SELECT MIN(opened_ms) m FROM pos").fetchone()["m"]
@@ -291,6 +363,10 @@ def main():
     cl = s.add_parser("close"); cl.add_argument("id", type=int); cl.add_argument("--why", default="")
     s.add_parser("mark"); s.add_parser("report")
     f = s.add_parser("fetch"); f.add_argument("url"); f.add_argument("--max-chars", type=int, default=20000)
+    fc = s.add_parser("forecast"); fc.add_argument("venue", choices=["binance", "polymarket"]); fc.add_argument("inst")
+    fc.add_argument("p", type=float); fc.add_argument("--by", required=True); fc.add_argument("--why", required=True)
+    qs = s.add_parser("questions"); qs.add_argument("search")
+    s.add_parser("score")
     a = ap.parse_args()
     c = db()
     if a.cmd == "quote":
@@ -303,6 +379,12 @@ def main():
         cmd_open(c, a)
     elif a.cmd == "close":
         cmd_close(c, a)
+    elif a.cmd == "forecast":
+        cmd_forecast(c, a)
+    elif a.cmd == "questions":
+        cmd_questions(c, a)
+    elif a.cmd == "score":
+        cmd_score(c)
     elif a.cmd == "fetch":
         host = urllib.parse.urlparse(a.url).hostname
         if urllib.parse.urlparse(a.url).scheme != "https" or host not in FETCH_HOSTS:
