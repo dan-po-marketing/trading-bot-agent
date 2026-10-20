@@ -8,6 +8,9 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
+          t="$CLAUDE_CODE_OAUTH_TOKEN"; echo "token length: ${#t}"
+          case "$t" in sk-ant-oat01-*) echo "prefix: sk-ant-oat01- (ok)";; *) echo "prefix: NOT sk-ant-oat01- (wrong value pasted)";; esac
+          case "$t" in *[[:space:]]*) echo "contains whitespace: yes";; *) echo "contains whitespace: no";; esac
           npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
           claude --version
           claude -p "Reply with exactly: OK" --model haiku --output-format json | python3 -c "import json,sys; d=json.load(sys.stdin); print('result:', d.get('result'), '| error:', d.get('is_error'))"
