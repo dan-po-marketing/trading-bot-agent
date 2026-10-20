@@ -1,0 +1,10 @@
+{
+  "name": "E1 evidence-vs-price: near-dated Polymarket events",
+  "thesis": "Polymarket prices on events resolving within 21 days often under-weight hard public evidence (official statements, observed base rates, exact resolution rules, polls and their known biases). Buying the evidence-favored side only when my probability beats the effective entry (ask + 1c, plus the ledger's 2% fee where enabled) by >= 6 points, in small capped positions spread over independent clusters, nets >= +3.5% by day 21.",
+  "falsified_if": "By 2026-11-10 (day 21): closed P&L < 0, OR my closed win rate is below the average entry price of those positions (no edge over the market's own odds), OR fewer than 10 positions closed. Per cluster: the scenario I wrote in a position's --expect is contradicted (e.g. a US strike on Iranian soil before Nov 3 despite Trump's reported pledge).",
+  "risk_rules": "max $50 stake per position; max ~$65 worst-case loss per correlated cluster; total Polymarket stake <= $400; no one-directional crypto bets; prefer fee-free markets; only markets that resolve by 2026-11-10.",
+  "why_this_idea": "First experiment. ../LEARNINGS.md could not be read (sandbox blocks it); memory note says an earlier 3y perp-signal test beat placebo but was net negative, so this avoids price-signal perp trading. Ledger costs: perps ~0.2% round trip; Polymarket 1c slip + 2% fee on fee-enabled markets (crypto, weather, sports, most elections), so the edge must come from information, not frequency.",
+  "start": "2026-10-20T20:34Z",
+  "day21": "2026-11-10T20:34Z",
+  "start_equity": 1000.00
+}

@@ -1,0 +1,5 @@
+{
+ "decision": "NONE",
+ "next_review_at": "2026-10-21T18:45:00+00:00",
+ "reason": "bootstrap: first review right after the operator's 2nd run; afterwards the observer sets its own schedule"
+}

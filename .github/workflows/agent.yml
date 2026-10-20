@@ -1,0 +1,45 @@
+name: agent
+# Every 2 hours a free Python gate checks whether the operator's own wake time or an observer review is due,
+# and whether the weekly budget allows it. Only then is Claude (Opus 5.5, max effort) run on Daniel's subscription.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: agent
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Gate, then run if due
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then echo "CLAUDE_CODE_OAUTH_TOKEN secret not set yet: the Mac keeps running the agent"; exit 0; fi
+          python -m venv .venv && .venv/bin/pip -q install -r requirements.txt
+          printf '{"ntfy_topic": "%s"}' "$NTFY_TOPIC" > local.json
+          if .venv/bin/python -I run.py --due-only; then
+            npm install -g @anthropic-ai/claude-code >/dev/null 2>&1
+            .venv/bin/python -I run.py
+          else
+            echo "nothing due"
+          fi
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "agent-bot"
+          git config user.email "agent-bot@users.noreply.github.com"
+          git add -A journal observer state ledger.sqlite3 LEARNINGS.md 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "agent: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase -q && git push -q
+          fi

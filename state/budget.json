@@ -1,0 +1,5 @@
+{
+ "ceiling_pct": 30,
+ "usd_per_weekly_pct": 4.54,
+ "calibrated": "2026-10-20: first operator run cost $4.54 notional; the weekly all-models meter moved 57% -> 58% over that time, including other interactive use, so 1 run <= 1% of the week. Recalibrate as data accumulates."
+}

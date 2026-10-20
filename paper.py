@@ -1,0 +1,319 @@
+#!/usr/bin/env python3
+"""Honest paper ledger for the autonomous agent. The agent decides; this file prices, charges and settles.
+Keyless public data only: Binance USD-M perps (fapi) and Polymarket (gamma). Nothing is ever sent to a venue.
+
+  paper.py quote binance BTCUSDT            | paper.py quote polymarket <market_id>
+  paper.py open binance BTCUSDT long 200 --stop 0.05 --target 0.10 --days 14 --why "..." --expect "..."
+  paper.py open polymarket <market_id> yes 50 --why "..." --expect "..."
+  paper.py close <position_id> --why "..."
+  paper.py mark          # settle stops/targets/expiries/resolutions, then print the account
+  paper.py report        # account summary (no settling)
+  paper.py fetch 'https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=30'   # allowlisted public APIs
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sqlite3
+import ssl
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+import certifi
+
+HERE = Path(__file__).resolve().parent
+DB = HERE / "ledger.sqlite3"
+BANK = 1000.0
+FEE = 0.0005      # Binance USD-M taker fee per side at the base VIP 0 tier; fills at the live best bid/ask
+MAX_LEV = 20      # conservative: Binance allows more on majors, but less on many alts at higher size
+# Polymarket: fills at the live best ask (buy) / best bid (sell); taker fee per share = rate * x * (1 - x),
+# with rate from the market's own feeSchedule when feesEnabled (docs.polymarket.com/trading/fees).
+CTX = ssl.create_default_context(cafile=certifi.where())
+MIN = 60_000
+FETCH_HOSTS = {"fapi.binance.com", "api.binance.com", "data-api.binance.vision", "www.binance.com",
+               "gamma-api.polymarket.com", "clob.polymarket.com", "data-api.polymarket.com",
+               "www.deribit.com", "api.coingecko.com", "api.llama.fi", "stablecoins.llama.fi"}
+
+
+def get(url: str, **params):
+    q = f"{url}?{urllib.parse.urlencode(params)}" if params else url
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(q, headers={"User-Agent": "paper-agent/1"})
+            with urllib.request.urlopen(req, timeout=30, context=CTX) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:
+                raise SystemExit(f"{e.code} from {q}: {e.read()[:200]!r}")
+        except OSError:
+            pass
+        time.sleep(2 * 2 ** attempt)
+    raise SystemExit(f"network failure: {q}")
+
+
+def now_ms() -> int:
+    return int(time.time() * 1000)
+
+
+def iso(ms) -> str:
+    return datetime.fromtimestamp(ms / 1000, timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if ms else "-"
+
+
+def db() -> sqlite3.Connection:
+    c = sqlite3.connect(DB)
+    c.row_factory = sqlite3.Row
+    c.executescript("""
+    CREATE TABLE IF NOT EXISTS pos (id INTEGER PRIMARY KEY, venue TEXT, instrument TEXT, side TEXT, usd REAL,
+      qty REAL, entry REAL, opened_ms INTEGER, stop REAL, target REAL, expiry_ms INTEGER, why TEXT, expect TEXT,
+      status TEXT DEFAULT 'OPEN', exit REAL, closed_ms INTEGER, pnl REAL, close_why TEXT, checked_ms INTEGER);""")
+    if "lev" not in [r[1] for r in c.execute("PRAGMA table_info(pos)")]:
+        c.execute("ALTER TABLE pos ADD COLUMN lev REAL DEFAULT 1")
+    return c
+
+
+# ---------------------------------------------------------------- prices
+
+def pm_fee_rate(m) -> float:
+    return float((m.get("feeSchedule") or {}).get("rate") or 0.0) if m.get("feesEnabled") else 0.0
+
+
+FAPI, SPOT = "https://fapi.binance.com/fapi/v1", "https://data-api.binance.vision/api/v3"
+_MODE = []
+
+
+def bmode() -> str:
+    """'fapi' normally; 'spot' where Binance blocks this IP (HTTP 451, e.g. US cloud runners): then perps are
+    priced from the public spot mirror and funding is unavailable (reported on close)."""
+    if not _MODE:
+        try:
+            urllib.request.urlopen(FAPI + "/ping", timeout=15, context=CTX)
+            _MODE.append("fapi")
+        except urllib.error.HTTPError as e:
+            _MODE.append("spot" if e.code == 451 else "fapi")
+        except OSError:
+            _MODE.append("fapi")
+    return _MODE[0]
+
+
+def binance_book(sym):
+    b = get((FAPI if bmode() == "fapi" else SPOT) + "/ticker/bookTicker", symbol=sym)
+    return float(b["bidPrice"]), float(b["askPrice"])
+
+
+def pm_market(mid):
+    m = get(f"https://gamma-api.polymarket.com/markets/{mid}")
+    return m
+
+
+def pm_prices(m, side):
+    """(buy price, sell price) for the YES or NO share."""
+    bid, ask = float(m.get("bestBid") or 0), float(m.get("bestAsk") or 1)
+    return (ask, bid) if side == "yes" else (1 - bid, 1 - ask)
+
+
+def quote(venue, inst):
+    if venue == "binance":
+        bid, ask = binance_book(inst)
+        return {"bid": bid, "ask": ask}
+    m = pm_market(inst)
+    return {"question": m.get("question"), "end": m.get("endDate"), "yes_bid": m.get("bestBid"), "yes_ask": m.get("bestAsk"),
+            "fees": bool(m.get("feesEnabled")), "closed": m.get("closed"), "outcomePrices": m.get("outcomePrices")}
+
+
+# ---------------------------------------------------------------- account
+
+def committed(p) -> float:
+    """Cash a real account would tie up: the whole stake on Polymarket, the margin on a perp."""
+    return p["usd"] if p["venue"] == "polymarket" else p["usd"] / (p["lev"] or 1)
+
+
+def equity(c) -> tuple[float, float, float]:
+    """(equity, realized, free cash) with open positions marked at a sellable price."""
+    realized = sum(r["pnl"] for r in c.execute("SELECT pnl FROM pos WHERE status!='OPEN'"))
+    unreal, tied = 0.0, 0.0
+    for p in c.execute("SELECT * FROM pos WHERE status='OPEN'"):
+        unreal += mark_value(p) - p["usd"]
+        tied += committed(p)
+    return BANK + realized + unreal, realized, BANK + realized - tied
+
+
+def mark_value(p) -> float:
+    if p["venue"] == "binance":
+        bid, ask = binance_book(p["instrument"])
+        px = bid if p["side"] == "long" else ask
+        gross = p["usd"] * (px / p["entry"] - 1) * (1 if p["side"] == "long" else -1)
+        return p["usd"] + max(gross - 2 * p["usd"] * FEE, -p["usd"] / (p["lev"] or 1))
+    m = pm_market(p["instrument"])
+    _, sell = pm_prices(m, p["side"])
+    return p["qty"] * (sell - pm_fee_rate(m) * sell * (1 - sell))
+
+
+def cmd_open(c, a):
+    eq, _, cash = equity(c)
+    lev = a.lev if a.venue == "binance" else 1
+    if not 1 <= lev <= MAX_LEV:
+        raise SystemExit(f"refused: leverage must be 1-{MAX_LEV}")
+    if a.usd / lev > cash:
+        raise SystemExit(f"refused: needs ${a.usd / lev:.2f} of free cash, only ${cash:.2f} available")
+    t = now_ms()
+    if a.venue == "binance":
+        bid, ask = binance_book(a.inst)
+        entry = ask if a.side == "long" else bid
+        qty = a.usd / entry
+        stop = a.stop and (entry * (1 - a.stop) if a.side == "long" else entry * (1 + a.stop))
+        target = a.target and (entry * (1 + a.target) if a.side == "long" else entry * (1 - a.target))
+        usd = a.usd
+    else:
+        m = pm_market(a.inst)
+        if m.get("closed") or not m.get("active"):
+            raise SystemExit("refused: market not open")
+        entry, _ = pm_prices(m, a.side)
+        per_share = entry + pm_fee_rate(m) * entry * (1 - entry)
+        qty, stop, target, usd = a.usd / per_share, None, None, a.usd
+    expiry = t + int(a.days * 86400_000) if a.days else None
+    cur = c.execute("INSERT INTO pos (venue,instrument,side,usd,qty,entry,opened_ms,stop,target,expiry_ms,why,expect,checked_ms,lev)"
+                    " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (a.venue, a.inst, a.side, usd, qty, entry, t, stop, target,
+                                                              expiry, a.why, a.expect, t, lev))
+    c.commit()
+    print(f"opened #{cur.lastrowid}: {a.venue} {a.inst} {a.side} ${usd:.0f}" + (f" ({lev:g}x, margin ${usd / lev:.2f})" if lev > 1 else "") + f" at {entry:.6g}"
+          + (f", stop {stop:.6g}" if stop else "") + (f", target {target:.6g}" if target else "") + (f", expires {iso(expiry)}" if expiry else ""))
+
+
+def close(c, p, px_exit, why, t=None):
+    t = t or now_ms()
+    if p["venue"] == "binance":
+        sign = 1 if p["side"] == "long" else -1
+        if bmode() == "fapi":
+            fund = sum(float(f["fundingRate"]) for f in get(FAPI + "/fundingRate", symbol=p["instrument"],
+                                                            startTime=p["opened_ms"], endTime=t, limit=1000))
+        else:
+            fund, why = 0.0, why + " (funding n/a: Binance futures blocked here, spot-priced)"
+        pnl = max(p["usd"] * (sign * (px_exit / p["entry"] - 1) - 2 * FEE - sign * fund), -p["usd"] / (p["lev"] or 1))
+    else:
+        pnl = p["qty"] * px_exit - p["usd"]  # px_exit is net of the exit fee (or the 0/1 payout)
+    c.execute("UPDATE pos SET status='CLOSED', exit=?, closed_ms=?, pnl=?, close_why=? WHERE id=?", (px_exit, t, pnl, why, p["id"]))
+    c.commit()
+    print(f"closed #{p['id']} {p['instrument']} {p['side']}: {why}, P&L {pnl:+.2f}")
+
+
+def cmd_close(c, a):
+    p = c.execute("SELECT * FROM pos WHERE id=? AND status='OPEN'", (a.id,)).fetchone()
+    if not p:
+        raise SystemExit("no such open position")
+    if p["venue"] == "binance":
+        bid, ask = binance_book(p["instrument"])
+        px = bid if p["side"] == "long" else ask
+    else:
+        m = pm_market(p["instrument"])
+        _, sell = pm_prices(m, p["side"])
+        px = sell - pm_fee_rate(m) * sell * (1 - sell)
+    close(c, p, px, a.why or "closed by agent")
+
+
+def settle(c):
+    t = now_ms()
+    for p in c.execute("SELECT * FROM pos WHERE status='OPEN'").fetchall():
+        if p["venue"] == "polymarket":
+            m = pm_market(p["instrument"])
+            if m.get("closed") and m.get("umaResolutionStatus") == "resolved":
+                yes = float(json.loads(m["outcomePrices"])[0])
+                close(c, p, yes if p["side"] == "yes" else 1 - yes, "market resolved")  # payout, no fee
+            continue
+        end = min(t, p["expiry_ms"] or t)
+        cursor, hit = p["checked_ms"] or p["opened_ms"], None
+        while cursor < end and not hit:
+            k = get((FAPI if bmode() == "fapi" else SPOT) + "/klines", symbol=p["instrument"], interval="1m",
+                    startTime=cursor, endTime=end, limit=1000)
+            k = [x for x in k if int(x[6]) < t]
+            if not k:
+                break
+            lev = p["lev"] or 1
+            liq = p["entry"] * (1 - 1 / lev) if p["side"] == "long" else p["entry"] * (1 + 1 / lev)  # margin gone
+            for x in k:
+                op, hi, lo = float(x[1]), float(x[2]), float(x[3])
+                long = p["side"] == "long"
+                if lev > 1 and ((long and lo <= liq) or (not long and hi >= liq)) and \
+                        not (p["stop"] and ((long and p["stop"] > liq and lo <= p["stop"] and op > p["stop"]) or
+                                            (not long and p["stop"] < liq and hi >= p["stop"] and op < p["stop"]))):
+                    hit = (liq, "liquidated", int(x[0]))
+                    break
+                stop_hit = p["stop"] and ((long and lo <= p["stop"]) or (not long and hi >= p["stop"]))
+                tgt_hit = p["target"] and ((long and hi >= p["target"]) or (not long and lo <= p["target"]))
+                if stop_hit:  # stop counts first inside a minute; a gap through it fills at the open
+                    gap = (long and op < p["stop"]) or (not long and op > p["stop"])
+                    hit = (op if gap else p["stop"], "stop", int(x[0]))
+                    break
+                if tgt_hit:
+                    hit = (p["target"], "target", int(x[0]))
+                    break
+            cursor = int(k[-1][0]) + MIN
+        if hit:
+            close(c, p, hit[0], hit[1], hit[2])
+        elif p["expiry_ms"] and t >= p["expiry_ms"]:
+            bid, ask = binance_book(p["instrument"])
+            close(c, p, bid if p["side"] == "long" else ask, "expired")
+        else:
+            c.execute("UPDATE pos SET checked_ms=? WHERE id=?", (cursor, p["id"]))
+    c.commit()
+
+
+def cmd_report(c, _a=None):
+    eq, realized, cash = equity(c)
+    first = c.execute("SELECT MIN(opened_ms) m FROM pos").fetchone()["m"]
+    days = (now_ms() - first) / 86400_000 if first else 0
+    closed = [dict(r) for r in c.execute("SELECT * FROM pos WHERE status='CLOSED' ORDER BY closed_ms")]
+    print(f"equity ${eq:,.2f} (start ${BANK:,.0f}, {eq / BANK - 1:+.2%}) after {days:.1f} days; realized {realized:+.2f}; "
+          f"free cash ${cash:,.2f}")
+    if days >= 1:
+        print(f"monthly pace {((eq / BANK) ** (30 / days) - 1):+.1%} (target +5.0%)")
+    print(f"closed {len(closed)}: {sum(r['pnl'] > 0 for r in closed)} won, total {sum(r['pnl'] for r in closed):+.2f}")
+    for p in c.execute("SELECT * FROM pos WHERE status='OPEN' ORDER BY id"):
+        print(f"  OPEN #{p['id']} {p['venue']} {p['instrument']} {p['side']} ${p['usd']:.0f} @ {p['entry']:.6g} since {iso(p['opened_ms'])}"
+              f" | value {mark_value(p):.2f} | expect: {p['expect'] or '-'}")
+    for r in closed[-10:]:
+        print(f"  CLOSED #{r['id']} {r['instrument']} {r['side']} {r['close_why']}: {r['pnl']:+.2f} ({iso(r['closed_ms'])})")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    s = ap.add_subparsers(dest="cmd", required=True)
+    q = s.add_parser("quote"); q.add_argument("venue", choices=["binance", "polymarket"]); q.add_argument("inst")
+    o = s.add_parser("open")
+    o.add_argument("venue", choices=["binance", "polymarket"]); o.add_argument("inst")
+    o.add_argument("side", choices=["long", "short", "yes", "no"]); o.add_argument("usd", type=float)
+    o.add_argument("--stop", type=float); o.add_argument("--target", type=float); o.add_argument("--days", type=float)
+    o.add_argument("--lev", type=float, default=1.0, help=f"perp leverage 1-{MAX_LEV} (margin = usd / lev)")
+    o.add_argument("--why", required=True); o.add_argument("--expect", required=True)
+    cl = s.add_parser("close"); cl.add_argument("id", type=int); cl.add_argument("--why", default="")
+    s.add_parser("mark"); s.add_parser("report")
+    f = s.add_parser("fetch"); f.add_argument("url"); f.add_argument("--max-chars", type=int, default=20000)
+    a = ap.parse_args()
+    c = db()
+    if a.cmd == "quote":
+        print(json.dumps(quote(a.venue, a.inst), indent=1))
+    elif a.cmd == "open":
+        if (a.venue == "binance") != (a.side in ("long", "short")):
+            raise SystemExit("binance takes long/short, polymarket takes yes/no")
+        if a.venue == "binance" and (a.days is None or a.days > 21):
+            raise SystemExit("binance positions need --days <= 21")
+        cmd_open(c, a)
+    elif a.cmd == "close":
+        cmd_close(c, a)
+    elif a.cmd == "fetch":
+        host = urllib.parse.urlparse(a.url).hostname
+        if urllib.parse.urlparse(a.url).scheme != "https" or host not in FETCH_HOSTS:
+            raise SystemExit(f"refused: only https GET to {sorted(FETCH_HOSTS)}")
+        print(json.dumps(get(a.url), separators=(",", ":"))[:a.max_chars])
+    elif a.cmd == "mark":
+        settle(c)
+        cmd_report(c)
+    else:
+        cmd_report(c)
+
+
+if __name__ == "__main__":
+    main()
