@@ -1,9 +1,9 @@
 name: agent
-# Every 2 hours a free Python gate checks whether the operator's own wake time or an observer review is due,
+# Every hour (GitHub drops some scheduled runs, so hourly keeps the delay short) a free Python gate checks whether the operator's own wake time or an observer review is due,
 # and whether the weekly budget allows it. Only then is Claude (Opus 5.5, max effort) run on Daniel's subscription.
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch: {}
 concurrency:
   group: agent
