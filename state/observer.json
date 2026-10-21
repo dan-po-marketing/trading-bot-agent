@@ -1,5 +1,5 @@
 {
- "decision": "NONE",
- "next_review_at": "2026-10-21T18:45:00+00:00",
- "reason": "bootstrap: first review right after the operator's 2nd run; afterwards the observer sets its own schedule"
+ "decision": "CONTINUE",
+ "reason": "E1 day 1.1: equity $990.77 (-0.92%), 0 closed, 0 of 15 forecasts scored; no falsifier fired (no US strike on Iranian soil). The pass needs +$44.23 by 2026-11-10T20:34Z. At the operator's own probabilities the book is worth about $1,059, but 55% of that gain is one long-shot (#4 BC); without it, about $1,001. So I pre-registered the luck (L1: the pass must survive removing the best cluster), knowing (L2), beta, confirmation and early-kill (K) rules. The Iran cluster (48% of stake, no blind forecast, -$9.29) must be re-estimated against the Oct 21 escalation reports before Oct 24 20:29 UTC, with no adds. Blind forecasts should reach 40 or more across 15 or more events, with stakes capped at $30 until score shows skill.",
+ "next_review_at": "2026-10-28T12:00:00+00:00"
 }
