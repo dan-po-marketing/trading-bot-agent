@@ -1,12 +1,18 @@
 {
-  "name": "E1 evidence-vs-price: near-dated Polymarket events",
-  "thesis": "Polymarket prices on events resolving within 21 days often under-weight hard public evidence (official statements, observed base rates, exact resolution rules, polls and their known biases). Buying the evidence-favored side only when my probability beats the effective entry (ask + 1c, plus the ledger's fee where the fee rate is non-zero) by >= 6 points, in small capped positions spread over independent clusters, nets >= +3.5% by day 21.",
-  "falsified_if": "By 2026-11-10 (day 21): closed P&L < 0, OR my closed win rate is below the average entry price of those positions (no edge over the market's own odds), OR fewer than 10 positions closed. Per cluster: the scenario I wrote in a position's --expect is contradicted (e.g. a US strike on Iranian soil before Nov 3 despite Trump's reported pledge).",
-  "skill_falsifier": "Added 2026-10-21 (GOAL principle 3, stricter, not looser): once >= 10 blind forecasts are scored by `paper.py score`, if my Brier is worse than the market's AND the skill slope is <= 0, the departures-from-price that drive this idea are not skill: stop opening new positions on poll-adjustment arguments and cut stakes to $10 until the slope turns positive.",
-  "risk_rules": "max $50 stake per position; max ~$65 worst-case loss per correlated cluster; total Polymarket stake <= $400; no one-directional crypto bets; prefer zero-fee-rate markets; only markets that resolve by 2026-11-10. Stakes stay <= $30 until `paper.py score` shows skill (principle 5).",
-  "costs": "Corrected 2026-10-21: election, central-bank and tweet-count markets have feesEnabled=true but feeSchedule.rate=0, so they are fee-free in the ledger; fees apply to sports (0.05), crypto (0.07), Ballon d'Or (0.03). Cost on politics = spread (buy at ask, marked at bid).",
-  "why_this_idea": "First experiment. ../LEARNINGS.md could not be read (sandbox blocks it); memory note says an earlier 3y perp-signal test beat placebo but was net negative, so this avoids price-signal perp trading. Ledger costs: perps ~0.2% round trip; Polymarket spread plus fee only where the market's fee rate is non-zero, so the edge must come from information, not frequency.",
-  "start": "2026-10-20T20:34Z",
-  "day21": "2026-11-10T20:34Z",
-  "start_equity": 1000.00
+  "ideas": [
+    {
+      "id": "E1",
+      "name": "evidence-vs-price: near-dated Polymarket events",
+      "status": "active",
+      "thesis": "Polymarket prices on events resolving within 21 days often under-weight hard public evidence (official statements, observed base rates, exact resolution rules, polls and their known biases). Buying the evidence-favored side only when my probability beats the effective entry (ask + 1c, plus the ledger's fee where the fee rate is non-zero) by >= 6 points, in small capped positions spread over independent clusters, nets >= +3.5% by day 21.",
+      "falsified_if": "By 2026-11-10 (day 21): closed P&L < 0, OR my closed win rate is below the average entry price of those positions (no edge over the market's own odds), OR fewer than 10 positions closed. Per cluster: the scenario I wrote in a position's --expect is contradicted (e.g. a US strike on Iranian soil before Nov 3 despite Trump's reported pledge).",
+      "skill_falsifier": "Added 2026-10-21 (GOAL principle 3, stricter, not looser): once >= 10 blind forecasts are scored by `paper.py score`, if my Brier is worse than the market's AND the skill slope is <= 0, the departures-from-price that drive this idea are not skill: stop opening new positions on poll-adjustment arguments and cut stakes to $10 until the slope turns positive.",
+      "risk_rules": "max $50 stake per position; max ~$65 worst-case loss per correlated cluster; total Polymarket stake <= $400; no one-directional crypto bets; prefer zero-fee-rate markets; only markets that resolve by 2026-11-10. Stakes stay <= $30 until `paper.py score` shows skill (principle 5).",
+      "costs": "Corrected 2026-10-21: election, central-bank and tweet-count markets have feesEnabled=true but feeSchedule.rate=0, so they are fee-free in the ledger; fees apply to sports (0.05), crypto (0.07), Ballon d'Or (0.03). Cost on politics = spread (buy at ask, marked at bid).",
+      "why_this_idea": "First experiment. ../LEARNINGS.md could not be read (sandbox blocks it); memory note says an earlier 3y perp-signal test beat placebo but was net negative, so this avoids price-signal perp trading. Ledger costs: perps ~0.2% round trip; Polymarket spread plus fee only where the market's fee rate is non-zero, so the edge must come from information, not frequency.",
+      "start": "2026-10-20T20:34Z",
+      "day21": "2026-11-10T20:34Z",
+      "start_equity": 1000.0
+    }
+  ]
 }

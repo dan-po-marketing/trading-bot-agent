@@ -3,16 +3,17 @@
 Keyless public data only: Binance USD-M perps (fapi) and Polymarket (gamma). Nothing is ever sent to a venue.
 
   paper.py quote binance BTCUSDT            | paper.py quote polymarket <market_id>
-  paper.py open binance BTCUSDT long 200 --stop 0.05 --target 0.10 --days 14 --why "..." --expect "..."
-  paper.py open polymarket <market_id> yes 50 --why "..." --expect "..."
+  paper.py open binance BTCUSDT long 200 --stop 0.05 --target 0.10 --days 14 --idea E1 --why "..." --expect "..."
+  paper.py open polymarket <market_id> yes 50 --idea E1 --why "..." --expect "..."
   paper.py close <position_id> --why "..."
   paper.py mark          # settle stops/targets/expiries/resolutions, then print the account
-  paper.py report        # account summary (no settling)
+  paper.py report        # account summary (no settling), with each idea's own line
   paper.py fetch 'https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1d&limit=30'   # allowlisted public APIs
   paper.py questions 'election'                       # Polymarket questions WITHOUT prices (forecast blind)
-  paper.py forecast polymarket <id> 0.62 --by 2026-11-03T00:00Z --why "..."   # p = P(YES); append-only
-  paper.py forecast binance SOLUSDT 0.40 --by 2026-10-28T12:00Z --why "..."   # p = P(price higher at --by)
+  paper.py forecast polymarket <id> 0.62 --by 2026-11-03T00:00Z --idea E1 --why "..."   # p = P(YES); append-only
+  paper.py forecast binance SOLUSDT 0.40 --by 2026-10-28T12:00Z --idea E1 --why "..."   # p = P(price higher at --by)
   paper.py score         # score due forecasts; your Brier vs the market's, and skill slope (share of your gap that came true)
+--idea must name an active idea in state/experiment.json (GOAL.md: register an idea before its first forecast or position).
 """
 from __future__ import annotations
 
@@ -31,6 +32,7 @@ import certifi
 
 HERE = Path(__file__).resolve().parent
 DB = HERE / "ledger.sqlite3"
+EXPERIMENT = HERE / "state" / "experiment.json"
 BANK = 1000.0
 FEE = 0.0005      # Binance USD-M taker fee per side at the base VIP 0 tier; fills at the live best bid/ask
 MAX_LEV = 20      # conservative: Binance allows more on majors, but less on many alts at higher size
@@ -78,7 +80,37 @@ def db() -> sqlite3.Connection:
       p REAL, by_ms INTEGER, why TEXT, market_p REAL, ref_price REAL, outcome REAL, scored_ms INTEGER)""")
     if "lev" not in [r[1] for r in c.execute("PRAGMA table_info(pos)")]:
         c.execute("ALTER TABLE pos ADD COLUMN lev REAL DEFAULT 1")
+    for table in ("pos", "fc"):  # which registered idea each position and forecast belongs to (GOAL: several ideas)
+        if "idea" not in [r[1] for r in c.execute(f"PRAGMA table_info({table})")]:
+            c.execute(f"ALTER TABLE {table} ADD COLUMN idea TEXT")
     return c
+
+
+def active_idea(idea: str) -> str:
+    """The idea must be registered in state/experiment.json, active, and started, before anything is logged under it."""
+    try:
+        doc = json.loads(EXPERIMENT.read_text())
+    except OSError:
+        raise SystemExit(f"refused: state/{EXPERIMENT.name} is missing; register the idea there first (GOAL.md)")
+    except json.JSONDecodeError as e:
+        raise SystemExit(f"refused: state/{EXPERIMENT.name} is not valid JSON ({e}); fix it first")
+    ideas = doc.get("ideas") if isinstance(doc, dict) else None
+    if not isinstance(ideas, list):
+        raise SystemExit(f'refused: state/{EXPERIMENT.name} needs {{"ideas": [...]}} (GOAL.md)')
+    for e in ideas:
+        if isinstance(e, dict) and str(e.get("id")) == idea:
+            start = str(e.get("start") or "")
+            try:
+                started = datetime.fromisoformat(start.replace("Z", "+00:00"))
+                started = started if started.tzinfo else started.replace(tzinfo=timezone.utc)
+            except ValueError:
+                raise SystemExit(f"refused: idea {idea} has no valid start in {EXPERIMENT.name}")
+            if e.get("status", "active") != "active":
+                raise SystemExit(f"refused: idea {idea} is {e.get('status')}, not active")
+            if started > datetime.now(timezone.utc):
+                raise SystemExit(f"refused: idea {idea} starts at {start}")
+            return idea
+    raise SystemExit(f"refused: no idea {idea!r} in state/{EXPERIMENT.name}; register it there first (GOAL.md)")
 
 
 # ---------------------------------------------------------------- prices
@@ -162,6 +194,7 @@ def mark_value(p) -> float:
 
 
 def cmd_open(c, a):
+    idea = active_idea(a.idea)
     eq, _, cash = equity(c)
     lev = a.lev if a.venue == "binance" else 1
     if not 1 <= lev <= MAX_LEV:
@@ -184,11 +217,11 @@ def cmd_open(c, a):
         per_share = entry + pm_fee_rate(m) * entry * (1 - entry)
         qty, stop, target, usd = a.usd / per_share, None, None, a.usd
     expiry = t + int(a.days * 86400_000) if a.days else None
-    cur = c.execute("INSERT INTO pos (venue,instrument,side,usd,qty,entry,opened_ms,stop,target,expiry_ms,why,expect,checked_ms,lev)"
-                    " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (a.venue, a.inst, a.side, usd, qty, entry, t, stop, target,
-                                                              expiry, a.why, a.expect, t, lev))
+    cur = c.execute("INSERT INTO pos (venue,instrument,side,usd,qty,entry,opened_ms,stop,target,expiry_ms,why,expect,checked_ms,lev,idea)"
+                    " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", (a.venue, a.inst, a.side, usd, qty, entry, t, stop, target,
+                                                                expiry, a.why, a.expect, t, lev, idea))
     c.commit()
-    print(f"opened #{cur.lastrowid}: {a.venue} {a.inst} {a.side} ${usd:.0f}" + (f" ({lev:g}x, margin ${usd / lev:.2f})" if lev > 1 else "") + f" at {entry:.6g}"
+    print(f"opened #{cur.lastrowid} [{idea}]: {a.venue} {a.inst} {a.side} ${usd:.0f}" + (f" ({lev:g}x, margin ${usd / lev:.2f})" if lev > 1 else "") + f" at {entry:.6g}"
           + (f", stop {stop:.6g}" if stop else "") + (f", target {target:.6g}" if target else "") + (f", expires {iso(expiry)}" if expiry else ""))
 
 
@@ -271,14 +304,15 @@ def settle(c):
 
 
 def cmd_forecast(c, a):
+    idea = active_idea(a.idea)
     if not 0 < a.p < 1:
         raise SystemExit("p must be strictly between 0 and 1")
     by = int(datetime.fromisoformat(a.by.replace("Z", "+00:00")).timestamp() * 1000)
     t = now_ms()
     if by <= t:
         raise SystemExit("--by must be in the future")
-    cur = c.execute("INSERT INTO fc (logged_ms,venue,instrument,p,by_ms,why) VALUES (?,?,?,?,?,?)",
-                    (t, a.venue, a.inst, a.p, by, a.why))
+    cur = c.execute("INSERT INTO fc (logged_ms,venue,instrument,p,by_ms,why,idea) VALUES (?,?,?,?,?,?,?)",
+                    (t, a.venue, a.inst, a.p, by, a.why, idea))
     c.commit()  # the probability is on record before any price is fetched
     if a.venue == "polymarket":
         m = pm_market(a.inst)
@@ -288,7 +322,7 @@ def cmd_forecast(c, a):
         mp, ref = 0.5, (bid + ask) / 2
     c.execute("UPDATE fc SET market_p=?, ref_price=? WHERE id=?", (mp, ref, cur.lastrowid))
     c.commit()
-    print(f"forecast #{cur.lastrowid} logged: p={a.p:.2f} by {iso(by)}; market at logging: {mp:.3f}" + (f", price {ref:.6g}" if ref else ""))
+    print(f"forecast #{cur.lastrowid} [{idea}] logged: p={a.p:.2f} by {iso(by)}; market at logging: {mp:.3f}" + (f", price {ref:.6g}" if ref else ""))
 
 
 def cmd_questions(_c, a):
@@ -303,23 +337,32 @@ def cmd_score(c, _a=None):
     t = now_ms()
     for f in c.execute("SELECT * FROM fc WHERE outcome IS NULL").fetchall():
         o = None
-        if f["venue"] == "polymarket":
-            m = pm_market(f["instrument"])
-            if m.get("closed") and m.get("umaResolutionStatus") == "resolved":
-                o = float(json.loads(m["outcomePrices"])[0])
-        elif t >= f["by_ms"] and f["ref_price"]:
-            k = get((FAPI if bmode() == "fapi" else SPOT) + "/klines", symbol=f["instrument"], interval="1m",
-                    startTime=f["by_ms"], limit=1)
-            if k:
-                o = 1.0 if float(k[0][1]) > f["ref_price"] else 0.0
+        try:
+            if f["venue"] == "polymarket":
+                m = pm_market(f["instrument"])
+                if m.get("closed") and m.get("umaResolutionStatus") == "resolved":
+                    o = float(json.loads(m["outcomePrices"])[0])
+            elif t >= f["by_ms"] and f["ref_price"]:
+                k = get((FAPI if bmode() == "fapi" else SPOT) + "/klines", symbol=f["instrument"], interval="1m",
+                        startTime=f["by_ms"], limit=1)
+                if k:
+                    o = 1.0 if float(k[0][1]) > f["ref_price"] else 0.0
+        except SystemExit as e:  # a bad id or a dead symbol must not block scoring the rest
+            print(f"  fc #{f['id']} skipped: {e}")
+            continue
         if o is not None:
             c.execute("UPDATE fc SET outcome=?, scored_ms=? WHERE id=?", (o, t, f["id"]))
     c.commit()
     rows = [dict(r) for r in c.execute("SELECT * FROM fc WHERE outcome IS NOT NULL AND market_p IS NOT NULL")]
     pending = c.execute("SELECT COUNT(*) n FROM fc WHERE outcome IS NULL").fetchone()["n"]
     print(f"forecasts scored {len(rows)}, pending {pending}")
-    for label, sel in (("all", rows), ("polymarket", [r for r in rows if r["venue"] == "polymarket"]),
-                       ("binance", [r for r in rows if r["venue"] == "binance"])):
+    for r in c.execute("SELECT COALESCE(idea, 'untagged') i, COUNT(*) n, SUM(outcome IS NOT NULL) s FROM fc GROUP BY i ORDER BY i"):
+        print(f"  idea {r['i']}: logged {r['n']}, scored {r['s']}")
+    groups = [("all", rows), ("polymarket", [r for r in rows if r["venue"] == "polymarket"]),
+              ("binance", [r for r in rows if r["venue"] == "binance"])]
+    groups += [(f"idea {i}", [r for r in rows if (r["idea"] or "untagged") == i])
+               for i in sorted({r["idea"] or "untagged" for r in rows})]
+    for label, sel in groups:
         if len(sel) < 2:
             continue
         n = len(sel)
@@ -341,16 +384,28 @@ def cmd_report(c, _a=None):
     first = c.execute("SELECT MIN(opened_ms) m FROM pos").fetchone()["m"]
     days = (now_ms() - first) / 86400_000 if first else 0
     closed = [dict(r) for r in c.execute("SELECT * FROM pos WHERE status='CLOSED' ORDER BY closed_ms")]
+    opens = c.execute("SELECT * FROM pos WHERE status='OPEN' ORDER BY id").fetchall()
+    vals = {p["id"]: mark_value(p) for p in opens}
     print(f"equity ${eq:,.2f} (start ${BANK:,.0f}, {eq / BANK - 1:+.2%}) after {days:.1f} days; realized {realized:+.2f}; "
           f"free cash ${cash:,.2f}")
     if days >= 1:
         print(f"monthly pace {((eq / BANK) ** (30 / days) - 1):+.1%} (target +5.0%)")
     print(f"closed {len(closed)}: {sum(r['pnl'] > 0 for r in closed)} won, total {sum(r['pnl'] for r in closed):+.2f}")
-    for p in c.execute("SELECT * FROM pos WHERE status='OPEN' ORDER BY id"):
-        print(f"  OPEN #{p['id']} {p['venue']} {p['instrument']} {p['side']} ${p['usd']:.0f} @ {p['entry']:.6g} since {iso(p['opened_ms'])}"
-              f" | value {mark_value(p):.2f} | expect: {p['expect'] or '-'}")
+    by = {}
+    for p in opens:
+        d = by.setdefault(p["idea"] or "untagged", {"open": 0, "tied": 0.0, "marked": 0.0, "closed": 0, "won": 0, "realized": 0.0})
+        d["open"] += 1; d["tied"] += committed(p); d["marked"] += vals[p["id"]] - p["usd"]
+    for r in closed:
+        d = by.setdefault(r["idea"] or "untagged", {"open": 0, "tied": 0.0, "marked": 0.0, "closed": 0, "won": 0, "realized": 0.0})
+        d["closed"] += 1; d["won"] += r["pnl"] > 0; d["realized"] += r["pnl"]
+    for i, d in sorted(by.items()):
+        print(f"  idea {i}: net {d['realized'] + d['marked']:+.2f} (realized {d['realized']:+.2f}, open marked {d['marked']:+.2f});"
+              f" {d['open']} open, ${d['tied']:.0f} tied up; closed {d['closed']}, {d['won']} won")
+    for p in opens:
+        print(f"  OPEN #{p['id']} [{p['idea'] or 'untagged'}] {p['venue']} {p['instrument']} {p['side']} ${p['usd']:.0f} @ {p['entry']:.6g} since {iso(p['opened_ms'])}"
+              f" | value {vals[p['id']]:.2f} | expect: {p['expect'] or '-'}")
     for r in closed[-10:]:
-        print(f"  CLOSED #{r['id']} {r['instrument']} {r['side']} {r['close_why']}: {r['pnl']:+.2f} ({iso(r['closed_ms'])})")
+        print(f"  CLOSED #{r['id']} [{r['idea'] or 'untagged'}] {r['instrument']} {r['side']} {r['close_why']}: {r['pnl']:+.2f} ({iso(r['closed_ms'])})")
 
 
 def main():
@@ -362,12 +417,14 @@ def main():
     o.add_argument("side", choices=["long", "short", "yes", "no"]); o.add_argument("usd", type=float)
     o.add_argument("--stop", type=float); o.add_argument("--target", type=float); o.add_argument("--days", type=float)
     o.add_argument("--lev", type=float, default=1.0, help=f"perp leverage 1-{MAX_LEV} (margin = usd / lev)")
+    o.add_argument("--idea", required=True, help="id of an active idea in state/experiment.json, e.g. E1")
     o.add_argument("--why", required=True); o.add_argument("--expect", required=True)
     cl = s.add_parser("close"); cl.add_argument("id", type=int); cl.add_argument("--why", default="")
     s.add_parser("mark"); s.add_parser("report")
     f = s.add_parser("fetch"); f.add_argument("url"); f.add_argument("--max-chars", type=int, default=20000)
     fc = s.add_parser("forecast"); fc.add_argument("venue", choices=["binance", "polymarket"]); fc.add_argument("inst")
     fc.add_argument("p", type=float); fc.add_argument("--by", required=True); fc.add_argument("--why", required=True)
+    fc.add_argument("--idea", required=True, help="id of an active idea in state/experiment.json, e.g. E1")
     qs = s.add_parser("questions"); qs.add_argument("search")
     s.add_parser("score")
     a = ap.parse_args()
