@@ -19,7 +19,7 @@ You are the OPERATOR of an autonomous paper-trading experiment. The working dire
    - each decision with its reason and expectation;
    - what you learned since the last run, with the evidence;
    - what would make you change course.
-8. Write `state/next.json`: the time when the next thing you are waiting for becomes knowable, and why. Add `"observer_request"` if you want a review sooner.
+8. Write `state/next.json`: the time when the next thing you are waiting for becomes knowable, and why, plus, for Daniel's desktop widget (display only): `"headline"`, at most 6 words naming what you wait for, and `"clusters"`, every open position id grouped by shared underlying or resolution event (GOAL P5), e.g. `{"Iran": [1, 2, 3], "BC": [4]}`. Add `"observer_request"` if you want a review sooner.
 9. Write `state/summary.txt`: a few plain Russian lines for a non-trader. What you did, why, and the money so far.
 
 Tokens are the budget: spend them where they buy information that moves you toward the goal. Edit nothing outside `journal/` and `state/`, except that `state/playbook.md` is the observer's file.

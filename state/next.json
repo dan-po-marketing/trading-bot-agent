@@ -1,4 +1,27 @@
 {
  "next_run_at": "2026-10-23T11:00:00Z",
- "reason": "Bank of Russia decides Oct 23 10:30 UTC (#8 resolves). Israel's last legal polls come out Oct 22-23: edge-stop check for #5 (exit if the broad average shows Yashar +4 or more). Final BC polls and 338Canada's last update before the Oct 24 vote: edge-stop check for #4 (exit if 338 gives CON 85% or more). Re-check Iran news before #1's Oct 24 window closes. After that: results for BC (Oct 25 ~05:00 UTC) and Brazil, Bulgaria and Serbia (Oct 25 evening UTC)."
+ "reason": "Bank of Russia decides Oct 23 10:30 UTC (#8 resolves). Israel's last legal polls come out Oct 22-23: edge-stop check for #5 (exit if the broad average shows Yashar +4 or more). Final BC polls and 338Canada's last update before the Oct 24 vote: edge-stop check for #4 (exit if 338 gives CON 85% or more). Re-check Iran news before #1's Oct 24 window closes. After that: results for BC (Oct 25 ~05:00 UTC) and Brazil, Bulgaria and Serbia (Oct 25 evening UTC).",
+ "headline": "Bank of Russia, Israel, BC, Iran",
+ "clusters": {
+  "Iran": [
+   1,
+   2,
+   3
+  ],
+  "BC": [
+   4
+  ],
+  "Israel": [
+   5
+  ],
+  "Brazil": [
+   6
+  ],
+  "Bulgaria": [
+   7
+  ],
+  "Bank of Russia": [
+   8
+  ]
+ }
 }

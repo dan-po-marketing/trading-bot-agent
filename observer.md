@@ -29,6 +29,7 @@ You are the OBSERVER of an autonomous paper-trading experiment. You don't trade.
    - `observer/<UTC YYYYMMDD-HHMM>.md`: a concise review;
    - `state/playbook.md`: the operator's standing directions, replaced or updated. Every number in it must cite the evidence that set it;
    - `state/observer.json` with `decision`, `reason`, `next_review_at` and, for VERDICT, `verdict`. Choose `next_review_at` yourself: when there will be enough new evidence to change your judgment.
+   - In `state/observer.json` also keep `widget` for Daniel's desktop widget (display only; it changes no rule): `{"headline": <at most 6 words: your decision's main reason>, "forecast_target": <scored blind forecasts the playbook asks for>, "budget_target_pct": <your weekly-limit target>, "stake_cap": <total stake cap>, "cluster_cap": <worst-case cap per cluster>, "clusters": [{"name": "Iran", "ids": [1, 2, 3], "worst_case": <$>}]}`. Use the playbook's current numbers; omit a key that has none.
    - `state/summary.txt`: a few plain Russian lines for Daniel, starting with the decision.
 
 Edit nothing outside `observer/` and `state/`.

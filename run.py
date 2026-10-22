@@ -55,9 +55,10 @@ def save(name: str, data: dict) -> None:
 
 def when(s) -> datetime:
     try:
-        return datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except ValueError:
         return datetime.min.replace(tzinfo=timezone.utc)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)  # GOAL.md says ISO UTC; a missing zone means UTC
 
 
 def usage_rows() -> list[dict]:

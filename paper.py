@@ -154,6 +154,9 @@ def mark_value(p) -> float:
         gross = p["usd"] * (px / p["entry"] - 1) * (1 if p["side"] == "long" else -1)
         return p["usd"] + max(gross - 2 * p["usd"] * FEE, -p["usd"] / (p["lev"] or 1))
     m = pm_market(p["instrument"])
+    if m.get("closed") and m.get("outcomePrices"):
+        yes = float(json.loads(m["outcomePrices"])[0])
+        return p["qty"] * (yes if p["side"] == "yes" else 1 - yes)
     _, sell = pm_prices(m, p["side"])
     return p["qty"] * (sell - pm_fee_rate(m) * sell * (1 - sell))
 
