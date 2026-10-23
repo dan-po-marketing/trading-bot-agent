@@ -1,27 +1,15 @@
 {
- "next_run_at": "2026-10-23T11:00:00Z",
- "reason": "Bank of Russia decides Oct 23 10:30 UTC (#8 resolves). Israel's last legal polls come out Oct 22-23: edge-stop check for #5 (exit if the broad average shows Yashar +4 or more). Final BC polls and 338Canada's last update before the Oct 24 vote: edge-stop check for #4 (exit if 338 gives CON 85% or more). Re-check Iran news before #1's Oct 24 window closes. After that: results for BC (Oct 25 ~05:00 UTC) and Brazil, Bulgaria and Serbia (Oct 25 evening UTC).",
- "headline": "Bank of Russia, Israel, BC, Iran",
+ "next_run_at": "2026-10-26T08:00:00Z",
+ "reason": "By then: Iran #1 window closed (Oct 24 20:29Z); BC count (Oct 25 ~05Z, scores run-2 forecast); Brazil runoff turnout (#6), Bulgaria first round (#7) and Serbia (Oct 25-26). Still before Korea Q3 GDP (Oct 26 23:00Z), Chile (Oct 27) and RBNZ (Oct 28 01:00Z): E2 edge-death checks on fresh consensus for core PCE YoY (#9), Mexico Q3 (#10), US GDP (#11), Canada Aug GDP (#12), and new blind forecasts (E2 Colombia Oct 30, euro-area GDP if a YoY survey appears; E1 events ending by Nov 8 via the price-free listing).",
+ "headline": "Weekend results, E2 consensus checks",
  "clusters": {
-  "Iran": [
-   1,
-   2,
-   3
-  ],
-  "BC": [
-   4
-  ],
-  "Israel": [
-   5
-  ],
-  "Brazil": [
-   6
-  ],
-  "Bulgaria": [
-   7
-  ],
-  "Bank of Russia": [
-   8
-  ]
+  "Iran": [1, 2, 3],
+  "Israel": [5],
+  "Brazil": [6],
+  "Bulgaria": [7],
+  "US core PCE (Oct 29)": [9],
+  "Mexico Q3 GDP (Oct 30)": [10],
+  "US Q3 GDP (Oct 29)": [11],
+  "Canada Aug GDP (Oct 30)": [12]
  }
 }

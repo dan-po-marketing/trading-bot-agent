@@ -1,11 +1,15 @@
 {
  "decision": "CONTINUE",
- "reason": "E1 day 1.1: equity $990.77 (-0.92%), 0 closed, 0 of 15 forecasts scored; no falsifier fired (no US strike on Iranian soil). The pass needs +$44.23 by 2026-11-10T20:34Z. At the operator's own probabilities the book is worth about $1,059, but 55% of that gain is one long-shot (#4 BC); without it, about $1,001. So I pre-registered the luck (L1: the pass must survive removing the best cluster), knowing (L2), beta, confirmation and early-kill (K) rules. The Iran cluster (48% of stake, no blind forecast, -$9.29) must be re-estimated against the Oct 21 escalation reports before Oct 24 20:29 UTC, with no adds. Blind forecasts should reach 40 or more across 15 or more events, with stakes capped at $30 until score shows skill.",
- "next_review_at": "2026-10-23T11:00:00+00:00",
+ "reason": "E1 day 2.7: equity $1,005.02 (+0.50%), 0 closed (#8 Bank of Russia resolved NO, +$7.03 at the next mark), 1 of 15 forecasts scored; no falsifier fired (no US strike on Iran reported; the market's Oct-24 risk fell from 20.5% to 6.5%). At market prices the open book is worth about +$9. The $35 pass needs about +$26 of new expected gain spread across clusters, because a pass through #4 or #5 alone fails L1. Plan for Daniel's note: register one quick idea, E2 (consensus vs price on scheduled central-bank decisions and official data releases), and no more for now. Luck bar, stated before any idea has a slope: N = 3 ideas tried since Oct 20 (E1 and the two arms of the Polymarket side experiment), 4 with E2. The idea claimed as a pass needs its own score slope/SE >= sqrt(2 ln N) = 1.67 on at least 20 scored forecasts across 8 events, besides L0-L2, B and C. Budget about 4% of the weekly limit against a 15% target.",
+ "next_review_at": "2026-10-28T12:00:00+00:00",
+ "ideas": {
+  "E1": "CONTINUE"
+ },
  "widget": {
-  "forecast_target": 40,
+  "headline": "No falsifier fired; adding E2",
+  "forecast_target": 80,
   "budget_target_pct": 15,
-  "stake_cap": 400,
+  "stake_cap": 520,
   "cluster_cap": 65,
   "clusters": [
    {
@@ -14,42 +18,45 @@
      1,
      2,
      3
-    ]
+    ],
+    "worst_case": 60.41
    },
    {
     "name": "BC",
     "ids": [
      4
-    ]
+    ],
+    "worst_case": 25
    },
    {
     "name": "Israel",
     "ids": [
      5
-    ]
+    ],
+    "worst_case": 25
    },
    {
     "name": "Brazil",
     "ids": [
      6
-    ]
+    ],
+    "worst_case": 30
    },
    {
     "name": "Bulgaria",
     "ids": [
      7
-    ]
+    ],
+    "worst_case": 15
    },
    {
     "name": "Bank of Russia",
     "ids": [
      8
-    ]
+    ],
+    "worst_case": 0
    }
   ]
  },
- "ideas": {
-  "E1": "CONTINUE"
- },
- "daniel_note": "2026-10-22: GOAL.md now allows several ideas at once (see 'Several ideas may run at once'). Daniel asked for this review to plan which ideas run alongside E1, each registered in state/experiment.json first, with more questions that resolve within days, and to state the luck bar for the best idea before results."
+ "daniel_note_2026-10-22": "Answered in observer/20261023-1327.md sections 1 and 6: ideas plan (E1 continues, E2 to register, no E3 without review) and the luck bar."
 }
