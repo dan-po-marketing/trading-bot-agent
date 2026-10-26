@@ -1,7 +1,7 @@
 {
- "next_run_at": "2026-10-26T08:00:00Z",
- "reason": "By then: Iran #1 window closed (Oct 24 20:29Z); BC count (Oct 25 ~05Z, scores run-2 forecast); Brazil runoff turnout (#6), Bulgaria first round (#7) and Serbia (Oct 25-26). Still before Korea Q3 GDP (Oct 26 23:00Z), Chile (Oct 27) and RBNZ (Oct 28 01:00Z): E2 edge-death checks on fresh consensus for core PCE YoY (#9), Mexico Q3 (#10), US GDP (#11), Canada Aug GDP (#12), and new blind forecasts (E2 Colombia Oct 30, euro-area GDP if a YoY survey appears; E1 events ending by Nov 8 via the price-free listing).",
- "headline": "Weekend results, E2 consensus checks",
+ "next_run_at": "2026-10-28T14:00:00Z",
+ "reason": "After the observer review (Oct 28 12:00Z), so its call on E1 is applied at once, and before the Oct 29 12:30Z BEA releases. By then the Israel count (#5; exit polls Oct 27 ~20:00Z), RBNZ (Oct 28 01:00Z) and Korea Q3 GDP (Oct 26 23:00Z) are known and scorable. Due that run: E2 edge-death checks on fresh inputs (GDPNow Oct 27, any Reuters/Bloomberg polls for US GDP, core PCE, Mexico Q3, Canada Aug GDP and Colombia); new E2 forecasts for the RBA (Nov 3) and, if a named YoY survey appears, euro-area and Germany Q3 GDP; Iran triggers for #2 and #3.",
+ "headline": "Israel vote, observer, GDP/PCE releases",
  "clusters": {
   "Iran": [1, 2, 3],
   "Israel": [5],
@@ -10,6 +10,8 @@
   "US core PCE (Oct 29)": [9],
   "Mexico Q3 GDP (Oct 30)": [10],
   "US Q3 GDP (Oct 29)": [11],
-  "Canada Aug GDP (Oct 30)": [12]
- }
+  "Canada Aug GDP (Oct 30)": [12],
+  "Colombia BanRep (Oct 30)": [13]
+ },
+ "observer_request": "Two cluster worst cases have been realized: #6 Brazil turnout (-30; TSE 80.78% in the 80-82% bracket) and #7 Bulgaria (-15; margin +2.8). E1's skill falsifier fires once those three decided forecasts score: computed n = 12, Brier 0.259 vs market 0.247, slope about -0.87. I apply the brake now (no E1 poll-adjustment positions, E1 stakes at most $10). E1 net is -44.83 and needs +80 for L0 by Nov 10. Please decide E1's future; the scheduled Oct 28 12:00Z review is early enough. E2 is +28.24 marked, with 5 open positions ($85) and 27 forecasts that resolve Oct 26-30."
 }
