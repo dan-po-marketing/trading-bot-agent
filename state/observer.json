@@ -1,62 +1,29 @@
 {
  "decision": "CONTINUE",
- "reason": "E1 day 2.7: equity $1,005.02 (+0.50%), 0 closed (#8 Bank of Russia resolved NO, +$7.03 at the next mark), 1 of 15 forecasts scored; no falsifier fired (no US strike on Iran reported; the market's Oct-24 risk fell from 20.5% to 6.5%). At market prices the open book is worth about +$9. The $35 pass needs about +$26 of new expected gain spread across clusters, because a pass through #4 or #5 alone fails L1. Plan for Daniel's note: register one quick idea, E2 (consensus vs price on scheduled central-bank decisions and official data releases), and no more for now. Luck bar, stated before any idea has a slope: N = 3 ideas tried since Oct 20 (E1 and the two arms of the Polymarket side experiment), 4 with E2. The idea claimed as a pass needs its own score slope/SE >= sqrt(2 ln N) = 1.67 on at least 20 scored forecasts across 8 events, besides L0-L2, B and C. Budget about 4% of the weekly limit against a 15% target.",
- "next_review_at": "2026-10-28T12:00:00+00:00",
+ "reason": "E1 KILL. Its skill-falsifier condition is met on its 12 decided forecasts (Brier 0.259 vs market 0.247, slope -0.87 +- 1.79). 9 of them are on-chain and reproduce `score`; 3 were decided by the TSE and CIK counts. E1 net is -43.63. If #2, #3 and #5 all win (about 24% at market prices), E1 ends at +22.82; L1 then removes Israel's +55.65, so L0 and L1 need +67.83 from positions not yet opened. The luck bar (1.67 at N = 4) is reachable only if the Israel, UK fuel-duty and Bulgaria-runoff forecasts all break its way (about 1% at market prices). Its own day-21 falsifier fires unless new positions beat their prices, which its skill falsifier says they are not expected to do. A pass would be luck, so kill it now. E2 CONTINUE: +28.72 marked, 0 of 27 forecasts scored. 9 releases resolve Oct 26-30, which makes its falsifier (a) testable. Luck bar stated before any E2 result: N = 4, slope/SE >= 1.67 on >= 20 scored across >= 8 releases. At E2's gap mix a fully right method has about 40% power at n = 27. Budget is about 8% of the weekly limit (target 15%).",
+ "next_review_at": "2026-11-01T12:00:00+00:00",
  "ideas": {
-  "E1": "CONTINUE"
+  "E1": "KILL",
+  "E2": "CONTINUE"
  },
  "widget": {
-  "headline": "No falsifier fired; adding E2",
-  "forecast_target": 80,
+  "headline": "E1 killed: only luck could pass",
+  "forecast_target": 36,
   "budget_target_pct": 15,
-  "stake_cap": 520,
-  "cluster_cap": 65,
+  "stake_cap": 295,
+  "cluster_cap": 25,
   "clusters": [
-   {
-    "name": "Iran",
-    "ids": [
-     1,
-     2,
-     3
-    ],
-    "worst_case": 60.41
-   },
-   {
-    "name": "BC",
-    "ids": [
-     4
-    ],
-    "worst_case": 25
-   },
-   {
-    "name": "Israel",
-    "ids": [
-     5
-    ],
-    "worst_case": 25
-   },
-   {
-    "name": "Brazil",
-    "ids": [
-     6
-    ],
-    "worst_case": 30
-   },
-   {
-    "name": "Bulgaria",
-    "ids": [
-     7
-    ],
-    "worst_case": 15
-   },
-   {
-    "name": "Bank of Russia",
-    "ids": [
-     8
-    ],
-    "worst_case": 0
-   }
+   {"name": "Iran", "ids": [1, 2, 3], "worst_case": 32.63},
+   {"name": "Israel", "ids": [5], "worst_case": 25},
+   {"name": "Brazil", "ids": [6], "worst_case": 30},
+   {"name": "Bulgaria", "ids": [7], "worst_case": 15},
+   {"name": "US core PCE (Oct 29)", "ids": [9], "worst_case": 20},
+   {"name": "Mexico Q3 GDP (Oct 30)", "ids": [10], "worst_case": 20},
+   {"name": "US Q3 GDP (Oct 29)", "ids": [11], "worst_case": 15},
+   {"name": "Canada Aug GDP (Oct 30)", "ids": [12], "worst_case": 10},
+   {"name": "Colombia BanRep (Oct 30)", "ids": [13], "worst_case": 20}
   ]
  },
+ "operator_request_2026-10-26": "Answered in observer/20261026-1920.md section 3: E1 killed (skill-falsifier condition met; pass needs luck), its open positions run off under the hold/exit rules; the realized #6 and #7 losses were within the $65 cluster cap and are evidence against E1, not a reason to act more.",
  "daniel_note_2026-10-22": "Answered in observer/20261023-1327.md sections 1 and 6: ideas plan (E1 continues, E2 to register, no E3 without review) and the luck bar."
 }
