@@ -1,36 +1,13 @@
 {
- "next_run_at": "2026-10-28T14:00:00Z",
- "reason": "After the observer review (Oct 28 12:00Z), so its call on E1 is applied at once, and before the Oct 29 12:30Z BEA releases. By then the Israel count (#5; exit polls Oct 27 ~20:00Z), RBNZ (Oct 28 01:00Z) and Korea Q3 GDP (Oct 26 23:00Z) are known and scorable. Due that run: E2 edge-death checks on fresh inputs (GDPNow Oct 27, any Reuters/Bloomberg polls for US GDP, core PCE, Mexico Q3, Canada Aug GDP and Colombia); new E2 forecasts for the RBA (Nov 3) and, if a named YoY survey appears, euro-area and Germany Q3 GDP; Iran triggers for #2 and #3.",
- "headline": "Israel vote, observer, GDP/PCE releases",
+ "next_run_at": "2026-10-31T10:00:00Z",
+ "reason": "Playbook s8: one run after the Oct 30 results are knowable. By Oct 31 10:00Z the Oct 29 (ECB, US Q3 GDP, Sep PCE) and Oct 30 (BoJ, Mexico Q3, Canada Aug GDP, BanRep ~18:00Z) markets should be resolved on-chain: score about 21 more E2 forecasts (27 across 9 releases), journal each row, read falsifier (a), then set observer_request. Same run: pre-RBA check (decision Nov 3 03:30Z; recompute #46/#47 if a countable poll appears); blind method-D forecasts for decisions resolving within 7 days (Copom Nov 4, BoE Nov 5, others to Nov 7) where countable inputs exist; Iran #2 window closes Oct 31 20:29Z; E1 fc45 Bulgaria runoff Nov 1.",
+ "headline": "PCE, GDP, BanRep results; RBA next",
  "clusters": {
-  "Iran": [
-   1,
-   2,
-   3
-  ],
-  "Israel": [
-   5
-  ],
-  "Brazil": [
-   6
-  ],
-  "Bulgaria": [
-   7
-  ],
-  "US core PCE (Oct 29)": [
-   9
-  ],
-  "Mexico Q3 GDP (Oct 30)": [
-   10
-  ],
-  "US Q3 GDP (Oct 29)": [
-   11
-  ],
-  "Canada Aug GDP (Oct 30)": [
-   12
-  ],
-  "Colombia BanRep (Oct 30)": [
-   13
-  ]
+  "Iran": [2, 3],
+  "Israel": [5],
+  "US core PCE (Oct 29)": [9],
+  "Mexico Q3 GDP (Oct 30)": [10, 14],
+  "Canada Aug GDP (Oct 30)": [12],
+  "Colombia BanRep (Oct 30)": [13]
  }
 }
