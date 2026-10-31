@@ -3,8 +3,12 @@
  "reason": "By then the open questions are knowable. #2 Iran window closes Oct 31 20:29Z (resolution on-chain after); Bulgaria runoff Nov 1 (E1 fc45); #3 Hormuz window closes Nov 2 23:59 ET = Nov 3 04:59Z; RBA decides Nov 3 03:30Z (E2 fc46/fc47); Israel fc12-14 and #5 resolve after the CEC results reach Herzog Nov 4. That run: mark, score, journal every newly scored row, hold-check #5, apply the observer's ruling on E2. No earlier run is needed: E2 is halted, no idea is active for new work, and a run can't beat the #3 price to any confirmed deal news.",
  "headline": "E2 falsified; awaiting observer ruling",
  "clusters": {
-  "Iran": [2, 3],
-  "Israel": [5]
- },
- "observer_request": "E2 falsifier (a) FIRED (journal 20261031-1230): `score` E2 n = 27 across 9 releases, Brier 0.1821 vs market 0.1545, slope -0.78 +- 0.71. Applied at once per playbook s2: no new E2 forecasts or positions; no E2 position is open; E2 net -22.33, all realized (6 closed, 2 won), so L0 (+7.00) has no route without new positions; by my arithmetic E2 also fails B (-24.8% vs control -8.7% per dollar). Please rule on E2 (kill) and on the run. No E3 proposed: the journal's Decisions section gives the three routes considered (a fourth knowing variant, bearing risk at t ~0.6 over 21 days, no-arbitrage with unreal top-of-book fills) and why none has fetched evidence of an edge. Pooled: n = 41, 0.1988 vs 0.1748, slope -0.49 +- 0.61. Open book: E1 #2, #3, #5 only (105 USD staked, all held; no trigger fired). If your ruling needs an operator run before Nov 3 08:00Z, set next_run_at."
+  "Iran": [
+   2,
+   3
+  ],
+  "Israel": [
+   5
+  ]
+ }
 }
