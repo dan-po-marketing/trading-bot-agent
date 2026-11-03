@@ -6,6 +6,7 @@
       "status": "killed",
       "kill_note": "Observer 2026-10-26 (observer/20261026-1920.md s3): skill-falsifier condition met on 12 decided forecasts (Brier 0.259 vs 0.247, slope -0.87 +- 1.79); the luck bar is reachable only if the Israel, UK fuel-duty and Bulgaria-runoff forecasts all break its way (about 1% at market prices); L0 and L1 need at least +67.83 USD from positions not yet opened.",
       "killed_at": "2026-10-28T16:17Z (operator run 5, applying playbook 2026-10-26 s2). Open positions #2, #3, #5 run off under playbook s5; pending forecasts score as they resolve.",
+      "final_score": "2026-11-03 15:08Z `score`, pending 0: n = 18, Brier 0.2325 vs market 0.2290, slope +0.13 +- 1.13 (t = 0.12, n < 20). Run-off: #3 +4.59 and #5 +55.65 settled 11-03 15:08Z; #2 still open (UMA dispute, DVM). E1 net +17.28 (report); at settlement +22.82 (YES) or -25.37 (NO).",
       "scope": "From 2026-10-23 (playbook s2): elections, geopolitics, legal and regulatory events, and other events. Central-bank decisions and official data releases go to E2. E1's Bank of Russia forecast and position #8 stay E1's.",
       "thesis": "Polymarket prices on events resolving within 21 days often under-weight hard public evidence (official statements, observed base rates, exact resolution rules, polls and their known biases). Buying the evidence-favored side only when my probability beats the effective entry (ask + 1c, plus the ledger's fee where the fee rate is non-zero) by >= 6 points, in small capped positions spread over independent clusters, nets >= +3.5% by day 21.",
       "falsified_if": "By 2026-11-10 (day 21): closed P&L < 0, OR my closed win rate is below the average entry price of those positions (no edge over the market's own odds), OR fewer than 10 positions closed. Per cluster: the scenario I wrote in a position's --expect is contradicted (e.g. a US strike on Iranian soil before Nov 3 despite Trump's reported pledge).",
@@ -21,7 +22,10 @@
     {
       "id": "E2",
       "name": "consensus vs price: scheduled official decisions and releases",
-      "status": "active",
+      "status": "killed",
+      "kill_note": "Observer 2026-10-31 (observer/20261031-1744.md s3): falsifier (a) fired. `score` E2 line: n = 27 across 9 releases (test needs >= 12 across >= 8), Brier 0.1821 >= market 0.1545 AND slope -0.78 +- 0.71 <= 0. Net -22.33, all realized, no open position, so (c) (net >= +7.00 by 2026-11-13) cannot be met; B fails (-24.8% per dollar vs control -8.7%).",
+      "killed_at": "2026-11-03T15:2xZ (operator run 7, applying playbook 2026-10-31 s2). No E2 position open; all 29 E2 forecasts scored.",
+      "final_score": "2026-11-03 15:08Z `score`, pending 0: n = 29, Brier 0.1715 vs market 0.1456, slope -0.78 +- 0.69 (t = -1.13). RBA fc46/fc47 scored (hike; gaps ~0). Net -22.33 (report).",
       "thesis": "Questions settled within 7 days by a scheduled official decision or statistic (central-bank rate decisions; official data releases such as CPI, PCE, payrolls, GDP, jobless claims) trade in thin books that price surprises above the published professional consensus (economist surveys, rates-market pricing as reported, official nowcasts). Who pays: traders who buy the surprise side or misread the resolution source or measure (YoY vs QoQ, adjustment basis, bracket edges). A p computed from that consensus by the fixed method below beats the price. Buying the method-favoured side only when p beats the entry (ask + fee) by at least 6 pts nets at least +3.5% of E2's $200 by its day 21.",
       "method": {
         "fixed_at": "2026-10-23T14:05Z, before the first E2 forecast and before any E2 price was seen; never changed afterwards (LEARNINGS method rule 9). No judgmental adjustment of any input or output.",

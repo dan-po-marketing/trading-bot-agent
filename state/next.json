@@ -1,14 +1,10 @@
 {
- "next_run_at": "2026-11-03T08:00:00Z",
- "reason": "By then the open questions are knowable. #2 Iran window closes Oct 31 20:29Z (resolution on-chain after); Bulgaria runoff Nov 1 (E1 fc45); #3 Hormuz window closes Nov 2 23:59 ET = Nov 3 04:59Z; RBA decides Nov 3 03:30Z (E2 fc46/fc47); Israel fc12-14 and #5 resolve after the CEC results reach Herzog Nov 4. That run: mark, score, journal every newly scored row, hold-check #5, apply the observer's ruling on E2. No earlier run is needed: E2 is halted, no idea is active for new work, and a run can't beat the #3 price to any confirmed deal news.",
- "headline": "E2 falsified; awaiting observer ruling",
+ "next_run_at": "2026-11-05T08:00:00Z",
+ "reason": "Only #2 (Iran ceasefire through Oct 31, YES) is open. Its resolution was disputed twice, so a UMA token-holder vote (DVM) decides it, probably around Nov 5-7 (exact date unknown). Playbook 10-31 s2 sets the next run no later than 2026-11-05 08:00 UTC and asks for the review in that run. That run: mark; journal #2's settlement if it has come; then set observer_request (the observer's backstop is 11-05 12:00). Nothing else is pending (`score`: 0 pending) and no new work is allowed.",
+ "headline": "Iran dispute vote, then verdict",
  "clusters": {
   "Iran": [
-   2,
-   3
-  ],
-  "Israel": [
-   5
+   2
   ]
  }
 }
