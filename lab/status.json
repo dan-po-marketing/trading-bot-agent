@@ -1,0 +1,65 @@
+{
+ "experiments": {
+  "E1": {
+   "fails_in_row": 0,
+   "ok_ticks": 1,
+   "exp_sha": "8764d0fd9bad855b60f61e82c24f22a4cdca9e2c388f6995c64cd91f4bdc0cf7",
+   "last_tick": "2026-11-18T20:27:48Z",
+   "metrics": {
+    "headline": "\u0441\u0442\u0430\u0440\u0442 2026-11-19; \u0438\u0441\u0442\u043e\u0440\u0438\u044f: -1.4%/\u043c\u0435\u0441",
+    "day": 0,
+    "days": 21,
+    "units": 0,
+    "net_pct": null,
+    "monthly_pct": null,
+    "net_stress_pct": null,
+    "net_wo_best_pct": null,
+    "best_coin": null,
+    "funding_usd": null,
+    "fees_usd": null,
+    "price_pnl_usd": null,
+    "liquidations": null,
+    "control_net_pct": null,
+    "t": null,
+    "t_vs_zero": null,
+    "held": null,
+    "dev": {
+     "carry": {
+      "days": 75,
+      "net_pct": -0.0361285718014317,
+      "net_stress_pct": -0.07102720503297599,
+      "monthly_pct": -0.014451428720572678,
+      "funding": 9.068947221699172,
+      "fees_p": 45.589847321865705,
+      "price_pnl": 0.3923282987348381,
+      "best_coin": "LINK",
+      "net_wo_best_pct": -0.03564507180143169,
+      "liquidations": 1,
+      "held_now": []
+     },
+     "all": {
+      "days": 75,
+      "net_pct": -0.003944258460113037,
+      "net_stress_pct": -0.005867699074463273,
+      "monthly_pct": -0.0015777033840452149,
+      "funding": 2.119481089567417,
+      "fees_p": 6.851685191287711,
+      "price_pnl": 0.7879456416072534,
+      "best_coin": "MMT",
+      "net_wo_best_pct": -0.00435535846011302,
+      "liquidations": 11,
+      "held_now": []
+     }
+    },
+    "flags": []
+   },
+   "step": {
+    "dev": "computed",
+    "processed": 0,
+    "note": "no new complete day"
+   },
+   "error": ""
+  }
+ },
+ "last_tick": "2026-11-18T20:27:48Z"
+}

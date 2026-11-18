@@ -1,0 +1,6 @@
+{
+ "ceiling_pct": 30,
+ "target_pct": 15,
+ "usd_per_weekly_pct": 4.54,
+ "calibrated": "2026-10-20 (v1): one operator run cost $4.54 notional while the weekly all-models meter moved 57% -> 58%, so $4.54 is about 1% of the week. Recalibrate when the lab has its own runs."
+}

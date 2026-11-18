@@ -1,0 +1,119 @@
+# Trading Bot: what we learned (Aug–Nov 2026)
+
+Read this before designing any new money-making experiment. Items 1-9 come from runs whose files were moved to the macOS Trash on 2026-10-20 (folder names are listed under each item). Item 10's files are in `archive/v1/` of this repo (tag `v1-final`). Item 11 is in the local `research/` folder on Daniel's Mac. `strategies.md` lists every strategy tried, one line each; `map.md` is the lab's current map of where to look next.
+
+## Results, in order
+
+1. **Trader v2: GPT-5.6 Pro (via Surplus) vs Prime (Sol max), Aug 3-17, on Galantra; daily discretionary paper portfolios.** Folders: `trader/`, `.tmp/`, `runs/`, `.codex-*`.
+   - Only 5 paired cycles were ever committed. 10 of 20 paid Pro calls were unusable (resellers: timeouts, EOF, 502), and Pro cost 22.82 USDC.
+   - It died on 2026-08-17 when the Surplus balance ran out.
+   - Pro was about 90% invested, Prime about 45%: exposure, not skill, drove the difference.
+   - Daniel's own ZEC-heavy portfolio beat both, at +118% vs Pro +25% and Prime +18% (books frozen, marked 10-11).
+   - **Lesson:** a heavy structured harness was built before the hypothesis was tested, and the transport ate the project.
+2. **Manual 20 bets at 10x, Oct 13** (`bets/bets.py`): 18 of 20 closed, 5 won, −$398.
+   - **Lesson:** at 10x the stop sits inside one day's normal move on altcoins, so noise triggers it. 20 simultaneous crypto bets are about 1-3 independent bets.
+3. **Hourly paper autopilot, Oct 13-20** (`bets/autopilot.py`): 120 rule variants (5 signal families × params × exits), a Bayesian posterior per variant on daily units, retire/promote rules, daily exploration, phone reports via ntfy.
+   - Live result: +$115 on 72 closed bets (36 won). That is noise.
+   - Bugs found by the 10-19 audit (99 agents): a stop clamp that silently tightened stops on micro-caps, twin variants with identical outcomes, learning stuck for 5 days, old-rule bets mixed into the learning, a missed-expiry minute, an xsmom universe drifting between cycles, silent failures.
+4. **3-year walk-forward** (49 coins, 4h bars, strategies chosen only from prior data): with learning −33%, without −50%, 13 of 28 months up.
+   - 10 shifted rounds: learning positive in 1/10, static in 0/10.
+   - A coin-flip-direction placebo averaged −64%, so the real signals beat it in 10/10.
+5. **Round 1** (`research/PROTOCOL-2026-10-20.md`): 4 pre-declared ideas, 6 settings, 0 passed. The best was weekly top-20 leaders/laggards: +2.6% over 28 months (t 0.67).
+   - The fill rule was not the cause: target-first, it is still −29%.
+6. **Round 2** (684 price-based configurations): the luck bar from 3 placebo searches was t 2.49. The best real configuration reached 2.44 (trend252), so 0 passed. 59% of configurations were positive: a broad weak signal.
+7. **Round 3** (equal-weight ensemble of all 684, nothing selected): −0.8% over 28 months at taker costs, +1.8% at optimistic maker costs. Placebos −6% to −10%.
+8. **Crypto events** (408 Binance announcements since 2023, short the perp after the event):
+   - New perps: +1.6% to +3.2% per event, t ≤ 1.33. Confirming that would take about 1,000 events, roughly 7 years.
+   - Delisting short, 7 days: +11% and 71% wins on development (48 events), then −8.3% on the 6-month hold-out (15 events). The pattern flipped in 2026, with squeezes after delisting notices.
+9. **Polymarket, separate experiment, Oct 20-21** (`polymarket/`; stopped and merged into `agent/` on 2026-10-21, because it overlapped the agent's own Polymarket idea and competed for the same budget):
+   - Arm B (Black-Scholes on Deribit DVOL vs BTC/ETH daily "above $K" ladders) failed its retro test: 179 days, 214 bets, ROI −1.9% (CI −40% … +50%), below one of 3 placebos. The market's Brier (0.0387) beat the model's (0.0390).
+   - Arm A (blind LLM forecaster): 15 forecasts and 1 paper bet, none resolved, so no verdict. It switched from haiku to Opus 5.5 max on Daniel's instruction.
+   - Haiku cost about 430k tokens for 15 forecasts.
+   - **Lessons:**
+     - **"Blind" forecasts leak.** Web search finds the market's own odds (polymarket.com, kalshi.com, bookmaker pages), and the model copies them. Block those domains in searches and flag forecasts whose sources cite odds.
+     - **Multi-outcome events invert answers.** The rules text describes the whole event, so name the specific outcome being asked about, or the model may answer the opposite one. Haiku did, on a Hormuz market.
+
+10. **Autonomous agent, Oct 20 – Nov 5** (`agent/`, repo `dan-po-marketing/trading-bot-agent`). An Opus 5.5 max operator and observer ran in GitHub Actions. **VERDICT NO.**
+   - **Money:** paper equity was $1,000.44 (+0.04%) after 15.7 days, against a pass mark of +3.5% per 21-day idea. It all came from one bet (Israel, +$55.65); without it the book was at −5.5%.
+   - **Ideas:** two Polymarket ideas, both stopped by their own pre-registered falsifiers.
+     - E1, judgment on near-dated events: 18 blind forecasts across 7 events, Brier 0.2325 vs the market's 0.2290, with overconfident tails.
+     - E2, a fixed consensus formula on macro releases (judgment banned): 29 forecasts across 10 events, 0.1715 vs 0.1456.
+   - **Skill, pooled:** 47 blind forecasts across 17 independent events. The market was better on 12 of 17: Brier 0.1775 vs 0.1949, slope −0.22 ± 0.58.
+     - That rules out a large edge, not a moderate one: sign-flip p ≈ 0.26, and the event-clustered slope range is about −1.4 to +0.9.
+   - **Timing:** every forecast came late in the market's life (median 91% of it elapsed, 6 days to go). A preprint (TimeSeek, arXiv 2604.04220, 150 Kalshi markets) found LLMs beat the price early in a market's life and lose near the close. So this run tested the weakest segment. Judgment on macro questions early in a market's life was never tested.
+   - **Budget was not the limit:** about 5% of the weekly limit per week (20-30% allowed), about $48 notional in all.
+   - **Lessons (observer, 2026-10-31):**
+     - Thin books repriced within about 15 h of new public numbers.
+     - A single consensus input (one flash estimate, one nowcast, one poll) was the weakest link.
+     - Marks drifting toward your forecast are not skill.
+     - Written edge-stops and cluster caps worked.
+     - Pooling dead ideas makes later ideas inherit their deficit.
+     - The paper ledger fills any size at top of book, so arbitrage can't be tested on it without depth.
+     - A "nothing happens by date X" position keeps resolution risk after X: #2's window closed clean, a strike two days later still brought two UMA disputes, and the price went .981 → .885 → .999 with the vote pending for weeks.
+     - Don't probe ledger guards with live commands: if the guard fails, the probe writes into an append-only record.
+
+11. **Free checks, 2026-11-18** (`research/`, protocol `research/PROTOCOL-2026-11-18.md`).
+   - **Check A, buying the favourite in political markets three days before the end: NO.** The idea came from Le (2026), who found political prices too close to 50% (slope 1.31).
+     - On Polymarket political markets with at least $10k volume, the favourite (priced 60-95¢) won less often than its price said, not more.
+     - Development (2025-01 to 2026-07): 3,884 bets across 1,553 events. Favourites won 80.1% at an average price of 81.3%, which is −2.9% per dollar after a 1¢ cost (t −3.3).
+     - The 1-day and 7-day entries look the same. The miss is largest at 90-95¢: wins 90.2% vs price 92.7%.
+     - Hold-out (2026-08 to 11-10, after the paper): −3.5% (t −1.7). A $1,000 bank betting $25 each ends at $411 after 112 days.
+   - **Check A, the other categories: NO in all 12 cells** (sports, crypto, other and all, × 1/3/7 days; `research/results/favourites-dev.md`).
+     - Favourites lost money in 11 of 12 cells at a 1¢ cost, for example sports 1 day −5.4% (t −14.7) and all categories 3 days −3.5% (t −8.8). The exception, crypto 7 days, is +1.3% (t 0.6) on 658 bets.
+     - The coin-flip placebo stayed below |t| 2 in all 12 cells.
+     - No cell passed, so the hold-out for sports, crypto and other (endDate 2026-08-01 to 11-10) was never looked at.
+   - **Caveat, found after the verdict: the sample filter looks ahead.** A market entered the sample on final lifetime volume ≥ $10k, and that volume includes the trading after an upset. The protocol named this bias in advance and called it conservative, which is true only for a YES.
+     - The miss grows with final volume (`research/results/favourites-volume-check.md`, development only). All categories at 3 days: +0.5 points at $10-30k, −2.1 at $30-100k, −2.7 at $100k-1M, −5.6 at $1M+. That gradient is what the filter bias predicts.
+     - So the NO for favourites is softer than its t says. A favourite edge big enough to pass the bar (about +2 points in politics) would show up as the observed −1.2 if upsets were about 24% likelier to pass the filter.
+     - "Longshots are underpriced" is not established either: their apparent profit sits in the $1M+ markets, where the bias is strongest.
+     - A clean retest needs volume measured before entry (for example from trade history) and a hold-out on fresh markets, because the political hold-out has been seen.
+   - **Check B, arbitrage scan:** running until about 2026-11-25. The first scans found only YES baskets, which are not locked, and no NO baskets or date ladders with locked profit after fees.
+
+**Bottom line:**
+- Price-pattern and announcement rules on liquid crypto carry real but tiny signal, smaller than costs, and unstable across time.
+- An LLM reading public evidence did not beat Polymarket prices either (item 10).
+- Buying Polymarket favourites lost money in every category as measured, but the sample filter leaned against favourites, so that NO is soft (item 11).
+- Nothing reached even break-even with confidence.
+
+## Lab results (from 2026-11-18)
+
+The observer adds one item per closed lab experiment, with its numbers. The first lab experiment is E1, funding carry on OKX, started 2026-11-19.
+
+## Method rules that worked (reuse them)
+
+1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
+2. **Always use a control.** A coin-flip-direction placebo through the same machinery, or same-coin random timing for events. "Beats placebo" means there is a signal; "beats costs" means there is money. They are different questions.
+3. **Lock a hold-out and look at it once.** The last 6 months stayed untouched through 3 rounds. It caught the delisting pattern flipping.
+4. **Multiple testing.** Among N zero-edge tries the best t is about √(2 ln N): 1.9 for 6 tries, 3.1 for 126, 3.8 for 1,300. Better: calibrate the bar with the identical search on placebos.
+5. **Power math decides feasibility up front.**
+   - Months needed for t = 2 at 80% power ≈ 97 / (annual Sharpe)². Sharpe 1 needs 8 years, Sharpe 3 needs 11 months.
+   - Per-event: n ≈ (2.84 · sd / edge)².
+   - Count independent units (days, events), not bets: same-day bets share one market move.
+6. **Costs first.** Fees, spread, slippage, funding and tax sink most small edges. Model them before the signal.
+7. **LLM memory contaminates backtests.** An LLM judging pre-cutoff data (cutoff June 2026) has seen the outcomes. Test LLM judgment only forward, or on post-cutoff data with no web search that leaks results.
+8. **Execution must match the backtest.** A silent clamp, a different universe, or late entries change the strategy. Audit live against the rules.
+9. **Don't tune on days of live data.** Fix bugs and execution mismatches; leave parameters alone.
+10. **Survivorship.** Today's liquid coins, and delisted perps missing from the API, bias results. State the direction of the bias.
+11. **80/20.** The fastest honest answer came from cheap, cached, compute-only tests (minutes, zero tokens), not from live loops or agent swarms.
+12. **Filter only on what was known at entry.** Final volume, final liquidity and "resolved cleanly" all look ahead. Upsets attract volume, so a final-volume filter over-samples upsets and makes favourites look worse (item 11). A bias called "conservative" protects only one verdict, so say which one.
+
+## Ops and cost rules (GitHub Actions, Mac, Claude Code)
+
+- **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
+- **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403), Polymarket `data-api` (410).
+
+- **Mac sleep:** the MacBook sleeps with the lid closed on battery, and nothing local runs. `caffeinate -s` (launchd `com.endless.keep-awake-ac`) keeps it awake on AC. launchd `StartCalendarInterval` plus `RunAtLoad` runs on wake. See `~/agent-hub/platforms/macos-launchd.md`.
+- **Phone delivery that works:** ntfy.sh topics from the job itself, at zero tokens.
+  - Session-only `CronCreate` jobs die or miss while the session is not live.
+  - Desktop scheduled tasks run in separate sessions that are invisible on the phone, and `send_message` from them needs a human approval.
+  - This chat is a "side" session (it was opened by another session), so it cannot start new sessions; give Daniel a copy-paste prompt for a top-level session instead.
+- **Tokens:**
+  - A 99-agent audit plus implementation burned about 13M subagent tokens and hit the 5-hour limit. Don't run multi-agent workflows here unless Daniel asks.
+  - Compute-only scripts in the background cost nothing.
+  - Plan limits can be read with `mcp__ccd_session_mgmt__get_usage`: 57% of the weekly limit was used on 2026-10-20.
+- **Data access:**
+  - Binance fapi is keyless and fine from Ukraine, but returns HTTP 451 from US IPs (cloud runners).
+  - Binance announcement history is keyless: `https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48|161&pageNo=N&pageSize=50`.
+  - Polymarket is formally blocked in Ukraine; Daniel can access it.
+  - Python from python.org needs `certifi` for TLS.
+- **Galantra (still open):** Trader v2's monitor may still run there with a Binance key that has Spot trading enabled (`REVOKE.md` #2). Daniel should downgrade or delete that key in the Binance UI.

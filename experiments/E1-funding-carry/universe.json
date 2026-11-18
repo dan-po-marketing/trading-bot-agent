@@ -1,0 +1,6 @@
+{
+ "chosen_at": "2026-11-18T20:20Z",
+ "rule": "The 25 OKX USDT-margined perpetual swaps with the highest 24h USD volume (volCcy24h x last) that have a live <COIN>-USDT spot pair, stablecoins excluded. Frozen at registration.",
+ "coins": ["BTC", "ETH", "ZEC", "SOL", "MMT", "XRP", "HYPE", "DOGE", "BREV", "PEPE", "NEAR", "PUMP", "UNI", "LIT", "WLD",
+           "SUI", "ENA", "FIL", "BNB", "TRUMP", "ADA", "AAVE", "HUMA", "LINK", "LTC"]
+}
