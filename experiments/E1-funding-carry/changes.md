@@ -47,7 +47,7 @@ Points the protocol leaves open, for the observer:
 2. **A held coin that becomes untradable** (no candle) exits at its last close, because no price exists that day. The protocol is silent on this.
 3. **Liquidations** charge the 1% penalty only, with no exit fee or slippage. The protocol states the penalty and is silent on fees.
 
-## 2026-11-18 21:40 UTC: interactive session, bug fix before the first forward day (no forward day had been processed)
+## 2026-11-18 21:24 UTC: interactive session, bug fix before the first forward day (no forward day had been processed)
 
 **What broke.**
 - The Rules say a liquidated pair "is closed at that high", meaning the swap's daily high.
