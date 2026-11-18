@@ -101,6 +101,19 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 
 - **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
 - **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403), Polymarket `data-api` (410).
+  - Also blocked (director probe 2026-11-18): Polymarket `lb-api` (410), and Goldsky's public Polymarket subgraphs (429 even after retries). The lab has no keyless source of wallet-level trades.
+- **API behaviours the lab depends on** (director probes 2026-11-18, `experiments/E2-funding-spread/dev/`):
+  - **OKX:** `history-candles` includes the running day with `confirm=0`. Settled funding events show up in `funding-rate-history` within the hour. Some coins settle funding hourly or every 4 h.
+  - **Polymarket gamma pages:** `/markets` pages hold at most 100 rows. Without a volume filter, deep offsets answer 422 (thousands of 5- and 15-minute markets share end minutes). With `volume_num_min` set, offsets work.
+  - **Polymarket gamma by id:** a closed market is returned only with `closed=true`.
+  - **Polymarket resolution:** gamma's `umaResolutionStatuses` still reads "proposed" ten days after resolution. The reliable signal is the CLOB `markets/{conditionId}` field `tokens[].winner`.
+  - **Polymarket CLOB books:** bids are listed lowest first and asks highest first. Sort them; never take the first row as the best price.
+  - **Polymarket taker fee:** shares × rate × p(1 − p), with each market's rate in gamma's `feeSchedule`. Makers pay none.
+  - **Polymarket fee change, 2026-11-20 23:59 UTC:**
+    - 0.01: crypto (other than BTC 5/15-minute up/down), economics, culture, weather, mentions, and politics outside elections;
+    - 0.05: BTC up/down, sports, elections, finance, tech and other;
+    - 0: geopolitics.
+- **The director role cannot rename or delete files or folders.** Its Bash runs only `lab/tick.py` commands. Choose an experiment's family before creating its folder: E2's folder kept the slug `funding-spread` from feasibility work on a family that lost.
 
 - **Mac sleep:** the MacBook sleeps with the lid closed on battery, and nothing local runs. `caffeinate -s` (launchd `com.endless.keep-awake-ac`) keeps it awake on AC. launchd `StartCalendarInterval` plus `RunAtLoad` runs on wake. See `~/agent-hub/platforms/macos-launchd.md`.
 - **Phone delivery that works:** ntfy.sh topics from the job itself, at zero tokens.

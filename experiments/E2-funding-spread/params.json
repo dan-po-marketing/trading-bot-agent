@@ -1,0 +1,21 @@
+{
+ "venue": "Polymarket (gamma + CLOB, public, keyless)",
+ "bank": 1000,
+ "stake_usd": 10,
+ "max_event_usd": 30,
+ "band_lo": 0.90,
+ "band_hi": 0.98,
+ "prefilter_lo": 0.85,
+ "max_hours_to_end": 48,
+ "min_volume_usd": 1000,
+ "max_ask_walk": 0.01,
+ "max_spread": 0.03,
+ "default_fee_rate": 0.05,
+ "stress_fee_rate": 0.07,
+ "stress_extra_per_share": 0.01,
+ "settle_fallback_hours": 24,
+ "forward_days": 28,
+ "falsifier_day": 7,
+ "falsifier_min_resolved": 150,
+ "max_listing_pages": 60
+}

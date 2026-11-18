@@ -139,6 +139,18 @@ def last_complete_day(ctx) -> int:
     return int(ctx.c.day_start(t).timestamp() * 1000) - DAY_MS
 
 
+READY_ALARM_H = 6   # ops alarm, not a rule: a day still unpublished this long after its close is a data failure
+
+
+def published(data: dict, day: int) -> bool:
+    """Is everything the Data section needs for `day` out: confirmed spot and swap candles, and every funding event in
+    (day, day + 1 day]? BTC stands for the venue: OKX confirms all daily candles and settles all funding at once.
+    Without this check a tick that runs before OKX publishes would book the day with no candles (every coin
+    untradable: the carry book churns, the control drops every coin for good) or with funding missing."""
+    ref = data["BTC"]
+    return day in ref["spot"] and day in ref["swap"] and max((t for t, _ in ref["fund"]), default=0) >= day + DAY_MS
+
+
 def simulate(data: dict, p: dict, days: list[int], books: dict | None = None) -> tuple[dict, list[dict]]:
     books = books or {"carry": new_book(p), "all": new_book(p)}
     rows = []
@@ -155,16 +167,25 @@ def step(ctx) -> dict:
     cur = c.read_json(ctx.state / "books.json", {})
     nxt = cur["carry"]["last_day"] + DAY_MS if cur else s0
     out = {}
-    if not (ctx.state / "dev.json").exists():          # development replay before the forward start; never counts
-        dev_from = s0 - p["dev_days"] * DAY_MS
+    if not c.read_json(ctx.state / "dev.json").get("complete") and s0 - DAY_MS <= last:
+        dev_from = s0 - p["dev_days"] * DAY_MS         # development replay before the forward start; never counts
         data = load(c, coins, dev_from)
-        books, rows = simulate(data, p, list(range(dev_from, s0, DAY_MS)))
-        c.write_json(ctx.state / "dev.json", {"from": c.iso(dev_from / 1000), "to": c.iso(s0 / 1000),
-                                              "days": len(rows) // 2, "summary": summarize(rows, p)})
-        out["dev"] = "computed"
+        if published(data, s0 - DAY_MS):              # its last day must be out, like any forward day
+            books, rows = simulate(data, p, list(range(dev_from, s0, DAY_MS)))
+            c.write_json(ctx.state / "dev.json", {"from": c.iso(dev_from / 1000), "to": c.iso(s0 / 1000),
+                                                  "days": len(rows) // 2, "complete": True,
+                                                  "summary": summarize(rows, p)})
+            out["dev"] = "computed"
     if nxt > last:
         return {**out, "processed": 0, "note": "no new complete day"}
     data = load(c, coins, nxt - DAY_MS)
+    while last >= nxt and not published(data, last):
+        last -= DAY_MS
+    if last < nxt:
+        late_h = (ctx.now.timestamp() * 1000 - (nxt + DAY_MS)) / 3_600_000
+        if late_h > READY_ALARM_H:
+            raise RuntimeError(f"OKX has not published {c.iso(nxt / 1000)[:10]} {late_h:.0f} h after it closed")
+        return {**out, "processed": 0, "note": f"waiting for OKX to publish {c.iso(nxt / 1000)[:10]}"}
     books = cur or None
     if books:                                          # json keys are strings; positions are fine as they are
         for b in books.values():

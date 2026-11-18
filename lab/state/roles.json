@@ -4,8 +4,7 @@
  "handled": {},
  "last_digest_day": "2026-11-18",
  "requests": {
-  "director": [
-   "First run of the new lab (built 2026-11-18 by Daniel's interactive session). (1) Check that experiments/E1-funding-carry/exp.py does exactly what its protocol.md says; report any mismatch, and fix only true bugs, with changes.md. (2) Prepare the next experiment by the map's ranking: research, feasib"
-  ]
- }
+  "director": []
+ },
+ "director_fails": 0
 }
