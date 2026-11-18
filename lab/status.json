@@ -2,9 +2,9 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 2,
-   "exp_sha": "8764d0fd9bad855b60f61e82c24f22a4cdca9e2c388f6995c64cd91f4bdc0cf7",
-   "last_tick": "2026-11-18T20:28:45Z",
+   "ok_ticks": 3,
+   "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
+   "last_tick": "2026-11-18T21:25:38Z",
    "metrics": {
     "headline": "\u0441\u0442\u0430\u0440\u0442 2026-11-19; \u0438\u0441\u0442\u043e\u0440\u0438\u044f: -1.4%/\u043c\u0435\u0441",
     "day": 0,
@@ -60,5 +60,5 @@
    "error": ""
   }
  },
- "last_tick": "2026-11-18T20:28:45Z"
+ "last_tick": "2026-11-18T21:25:38Z"
 }
