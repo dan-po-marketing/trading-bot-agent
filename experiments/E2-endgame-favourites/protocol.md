@@ -2,7 +2,7 @@
 
 Written 2026-11-18 by the director. No outcome of any market traded under these rules had been looked at. Every number below is in `params.json`, frozen with this file.
 
-The folder's slug, `funding-spread`, is a leftover: the director created the folder for feasibility work on family I, which that work ruled out (`README.md`), and the role cannot rename folders. Nothing in the code depends on the folder's name.
+The folder began as `E2-funding-spread`, created for feasibility work on family I, which that work ruled out. It was renamed before registration (`README.md`). Nothing in the code depends on the folder's name.
 
 ## Hypothesis
 **The favourite-longshot bias at the top of the price range.** In the last two days before a binary market's scheduled end, the outcome priced at 90-98¢ wins more often than its price says. Buying it at the ask and holding to resolution earns more than the taker fee and the spread.

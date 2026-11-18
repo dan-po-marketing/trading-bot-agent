@@ -8,6 +8,7 @@ Costs zero tokens unless a role is due.
   .venv/bin/python -I lab/tick.py --status        # what is live, what is due, budget used
   .venv/bin/python -I lab/tick.py --test E2       # run E2's step and metrics on its test state (building)
   .venv/bin/python -I lab/tick.py --run E2 explore.py   # run a script in experiments/E2-*/ with secrets removed
+  .venv/bin/python -I lab/tick.py --run screens 2026-11-20-vrp/replay.py   # a development screen of a candidate idea
   .venv/bin/python -I lab/tick.py --register E2 --family D --title "..." --checkpoints 2026-12-01,2026-12-08 \
         --end 2026-12-15 [--frozen protocol.md,params.json] [--needs-llm]
   .venv/bin/python -I lab/tick.py --verdict E2 continue|kill|pass|confirmed|done "reason"
@@ -33,12 +34,14 @@ USAGE, BUDGET = c.STATE / "usage.jsonl", c.STATE / "budget.json"
 PY = sys.executable
 IN_CI = bool(os.environ.get("GITHUB_ACTIONS"))
 LIVE = ("active", "confirming")
-MAX_ACTIVE, ADD_GAP_DAYS, MAX_PER_FAMILY = 5, 2, 2
+MAX_ACTIVE, ADD_GAP_DAYS, MAX_PER_FAMILY = 5, 1, 2
 EXP_TIMEOUT_S = 20 * 60
-MODEL, EFFORT = "claude-opus-5-5", "max"
+MODEL = "claude-opus-5-5"
+EFFORT = {"director": "max", "observer": "high"}   # building and choosing is where depth pays; verdicts are arithmetic
+DECISION_FLAGS = {"falsified", "early_pass", "futile", "end", "duplicate_rows"}
 GUARD_USD, ROLE_TIMEOUT_S = 25.0, 2 * 3600       # runaway guards per role run (v1: a full run cost $1-5 notional)
 ROLE_BACKOFF_H = 3                                # after a failed role run, wait before retrying that role
-REQUIRED_SECTIONS = ["Hypothesis", "Data", "Rules", "Costs", "Control", "Bar", "Falsifier", "Power", "Stop"]
+REQUIRED_SECTIONS = ["Hypothesis", "Data", "Rules", "Costs", "Control", "Bar", "Falsifier", "Early stop", "Power", "Stop"]
 SECRET_RE = re.compile(r"TOKEN|SECRET|KEY|PASSWORD|NTFY", re.I)
 
 
@@ -73,6 +76,16 @@ def history(e: dict, status: str, reason: str) -> None:
 def spent_7d() -> float:
     cut = c.now() - timedelta(days=7)
     return sum(r.get("cost_usd_notional") or 0 for r in c.read_jsonl(USAGE) if c.parse(r["at"]) > cut)
+
+
+def spend_by_role() -> dict:
+    cut = c.now() - timedelta(days=7)
+    out = {"директор": 0.0, "наблюдатель": 0.0, "эксперименты": 0.0}
+    for r in c.read_jsonl(USAGE):
+        if c.parse(r["at"]) > cut:
+            k = {"director": "директор", "observer": "наблюдатель"}.get(r.get("role"), "эксперименты")
+            out[k] += r.get("cost_usd_notional") or 0
+    return out
 
 
 def cap_usd() -> float:
@@ -149,6 +162,22 @@ def tick_experiments(reg: dict, st: dict, warn: list[str]) -> None:
 
 # ---------- what is due ----------
 
+def auto_checkpoints(reg: dict, st: dict, rl: dict) -> None:
+    """A checkpoint with no decision flag needs no judgment: record a mechanical continue instead of waking the observer."""
+    seen = rl.setdefault("handled", {})
+    for e in live(reg):
+        m = st.get("experiments", {}).get(e["id"], {}).get("metrics", {})
+        if set(m.get("flags") or []) & DECISION_FLAGS:
+            continue
+        for cp in e.get("checkpoints", []):
+            key = f"{e['id']}:cp:{cp}"
+            if c.parse(cp) <= c.now() and key not in seen:
+                e.setdefault("history", []).append({"at": c.iso(c.now()), "status": e["status"],
+                                                    "reason": f"checkpoint {cp[:10]}: auto-continue, no decision flag; "
+                                                              f"{m.get('headline', '')}"[:500]})
+                seen[key] = c.iso(c.now())
+
+
 def due_roles(reg: dict, st: dict, rl: dict) -> dict[str, list[str]]:
     t = c.now()
     obs, dirr = [], []
@@ -215,7 +244,7 @@ COMMON_ALLOWED = ["Read(./**)", "Glob", "Grep", "WebSearch", "WebFetch",
                   "Bash(.venv/bin/python -I lab/tick.py --run:*)", "Bash(.venv/bin/python -I lab/tick.py --request:*)",
                   "Bash(.venv/bin/python -I lab/tick.py --set-review:*)"]
 ROLE_ALLOWED = {
-    "director": ["Write(./experiments/**)", "Edit(./experiments/**)",
+    "director": ["Write(./experiments/**)", "Edit(./experiments/**)", "Write(./screens/**)", "Edit(./screens/**)",
                  "Bash(.venv/bin/python -I lab/tick.py --register:*)"],
     "observer": ["Write(./experiments/*/review-*.md)", "Bash(.venv/bin/python -I lab/tick.py --verdict:*)"],
 }
@@ -245,7 +274,7 @@ def run_role(role: str, reasons: list[str]) -> dict:
     exe = claude_bin()
     if not exe:
         return {"ok": False, "error": "claude CLI not found"}
-    cmd = [exe, "-p", prompt, "--model", MODEL, "--effort", EFFORT,
+    cmd = [exe, "-p", prompt, "--model", MODEL, "--effort", EFFORT[role],
            "--tools", "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash",
            "--allowedTools", *COMMON_ALLOWED, *ROLE_ALLOWED[role], "--disallowedTools", *DENIED,
            "--append-system-prompt", SYSTEM, "--setting-sources", "", "--strict-mcp-config",
@@ -290,7 +319,14 @@ def digest(reg: dict, st: dict, rl: dict) -> str:
     closed = [e for e in reg["experiments"] if e["status"] not in LIVE]
     if closed:
         lines.append("Закрыты: " + ", ".join(f"{e['id']} ({e['status']})" for e in closed[-5:]) + ".")
-    lines.append(f"Токены за 7 дней: ~{pct(spent_7d()):.0f}% недельного лимита (потолок 30%).")
+    ps = [e.get("p_prior") for e in lv if e.get("p_prior")]
+    if ps:
+        miss = 1.0
+        for x in ps:
+            miss *= 1 - x
+        lines.append(f"Шанс, что хоть один живой эксперимент пройдёт планку (по априорным оценкам): ~{1 - miss:.0%}.")
+    lines.append(f"Токены за 7 дней: ~{pct(spent_7d()):.0f}% недельного лимита (потолок {c.read_json(BUDGET)['ceiling_pct']}%)"
+                 + "".join(f", {k} {pct(v):.0f}%" for k, v in spend_by_role().items() if v) + ".")
     nxt = [f"наблюдатель {ru_date(rl['observer_next_review'])}" if rl.get("observer_next_review") else None]
     cps = sorted(cp for e in lv for cp in e.get("checkpoints", []) if c.parse(cp) > c.now())
     if cps:
@@ -323,8 +359,11 @@ def cmd_register(args: list[str]) -> None:
     if newest and c.now() - c.parse(newest["registered_at"]) < timedelta(days=ADD_GAP_DAYS):
         raise SystemExit(f"refused: {newest['id']} was registered less than {ADD_GAP_DAYS} days ago (one at a time)")
     fam = opt.get("family")
-    if not fam or not opt.get("title") or not opt.get("checkpoints") or not opt.get("end"):
-        raise SystemExit("need --family, --title, --checkpoints and --end")
+    if not fam or not opt.get("title") or not opt.get("checkpoints") or not opt.get("end") or not opt.get("p"):
+        raise SystemExit("need --family, --title, --checkpoints, --end and --p (prior probability of a pass, 0-1)")
+    p_prior = float(opt["p"])
+    if not 0 < p_prior < 1:
+        raise SystemExit("--p must be a probability strictly between 0 and 1")
     if sum(e.get("family") == fam for e in lv) >= MAX_PER_FAMILY:
         raise SystemExit(f"refused: {MAX_PER_FAMILY} live experiments already come from family {fam}")
     d = exp_dir(eid)
@@ -347,7 +386,7 @@ def cmd_register(args: list[str]) -> None:
         frozen.insert(0, "protocol.md")
     e = {"id": eid, "slug": d.name, "family": fam, "title": opt["title"], "status": "active",
          "registered_at": c.iso(c.now()), "frozen": {f: c.sha256(d / f) for f in frozen},
-         "needs_llm": bool(opt.get("needs-llm")), "checkpoints": cps, "end_at": c.iso(end), "stage": "first"}
+         "needs_llm": bool(opt.get("needs-llm")), "p_prior": p_prior, "checkpoints": cps, "end_at": c.iso(end), "stage": "first"}
     history(e, "active", "registered")
     reg["experiments"].append(e)
     c.write_json(REG, reg)
@@ -422,6 +461,7 @@ def tick(no_llm: bool, dry: bool) -> None:
     warn: list[str] = []
     print(f"=== tick {c.iso(c.now())}")
     tick_experiments(reg, st, warn)
+    auto_checkpoints(reg, st, rl)
     for eid, s in st.get("experiments", {}).items():
         if s.get("fails_in_row", 0) == 0:
             rl.setdefault("handled", {}).pop(f"{eid}:repair", None)   # a repaired experiment may need repair again later
@@ -493,10 +533,10 @@ def main() -> None:
             (e.get("needs_llm", False) for e in registry()["experiments"] if e["id"] == a[1]), False))
         print(json.dumps(out, indent=1, ensure_ascii=False, default=str))
     elif a[0] == "--run":
-        d = exp_dir(a[1])
+        d = c.ROOT / "screens" if a[1] == "screens" else exp_dir(a[1])
         script = (d / a[2]).resolve()
         if d.resolve() not in script.parents:
-            raise SystemExit("the script must live in the experiment's folder")
+            raise SystemExit("the script must live in the experiment's folder, or in screens/ with `--run screens`")
         r = subprocess.run([PY, str(script), *a[3:]], cwd=c.ROOT, env={**clean_env(), "PYTHONPATH": str(c.ROOT)},
                            capture_output=True, text=True, timeout=EXP_TIMEOUT_S)
         print((r.stdout + r.stderr)[-20000:])

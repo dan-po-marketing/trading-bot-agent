@@ -9,7 +9,7 @@ from lab import common as c
 from lab.runexp import Ctx
 
 E1 = c.ROOT / "experiments" / "E1-funding-carry"
-SCRATCH = c.ROOT / "experiments" / "E2-funding-spread" / "cache" / "e1-idempotency"
+SCRATCH = c.ROOT / "experiments" / "E2-endgame-favourites" / "cache" / "e1-idempotency"
 
 
 def main() -> None:

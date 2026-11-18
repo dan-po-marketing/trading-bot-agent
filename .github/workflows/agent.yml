@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "lab-bot"
           git config user.email "lab-bot@users.noreply.github.com"
-          git add -A experiments knowledge reports lab/state lab/registry.json lab/status.json lab/widget.json 2>/dev/null || true
+          git add -A experiments screens knowledge reports lab/state lab/registry.json lab/status.json lab/widget.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "lab: $(date -u +%Y-%m-%dT%H:%MZ)"
             remote="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"

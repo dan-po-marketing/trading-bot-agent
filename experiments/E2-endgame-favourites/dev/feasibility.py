@@ -18,7 +18,7 @@ OKX, GATE, HL = "https://www.okx.com/api/v5", "https://api.gateio.ws/api/v4", "h
 # 90% of 1,200 / 45 = 24 calls a minute = 0.4/s.
 c.set_rate("api.hyperliquid.xyz", 0.4)
 DAY, H = 86_400_000, 3_600_000
-CACHE = c.ROOT / "experiments" / "E2-funding-spread" / "cache"
+CACHE = c.ROOT / "experiments" / "E2-endgame-favourites" / "cache"
 FEE = {"okx": 0.0005, "gate": 0.0005, "hl": 0.00045}       # taker, perpetuals, regular tier
 SLIP = 0.0005                                               # per leg and side, primary
 DAYS_BACK = 62

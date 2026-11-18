@@ -102,7 +102,7 @@ def run_day(book: dict, day: int, data: dict, p: dict, mode: str) -> dict:
         _, sh, _, sc_ = d["spot"][day]
         _, wh, _, wc = d["swap"][day]
         if wh >= pos["swap_entry"] * (1 + p["liq_move"]):   # short perp margin gone: both legs closed at the high
-            pnl = pos["q"] * (sh - pos["spot_ref"]) - pos["q"] * (wh - pos["swap_ref"])
+            pnl = pos["q"] * (wh - pos["spot_ref"]) - pos["q"] * (wh - pos["swap_ref"])   # Rules: "closed at that high"
             pen = pos["q"] * wh * p["liq_penalty"]
             add(coin, pnl, 0, pen, pen)
             row["liquidated"].append(coin)

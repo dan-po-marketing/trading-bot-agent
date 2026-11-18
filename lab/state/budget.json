@@ -1,6 +1,7 @@
 {
- "ceiling_pct": 30,
- "target_pct": 15,
+ "ceiling_pct": 50,
+ "target_pct": 40,
  "usd_per_weekly_pct": 4.54,
- "calibrated": "2026-10-20 (v1): one operator run cost $4.54 notional while the weekly all-models meter moved 57% -> 58%, so $4.54 is about 1% of the week. Recalibrate when the lab has its own runs."
+ "calibrated": "2026-10-20 (v1): one operator run cost $4.54 notional while the weekly all-models meter moved 57% -> 58%, so $4.54 is about 1% of the week. Recalibrate when the lab has its own runs.",
+ "ceiling_note": "Daniel 2026-11-18: up to half the weekly limit, spent as an investor (charter, Budget)"
 }

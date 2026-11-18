@@ -1,6 +1,6 @@
 # Lab charter
 
-Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file.
+Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below).
 
 > Start from a clean slate. Build the process, decide when the observer steps in, measure the results. Run at least 3-5 experiments in parallel, but add them one at a time. No limits on ideas: adapt, test different ideas, go outside the frame. Estimate the probabilities of where to go, and change the paradigm when needed, instead of only tuning one idea locally.
 
@@ -32,17 +32,37 @@ A pass moves the experiment to **confirming**: a fresh forward stage of the same
 
 A result that is real but below the money bar (t ≥ the luck bar, net below +5% per month) is recorded as **"real, too small"**. It is useful for the map, but it is not a pass.
 
+## Funnel and early stops
+**Forward time is the scarce resource.**
+- A slot holds one experiment for up to 21 days.
+- Tokens are plentiful.
+- So history screens ideas before they get a slot:
+  - **Development screen.** When an idea can be replayed honestly on point-in-time history (prices, funding, resolved markets; never LLM judgment on pre-cutoff data), the director replays it first, at zero tokens.
+  - It registers the idea only if the replay is at least break-even after primary costs and beats its control.
+  - Ideas that fail the screen get a "dev-dead" row in `knowledge/strategies.md` and never get a slot.
+  - A development result never counts toward the bar.
+- **Early stop.** Every protocol states two rules that `metrics()` checks at each weekly checkpoint:
+  - **Early pass (flag `early_pass`):** all four pass conditions hold, with the luck bar raised by 1.0. The experiment then moves to confirming at once.
+  - **Futility (flag `futile`):** a mechanical test shows the money bar is out of reach by the end date. The experiment is then killed.
+- **No look without a reason.** A checkpoint with no decision flag is recorded as a mechanical continue and costs no tokens.
+
 ## Scale
 - Keep **3 to 5 experiments active**.
-- Add **one at a time**: the director registers at most one new experiment per run, and at most one every 2 days. The last one must have completed one tick without error before the next is added.
+- Add **one at a time**: the director registers at most one new experiment per run, and at most one a day. The last one must have completed one tick without error before the next is added.
 - **Paradigm diversity.** At most 2 active experiments may come from the same family in `knowledge/map.md`.
 - **Pivot rule.** After two experiments in a row from one family die, that family's P must be revised down in the map, and the next experiment must come from another family.
 - **Length.** Each stage lasts 21 days of forward data by default. A protocol may set up to 42 days, but only when its power calculation, written at registration, needs that.
 
-## Budget
-- **Ceiling:** the lab may use at most **30% of the weekly all-models limit** over any rolling 7 days.
-- **Target:** about 15%.
-- `lab/tick.py` enforces the ceiling from measured run costs (`lab/state/usage.jsonl`, `lab/state/budget.json`). LLM calls made inside experiments count too.
+## Budget: spend it as an investor
+- **Ceiling:** at most **50% of the weekly all-models limit** over any rolling 7 days (Daniel, 2026-11-18). `lab/tick.py` enforces it from measured run costs (`lab/state/usage.jsonl`, `lab/state/budget.json`). LLM calls made inside experiments count too.
+- **The return on the budget is one measurable number:** the chance that at least one live experiment passes. That is 1 − Π(1 − p) over the live experiments' prior probabilities `p` (the map's P, recorded at registration with `--p`). Every daily digest shows it.
+- **Spend where tokens move that number.**
+  - **Yes:**
+    - building and screening the next idea (the director runs at max effort);
+    - LLM judgment inside an experiment when Claude's judgment is the edge being tested.
+  - **No:**
+    - re-checking a live experiment with no new decision flag;
+    - deep reviews of pre-registered arithmetic (the observer runs at high effort and wakes only on decision flags, integrity breaks and the weekly review).
 
 ## Roles
 - **Tick** (`lab/tick.py`, zero tokens, every GitHub run):
