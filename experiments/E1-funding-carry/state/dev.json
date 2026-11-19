@@ -2,32 +2,51 @@
  "from": "2026-09-05T00:00:00Z",
  "to": "2026-11-19T00:00:00Z",
  "days": 75,
+ "complete": true,
  "summary": {
   "carry": {
    "days": 75,
-   "net_pct": -0.0361285718014317,
-   "net_stress_pct": -0.07102720503297599,
-   "monthly_pct": -0.014451428720572678,
-   "funding": 9.068947221699172,
-   "fees_p": 45.589847321865705,
-   "price_pnl": 0.3923282987348381,
+   "net_pct": -0.03827358359268063,
+   "net_stress_pct": -0.07189966205920528,
+   "monthly_pct": -0.01530943343707225,
+   "funding": 9.141984657098321,
+   "fees_p": 47.24815502780227,
+   "price_pnl": -0.1674132219762527,
    "best_coin": "LINK",
-   "net_wo_best_pct": -0.03564507180143169,
-   "liquidations": 1,
-   "held_now": []
+   "net_wo_best_pct": -0.037790083592680664,
+   "liquidations": 2,
+   "held_now": [
+    "BTC",
+    "HYPE",
+    "PUMP",
+    "ZEC"
+   ]
   },
   "all": {
    "days": 75,
-   "net_pct": -0.003944258460113037,
-   "net_stress_pct": -0.005867699074463273,
-   "monthly_pct": -0.0015777033840452149,
-   "funding": 2.119481089567417,
-   "fees_p": 6.851685191287711,
-   "price_pnl": 0.7879456416072534,
-   "best_coin": "MMT",
-   "net_wo_best_pct": -0.00435535846011302,
-   "liquidations": 11,
-   "held_now": []
+   "net_pct": -0.005039719055060066,
+   "net_stress_pct": -0.006372786150624532,
+   "monthly_pct": -0.002015887622024026,
+   "funding": 2.123778857536044,
+   "fees_p": 7.032555957224025,
+   "price_pnl": -0.13094195537216113,
+   "best_coin": "DOGE",
+   "net_wo_best_pct": -0.005285719055060117,
+   "liquidations": 13,
+   "held_now": [
+    "AAVE",
+    "ADA",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "ETH",
+    "HYPE",
+    "LINK",
+    "LIT",
+    "SOL",
+    "TRUMP",
+    "XRP"
+   ]
   }
  }
 }
