@@ -29,6 +29,8 @@ Both are preferences and capital constraints, not mistakes that arbitrage remove
 ## Data
 All sources are public and keyless, and all were reached from a GitHub runner on 2026-11-18 by the probes in `dev/`. Each value is read at the decision time and recorded with that time. Order books are live-only, so nothing is reconstructed afterwards.
 - **Candidates:** `gamma-api.polymarket.com/markets`, with `closed=false`, `end_date_min` = now, `end_date_max` = now + 48 h and `volume_num_min` = 1,000, in pages of 100. It gives each market's outcomes, outcome prices, CLOB token ids, end date, lifetime volume at that moment, event id, `feesEnabled` and `feeSchedule`.
+  - gamma returns at most 2,100 rows per query (offset 2,100 answers 422).
+  - So the 48 h window is listed in slices of `listing_slice_hours` (6 h). A slice that fills `max_listing_pages` (21) pages is split in two until each slice fits.
 - **Prices:** `clob.polymarket.com/book?token_id=…`, the visible asks and bids at the decision time.
 - **Resolution:**
   - `clob.polymarket.com/markets/{conditionId}`: a token with `winner: true` means the market is resolved, and it pays $1 a share.
@@ -107,6 +109,30 @@ From stage day 7, `metrics` sets the falsified flag if all three hold:
 - resolved favourites won less often than their average fill price.
 
 That is the opposite of the hypothesis, after enough units to see it.
+
+## Early stop
+`step` records both tests once per weekly checkpoint, in `state/checkpoints.jsonl`.
+- **When:** the first tick at or after stage days 7, 14 and 21 (`checkpoint_days`).
+- **On what:** the book as it stands then, at primary costs, with open positions at their best bid.
+- `metrics` raises the flags from the latest checkpoint of the current stage. A confirming stage keeps its own rows.
+
+**Early pass (`early_pass`):** at a checkpoint with e days elapsed, all of these hold:
+- net on the $1,000 bank ≥ +5% × e ÷ 30 (`money_bar_month`);
+- the same net without the crypto clusters ≥ +5% × e ÷ 30;
+- net without the single best cluster ≥ +2.5% × e ÷ 30 (`wo_best_bar_month`);
+- the clustered t (Control) ≥ max(2.0, √(2 ln N)) + 1.0 (`early_pass_luck_add`), with N the number of experiments ever registered at that moment.
+
+**Futility (`futile`):** evaluated only with at least 30 resolved clusters (`futility_min_clusters`):
+- m is the clustered mean per-dollar net of resolved positions, and se is its clustered standard error;
+- the optimistic edge is e⁺ = m + 1.3 × se (`futility_z`);
+- the pace is the dollars staked so far ÷ the days elapsed;
+- the projected end net = (realized P&L of resolved positions + e⁺ × (stakes in open positions + pace × days left)) ÷ $1,000;
+- the flag is raised if the projected end net is below +4.67%, the stage's money bar.
+
+Money is not the binding condition here (Power), so this test fires only when the resolved edge is clearly negative. In a synthetic check (`dev/e2_early_stop_check.py`, 400 positions over 8 days):
+- a 90% win rate at a 0.95 fill raised `futile`;
+- a 95.2% win rate raised nothing;
+- a 99.5% win rate raised `early_pass`.
 
 ## Power
 - **Units:** resolved positions, grouped into correlation clusters.

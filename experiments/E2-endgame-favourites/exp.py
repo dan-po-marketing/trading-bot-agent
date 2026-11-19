@@ -41,23 +41,40 @@ def first_by_key(rows: list[dict]) -> dict:
 # ---------- data ----------
 
 def candidates(c, p, now) -> tuple[list[dict], bool]:
-    """Open markets ending in (now, now + 48 h] with lifetime volume >= the minimum, as gamma shows them now."""
+    """Open markets ending in (now, now + 48 h] with lifetime volume >= the minimum, as gamma shows them now.
+    gamma returns at most 2,100 rows per query (offset 2,100 answers 422; screens/2026-11-19-endgame-history/probe.py),
+    so the window is listed in slices of `listing_slice_hours`, and a slice that fills its pages is split in two until
+    each slice fits. `truncated` is True only if a slice under 2 minutes still overflowed."""
     import urllib.error
-    q = {"closed": "false", "limit": 100, "end_date_min": c.iso(now), "volume_num_min": p["min_volume_usd"],
-         "end_date_max": c.iso(now + timedelta(hours=p["max_hours_to_end"]))}
-    out, truncated = {}, True
-    for page in range(p["max_listing_pages"]):
-        try:
-            rows = c.get(f"{GAMMA}/markets", offset=page * 100, **q)
-        except urllib.error.HTTPError as e:
-            if e.code == 422 and page > 0:            # gamma refuses deep offsets: keep what was listed, flag it
+    hi = now + timedelta(hours=p["max_hours_to_end"])
+    stack, a = [], now
+    while a < hi:
+        b = min(a + timedelta(hours=p["listing_slice_hours"]), hi)
+        stack.append((a, b))
+        a = b
+    out, truncated = {}, False
+    while stack:
+        a, b = stack.pop()
+        rows, full = [], True
+        for page in range(p["max_listing_pages"]):
+            try:
+                r = c.get(f"{GAMMA}/markets", closed="false", limit=100, offset=page * 100,
+                          volume_num_min=p["min_volume_usd"], end_date_min=c.iso(a), end_date_max=c.iso(b))
+            except urllib.error.HTTPError as e:
+                if e.code == 422 and page > 0:        # past gamma's row cap: split this slice
+                    break
+                raise
+            rows += r
+            if len(r) < 100:
+                full = False
                 break
-            raise
+        if full and b - a > timedelta(minutes=2):
+            mid = a + (b - a) / 2
+            stack += [(a, mid), (mid, b)]
+            continue
+        truncated = truncated or full
         for r in rows:
             out[str(r["id"])] = r
-        if len(rows) < 100:
-            truncated = False
-            break
     return list(out.values()), truncated
 
 
@@ -182,6 +199,12 @@ def step(ctx) -> dict:
             out["closed_stage"] = c.iso(start)
         c.append_jsonl(ctx.state / "ticks.jsonl", {"at": c.iso(now), "stage_over": True, **out, "errors": errors})
         return {**out, "note": "stage over: settling only"}
+    # 2b) weekly checkpoints: the early-stop tests, once each, on the book as it stands at the first tick at or after
+    #     stage day 7, 14 and 21 (protocol.md, Early stop); metrics() raises the flags from the latest one
+    c.write_json(ctx.state / "marks.json", marks)
+    cp = checkpoint(ctx, start, end, pos, done, marks)
+    if cp:
+        out["checkpoint"] = cp
     # 3) buy
     cash = stage_cash(c, p, pos, done, start, end)
     ev_usd: dict[str, float] = {}
@@ -269,6 +292,98 @@ def cluster(x: dict) -> str:
     return "event:" + str(x.get("event"))
 
 
+def tally(c, mine: list[dict], done: dict, marks: dict, cut) -> dict:
+    """The stage's book: P&L by cluster (open positions at their bid), resolved per-dollar returns, and the dollars
+    staked, resolved and still open. Settlements recorded after `cut` (the stage's close) do not count."""
+    T = {"pnl": {}, "stress": 0.0, "res_r": [], "res_cl": [], "gap": [], "wins": [], "fills": [],
+         "by_type": Counter(), "n_res": 0, "open_cost": 0.0, "realized": 0.0, "staked": 0.0}
+    for x in mine:
+        s = done.get(x["key"])
+        T["staked"] += x["cost"] + x["fee"]
+        if s and (cut is None or c.parse(s["at"]) <= cut):
+            val = s["payout"]
+            T["n_res"] += 1
+            T["res_r"].append((val - x["cost"] - x["fee"]) / (x["cost"] + x["fee"]))
+            T["res_cl"].append(cluster(x))
+            T["gap"].append(s["payout_per_share"] - x["fill"])
+            T["wins"].append(s["payout_per_share"])
+            T["fills"].append(x["fill"])
+            T["realized"] += val - x["cost"] - x["fee"]
+        else:
+            val = x["shares"] * float((marks.get(x["key"]) or {}).get("bid", x.get("bid", 0.0)))
+            T["open_cost"] += x["cost"] + x["fee"]
+        v = val - x["cost"] - x["fee"]
+        T["pnl"][cluster(x)] = T["pnl"].get(cluster(x), 0.0) + v
+        T["by_type"][str(x.get("fee_type") or "none").split("_")[0]] += v
+        T["stress"] += v - x["extra_stress"] - (x["fee_stress"] - x["fee"])
+    return T
+
+
+def clustered_mean_se(xs: list[float], cl: list) -> tuple[float | None, float | None]:
+    """Mean and its cluster-robust standard error (the same formula as lab/common.py clustered_t)."""
+    n = len(xs)
+    if n < 2:
+        return (xs[0] if xs else None), None
+    m = sum(xs) / n
+    g: dict = {}
+    for x, k in zip(xs, cl):
+        g[k] = g.get(k, 0.0) + (x - m)
+    if len(g) < 2:
+        return m, None
+    return m, math.sqrt(len(g) / (len(g) - 1) * sum(v * v for v in g.values())) / n
+
+
+def assess(ctx, start, end, pos: dict, done: dict, marks: dict) -> dict:
+    """protocol.md, Early stop: the bar's numbers on the book as it stands now, and the two mechanical tests.
+    early_pass: every pass condition holds pro-rated to the days elapsed, with the luck bar raised by 1.0.
+    futile: the resolved per-dollar mean plus 1.3 clustered standard errors, earned on the open stakes and on new
+    stakes at the pace so far for the rest of the stage, still leaves the bank below the stage's money bar."""
+    c, p, now = ctx.c, ctx.params, ctx.now
+    mine = [x for x in pos.values() if start <= c.parse(x["at"]) < end]
+    T = tally(c, mine, done, marks, None)
+    bank, pnl = p["bank"], T["pnl"]
+    el = max((min(now, end) - start).total_seconds() / 86400, 1e-9)
+    rem = max((end - now).total_seconds() / 86400, 0.0)
+    total = sum(pnl.values())
+    best = max(pnl, key=pnl.get) if pnl else None
+    net = total / bank
+    wo_best = (total - pnl[best]) / bank if best else 0.0
+    wo_crypto = (total - sum(v for k, v in pnl.items() if k.startswith("crypto:"))) / bank
+    m, se = clustered_mean_se(T["res_r"], T["res_cl"])
+    t = (m / se) if (m is not None and se) else None
+    n_reg = len(c.read_json(c.LAB / "registry.json", {"experiments": []}).get("experiments", []))
+    t_bar = c.luck_bar(n_reg) + p["early_pass_luck_add"]
+    money_now = p["money_bar_month"] * el / 30
+    early = bool(t is not None and t >= t_bar and net >= money_now and wo_crypto >= money_now
+                 and wo_best >= p["wo_best_bar_month"] * el / 30)
+    n_cl = len(set(T["res_cl"]))
+    e_hi = proj = pace = None
+    futile = False
+    if m is not None and se is not None and n_cl >= p["futility_min_clusters"]:
+        e_hi = m + p["futility_z"] * se
+        pace = T["staked"] / el
+        proj = (T["realized"] + e_hi * (T["open_cost"] + pace * rem)) / bank
+        futile = proj < p["money_bar_month"] * p["forward_days"] / 30
+    return {"elapsed_days": round(el, 3), "net_pct": net, "net_wo_best_pct": wo_best, "net_wo_crypto_pct": wo_crypto,
+            "t": t, "t_bar_early": t_bar, "money_bar_now": money_now, "resolved": T["n_res"], "resolved_clusters": n_cl,
+            "mean_per_usd": m, "se_per_usd": se, "optimistic_per_usd": e_hi, "staked_per_day": pace,
+            "projected_end_net_pct": proj, "early_pass": early, "futile": futile}
+
+
+def checkpoint(ctx, start, end, pos: dict, done: dict, marks: dict) -> dict | None:
+    """Record the early-stop tests once per checkpoint day of this stage (keys: stage start, day)."""
+    c, p = ctx.c, ctx.params
+    el = (ctx.now - start).total_seconds() / 86400
+    f = ctx.state / "checkpoints.jsonl"
+    have = {(r.get("stage"), r.get("day")) for r in c.read_jsonl(f)}
+    due = [k for k in p["checkpoint_days"] if el >= k and (c.iso(start), k) not in have]
+    if not due:
+        return None
+    a = assess(ctx, start, end, pos, done, marks)
+    c.append_jsonl(f, [{"stage": c.iso(start), "day": k, "at": c.iso(ctx.now), **a} for k in due])
+    return {"days": due, "early_pass": a["early_pass"], "futile": a["futile"]}
+
+
 def metrics(ctx) -> dict:
     c, p, now = ctx.c, ctx.params, ctx.now
     start, end = stage_window(ctx)
@@ -278,26 +393,9 @@ def metrics(ctx) -> dict:
     cut = c.parse(close["at"]) if close.get("at") else None
     marks = close.get("marks") if close.get("at") else c.read_json(ctx.state / "marks.json", {})
     mine = [x for x in pos.values() if start <= c.parse(x["at"]) < end]
-    pnl, stress, res_r, res_cl, gap, wins, fills = {}, 0.0, [], [], [], [], []
-    by_type, n_res, deployed = Counter(), 0, 0.0
-    for x in mine:
-        s = done.get(x["key"])
-        if s and (cut is None or c.parse(s["at"]) <= cut):
-            val = s["payout"]
-            n_res += 1
-            r = (val - x["cost"] - x["fee"]) / (x["cost"] + x["fee"])
-            res_r.append(r)
-            res_cl.append(cluster(x))
-            gap.append(s["payout_per_share"] - x["fill"])
-            wins.append(s["payout_per_share"])
-            fills.append(x["fill"])
-        else:
-            val = x["shares"] * float((marks.get(x["key"]) or {}).get("bid", x.get("bid", 0.0)))
-            deployed += x["cost"] + x["fee"]
-        v = val - x["cost"] - x["fee"]
-        pnl[cluster(x)] = pnl.get(cluster(x), 0.0) + v
-        by_type[str(x.get("fee_type") or "none").split("_")[0]] += v
-        stress += v - x["extra_stress"] - (x["fee_stress"] - x["fee"])
+    T = tally(c, mine, done, marks, cut)
+    pnl, stress, res_r, res_cl, gap = T["pnl"], T["stress"], T["res_r"], T["res_cl"], T["gap"]
+    wins, fills, by_type, n_res, deployed = T["wins"], T["fills"], T["by_type"], T["n_res"], T["open_cost"]
     bank = p["bank"]
     net = sum(pnl.values()) / bank if mine else None
     best = max(pnl, key=pnl.get) if pnl else None
@@ -312,6 +410,12 @@ def metrics(ctx) -> dict:
     if day >= p["falsifier_day"] and n_res >= p["falsifier_min_resolved"] and net is not None and net < 0 \
             and win_rate is not None and win_rate < mean_fill:
         flags.append("falsified")
+    cps = [r for r in c.read_jsonl(ctx.state / "checkpoints.jsonl") if r.get("stage") == c.iso(start)]
+    last_cp = max(cps, key=lambda r: r["day"]) if cps else None
+    if last_cp and last_cp.get("early_pass"):
+        flags.append("early_pass")
+    if last_cp and last_cp.get("futile"):
+        flags.append("futile")
     if now >= end:
         flags.append("end")
     rows_p = c.read_jsonl(ctx.state / "positions.jsonl")
@@ -335,4 +439,5 @@ def metrics(ctx) -> dict:
             "win_rate": win_rate, "mean_fill": mean_fill, "calibration_gap": (win_rate - mean_fill) if wins else None,
             "t_calibration": t_gap, "deployed_usd": round(deployed, 2),
             "cash_usd": round(stage_cash(c, p, pos, done, start, end), 2),
-            "stage_start": c.iso(start), "stage_end": c.iso(end), "closed_at": close.get("at"), "flags": flags}
+            "checkpoint": last_cp, "stage_start": c.iso(start), "stage_end": c.iso(end),
+            "closed_at": close.get("at"), "flags": flags}

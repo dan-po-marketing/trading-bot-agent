@@ -1,0 +1,145 @@
+{
+ "primary": {
+  "all": {
+   "days": 364,
+   "mean_daily_r": -0.002669,
+   "sd_daily_r": 0.006046,
+   "t": -8.42,
+   "daily_sharpe": -0.441,
+   "worst_day_r": -0.03044,
+   "best_day_r": 0.0131,
+   "mean_iv": 0.3757,
+   "realized_vol_to_delivery": 0.4101,
+   "mean_premium_r": 0.01529,
+   "mean_cost_r": 0.00238,
+   "leverage_for_5pct_month": null
+  },
+  "last_6_months": {
+   "days": 183,
+   "mean_daily_r": -0.003026,
+   "sd_daily_r": 0.005556,
+   "t": -7.37,
+   "daily_sharpe": -0.545,
+   "worst_day_r": -0.02823,
+   "best_day_r": 0.0131,
+   "mean_iv": 0.3248,
+   "realized_vol_to_delivery": 0.3616,
+   "mean_premium_r": 0.01316,
+   "mean_cost_r": 0.00239,
+   "leverage_for_5pct_month": null
+  },
+  "by_month_mean_r": {
+   "2025-11": -0.00296,
+   "2025-12": -0.00287,
+   "2026-01": -0.00278,
+   "2026-02": -0.00189,
+   "2026-03": -0.00095,
+   "2026-04": -0.00218,
+   "2026-05": -0.00266,
+   "2026-06": -0.00376,
+   "2026-07": -0.00291,
+   "2026-08": -0.00244,
+   "2026-09": -0.00327,
+   "2026-10": -0.00371,
+   "2026-11": -0.00227
+  }
+ },
+ "worst_days": [
+  {
+   "day": "2026-01-21",
+   "S": 89139.68,
+   "K": 89000.0,
+   "iv": 0.4395,
+   "hs_btc": 0.00026,
+   "premium": 1575.44234,
+   "fees": 53.48381,
+   "payoff": 831.03,
+   "hedge": -3133.52397,
+   "hedge_cost": 257.57529,
+   "net_usd": -2713.64538,
+   "r": -0.03044,
+   "move": 0.00773
+  },
+  {
+   "day": "2026-10-29",
+   "S": 79939.82,
+   "K": 80000.0,
+   "iv": 0.2541,
+   "hs_btc": 0.00015,
+   "premium": 816.9535,
+   "fees": 47.96389,
+   "payoff": 1880.99,
+   "hedge": -959.404,
+   "hedge_cost": 173.74767,
+   "net_usd": -2256.86991,
+   "r": -0.02823,
+   "move": -0.02304
+  },
+  {
+   "day": "2025-12-25",
+   "S": 87480.84,
+   "K": 88000.0,
+   "iv": 0.2704,
+   "hs_btc": 0.0001,
+   "premium": 1049.17495,
+   "fees": 52.4885,
+   "payoff": 770.89,
+   "hedge": -2133.96921,
+   "hedge_cost": 239.1898,
+   "net_usd": -2160.6782,
+   "r": -0.0247,
+   "move": 0.01464
+  }
+ ],
+ "stress": {
+  "all": {
+   "days": 364,
+   "mean_daily_r": -0.004138,
+   "sd_daily_r": 0.006098,
+   "t": -12.95,
+   "daily_sharpe": -0.679,
+   "worst_day_r": -0.0326,
+   "best_day_r": 0.01179,
+   "mean_iv": 0.3757,
+   "realized_vol_to_delivery": 0.4101,
+   "mean_premium_r": 0.0149,
+   "mean_cost_r": 0.00346,
+   "leverage_for_5pct_month": null
+  },
+  "last_6_months": {
+   "days": 183,
+   "mean_daily_r": -0.004479,
+   "sd_daily_r": 0.005623,
+   "t": -10.78,
+   "daily_sharpe": -0.797,
+   "worst_day_r": -0.02982,
+   "best_day_r": 0.01179,
+   "mean_iv": 0.3248,
+   "realized_vol_to_delivery": 0.3616,
+   "mean_premium_r": 0.01279,
+   "mean_cost_r": 0.00347,
+   "leverage_for_5pct_month": null
+  },
+  "by_month_mean_r": {
+   "2025-11": -0.00438,
+   "2025-12": -0.00424,
+   "2026-01": -0.00423,
+   "2026-02": -0.00345,
+   "2026-03": -0.00252,
+   "2026-04": -0.00372,
+   "2026-05": -0.00412,
+   "2026-06": -0.00527,
+   "2026-07": -0.00438,
+   "2026-08": -0.00389,
+   "2026-09": -0.00473,
+   "2026-10": -0.00511,
+   "2026-11": -0.00367
+  }
+ },
+ "_gate": {
+  "rule": "mean daily net > 0 and daily Sharpe >= 0.31 at primary costs",
+  "mean_daily_r": -0.002669,
+  "daily_sharpe": -0.441,
+  "pass": false
+ }
+}

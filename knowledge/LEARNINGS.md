@@ -105,6 +105,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 - **API behaviours the lab depends on** (director probes 2026-11-18, `experiments/E2-endgame-favourites/dev/`):
   - **OKX:** `history-candles` includes the running day with `confirm=0`. Settled funding events show up in `funding-rate-history` within the hour. Some coins settle funding hourly or every 4 h.
   - **Polymarket gamma pages:** `/markets` pages hold at most 100 rows. Without a volume filter, deep offsets answer 422 (thousands of 5- and 15-minute markets share end minutes). With `volume_num_min` set, offsets work.
+  - **Polymarket gamma row cap** (director probe 2026-11-19, `screens/2026-11-19-endgame-history/probe.py`): one query returns at most 2,100 rows. Offset 2,100 answers 422, with or without `volume_num_min`. List long windows in time slices and split any slice that fills 2,100 rows.
+    - About 2,700-6,800 markets a day close with final volume ≥ $1,000 (Oct-Nov 2026): roughly half sports, a third crypto up/down series, and about 10% weather.
+  - **Polymarket price history:** `clob /prices-history` is the **book midpoint**, sampled every minute while a book exists (bid 0.47 / ask 0.48 shows 0.475). With no bids it shows ask ÷ 2.
+    - Closed markets keep it at `fidelity=1` and `fidelity=10`, so point-in-time midpoints can be replayed. Spreads and depth cannot.
+    - It answers about 13 requests a second per process when latency-bound. Budget about 4 minutes per 3,000 markets with 12 threads.
+    - Four or five processes in parallel drew HTTP 429 on 1-3% of requests, even after 3 retries. Use one or two processes and rerun to fill gaps.
+  - **Deribit history** (director probe 2026-11-19, `screens/2026-11-19-vrp-probe/`): `history.deribit.com/api/v2/public/get_last_trades_by_currency_and_time` answers from a runner.
+    - It returns trades of expired options, including the 1-day dailies, with `iv`, `mark_price` and `index_price` on every trade.
+    - BTC had 381 option trades in one hour (2026-10-20 08:00-09:00 UTC), 157 of them in the next-day expiry. `www.deribit.com` gives hourly DVOL.
+    - That hour, the 1-day at-the-money IV was about 27-28% against DVOL's 38%.
+  - **Open-Meteo** (director probe 2026-11-19, `screens/2026-11-19-weather-probe/`):
+    - `previous-runs-api.open-meteo.com/v1/forecast` answers keyless from a runner with `temperature_2m_previous_day1` and `_day2`, the forecasts made 1 and 2 days earlier. That gives point-in-time weather forecasts for replays.
+    - `ensemble-api.open-meteo.com` serves 51 ECMWF members, live only.
+    - The free tier allows 600 calls a minute and 10,000 a day.
+  - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
+    - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
+    - Buckets are in °F for US cities and °C elsewhere.
+    - `screens/2026-11-19-weather-probe/stations.json` maps 48 of 49 cities to their ICAO station and coordinates. Hong Kong names no airport.
+  - **Polymarket sports `endDate`** is usually the scheduled start of the game. Some esports markets end after the match has already started.
   - **Polymarket gamma by id:** a closed market is returned only with `closed=true`.
   - **Polymarket resolution:** gamma's `umaResolutionStatuses` still reads "proposed" ten days after resolution. The reliable signal is the CLOB `markets/{conditionId}` field `tokens[].winner`.
   - **Polymarket CLOB books:** bids are listed lowest first and asks highest first. Sort them; never take the first row as the best price.

@@ -1,0 +1,538 @@
+{
+ "amsterdam": {
+  "icao": "EHAM",
+  "lat_lon": [
+   52.308601,
+   4.76389
+  ],
+  "airport": "Amsterdam Airport Schiphol",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=EHAM&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007714"
+ },
+ "ankara": {
+  "icao": "LTAC",
+  "lat_lon": [
+   40.128101,
+   32.995098
+  ],
+  "airport": "Esenboğa International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LTAC&format=raw&date=2026-11-16T00:00:00Z&hours=30",
+  "example_market": "7007477"
+ },
+ "atlanta": {
+  "icao": "KATL",
+  "lat_lon": [
+   33.6367,
+   -84.428101
+  ],
+  "airport": "Hartsfield Jackson Atlanta International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KATL&format=raw&date=2026-11-16T08:00:00Z&hours=30",
+  "example_market": "7009946"
+ },
+ "austin": {
+  "icao": "KAUS",
+  "lat_lon": [
+   30.197535,
+   -97.662015
+  ],
+  "airport": "Austin Bergstrom International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-11-16T09:00:00Z&hours=30",
+  "example_market": "7009976"
+ },
+ "beijing": {
+  "icao": "ZBAA",
+  "lat_lon": [
+   40.077349,
+   116.596702
+  ],
+  "airport": "Beijing Capital International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZBAA&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007638"
+ },
+ "buenos-aires": {
+  "icao": "SAEZ",
+  "lat_lon": [
+   -34.8222,
+   -58.5358
+  ],
+  "airport": "Ezeiza International Airport - Ministro Pistarini",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=SAEZ&format=raw&date=2026-11-16T06:00:00Z&hours=30",
+  "example_market": "7012040"
+ },
+ "busan": {
+  "icao": "RKPK",
+  "lat_lon": [
+   35.179501,
+   128.938004
+  ],
+  "airport": "Gimhae International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=RKPK&format=raw&date=2026-11-15T18:00:00Z&hours=30",
+  "example_market": "7007703"
+ },
+ "cape-town": {
+  "icao": "FACT",
+  "lat_lon": [
+   -33.97403,
+   18.604333
+  ],
+  "airport": "Cape Town International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=FACT&format=raw&date=2026-11-16T01:00:00Z&hours=30",
+  "example_market": "7007761"
+ },
+ "chengdu": {
+  "icao": "ZUUU",
+  "lat_lon": [
+   30.558257,
+   103.945966
+  ],
+  "airport": "Chengdu Shuangliu International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZUUU&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007661"
+ },
+ "chicago": {
+  "icao": "KORD",
+  "lat_lon": [
+   41.9786,
+   -87.9048
+  ],
+  "airport": "Chicago O'Hare International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KORD&format=raw&date=2026-11-16T09:00:00Z&hours=30",
+  "example_market": "7009970"
+ },
+ "chongqing": {
+  "icao": "ZUCK",
+  "lat_lon": [
+   29.712254,
+   106.651895
+  ],
+  "airport": "Chongqing Jiangbei International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZUCK&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007629"
+ },
+ "dallas": {
+  "icao": "KDAL",
+  "lat_lon": [
+   32.844776,
+   -96.847653
+  ],
+  "airport": "Dallas Love Field",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KDAL&format=raw&date=2026-11-16T09:00:00Z&hours=30",
+  "example_market": "7009931"
+ },
+ "denver": {
+  "icao": "KDEN",
+  "lat_lon": [
+   39.860027,
+   -104.673792
+  ],
+  "airport": "Denver International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KDEN&format=raw&date=2026-11-16T10:00:00Z&hours=30",
+  "example_market": "7011570"
+ },
+ "guangzhou": {
+  "icao": "ZGGG",
+  "lat_lon": [
+   23.392401,
+   113.299004
+  ],
+  "airport": "Guangzhou Baiyun International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZGGG&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007784"
+ },
+ "helsinki": {
+  "icao": "EFHK",
+  "lat_lon": [
+   60.318363,
+   24.963341
+  ],
+  "airport": "Helsinki Vantaa Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=EFHK&format=raw&date=2026-11-16T01:00:00Z&hours=30",
+  "example_market": "7007729"
+ },
+ "hong-kong": {
+  "icao": null,
+  "lat_lon": null,
+  "airport": null,
+  "unit": "C",
+  "source_url": null,
+  "example_market": "7007544"
+ },
+ "houston": {
+  "icao": "KHOU",
+  "lat_lon": [
+   29.645336,
+   -95.276812
+  ],
+  "airport": "William P. Hobby Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-11-16T09:00:00Z&hours=30",
+  "example_market": "7009987"
+ },
+ "istanbul": {
+  "icao": "LTFM",
+  "lat_lon": [
+   41.274874,
+   28.732136
+  ],
+  "airport": "İstanbul Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LTFM&format=raw&date=2026-11-16T00:00:00Z&hours=30",
+  "example_market": "7007697"
+ },
+ "jeddah": {
+  "icao": "OEJN",
+  "lat_lon": [
+   21.680241,
+   39.157436
+  ],
+  "airport": "King Abdulaziz International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=OEJN&format=raw&date=2026-11-16T00:00:00Z&hours=30",
+  "example_market": "7007750"
+ },
+ "karachi": {
+  "icao": "OPKC",
+  "lat_lon": [
+   24.9065,
+   67.160797
+  ],
+  "airport": "Jinnah International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=OPKC&format=raw&date=2026-11-15T22:00:00Z&hours=30",
+  "example_market": "7007812"
+ },
+ "kuala-lumpur": {
+  "icao": "WMKK",
+  "lat_lon": [
+   2.74558,
+   101.709999
+  ],
+  "airport": "Kuala Lumpur International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=WMKK&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007738"
+ },
+ "london": {
+  "icao": "EGLC",
+  "lat_lon": [
+   51.505299,
+   0.055278
+  ],
+  "airport": "London City Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=EGLC&format=raw&date=2026-11-16T03:00:00Z&hours=30",
+  "example_market": "7007442"
+ },
+ "los-angeles": {
+  "icao": "KLAX",
+  "lat_lon": [
+   33.942501,
+   -118.407997
+  ],
+  "airport": "Los Angeles International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-11-16T11:00:00Z&hours=30",
+  "example_market": "7011585"
+ },
+ "lucknow": {
+  "icao": "VILK",
+  "lat_lon": [
+   26.760599,
+   80.889297
+  ],
+  "airport": "Chaudhary Charan Singh International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=VILK&format=raw&date=2026-11-15T21:30:00Z&hours=30",
+  "example_market": "7007499"
+ },
+ "madrid": {
+  "icao": "LEMD",
+  "lat_lon": [
+   40.493407,
+   -3.572249
+  ],
+  "airport": "Adolfo Suárez Madrid–Barajas Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LEMD&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007597"
+ },
+ "manila": {
+  "icao": "RPLL",
+  "lat_lon": [
+   14.5086,
+   121.019997
+  ],
+  "airport": "Ninoy Aquino International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=RPLL&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007822"
+ },
+ "mexico-city": {
+  "icao": "MMMX",
+  "lat_lon": [
+   19.435822,
+   -99.07033
+  ],
+  "airport": "Mexico City Benito Juárez International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=MMMX&format=raw&date=2026-11-16T09:00:00Z&hours=30",
+  "example_market": "7012066"
+ },
+ "miami": {
+  "icao": "KMIA",
+  "lat_lon": [
+   25.796011,
+   -80.289751
+  ],
+  "airport": "Miami International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-11-16T08:00:00Z&hours=30",
+  "example_market": "7009954"
+ },
+ "milan": {
+  "icao": "LIMC",
+  "lat_lon": [
+   45.6306,
+   8.72811
+  ],
+  "airport": "Milan Malpensa International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LIMC&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007584"
+ },
+ "moscow": {
+  "icao": "UUWW",
+  "lat_lon": [
+   55.591499,
+   37.261501
+  ],
+  "airport": "Vnukovo International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=UUWW&format=raw&date=2026-11-16T00:00:00Z&hours=30",
+  "example_market": "7007683"
+ },
+ "munich": {
+  "icao": "EDDM",
+  "lat_lon": [
+   48.353802,
+   11.7861
+  ],
+  "airport": "Munich Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=EDDM&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007507"
+ },
+ "nyc": {
+  "icao": "KLGA",
+  "lat_lon": [
+   40.777199,
+   -73.872597
+  ],
+  "airport": "LaGuardia Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-11-16T08:00:00Z&hours=30",
+  "example_market": "7009923"
+ },
+ "panama-city": {
+  "icao": "MPMG",
+  "lat_lon": [
+   8.97334,
+   -79.555603
+  ],
+  "airport": "Marcos A. Gelabert International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=MPMG&format=raw&date=2026-11-16T08:00:00Z&hours=30",
+  "example_market": "7012079"
+ },
+ "paris": {
+  "icao": "LFPB",
+  "lat_lon": [
+   48.962276,
+   2.436539
+  ],
+  "airport": "Paris-Le Bourget International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LFPB&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007454"
+ },
+ "qingdao": {
+  "icao": "ZSQD",
+  "lat_lon": [
+   36.361953,
+   120.088171
+  ],
+  "airport": "Qingdao Jiaodong International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZSQD&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007800"
+ },
+ "san-francisco": {
+  "icao": "KSFO",
+  "lat_lon": [
+   37.619806,
+   -122.374821
+  ],
+  "airport": "San Francisco International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=raw&date=2026-11-16T11:00:00Z&hours=30",
+  "example_market": "7011595"
+ },
+ "sao-paulo": {
+  "icao": "SBGR",
+  "lat_lon": [
+   -23.431274,
+   -46.469954
+  ],
+  "airport": "São Paulo/Guarulhos–Governor André Franco Montoro International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=SBGR&format=raw&date=2026-11-16T06:00:00Z&hours=30",
+  "example_market": "7012028"
+ },
+ "seattle": {
+  "icao": "KSEA",
+  "lat_lon": [
+   47.447943,
+   -122.310276
+  ],
+  "airport": "Seattle–Tacoma International Airport",
+  "unit": "F",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=KSEA&format=raw&date=2026-11-16T11:00:00Z&hours=30",
+  "example_market": "7011563"
+ },
+ "seoul": {
+  "icao": "RKSI",
+  "lat_lon": [
+   37.469101,
+   126.450996
+  ],
+  "airport": "Incheon International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=RKSI&format=raw&date=2026-11-15T18:00:00Z&hours=30",
+  "example_market": "7007465"
+ },
+ "shanghai": {
+  "icao": "ZSPD",
+  "lat_lon": [
+   31.1434,
+   121.805
+  ],
+  "airport": "Shanghai Pudong International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZSPD&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007554"
+ },
+ "shenzhen": {
+  "icao": "ZGSZ",
+  "lat_lon": [
+   22.639474,
+   113.803262
+  ],
+  "airport": "Shenzhen Bao'an International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZGSZ&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007672"
+ },
+ "singapore": {
+  "icao": "WSSS",
+  "lat_lon": [
+   1.35019,
+   103.994003
+  ],
+  "airport": "Singapore Changi Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=WSSS&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007566"
+ },
+ "taipei": {
+  "icao": "RCSS",
+  "lat_lon": [
+   25.067244,
+   121.552822
+  ],
+  "airport": "Taipei Songshan International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=RCSS&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007618"
+ },
+ "tel-aviv": {
+  "icao": "LLBG",
+  "lat_lon": [
+   32.011398,
+   34.8867
+  ],
+  "airport": "Ben Gurion International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=LLBG&format=raw&date=2026-11-16T01:00:00Z&hours=30",
+  "example_market": "7007521"
+ },
+ "tokyo": {
+  "icao": "RJTT",
+  "lat_lon": [
+   35.549678,
+   139.786958
+  ],
+  "airport": "Tokyo Haneda International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=RJTT&format=raw&date=2026-11-15T18:00:00Z&hours=30",
+  "example_market": "7007529"
+ },
+ "toronto": {
+  "icao": "CYYZ",
+  "lat_lon": [
+   43.675935,
+   -79.629421
+  ],
+  "airport": "Toronto Pearson International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=CYYZ&format=raw&date=2026-11-16T08:00:00Z&hours=30",
+  "example_market": "7012055"
+ },
+ "warsaw": {
+  "icao": "EPWA",
+  "lat_lon": [
+   52.165699,
+   20.9671
+  ],
+  "airport": "Warsaw Chopin Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=EPWA&format=raw&date=2026-11-16T02:00:00Z&hours=30",
+  "example_market": "7007608"
+ },
+ "wellington": {
+  "icao": "NZWN",
+  "lat_lon": [
+   -41.326839,
+   174.806862
+  ],
+  "airport": "Wellington International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=NZWN&format=raw&date=2026-11-15T14:00:00Z&hours=30",
+  "example_market": "7007489"
+ },
+ "wuhan": {
+  "icao": "ZHHH",
+  "lat_lon": [
+   30.774798,
+   114.213723
+  ],
+  "airport": "Wuhan Tianhe International Airport",
+  "unit": "C",
+  "source_url": "https://aviationweather.gov/api/data/metar?ids=ZHHH&format=raw&date=2026-11-15T19:00:00Z&hours=30",
+  "example_market": "7007651"
+ }
+}

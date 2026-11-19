@@ -7,6 +7,7 @@ One row per strategy. Details and numbers are in `LEARNINGS.md` (item number in 
 - **soft no:** the answer was no, but the method leaned against the idea.
 - **untested:** never reached a clean test.
 - **open:** still running.
+- **dev-dead:** failed the director's development screen on point-in-time history (charter, "Funnel"), so it never got a forward slot.
 
 | # | Strategy | Family | Venue | How it was tested | Result | Verdict | Revive only if |
 |---|---|---|---|---|---|---|---|
@@ -25,6 +26,8 @@ One row per strategy. Details and numbers are in `LEARNINGS.md` (item number in 
 | 13 | v1 E2: fixed consensus formula on macro releases | consensus vs price | Polymarket | Live paper, 29 forecasts, 10 releases | Brier 0.1715 vs market 0.1456 | dead | No |
 | 14 | Buy the favourite (60-95¢) 1-7 days before the end | prediction-market bias | Polymarket | 3 years of history, dev + one-look hold-out, 15 cells | −2.9% per dollar in politics; NO in every category | soft no | Only with volume measured before entry and fresh data |
 | 15 | Locked arbitrage: NO baskets and date ladders | arbitrage | Polymarket | Live 10-minute scan with book depth, 7 days | 0 capturable in the first day | open (ends ~11-25) | — |
+| 16 | E2's rule: buy the favourite at 90-98¢ (ask) in the last 48 h, hold to resolution | prediction-market bias | Polymarket | Dev screen 2026-11-19 (`screens/2026-11-19-endgame-history/`): 1-minute midpoints of markets ending 10-16..11-15, a random quarter of events, buy at midpoint + 1¢ plus fees | 4,418 bets in 2,161 clusters; favourites won 89.3% at a 93.1% midpoint: −5.4% a dollar (t −10.0). Sports −8.5% (t −10.7), other kinds −1.3% (t −1.95), every band and volume bucket negative | dev-dead | Only with a replay that sees spreads (E2's ≤ 3¢ filter could not be replayed), on fresh events |
+| 17 | Sell the BTC 1-day at-the-money straddle at 08:30 UTC, hedge hourly with the perpetual | volatility premium | Deribit | Dev screen 2026-11-19 (`screens/2026-11-19-vrp-probe/`): 364 days of trade IVs, delivery prices and hourly closes | 1-day IV 37.6% against 41.0% realized; −0.27% of notional a day (t −8.4, daily Sharpe −0.44), all 13 months negative, about −0.03% a day even before fees and hedging costs | dev-dead | Only if 1-day implied volatility moves clearly above realized. Longer tenors are a different test, with few independent units |
 
 ## Process designs tried
 

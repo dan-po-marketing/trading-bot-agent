@@ -17,5 +17,12 @@
  "forward_days": 28,
  "falsifier_day": 7,
  "falsifier_min_resolved": 150,
- "max_listing_pages": 60
+ "max_listing_pages": 21,
+ "listing_slice_hours": 6,
+ "checkpoint_days": [7, 14, 21],
+ "money_bar_month": 0.05,
+ "wo_best_bar_month": 0.025,
+ "early_pass_luck_add": 1.0,
+ "futility_z": 1.3,
+ "futility_min_clusters": 30
 }
