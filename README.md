@@ -23,6 +23,7 @@ An autonomous research lab that looks for ways to make money on markets, on pape
   - `lab/status.json` (latest metrics);
   - `lab/state/` (role schedule, token usage, budget);
   - `reports/` (director and observer reports).
+- **Phone page:** every tick writes `lab/tracker.json` (plain Russian words from `knowledge/plain.json` joined with the registry, metrics and map). The workflow's last step copies it to KV key `lab` of Daniel's DANO app (`~/DANO/cloud`), which shows it as the Lab page.
 
 ## Commands
 
@@ -38,5 +39,6 @@ gh workflow run agent.yml -R dan-po-marketing/trading-bot-agent   # one tick on 
 These are GitHub Actions secrets, never in files:
 - `CLAUDE_CODE_OAUTH_TOKEN`: Daniel's subscription, for the observer and director;
 - `NTFY_TOPIC`: the phone channel.
+- `CF_KV_TOKEN`: a Cloudflare API token with only "Workers KV Storage: Edit", used by the workflow's last step to update DANO's Lab page. Without it the step is skipped.
 
 The lab uses no exchange keys.

@@ -104,6 +104,13 @@ Registration freezes those files by hash. Changing a frozen file later voids the
   - `llm(...)`, only for experiments registered with `--needs-llm`. Its cost counts against the lab's budget.
 - **Keep committed state small:** one JSONL row per decision or unit. Raw downloads go in `cache/`, which git ignores.
 
+## Plain words (the Lab page on Daniel's phone)
+`knowledge/plain.json` holds the Russian words Daniel reads in DANO's Lab page; `lab/tick.py` joins them with the registry, the metrics and the map every run. Daniel knows nothing about markets. Each field is one plain Russian sentence or phrase of at most 140 characters, with no jargon (`tick.py` rejects words like фандинг, спред, плечо, шорт, арбитраж, волатильность, протокол). Numbers use a decimal comma and say their unit and period in words: "−1,2% за 21 день", "+2,6% за 28 месяцев".
+- **When you create an experiment folder,** add `experiments.E<n>` at once: `family` (the map letter), `name` (what it is, ≤ 45 characters), `bet` (what we bet on and why it could pay). Optional: `start` (the first forward day, `YYYY-MM-DD`) and `history_metric` (the dotted path in its `metrics` to the replay's monthly result, such as `dev.carry.monthly_pct`). The page shows a built, unregistered experiment as the next to start.
+- **When you add a family or change its status in `knowledge/map.md`,** add or update `families.<letter>`: `name` and `bet`; for a parked or blocked family also `why` (a short phrase).
+- **When a screen kills an idea ("dev-dead"),** add it under `dropped`: into its family's group, or a new group at the top of the list (`family`, `name`, `why`), as `{"ref": "<screen folder date>", "name", "result", "history": true}`.
+- Then run `.venv/bin/python -I lab/tick.py --tracker` and fix every gap it lists.
+
 ## Never
 - Never edit a live experiment's frozen files or change its parameters.
 - Never touch `lab/*.py`, `lab/CHARTER.md` or `.github/`.

@@ -6,6 +6,7 @@ Costs zero tokens unless a role is due.
   .venv/bin/python -I lab/tick.py                 # one tick (GitHub Actions)
   .venv/bin/python -I lab/tick.py --no-llm        # one tick without observer or director
   .venv/bin/python -I lab/tick.py --status        # what is live, what is due, budget used
+  .venv/bin/python -I lab/tick.py --tracker       # rebuild lab/tracker.json (the DANO Lab page) and list its gaps
   .venv/bin/python -I lab/tick.py --test E2       # run E2's step and metrics on its test state (building)
   .venv/bin/python -I lab/tick.py --run E2 explore.py   # run a script in experiments/E2-*/ with secrets removed
   .venv/bin/python -I lab/tick.py --run screens 2026-11-20-vrp/replay.py   # a development screen of a candidate idea
@@ -242,7 +243,7 @@ COMMON_ALLOWED = ["Read(./**)", "Glob", "Grep", "WebSearch", "WebFetch",
                   "Write(./lab/state/summary.txt)", "Edit(./lab/state/summary.txt)",
                   "Bash(.venv/bin/python -I lab/tick.py --status:*)", "Bash(.venv/bin/python -I lab/tick.py --test:*)",
                   "Bash(.venv/bin/python -I lab/tick.py --run:*)", "Bash(.venv/bin/python -I lab/tick.py --request:*)",
-                  "Bash(.venv/bin/python -I lab/tick.py --set-review:*)"]
+                  "Bash(.venv/bin/python -I lab/tick.py --set-review:*)", "Bash(.venv/bin/python -I lab/tick.py --tracker)"]
 ROLE_ALLOWED = {
     "director": ["Write(./experiments/**)", "Edit(./experiments/**)", "Write(./screens/**)", "Edit(./screens/**)",
                  "Bash(.venv/bin/python -I lab/tick.py --register:*)"],
@@ -310,7 +311,7 @@ def ru_date(s: str) -> str:
     return f"{d.day} {RU_MONTHS[d.month - 1]}"
 
 
-def digest(reg: dict, st: dict, rl: dict) -> str:
+def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
     lv = live(reg)
     lines = [f"Лаборатория, {ru_date(c.iso(c.now()))}. Живых экспериментов: {len(lv)} (цель 3-5)."]
     for e in lv:
@@ -332,6 +333,9 @@ def digest(reg: dict, st: dict, rl: dict) -> str:
     if cps:
         nxt.append(f"ближайший чекпойнт {ru_date(cps[0])}")
     lines.append("Дальше: " + ", ".join(x for x in nxt if x) + ".")
+    if gaps:
+        lines.append(f"Страница Lab в DANO: {len(gaps)} пробел(ов) в простых словах (lab/tracker.json, gaps), "
+                     "роли допишут при следующем запуске.")
     return "\n".join(lines)
 
 
@@ -341,6 +345,155 @@ def widget(reg: dict, st: dict) -> dict:
                              **{k: st.get("experiments", {}).get(e["id"], {}).get("metrics", {}).get(k)
                                 for k in ("headline", "day", "days", "net_pct", "control_net_pct")}}
                             for e in reg["experiments"] if e["status"] in LIVE]}
+
+
+# ---------- DANO export: the Lab page on Daniel's phone ----------
+# knowledge/plain.json holds the plain Russian words (the roles keep it current); this joins them with the registry,
+# the latest metrics and the map's probabilities. The workflow's last step copies the result to DANO's KV.
+
+PLAIN, TRACKER, MAP = c.ROOT / "knowledge" / "plain.json", c.LAB / "tracker.json", c.ROOT / "knowledge" / "map.md"
+PLAIN_MAX = 140
+JARGON = re.compile(r"фандинг|funding|дельт|delta|хедж|hedge|перп|perp|brier|брайер|t-стат|базис|basis|ликвидац|спред|"
+                    r"spread|маркет-?мейк|волатильн|арбитраж|плеч|лонг|шорт|бэктест|backtest|выборк|протокол|бета", re.I)
+
+
+def map_families() -> dict[str, dict]:
+    """The Families table in knowledge/map.md: {letter: {"p": 0.07, "status": "candidate"}}."""
+    out = {}
+    for line in MAP.read_text().splitlines():
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(cells) != 7:
+            continue
+        name, p = re.match(r"([A-Z])\.\s", cells[0]), re.fullmatch(r"(\d+(?:\.\d+)?)\s*%", cells[3])
+        if name and p:
+            out[name.group(1)] = {"p": float(p.group(1)) / 100, "status": cells[6]}
+    return out
+
+
+def dig(d, path: str):
+    """A number at a dotted path inside a metrics dict, or None."""
+    for k in path.split("."):
+        d = d.get(k) if isinstance(d, dict) else None
+    return d if isinstance(d, (int, float)) and not isinstance(d, bool) else None
+
+
+def since(e: dict) -> str | None:
+    """When the experiment entered its current status: the first history row of the latest run of that status."""
+    at = e.get("registered_at")
+    for h in e.get("history", []):
+        if h.get("status") != e["status"]:
+            at = None
+        elif at is None:
+            at = h.get("at")
+    return at or e.get("registered_at")
+
+
+def tracker(reg: dict, st: dict) -> dict:
+    plain = c.read_json(PLAIN, {})
+    pe, pf, gaps = plain.get("experiments", {}), plain.get("families", {}), []
+    fams = map_families()
+    if not fams:
+        gaps.append("knowledge/map.md: no rows parsed from the Families table")
+
+    def check(where: str, entry: dict, fields: tuple[str, ...]) -> None:
+        for f in fields:
+            v = entry.get(f)
+            if not v:
+                gaps.append(f"{where}: '{f}' is missing in knowledge/plain.json")
+            elif len(v) > PLAIN_MAX:
+                gaps.append(f"{where}: '{f}' is longer than {PLAIN_MAX} characters")
+            elif JARGON.search(v):
+                gaps.append(f"{where}: '{f}' uses jargon ({JARGON.search(v).group(0)})")
+
+    running, passed, closed = [], [], []
+    for e in reg["experiments"]:
+        w, s = pe.get(e["id"], {}), st.get("experiments", {}).get(e["id"], {})
+        m = s.get("metrics") or {}
+        check(e["id"], w, ("name", "bet"))
+        row = {"id": e["id"], "family": e.get("family"), "status": e["status"], "since": since(e),
+               "name": w.get("name") or e.get("title") or e["id"], "bet": w.get("bet"),
+               "day": m.get("day"), "days": m.get("days"), "net_pct": m.get("net_pct"),
+               "monthly_pct": m.get("monthly_pct"), "chance": e.get("p_prior"), "start": w.get("start"),
+               "history_monthly_pct": dig(m, w["history_metric"]) if w.get("history_metric") else None,
+               "fails_in_row": s.get("fails_in_row", 0)}
+        (running if e["status"] in LIVE else passed if e["status"] == "passed" else closed).append(row)
+
+    # Built but not registered yet: the next experiment to start. One registration a day (ADD_GAP_DAYS).
+    known = {e["id"] for e in reg["experiments"]}
+    newest = max((c.parse(e["registered_at"]) for e in reg["experiments"] if e.get("registered_at")), default=None)
+    start_from = newest + timedelta(days=ADD_GAP_DAYS) if newest else c.now()
+    nxt = []
+    for d in sorted((c.ROOT / "experiments").glob("E*-*"), key=lambda p: int(re.sub(r"\D", "", p.name.split("-")[0]) or 0)):
+        eid = d.name.split("-", 1)[0]
+        if eid in known or not re.fullmatch(r"E\d+", eid) or not (d / "protocol.md").exists():
+            continue
+        w = pe.get(eid, {})
+        check(eid, w, ("name", "bet"))
+        if not w.get("family"):
+            gaps.append(f"{eid}: 'family' is missing in knowledge/plain.json")
+        nxt.append({"id": eid, "family": w.get("family"), "name": w.get("name") or d.name, "bet": w.get("bet"),
+                    "chance": fams.get(w.get("family"), {}).get("p"), "start_from": c.iso(start_from),
+                    "ready": c.now() >= start_from})
+
+    dropped, refs = [], set()
+    for i, g in enumerate(plain.get("dropped", [])):
+        check(f"dropped[{i}]", g, ("name", "why"))
+        ideas = []
+        for idea in g.get("ideas", []):
+            refs.add(idea.get("ref"))
+            check(f"dropped[{i}] {idea.get('ref')}", idea, ("name",) + (() if idea.get("result") else ("note",)))
+            ideas.append({k: idea.get(k) for k in ("name", "result", "note")} | {"history": bool(idea.get("history"))})
+        dropped.append({"name": g.get("name"), "why": g.get("why"), "ideas": ideas})
+    for r in closed:                       # a closed lab experiment the observer has not described yet
+        if r["id"] in refs:
+            continue
+        gaps.append(f"{r['id']} is {r['status']} but no idea in knowledge/plain.json 'dropped' has ref {r['id']}")
+        res = None
+        if r["net_pct"] is not None:
+            res = f"{r['net_pct'] * 100:+.1f}".replace(".", ",").replace("-", "−") + f"% за {r['day']} дн."
+        dropped.insert(0, {"name": r["name"], "why": None, "ideas": [
+            {"name": r["name"], "result": res, "note": None if res else "итог ещё не записан", "history": False}]})
+
+    taken = {r["family"] for r in running + nxt if r["family"]}
+    dropped_fams = {g.get("family") for g in plain.get("dropped", []) if g.get("family")}
+    queue, paused = [], []
+    for letter, f in fams.items():
+        status = f["status"].lower()
+        if letter in taken:
+            continue
+        w = pf.get(letter, {})
+        row = {"key": letter, "name": w.get("name") or f"семейство {letter}", "bet": w.get("bet"), "why": w.get("why"),
+               "chance": f["p"]}
+        if status.startswith(("candidate", "open")):
+            check(f"family {letter}", w, ("name", "bet"))
+            queue.append(row)
+        elif letter in dropped_fams:
+            continue
+        elif status.startswith(("parked", "blocked")):
+            check(f"family {letter}", w, ("name", "why"))
+            paused.append(row)
+        else:
+            gaps.append(f"family {letter}: map status '{f['status']}' is neither queued, paused, live nor dropped")
+    queue.sort(key=lambda r: (-r["chance"], r["key"]))
+
+    miss = 1.0
+    for r in running:
+        miss *= 1 - (r["chance"] or 0)
+    first = next((n["chance"] for n in nxt if n["chance"]), None)
+    return {"v": 1, "updated": c.iso(c.now()), "chance": round(1 - miss, 4),
+            "chance_next": round(1 - miss * (1 - first), 4) if first else None,
+            "passed": passed, "running": running, "next": nxt, "queue": queue, "paused": paused,
+            "dropped": dropped, "gaps": gaps}
+
+
+def write_tracker(reg: dict, st: dict) -> list[str]:
+    """Write lab/tracker.json and return its gaps. A failure keeps the previous file and is reported, never raised."""
+    try:
+        tr = tracker(reg, st)
+    except Exception as ex:  # the phone page must never stop the lab
+        return [f"lab/tracker.json not rebuilt: {ex!r}"[:300]]
+    c.write_json(TRACKER, tr)
+    return tr["gaps"]
 
 
 # ---------- commands ----------
@@ -508,11 +661,12 @@ def tick(no_llm: bool, dry: bool) -> None:
                 warn.append(f"{role}: 3 запуска подряд упали: {row['error'][:200]}")
         c.write_json(ROLES, rl)
     reg = registry()
+    gaps = write_tracker(reg, st)
     if warn:
         c.push("[WARN] Lab", "\n".join(warn), 4, dry_run=dry)
     today = c.now().strftime("%Y-%m-%d")
     if rl.get("last_digest_day") != today and c.now().hour >= 5:
-        c.push(f"Lab digest {today}", digest(reg, st, rl), 3, dry_run=dry)
+        c.push(f"Lab digest {today}", digest(reg, st, rl, gaps), 3, dry_run=dry)
         rl["last_digest_day"] = today
     c.write_json(ROLES, rl)
     c.write_json(c.LAB / "widget.json", widget(reg, st))
@@ -524,6 +678,9 @@ def main() -> None:
         tick(no_llm="--no-llm" in a, dry="--dry-run" in a)
     elif a[0] == "--status":
         cmd_status()
+    elif a[0] == "--tracker":
+        gaps = write_tracker(registry(), c.read_json(STATUS))
+        print(f"wrote {TRACKER.relative_to(c.ROOT)}; gaps: {len(gaps)}" + "".join(f"\n- {g}" for g in gaps))
     elif a[0] == "--test":
         d = exp_dir(a[1])
         if (d / "state").exists():   # replay on a copy of the real state, never on the state itself

@@ -43,9 +43,37 @@ jobs:
         run: |
           git config user.name "lab-bot"
           git config user.email "lab-bot@users.noreply.github.com"
-          git add -A experiments screens knowledge reports lab/state lab/registry.json lab/status.json lab/widget.json 2>/dev/null || true
+          git add -A experiments screens knowledge reports lab/state lab/registry.json lab/status.json lab/widget.json lab/tracker.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "lab: $(date -u +%Y-%m-%dT%H:%MZ)"
             remote="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
             git pull -q --rebase "$remote" main && git push -q "$remote" HEAD:main
           fi
+      # Copies lab/tracker.json to KV key "lab" of Daniel's DANO app (~/DANO/cloud), which shows it as the Lab page.
+      # The Cloudflare token exists only in this step, and the step runs no repo code, so nothing an experiment or a
+      # Claude role wrote during "Tick" can read it. The account and namespace ids are not secrets
+      # (the namespace id is in ~/DANO/cloud/wrangler.jsonc). KV allows 1 write per second per key; this is one per run.
+      - name: Publish to DANO
+        if: always()
+        continue-on-error: true
+        env:
+          CF_KV_TOKEN: ${{ secrets.CF_KV_TOKEN }}
+          CF_ACCOUNT_ID: 8a97f45565ccc813f2b072a426525be8
+          CF_KV_NAMESPACE: ccdd82a6266c4ca482013b6c9f2aa46c
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$CF_KV_TOKEN" ]; then echo "CF_KV_TOKEN is not set: DANO's Lab page was not updated"; exit 0; fi
+          if [ ! -s lab/tracker.json ]; then echo "lab/tracker.json is missing"; exit 1; fi
+          # curl retries 408/429/5xx and timeouts with exponential backoff (1 s, 2 s, 4 s), at most 60 s in all.
+          code=$(curl -sS -o "$RUNNER_TEMP/kv.json" -w '%{http_code}' --retry 3 --retry-max-time 60 --max-time 30 \
+            -X PUT -H "Authorization: Bearer $CF_KV_TOKEN" -H "Content-Type: application/octet-stream" \
+            --data-binary @lab/tracker.json \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/storage/kv/namespaces/$CF_KV_NAMESPACE/values/lab") || code=000
+          if [ "$code" = "200" ] && grep -q '"success": *true' "$RUNNER_TEMP/kv.json"; then echo "DANO updated"; exit 0; fi
+          echo "DANO update failed: HTTP $code"; head -c 500 "$RUNNER_TEMP/kv.json"; echo
+          if [ -n "$NTFY_TOPIC" ]; then
+            curl -sS -m 20 -H "Title: [WARN] Lab: DANO not updated" -H "Priority: 4" \
+              -d "Страница Lab в DANO не обновилась: Cloudflare ответил HTTP $code. Лаборатория работает, страница покажет старые данные." \
+              "https://ntfy.sh/$NTFY_TOPIC" > /dev/null || true
+          fi
+          exit 1

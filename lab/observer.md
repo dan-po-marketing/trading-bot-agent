@@ -53,6 +53,12 @@ Checkpoints without a flag are continued mechanically. Be exact and brief: the v
    - add its row to the table in `knowledge/strategies.md`;
    - if it taught something general, add it to `knowledge/LEARNINGS.md` under "Lab results", with the numbers.
 
+## Plain words (the Lab page on Daniel's phone)
+`knowledge/plain.json` holds the Russian words Daniel reads in DANO's Lab page; `lab/tick.py` joins them with the registry, the metrics and the map every run. Daniel knows nothing about markets. Each field is one plain Russian sentence or phrase of at most 140 characters, with no jargon (`tick.py` rejects words like фандинг, спред, плечо, шорт, арбитраж, волатильность, протокол). Numbers use a decimal comma and say their unit and period in words: "−1,2% за 21 день", "+2,6% за 28 месяцев".
+- **For every experiment you close** (kill, done), add it under `dropped`: into its family's group, or a new group at the top of the list (`family`, `name`, `why`: one sentence on why it failed). The idea is `{"ref": "<EX>", "name", "result": its forward result as a phrase, "history": false}`; when it has no money result, set `result` to null and say why in `note`.
+- A pass or a confirmation needs no edit: the page reads it from the registry.
+- Then run `.venv/bin/python -I lab/tick.py --tracker` and fix every gap it lists.
+
 ## Report
 - **`experiments/EX-*/review-<UTC YYYYMMDD-HHMM>.md`** for each experiment you judged: the numbers, the decision and the reasoning.
 - **`reports/observer-<UTC YYYYMMDD-HHMM>.md`:** the lab-level review.
