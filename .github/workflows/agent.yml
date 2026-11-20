@@ -71,6 +71,19 @@ jobs:
             "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/storage/kv/namespaces/$CF_KV_NAMESPACE/values/lab") || code=000
           if [ "$code" = "200" ] && grep -q '"success": *true' "$RUNNER_TEMP/kv.json"; then echo "DANO updated"; exit 0; fi
           echo "DANO update failed: HTTP $code"; head -c 500 "$RUNNER_TEMP/kv.json"; echo
+          # On a refusal, say why without printing the token: its shape, whether Cloudflare knows it, whether it can read KV.
+          if [ "$code" = "401" ] || [ "$code" = "403" ]; then
+            case "$CF_KV_TOKEN" in *[[:space:]]*) shape="has spaces or line breaks";; *) shape="no spaces";; esac
+            case "$CF_KV_TOKEN" in [Bb]earer*) shape="$shape, starts with Bearer";; esac
+            echo "Token: ${#CF_KV_TOKEN} characters, $shape"
+            for scope in user "accounts/$CF_ACCOUNT_ID"; do
+              curl -sS -m 20 -H "Authorization: Bearer $CF_KV_TOKEN" "https://api.cloudflare.com/client/v4/$scope/tokens/verify" \
+                | jq -c --arg s "$scope" '{verify: $s, success, status: .result.status, errors: [.errors[]?.code]}' || true
+            done
+            read=$(curl -sS -o /dev/null -w '%{http_code}' -m 20 -H "Authorization: Bearer $CF_KV_TOKEN" \
+              "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/storage/kv/namespaces/$CF_KV_NAMESPACE/keys?limit=1") || read=000
+            echo "Reading this namespace: HTTP $read"
+          fi
           if [ -n "$NTFY_TOPIC" ]; then
             curl -sS -m 20 -H "Title: [WARN] Lab: DANO not updated" -H "Priority: 4" \
               -d "Страница Lab в DANO не обновилась: Cloudflare ответил HTTP $code. Лаборатория работает, страница покажет старые данные." \
