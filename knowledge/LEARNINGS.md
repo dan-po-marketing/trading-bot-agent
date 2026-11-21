@@ -111,6 +111,10 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - Closed markets keep it at `fidelity=1` and `fidelity=10`, so point-in-time midpoints can be replayed. Spreads and depth cannot.
     - It answers about 13 requests a second per process when latency-bound. Budget about 4 minutes per 3,000 markets with 12 threads.
     - Four or five processes in parallel drew HTTP 429 on 1-3% of requests, even after 3 retries. Use one or two processes and rerun to fill gaps.
+    - (director probe 2026-11-21, `screens/2026-11-21-weather-forecast/onesided_probe.py`, 36 live books) **History cannot flag thin books.**
+      - The YES and NO tokens' history points are exact complements even when the book is one-sided: no bids and an ask of 0.001 showed 0.0005 and 0.9995.
+      - In books wider than 10¢, the history point sometimes sat 5-11¢ from the live midpoint, for example bid 0.30 and ask 0.50 shown as 0.51. That fits Polymarket's display rule of showing the last trade when the spread exceeds 10¢. This is not confirmed.
+      - So a midpoint replay cannot drop one-sided or wide books, and on those books the history price need not be a price anyone could trade at. E2's dev-dead verdict (#16) carries this caveat, on top of its look-ahead volume filter.
   - **Deribit history** (director probe 2026-11-19, `screens/2026-11-19-vrp-probe/`): `history.deribit.com/api/v2/public/get_last_trades_by_currency_and_time` answers from a runner.
     - It returns trades of expired options, including the 1-day dailies, with `iv`, `mark_price` and `index_price` on every trade.
     - BTC had 381 option trades in one hour (2026-10-20 08:00-09:00 UTC), 157 of them in the next-day expiry. `www.deribit.com` gives hourly DVOL.
@@ -119,6 +123,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - `previous-runs-api.open-meteo.com/v1/forecast` answers keyless from a runner with `temperature_2m_previous_day1` and `_day2`, the forecasts made 1 and 2 days earlier. That gives point-in-time weather forecasts for replays.
     - `ensemble-api.open-meteo.com` serves 51 ECMWF members, live only.
     - The free tier allows 600 calls a minute and 10,000 a day.
+    - (director, 2026-11-21, `screens/2026-11-21-weather-forecast/`) **Single Runs API** (`single-runs-api.open-meteo.com/v1/forecast?run=YYYY-MM-DDT00:00`) returns one model run by its initialisation time, keyless, but slowly: about 25-30 city-runs a minute, whether a request carries 1 location or 48. Too slow for a backfill of thousands; fine for a few requests a day.
+    - **Previous Runs API** returns a 75-day hourly window for one city in one fast request. `temperature_2m_previous_dayN` at valid hour H is the value predicted N × 24 h before H. On 2,185 city-days its ECMWF values agreed with the exact 00 UTC runs to 0.66 °C RMS.
+  - **Polymarket daily-temperature events** (director, 2026-11-21): `gamma /events?tag_slug=highest-temperature&closed=true&end_date_min=…&end_date_max=…` lists every city's event for one end day (about 49 a day in Oct-Nov 2026), with all bucket markets inside.
+    - The events for target date D end at D 12:00 UTC but trade until the local day is over, and close 0-6 h after it.
+    - Live books on 11-21 had a median spread of 4¢ at 15-70¢ midpoints, 3¢ at 5-15¢ and under 1¢ below 5¢. The ask depth within 1¢ of the best ask was about $16 at 15-40¢ and $49 at 40-70¢.
+    - "Lowest temperature" events appeared around 11-20.
+    - Midpoints one day ahead were calibrated within about 1¢ in every price band, and sharper than a calibrated ECMWF forecast (strategies #18, #19).
+  - **Kalshi public API** (director probe 2026-11-21, `screens/2026-11-21-kalshi-probe/probe.py`), keyless from a runner at `api.elections.kalshi.com/trade-api/v2`:
+    - `/markets?series_ticker=…&status=settled` lists settled markets with their result. Series seen: `KXNBAGAME`, `KXNFLGAME`, `KXHIGHNY` (NYC daily high, 2 °F buckets), `KXFED`.
+    - `/markets/trades?ticker=…&limit=1000&cursor=…` returns every trade, newest first: `yes_price_dollars`, `no_price_dollars`, `count_fp`, `created_time`, and the taker's side (`taker_side`, `taker_book_side`).
+      - An NBA game market had 4,316 trades over 3.5 days.
+      - An NFL game had more than 20,000 in its last 15 minutes alone, mostly in-play.
+    - This is a public trade tape, which Polymarket lacks from runners. It makes a Kalshi-vs-Polymarket replay possible, and possibly honest paper maker fills on Kalshi.
+    - `/markets/{ticker}/orderbook` returned an empty book for the one open NBA market tried. That is unverified, not a block.
+    - Kalshi is US-only, so a pass there may not be deployable for Daniel.
+- **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
     - Buckets are in °F for US cities and °C elsewhere.

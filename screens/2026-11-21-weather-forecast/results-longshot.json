@@ -1,0 +1,204 @@
+{
+ "all": {
+  "n": 3610,
+  "events": 1994,
+  "no_win": 0.9316,
+  "no_mid": 0.9235,
+  "net_per_usd": -0.0133,
+  "t_event": -3.07,
+  "t_day": -3.35,
+  "net_stress_per_usd": -0.0253,
+  "at_mid_no_cost": 0.0087,
+  "t_at_mid": 1.97,
+  "pnl_usd": -478.5
+ },
+ "yes_mid_3_6": {
+  "n": 1418,
+  "events": 1202,
+  "no_win": 0.9626,
+  "no_mid": 0.9569,
+  "net_per_usd": -0.0149,
+  "t_event": -2.91,
+  "t_day": -2.63,
+  "net_stress_per_usd": -0.0253,
+  "at_mid_no_cost": 0.0059,
+  "t_at_mid": 1.12,
+  "pnl_usd": -211.7
+ },
+ "yes_mid_6_10": {
+  "n": 1175,
+  "events": 982,
+  "no_win": 0.9379,
+  "no_mid": 0.9233,
+  "net_per_usd": -0.0063,
+  "t_event": -0.85,
+  "t_day": -0.8,
+  "net_stress_per_usd": -0.0184,
+  "at_mid_no_cost": 0.0158,
+  "t_at_mid": 2.1,
+  "pnl_usd": -73.7
+ },
+ "yes_mid_10_15": {
+  "n": 1017,
+  "events": 889,
+  "no_win": 0.881,
+  "no_mid": 0.8771,
+  "net_per_usd": -0.019,
+  "t_event": -1.72,
+  "t_day": -1.73,
+  "net_stress_per_usd": -0.0333,
+  "at_mid_no_cost": 0.0044,
+  "t_at_mid": 0.39,
+  "pnl_usd": -193.0
+ },
+ "unit_F": {
+  "n": 827,
+  "events": 457,
+  "no_win": 0.9274,
+  "no_mid": 0.9211,
+  "net_per_usd": -0.015,
+  "t_event": -1.61,
+  "t_day": -1.45,
+  "net_stress_per_usd": -0.0272,
+  "at_mid_no_cost": 0.007,
+  "t_at_mid": 0.74,
+  "pnl_usd": -124.0
+ },
+ "unit_C": {
+  "n": 2783,
+  "events": 1537,
+  "no_win": 0.9328,
+  "no_mid": 0.9242,
+  "net_per_usd": -0.0127,
+  "t_event": -2.61,
+  "t_day": -2.58,
+  "net_stress_per_usd": -0.0248,
+  "at_mid_no_cost": 0.0092,
+  "t_at_mid": 1.85,
+  "pnl_usd": -354.5
+ },
+ "first_half": {
+  "n": 1766,
+  "events": 1007,
+  "no_win": 0.932,
+  "no_mid": 0.9241,
+  "net_per_usd": -0.0136,
+  "t_event": -2.2,
+  "t_day": -2.5,
+  "net_stress_per_usd": -0.0256,
+  "at_mid_no_cost": 0.0084,
+  "t_at_mid": 1.33,
+  "pnl_usd": -239.6
+ },
+ "second_half": {
+  "n": 1844,
+  "events": 987,
+  "no_win": 0.9311,
+  "no_mid": 0.9229,
+  "net_per_usd": -0.013,
+  "t_event": -2.14,
+  "t_day": -2.21,
+  "net_stress_per_usd": -0.0251,
+  "at_mid_no_cost": 0.009,
+  "t_at_mid": 1.46,
+  "pnl_usd": -238.8
+ },
+ "_calibration_all_fresh_buckets": {
+  "0-5c": {
+   "n": 3989,
+   "mean_mid": 0.0227,
+   "win": 0.0155
+  },
+  "5-10c": {
+   "n": 1621,
+   "mean_mid": 0.0709,
+   "win": 0.0617
+  },
+  "10-15c": {
+   "n": 954,
+   "mean_mid": 0.1209,
+   "win": 0.1174
+  },
+  "15-20c": {
+   "n": 691,
+   "mean_mid": 0.1715,
+   "win": 0.1664
+  },
+  "20-25c": {
+   "n": 622,
+   "mean_mid": 0.2235,
+   "win": 0.2299
+  },
+  "25-30c": {
+   "n": 651,
+   "mean_mid": 0.2727,
+   "win": 0.2412
+  },
+  "30-35c": {
+   "n": 715,
+   "mean_mid": 0.324,
+   "win": 0.3203
+  },
+  "35-40c": {
+   "n": 712,
+   "mean_mid": 0.3725,
+   "win": 0.3806
+  },
+  "40-45c": {
+   "n": 591,
+   "mean_mid": 0.4227,
+   "win": 0.4146
+  },
+  "45-50c": {
+   "n": 473,
+   "mean_mid": 0.4708,
+   "win": 0.4715
+  },
+  "50-55c": {
+   "n": 389,
+   "mean_mid": 0.5217,
+   "win": 0.5604
+  },
+  "55-60c": {
+   "n": 251,
+   "mean_mid": 0.5695,
+   "win": 0.5976
+  },
+  "60-65c": {
+   "n": 125,
+   "mean_mid": 0.6179,
+   "win": 0.608
+  },
+  "65-70c": {
+   "n": 40,
+   "mean_mid": 0.6674,
+   "win": 0.725
+  },
+  "70-75c": {
+   "n": 8,
+   "mean_mid": 0.7081,
+   "win": 0.875
+  },
+  "75-80c": {
+   "n": 3,
+   "mean_mid": 0.7683,
+   "win": 0.0
+  },
+  "80-85c": {
+   "n": 3,
+   "mean_mid": 0.825,
+   "win": 1.0
+  },
+  "85-90c": {
+   "n": 2,
+   "mean_mid": 0.8625,
+   "win": 1.0
+  }
+ },
+ "_gate": {
+  "rule": "mean net per dollar at primary costs > 0",
+  "net_per_usd": -0.0133,
+  "t": -3.07,
+  "pass": false
+ }
+}
