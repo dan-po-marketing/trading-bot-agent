@@ -2,32 +2,32 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 28,
+   "ok_ticks": 29,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-21T23:16:30Z",
+   "last_tick": "2026-11-22T01:39:54Z",
    "metrics": {
-    "headline": "-0.18% \u0437\u0430 2/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.35%",
-    "day": 2,
+    "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
+    "day": 3,
     "days": 21,
-    "units": 2,
-    "net_pct": -0.001825220211014611,
-    "monthly_pct": -0.027378303165219164,
-    "net_stress_pct": -0.0031580772565154014,
-    "net_wo_best_pct": -0.0015021202110146528,
-    "best_coin": "LTC",
-    "funding_usd": 0.021248262994303775,
-    "fees_usd": 1.6661903788341244,
-    "price_pnl_usd": -0.18027809517488813,
+    "units": 3,
+    "net_pct": -0.002287667888509537,
+    "monthly_pct": -0.02287667888509537,
+    "net_stress_pct": -0.004137457926095767,
+    "net_wo_best_pct": -0.0020224678885095316,
+    "best_coin": "NEAR",
+    "funding_usd": 0.06398383282544978,
+    "fees_usd": 2.3124251604530093,
+    "price_pnl_usd": -0.03922656088205492,
     "liquidations": 0,
-    "control_net_pct": -0.0034892247002805687,
-    "t": 1.8554544361927838,
-    "t_vs_zero": -0.9947610454268433,
+    "control_net_pct": -0.0036911924019878972,
+    "t": 1.0471429522623954,
+    "t_vs_zero": -1.38587448705862,
     "held": [
-     "FIL",
      "HYPE",
      "LTC",
      "NEAR",
-     "PUMP"
+     "PUMP",
+     "ZEC"
     ],
     "dev": {
      "carry": {
@@ -78,11 +78,16 @@
     "flags": []
    },
    "step": {
-    "processed": 0,
-    "note": "no new complete day"
+    "processed": 1,
+    "through": "2026-11-21"
    },
    "error": ""
+  },
+  "E3": {
+   "fails_in_row": 0,
+   "ok_ticks": 0,
+   "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19"
   }
  },
- "last_tick": "2026-11-21T23:16:30Z"
+ "last_tick": "2026-11-22T01:39:54Z"
 }

@@ -32,6 +32,33 @@
     }
    ],
    "p_prior": 0.03
+  },
+  {
+   "id": "E3",
+   "slug": "E3-kalshi-favourites",
+   "family": "E",
+   "title": "\u0424\u0430\u0432\u043e\u0440\u0438\u0442\u044b \u043c\u0430\u0442\u0447\u0435\u0439 \u043d\u0430 Kalshi, 90\u201398\u00a2",
+   "status": "active",
+   "registered_at": "2026-11-22T02:40:46Z",
+   "frozen": {
+    "protocol.md": "bc5ecc740b35310e8970b8d365c28617f85ca0116d19b7aa54cf663bbd3bb0ba",
+    "params.json": "2ae64ec377ba48a0cf949762dd6ed26e47056e77aa3fe7016269351b1b86c834"
+   },
+   "needs_llm": false,
+   "p_prior": 0.03,
+   "checkpoints": [
+    "2026-11-29T03:00:00Z",
+    "2026-12-06T03:00:00Z"
+   ],
+   "end_at": "2026-12-13T03:00:00Z",
+   "stage": "first",
+   "history": [
+    {
+     "at": "2026-11-22T02:40:46Z",
+     "status": "active",
+     "reason": "registered"
+    }
+   ]
   }
  ]
 }

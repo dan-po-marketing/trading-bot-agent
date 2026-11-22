@@ -1,0 +1,13 @@
+{
+ "about": "Development screen of this rule (screens/2026-11-22-kalshi-maker/, rule E), on point-in-time Kalshi candles. Never counts toward the bar. No open-position cap; one void game added from void_check.py.",
+ "window": "2026-10-23..2026-11-21 (29 days, expected game ends)",
+ "positions": 350,
+ "win_rate": 0.951,
+ "avg_price": 0.944,
+ "net_per_usd": 0.0027,
+ "t": 0.21,
+ "net_stress_per_usd": -0.0079,
+ "bank_net_pct": 0.0188,
+ "monthly_pct": 0.0195,
+ "by_series_n": {"KXNCAAMBGAME": 289, "KXNCAAFGAME": 48, "KXNBAGAME": 11, "KXEPLGAME": 2, "KXNHLGAME": 0, "KXNFLGAME": 0}
+}

@@ -1,17 +1,28 @@
 {
- "updated": "2026-11-21T23:16:30Z",
- "budget_pct_7d": 7.2,
+ "updated": "2026-11-22T02:45:34Z",
+ "budget_pct_7d": 9.1,
  "experiments": [
   {
    "id": "E1",
    "title": "\u0424\u0430\u043d\u0434\u0438\u043d\u0433-\u043a\u0430\u0440\u0440\u0438 OKX (\u0434\u0435\u043b\u044c\u0442\u0430-\u043d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e)",
    "status": "active",
    "family": "H",
-   "headline": "-0.18% \u0437\u0430 2/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.35%",
-   "day": 2,
+   "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
+   "day": 3,
    "days": 21,
-   "net_pct": -0.001825220211014611,
-   "control_net_pct": -0.0034892247002805687
+   "net_pct": -0.002287667888509537,
+   "control_net_pct": -0.0036911924019878972
+  },
+  {
+   "id": "E3",
+   "title": "\u0424\u0430\u0432\u043e\u0440\u0438\u0442\u044b \u043c\u0430\u0442\u0447\u0435\u0439 \u043d\u0430 Kalshi, 90\u201398\u00a2",
+   "status": "active",
+   "family": "E",
+   "headline": null,
+   "day": null,
+   "days": null,
+   "net_pct": null,
+   "control_net_pct": null
   }
  ]
 }
