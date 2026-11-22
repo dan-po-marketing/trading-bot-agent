@@ -1,7 +1,8 @@
 """Screen L1, stage 4: follow the signals at a delay, at the taker's price, to resolution; compare with the control.
 Rules: PROTOCOL.md ("Test", "Statistics", "Bar"). Usage: evaluate.py CACHE_DB [WORKERS]"""
 import sys, json, math, random, statistics as st, pathlib, time, concurrent.futures as cf
-import pm
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # python -I drops the script's folder
+import pm  # noqa: E402
 
 HERE = pathlib.Path(__file__).resolve().parent
 cache = pm.Cache(sys.argv[1])

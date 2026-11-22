@@ -2,7 +2,8 @@
 (PROTOCOL.md, "Selection"). Writes wallets.json, to be committed before any trade after 2026-09-30 is requested.
 Usage: select_wallets.py CACHE_DB"""
 import sys, json, math, random, pathlib
-import pm
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # python -I drops the script's folder
+import pm  # noqa: E402
 
 cache = pm.Cache(sys.argv[1])
 OUT = pathlib.Path(__file__).resolve().parent / "wallets.json"

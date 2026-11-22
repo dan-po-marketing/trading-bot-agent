@@ -2,7 +2,8 @@
 Refuses to run unless wallets.json is committed and unchanged, so the selection provably came first.
 Usage: test_pull.py CACHE_DB [WORKERS]"""
 import sys, json, subprocess, pathlib, concurrent.futures as cf
-import pm
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # python -I drops the script's folder
+import pm  # noqa: E402
 
 HERE = pathlib.Path(__file__).resolve().parent
 cache = pm.Cache(sys.argv[1])

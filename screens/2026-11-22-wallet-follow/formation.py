@@ -1,7 +1,8 @@
 """Screen L1, stage 1: formation data, all up to 2026-09-30 23:59:59 UTC (PROTOCOL.md, "Formation").
 Usage: formation.py CACHE_DB [WORKERS]. Idempotent: every finished market, wallet and lookup is cached."""
-import sys, json, random, time, datetime as dt, concurrent.futures as cf
-import pm
+import sys, pathlib, json, random, time, datetime as dt, concurrent.futures as cf
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # python -I drops the script's folder
+import pm  # noqa: E402
 
 cache = pm.Cache(sys.argv[1])
 W = int(sys.argv[2]) if len(sys.argv) > 2 else 12
