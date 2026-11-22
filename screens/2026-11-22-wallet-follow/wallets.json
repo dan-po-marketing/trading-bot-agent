@@ -1,0 +1,812 @@
+{
+ "written": "selection from fills up to 2026-09-30 23:59:59 UTC only; no later trade was requested",
+ "pool": 4000,
+ "bots_over_20k_fills": 694,
+ "record_request_failed": 0,
+ "scored": 3306,
+ "eligible": 1317,
+ "followed": [
+  {
+   "wallet": "0xd703c88c0b726ae01ee9602a422013ca8d4171bf",
+   "events": 936,
+   "cost": 13551449.35,
+   "pnl": 13512.64,
+   "mean_ret": 0.001,
+   "t": 207.745
+  },
+  {
+   "wallet": "0x34c45b7964788267989bbac1b97e4e9f5b78edeb",
+   "events": 1759,
+   "cost": 10377.98,
+   "pnl": 10.59,
+   "mean_ret": 0.001,
+   "t": 139.315
+  },
+  {
+   "wallet": "0xa3763d9c3f6a5138c4c91751714dfaced82ffa41",
+   "events": 465,
+   "cost": 23152.58,
+   "pnl": 24.17,
+   "mean_ret": 0.0011,
+   "t": 34.838
+  },
+  {
+   "wallet": "0x19aa3685572357e6d4be5d1ddf426078993ae5da",
+   "events": 917,
+   "cost": 1910930.85,
+   "pnl": 1872.93,
+   "mean_ret": 0.001,
+   "t": 32.978
+  },
+  {
+   "wallet": "0xce44f784bf221b40261b473857fd4fd9fc8fe9a4",
+   "events": 1267,
+   "cost": 4751230.89,
+   "pnl": 4770.3,
+   "mean_ret": 0.001,
+   "t": 30.48
+  },
+  {
+   "wallet": "0xef185339944167fa992958c53bc371464a8b4d70",
+   "events": 2209,
+   "cost": 55941.16,
+   "pnl": 12924.32,
+   "mean_ret": 0.4597,
+   "t": 19.815
+  },
+  {
+   "wallet": "0xb5ce8463d47f167ccaeda795f5a7761dc39be2af",
+   "events": 655,
+   "cost": 3247014.07,
+   "pnl": 3204.36,
+   "mean_ret": 0.0012,
+   "t": 18.897
+  },
+  {
+   "wallet": "0xd60c6fa3d340c3f7d98ec939b45492daf77d2b06",
+   "events": 2318,
+   "cost": 58913.48,
+   "pnl": 12848.42,
+   "mean_ret": 0.439,
+   "t": 18.785
+  },
+  {
+   "wallet": "0x00110b8ef00db2a1a6bbe1198e52fc4eb5a84333",
+   "events": 3048,
+   "cost": 684326.34,
+   "pnl": 88413.11,
+   "mean_ret": 0.1846,
+   "t": 14.203
+  },
+  {
+   "wallet": "0x790e44a5056151c832ae0cbac71b249f0b6b55d6",
+   "events": 1396,
+   "cost": 2286014.64,
+   "pnl": 28616.95,
+   "mean_ret": 0.0116,
+   "t": 14.119
+  },
+  {
+   "wallet": "0xb9f58b4e589bd9032c13756b3429ebb977ddce6c",
+   "events": 496,
+   "cost": 715931.59,
+   "pnl": 14790.53,
+   "mean_ret": 0.0158,
+   "t": 13.921
+  },
+  {
+   "wallet": "0x09b045baad1fbe115c70785635a261411774a3b6",
+   "events": 1400,
+   "cost": 169122.7,
+   "pnl": 48836.55,
+   "mean_ret": 0.5961,
+   "t": 13.686
+  },
+  {
+   "wallet": "0xd32e92fdcaf41c886400bdc747525ca22f03b577",
+   "events": 2624,
+   "cost": 406548.86,
+   "pnl": 41139.68,
+   "mean_ret": 0.1348,
+   "t": 12.708
+  },
+  {
+   "wallet": "0x301d6d614df0d7b7af0f9d4818227d4dcfa681a5",
+   "events": 2131,
+   "cost": 13424.56,
+   "pnl": 1847.5,
+   "mean_ret": 0.4356,
+   "t": 12.448
+  },
+  {
+   "wallet": "0xe839e7fe9cbd0997200c83d0fb77e7c290a10a9d",
+   "events": 2826,
+   "cost": 423731.04,
+   "pnl": 38531.67,
+   "mean_ret": 0.1275,
+   "t": 11.726
+  },
+  {
+   "wallet": "0x39505c3984ad917b1da57164b2bba60f42110d49",
+   "events": 2156,
+   "cost": 14805.01,
+   "pnl": 1519.16,
+   "mean_ret": 0.373,
+   "t": 10.923
+  },
+  {
+   "wallet": "0x33ae5c5d641ebda2f1be68b756694d4da82acf9e",
+   "events": 1857,
+   "cost": 137443.28,
+   "pnl": 13679.85,
+   "mean_ret": 0.1735,
+   "t": 10.917
+  },
+  {
+   "wallet": "0x0c0ba327b6b52de1080b862a32773770633ac814",
+   "events": 2767,
+   "cost": 336693.41,
+   "pnl": 33855.79,
+   "mean_ret": 0.1183,
+   "t": 10.753
+  },
+  {
+   "wallet": "0xd2e820929e3940f5e1a8810f3ebfafb25c3dc60e",
+   "events": 2677,
+   "cost": 390099.87,
+   "pnl": 42527.58,
+   "mean_ret": 0.1442,
+   "t": 10.414
+  },
+  {
+   "wallet": "0x8558363730682d7aab94e544b21741a20df88615",
+   "events": 2658,
+   "cost": 352071.25,
+   "pnl": 39957.03,
+   "mean_ret": 0.1469,
+   "t": 10.291
+  },
+  {
+   "wallet": "0xbb3eaeb82973aa8f140ae596f792fcdbd9cab9c5",
+   "events": 2861,
+   "cost": 406851.11,
+   "pnl": 34289.79,
+   "mean_ret": 0.1236,
+   "t": 10.0
+  },
+  {
+   "wallet": "0x16b251e0f8b8315a871e7a14596a01da3b53aa5a",
+   "events": 2433,
+   "cost": 1160172.56,
+   "pnl": 122463.52,
+   "mean_ret": 0.1454,
+   "t": 9.85
+  },
+  {
+   "wallet": "0x88f9a9b2878aa55d7763543fc7255d216c555c03",
+   "events": 2563,
+   "cost": 376443.64,
+   "pnl": 33420.89,
+   "mean_ret": 0.1117,
+   "t": 9.839
+  },
+  {
+   "wallet": "0xb4919d47eb75445cadd5003ed68fb8bab9db4400",
+   "events": 2729,
+   "cost": 21573.77,
+   "pnl": 1902.27,
+   "mean_ret": 0.2791,
+   "t": 9.735
+  },
+  {
+   "wallet": "0xc66ab53d0ae32949a32b82ab1c4671519ca0ed6a",
+   "events": 800,
+   "cost": 584931.93,
+   "pnl": 41100.31,
+   "mean_ret": 0.1434,
+   "t": 9.366
+  },
+  {
+   "wallet": "0x598649ce57fe28291446b3323641fe1586ab73dc",
+   "events": 926,
+   "cost": 140152.16,
+   "pnl": 24409.42,
+   "mean_ret": 0.1063,
+   "t": 9.047
+  },
+  {
+   "wallet": "0x0c3e55cf50a00a7e74fabd8584c6fdde21603c4c",
+   "events": 1689,
+   "cost": 737937.78,
+   "pnl": 18198.61,
+   "mean_ret": 0.2174,
+   "t": 8.553
+  },
+  {
+   "wallet": "0x7a69c85464af74aae09bdf846ed3e0f9e65e8caa",
+   "events": 2567,
+   "cost": 17648.27,
+   "pnl": 2017.39,
+   "mean_ret": 0.7549,
+   "t": 8.535
+  },
+  {
+   "wallet": "0x761bf62a9c351ba41b483f108463d31560ace8f7",
+   "events": 2953,
+   "cost": 13475.87,
+   "pnl": 1283.13,
+   "mean_ret": 0.5511,
+   "t": 8.001
+  },
+  {
+   "wallet": "0x7203d27522b0144113c36d25485c557c9185795a",
+   "events": 1222,
+   "cost": 382910.21,
+   "pnl": 13388.65,
+   "mean_ret": 0.313,
+   "t": 7.822
+  },
+  {
+   "wallet": "0x6401f2b177063ae608457ec82773758e8ee9f240",
+   "events": 632,
+   "cost": 943902.8,
+   "pnl": 41131.81,
+   "mean_ret": 0.2164,
+   "t": 7.67
+  },
+  {
+   "wallet": "0xca76370f537b164859fce4979ce4eff374c3d365",
+   "events": 1240,
+   "cost": 57631.68,
+   "pnl": 49.2,
+   "mean_ret": 0.0362,
+   "t": 7.637
+  },
+  {
+   "wallet": "0x803d7fa890bfe8dbd31b495c570c7301d03ffc31",
+   "events": 908,
+   "cost": 3719.56,
+   "pnl": 14.78,
+   "mean_ret": 0.1448,
+   "t": 7.615
+  },
+  {
+   "wallet": "0x9b78d30429db0aadbc1f7f7b03acee3bfc12473d",
+   "events": 1829,
+   "cost": 745860.96,
+   "pnl": 39257.19,
+   "mean_ret": 0.2703,
+   "t": 7.314
+  },
+  {
+   "wallet": "0xbb7fc35d6087b1b2bbd8f393c48d51832d326d8d",
+   "events": 1162,
+   "cost": 10688.07,
+   "pnl": 532.93,
+   "mean_ret": 0.3416,
+   "t": 7.152
+  },
+  {
+   "wallet": "0x4ddc7068ef679dc7c34e2c22411975baa1b9e73f",
+   "events": 398,
+   "cost": 180666.51,
+   "pnl": 2255.73,
+   "mean_ret": 0.01,
+   "t": 6.992
+  },
+  {
+   "wallet": "0xb6d2d81518cda8f9025697f942b2533ad4efd67b",
+   "events": 5694,
+   "cost": 214279.74,
+   "pnl": 16800.4,
+   "mean_ret": 0.0889,
+   "t": 6.97
+  },
+  {
+   "wallet": "0x09aecf614f6e6284c2386a73fc538d97b8a52ff5",
+   "events": 1722,
+   "cost": 16257.35,
+   "pnl": 1433.66,
+   "mean_ret": 0.4589,
+   "t": 6.954
+  },
+  {
+   "wallet": "0x6e90f6bbc600449484ade1ddb1050b238a34db89",
+   "events": 2020,
+   "cost": 18463.17,
+   "pnl": 2169.4,
+   "mean_ret": 0.5435,
+   "t": 6.806
+  },
+  {
+   "wallet": "0x1b9a92bcab51652475067a8198593c890645a06b",
+   "events": 286,
+   "cost": 133695.51,
+   "pnl": 15909.14,
+   "mean_ret": 0.3034,
+   "t": 6.78
+  },
+  {
+   "wallet": "0x41558102a796ba971c7567cad41c307e59f8fa41",
+   "events": 3085,
+   "cost": 1782259.9,
+   "pnl": 12699.35,
+   "mean_ret": 0.3136,
+   "t": 6.594
+  },
+  {
+   "wallet": "0x92126b525ae2e92cd52f5f53011e3bbd41d54040",
+   "events": 743,
+   "cost": 721562.54,
+   "pnl": 32045.81,
+   "mean_ret": 0.0557,
+   "t": 6.549
+  },
+  {
+   "wallet": "0x990013e93bdf86fb7a03e6d55e3ba2fe246c5cc9",
+   "events": 898,
+   "cost": 103542.66,
+   "pnl": 8057.08,
+   "mean_ret": 0.1061,
+   "t": 6.369
+  },
+  {
+   "wallet": "0x4e2c49398dd983fac9434542c9a3603c7d43d730",
+   "events": 2118,
+   "cost": 218649.04,
+   "pnl": 5090.08,
+   "mean_ret": 0.0224,
+   "t": 6.307
+  },
+  {
+   "wallet": "0x4d2df5b075f23555ef1e24ee19bb71922ef82be7",
+   "events": 2703,
+   "cost": 36925.05,
+   "pnl": 1126.89,
+   "mean_ret": 0.2158,
+   "t": 6.162
+  },
+  {
+   "wallet": "0xed107b29e52761827e3d0818eb1bb991061a15ed",
+   "events": 238,
+   "cost": 178645.08,
+   "pnl": 9330.1,
+   "mean_ret": 0.1354,
+   "t": 5.781
+  },
+  {
+   "wallet": "0xcf0aca0d7a395202aec661c3666be9cc098e320a",
+   "events": 284,
+   "cost": 627597.55,
+   "pnl": 41510.96,
+   "mean_ret": 0.0865,
+   "t": 5.751
+  },
+  {
+   "wallet": "0x8f9bd16a4968cba6af5761ac5dbe345a51ab8b23",
+   "events": 3835,
+   "cost": 20428.32,
+   "pnl": 1879.82,
+   "mean_ret": 0.668,
+   "t": 5.733
+  },
+  {
+   "wallet": "0xbc0c38a9c217843b79499fd4d4ac1a04fd4cdac0",
+   "events": 1396,
+   "cost": 746090.84,
+   "pnl": 12537.55,
+   "mean_ret": 0.0454,
+   "t": 5.703
+  },
+  {
+   "wallet": "0xf20b60cc9b8e97cb7678e8ab67bcc3480839e27d",
+   "events": 1704,
+   "cost": 264042.76,
+   "pnl": 2514.58,
+   "mean_ret": 0.2224,
+   "t": 5.668
+  }
+ ],
+ "control": [
+  {
+   "wallet": "0x677052d6733b1b9663aec3ae718fd8e881105bdf",
+   "events": 1271,
+   "cost": 112825.71,
+   "pnl": 236.78,
+   "mean_ret": -0.0804,
+   "t": -3.377
+  },
+  {
+   "wallet": "0xa4ddf437f6e80ab828ba582c1c46e0cc1eb323ff",
+   "events": 585,
+   "cost": 42817.01,
+   "pnl": 1707.64,
+   "mean_ret": -0.0523,
+   "t": -0.898
+  },
+  {
+   "wallet": "0x96d61a3a181c250f89875e1ae0e349c609ef5892",
+   "events": 720,
+   "cost": 3943.58,
+   "pnl": 49.86,
+   "mean_ret": 0.0382,
+   "t": 1.115
+  },
+  {
+   "wallet": "0x27b1c4821ca70c03bd279e708520c765bec76a0b",
+   "events": 954,
+   "cost": 30444.93,
+   "pnl": 148.25,
+   "mean_ret": 0.0233,
+   "t": 1.04
+  },
+  {
+   "wallet": "0x5cd5c8d7a17c78d7389d8b87b611aed83322ac33",
+   "events": 774,
+   "cost": 1539652.93,
+   "pnl": 3584.62,
+   "mean_ret": -0.0162,
+   "t": -2.163
+  },
+  {
+   "wallet": "0xcfaa77e8c04bfb48016896da941677afee3b28f7",
+   "events": 1263,
+   "cost": 54636.25,
+   "pnl": 3455.1,
+   "mean_ret": 0.0682,
+   "t": 1.617
+  },
+  {
+   "wallet": "0x1d90743dfd860bcee560c36987ff24f66aecbcd6",
+   "events": 542,
+   "cost": 80294.81,
+   "pnl": 15318.18,
+   "mean_ret": -0.0825,
+   "t": -1.517
+  },
+  {
+   "wallet": "0xd515ae3ecf67973b4958072b3994803001cc2c54",
+   "events": 1058,
+   "cost": 63269.61,
+   "pnl": 901.87,
+   "mean_ret": -0.0003,
+   "t": -0.013
+  },
+  {
+   "wallet": "0x95786f13ffbb32f0c5508e0d59bdc93811051597",
+   "events": 6859,
+   "cost": 302638.38,
+   "pnl": 146.53,
+   "mean_ret": -0.0001,
+   "t": -0.076
+  },
+  {
+   "wallet": "0xda30865e15d5b76c1501091c91eeb94afc7764be",
+   "events": 939,
+   "cost": 6409.69,
+   "pnl": 30.15,
+   "mean_ret": 0.0171,
+   "t": 0.962
+  },
+  {
+   "wallet": "0xe53b39e398e7dd13aefda81c2b9e499e10f0fe03",
+   "events": 678,
+   "cost": 32470.31,
+   "pnl": 1147.16,
+   "mean_ret": 0.0575,
+   "t": 2.222
+  },
+  {
+   "wallet": "0x513587a2f36a8cb29333052a6a479091ef8a7217",
+   "events": 1857,
+   "cost": 1513719.34,
+   "pnl": 27004.06,
+   "mean_ret": 0.0416,
+   "t": 1.744
+  },
+  {
+   "wallet": "0xf6ee24b8d8c7c899894ddb8ce6f620a609c10e41",
+   "events": 1050,
+   "cost": 529285.93,
+   "pnl": 12750.83,
+   "mean_ret": 0.0422,
+   "t": 1.501
+  },
+  {
+   "wallet": "0x8f88b822c115fc168672b142a953d37d1ea4ca51",
+   "events": 665,
+   "cost": 218997.6,
+   "pnl": 521.19,
+   "mean_ret": -0.0239,
+   "t": -0.364
+  },
+  {
+   "wallet": "0xc5543e9e8744be0994dcc4374c015ef6fd205a90",
+   "events": 620,
+   "cost": 2376.88,
+   "pnl": 73.91,
+   "mean_ret": 0.0219,
+   "t": 0.56
+  },
+  {
+   "wallet": "0xa8065905876f1746f4d7321c3d7eee503080d49d",
+   "events": 1908,
+   "cost": 20460.01,
+   "pnl": 21.15,
+   "mean_ret": 0.0194,
+   "t": 1.425
+  },
+  {
+   "wallet": "0xe7177889c20c0e88e8393066497f6e218b310710",
+   "events": 689,
+   "cost": 36013.25,
+   "pnl": 1225.82,
+   "mean_ret": 0.0615,
+   "t": 1.95
+  },
+  {
+   "wallet": "0x61020b7935b80cbf2602c3f2b2f683098d381913",
+   "events": 219,
+   "cost": 197150.64,
+   "pnl": 3624.97,
+   "mean_ret": 0.0067,
+   "t": 0.512
+  },
+  {
+   "wallet": "0xec2477815529be3a254ba9d00c9a717179b5d744",
+   "events": 1044,
+   "cost": 60881.11,
+   "pnl": 1211.99,
+   "mean_ret": 0.0049,
+   "t": 0.179
+  },
+  {
+   "wallet": "0x37b278ab19e1cdc0e392da980dcc59ef802a8681",
+   "events": 606,
+   "cost": 269145.55,
+   "pnl": 7842.06,
+   "mean_ret": -0.012,
+   "t": -0.623
+  },
+  {
+   "wallet": "0xff80bb23621f03fc6300808730316c78abe09b4d",
+   "events": 589,
+   "cost": 2412756.6,
+   "pnl": 10837.66,
+   "mean_ret": 0.0106,
+   "t": 0.265
+  },
+  {
+   "wallet": "0x8f1dfd0868d056f11f84e0233e1b89527c262fb6",
+   "events": 1775,
+   "cost": 223597.16,
+   "pnl": 3.13,
+   "mean_ret": 0.0976,
+   "t": 2.019
+  },
+  {
+   "wallet": "0xec1d07e5379072429caa16bf6efeae71a6e4db17",
+   "events": 539,
+   "cost": 2390.06,
+   "pnl": 111.68,
+   "mean_ret": 0.1146,
+   "t": 1.876
+  },
+  {
+   "wallet": "0x63adda169ca8f3311b361e3e7dc1a98fa882c072",
+   "events": 782,
+   "cost": 34241.55,
+   "pnl": 160.1,
+   "mean_ret": 0.0475,
+   "t": 0.556
+  },
+  {
+   "wallet": "0x4bf2845651c0094e8cf3f8cbcb4279e3c166d280",
+   "events": 1023,
+   "cost": 210838.76,
+   "pnl": 17846.73,
+   "mean_ret": 0.1092,
+   "t": 1.97
+  },
+  {
+   "wallet": "0xba437745c058346319971651197bef40c3cbc6c0",
+   "events": 422,
+   "cost": 1330922.13,
+   "pnl": 4840.44,
+   "mean_ret": -0.0322,
+   "t": -0.68
+  },
+  {
+   "wallet": "0x8b0064da73fbaced3e4711aea7356e2dcd323d66",
+   "events": 271,
+   "cost": 9004.12,
+   "pnl": 66.63,
+   "mean_ret": -0.0957,
+   "t": -2.424
+  },
+  {
+   "wallet": "0xb31e41965df4ab8014de4c4d8da9deff0a6ac120",
+   "events": 396,
+   "cost": 1869064.89,
+   "pnl": 72169.16,
+   "mean_ret": 0.0293,
+   "t": 0.759
+  },
+  {
+   "wallet": "0x808715a886d38c09ec01c890a6e34d9465f8a213",
+   "events": 760,
+   "cost": 18745.61,
+   "pnl": 895.38,
+   "mean_ret": 0.0213,
+   "t": 0.922
+  },
+  {
+   "wallet": "0x7ee50c89622d018d79c635c44562117bba4c5e7d",
+   "events": 508,
+   "cost": 124314.41,
+   "pnl": 221.78,
+   "mean_ret": -0.0147,
+   "t": -0.748
+  },
+  {
+   "wallet": "0xc46dcf0013ebfe9108fa38b398801ff00bb4eea7",
+   "events": 930,
+   "cost": 35896.32,
+   "pnl": 642.03,
+   "mean_ret": -0.1893,
+   "t": -9.464
+  },
+  {
+   "wallet": "0x5d9853be28721966626ecd7aab870fca55c4c601",
+   "events": 1011,
+   "cost": 9489.8,
+   "pnl": 125.64,
+   "mean_ret": 0.0403,
+   "t": 1.398
+  },
+  {
+   "wallet": "0xa19cbababc312f9df185e49d7004c249ed1ade6b",
+   "events": 270,
+   "cost": 1152326.44,
+   "pnl": 197623.12,
+   "mean_ret": 0.0175,
+   "t": 0.305
+  },
+  {
+   "wallet": "0x2391d84eec47a23fd0cd99fb1a3e7456f713554f",
+   "events": 304,
+   "cost": 968920.54,
+   "pnl": 40682.5,
+   "mean_ret": -0.0143,
+   "t": -0.257
+  },
+  {
+   "wallet": "0x5bbb988fb4a9f1eb1b4a54b6b9771b955d640ac2",
+   "events": 390,
+   "cost": 54171.02,
+   "pnl": 7033.02,
+   "mean_ret": -0.0119,
+   "t": -0.199
+  },
+  {
+   "wallet": "0x5e5175106a7dbbd92b10f1b56458fc8c1bdd42ce",
+   "events": 584,
+   "cost": 1156651.95,
+   "pnl": 70886.49,
+   "mean_ret": -0.038,
+   "t": -1.175
+  },
+  {
+   "wallet": "0x998fe1c9368a23b85434abe51f9c51462b9a9eb5",
+   "events": 759,
+   "cost": 5396.01,
+   "pnl": 240.16,
+   "mean_ret": 0.0016,
+   "t": 0.014
+  },
+  {
+   "wallet": "0x1c66c88a4be1ca1081d93c6e1fd5b5b5847ce371",
+   "events": 1207,
+   "cost": 288122.85,
+   "pnl": 29541.61,
+   "mean_ret": -0.1069,
+   "t": -4.548
+  },
+  {
+   "wallet": "0x14071668b82dc1558ae634fb355c6e1ac52be56c",
+   "events": 568,
+   "cost": 91952.58,
+   "pnl": 1204.64,
+   "mean_ret": -0.0188,
+   "t": -0.325
+  },
+  {
+   "wallet": "0x804c9601ca0a437b03e40f49ea8707f50055548f",
+   "events": 1127,
+   "cost": 7758.76,
+   "pnl": 33.49,
+   "mean_ret": -0.0018,
+   "t": -0.108
+  },
+  {
+   "wallet": "0x74f1b8944c7b10f7239e3dda0de6b8ee42e816a8",
+   "events": 356,
+   "cost": 998363.0,
+   "pnl": 38111.27,
+   "mean_ret": 0.5341,
+   "t": 2.0
+  },
+  {
+   "wallet": "0x1f64aefec94b99491def6bc0adfa061ba3f23633",
+   "events": 770,
+   "cost": 261826.74,
+   "pnl": 661.46,
+   "mean_ret": -0.0517,
+   "t": -1.503
+  },
+  {
+   "wallet": "0x609dcec0beaa9be5c1ae1c2a2caaa084404b3fa9",
+   "events": 252,
+   "cost": 254825.6,
+   "pnl": 7816.62,
+   "mean_ret": -0.0464,
+   "t": -1.086
+  },
+  {
+   "wallet": "0x2f53f2d2424d6592bce3d2522b048f6d542ad5ab",
+   "events": 1403,
+   "cost": 43437.47,
+   "pnl": 123.04,
+   "mean_ret": -0.0471,
+   "t": -1.17
+  },
+  {
+   "wallet": "0x604e740bd7ccb71c8760a4eec300bf2bad612cb1",
+   "events": 652,
+   "cost": 19282.91,
+   "pnl": 1640.89,
+   "mean_ret": 0.0215,
+   "t": 0.606
+  },
+  {
+   "wallet": "0x09dac7226f8df37ebfaf277252ce6eabee6250bc",
+   "events": 2178,
+   "cost": 136934.62,
+   "pnl": 1538.77,
+   "mean_ret": 0.0083,
+   "t": 0.365
+  },
+  {
+   "wallet": "0xed3192e93b31c3933031570e310ed04a80d7d9c8",
+   "events": 678,
+   "cost": 540241.47,
+   "pnl": 19913.04,
+   "mean_ret": 0.0127,
+   "t": 0.418
+  },
+  {
+   "wallet": "0x1eb67fdec644c05bea0a6883483fcb414e01c733",
+   "events": 535,
+   "cost": 1586.8,
+   "pnl": 98.99,
+   "mean_ret": 0.0613,
+   "t": 1.316
+  },
+  {
+   "wallet": "0xe60fce532c87ba6088c4b75ac624ae10dd0b1490",
+   "events": 588,
+   "cost": 68139.56,
+   "pnl": 1664.14,
+   "mean_ret": 0.0213,
+   "t": 1.92
+  },
+  {
+   "wallet": "0xc8d9c0df291315f2184ecdab4ed8247618acdf36",
+   "events": 1139,
+   "cost": 164004.45,
+   "pnl": 4236.64,
+   "mean_ret": 0.0093,
+   "t": 0.248
+  }
+ ]
+}
