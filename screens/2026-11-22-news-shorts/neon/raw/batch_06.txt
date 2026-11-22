@@ -1,0 +1,26 @@
+exit 0, 59s
+{"id": "N980-SPCX", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Losing a motion to dismiss an environmental suit is minor legal friction for SpaceX."}
+{"id": "N674-RDDT", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Judgment targets an individual volunteer moderator, not Reddit Inc., with no financial impact."}
+{"id": "N536-LLY", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Lp(a) class read-through is secondary to Lilly's core GLP-1 franchise and unlikely to move LLY 2%."}
+{"id": "N488-COST", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Lifestyle meal-prep article has zero financial or market relevance to Costco."}
+{"id": "N862-META", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine policy wording adjustment has no material impact on Meta's revenue or AI capabilities."}
+{"id": "N607-AAPL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Procedural discovery order in Musk-related litigation is immaterial to Apple's valuation."}
+{"id": "N400-WMT", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Reinvesting a $2.9B tariff refund into price cuts is modestly positive but small versus Walmart's scale."}
+{"id": "N084-PLTR", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Broad societal commentary from the CEO has no impact on Palantir's business fundamentals."}
+{"id": "N983-WEN", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Fortune feature recaps known struggles and Peltz's longstanding stake rather than breaking a formal bid."}
+{"id": "N052-GOOGL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "A $250K bug bounty payout is routine and financially negligible for Alphabet."}
+{"id": "N1144-ORCL", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.8, "market_move": false, "why": "Potential credit-short ETFs highlight AI capex concerns but are not a major standalone catalyst."}
+{"id": "N1071-AMZN", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Listicle noting companies blocking third-party AI agents is immaterial to Amazon's stock."}
+{"id": "N675-INTC", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Headline refers to military intelligence, not Intel Corporation."}
+{"id": "N681-SONY", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Ongoing copyright litigation against an AI music startup is immaterial to Sony's overall valuation."}
+{"id": "N1098-UBER", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Third-party driver data breach is a minor reputational nuisance without major operational disruption."}
+{"id": "N421-NVDA", "company_move": true, "direction": "down", "abnormal_24h_pct": -2.5, "market_move": false, "why": "Indictment of NVIDIA employees over prohibited China AI server exports heightens export-control compliance risk."}
+{"id": "N950-DIS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Laying off about 100 parks workers is financially immaterial for Disney."}
+{"id": "N758-GS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Executive commentary on government fiscal policy does not affect Goldman Sachs' own financials."}
+{"id": "N597-CRM", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "General AI risk warning from Marc Benioff carries no financial implications for Salesforce."}
+{"id": "N991-OPENAI", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Early political messaging outreach is routine lobbying with no valuation impact on OpenAI."}
+{"id": "N1015-MCD", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Pre-earnings preview article contains no new fundamental information or directional catalyst."}
+{"id": "N937-NFLX", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Opinion piece analyzing prior layoffs offers no new material information for Netflix."}
+{"id": "N497-MSFT", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Disabling text predictions in Office apps is a trivial feature change for Microsoft."}
+{"id": "N176-JPM", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Lawmakers questioning a former executive over past Epstein ties creates no new material liability."}
+{"id": "N892-TSLA", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Morning newsletter commentary on speculative Musk merger chatter is not breaking news."}
