@@ -1,0 +1,914 @@
+[
+ {
+  "sym": "SPY",
+  "id": 128,
+  "imf": 200,
+  "mmf": 120,
+  "vol": 12.26,
+  "oi": 31.48,
+  "hours": "",
+  "created": "1769097406146",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "QQQ",
+  "id": 129,
+  "imf": 333,
+  "mmf": 199,
+  "vol": 10.17,
+  "oi": 19.8,
+  "hours": "",
+  "created": "1769097406175",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "IWM",
+  "id": 153,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.01,
+  "oi": 0.07,
+  "hours": "",
+  "created": "1772570399730",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "SOXL",
+  "id": 197,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 3.13,
+  "oi": 3.44,
+  "hours": "",
+  "created": "1781190442993",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "EWY",
+  "id": 166,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 0.12,
+  "oi": 0.52,
+  "hours": "",
+  "created": "1777566285743",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "NVDA",
+  "id": 110,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 17.02,
+  "oi": 26.56,
+  "hours": "",
+  "created": "1764167969615",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "GOOGL",
+  "id": 116,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 7.86,
+  "oi": 8.68,
+  "hours": "",
+  "created": "1764342069407",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "AAPL",
+  "id": 113,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 10.72,
+  "oi": 8.53,
+  "hours": "",
+  "created": "1764342033347",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "META",
+  "id": 117,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 6.98,
+  "oi": 6.99,
+  "hours": "",
+  "created": "1764342093420",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "MSFT",
+  "id": 115,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 7.38,
+  "oi": 5.86,
+  "hours": "",
+  "created": "1764342057501",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "TSLA",
+  "id": 112,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 8.14,
+  "oi": 5.8,
+  "hours": "",
+  "created": "1764167993606",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "AMZN",
+  "id": 114,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 7.99,
+  "oi": 5.54,
+  "hours": "",
+  "created": "1764342045376",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "BABA",
+  "id": 177,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.11,
+  "oi": 4.43,
+  "hours": "",
+  "created": "1779291189898",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "MU",
+  "id": 164,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 8.81,
+  "oi": 3.7,
+  "hours": "",
+  "created": "1777566285723",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "INTC",
+  "id": 137,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 1.73,
+  "oi": 3.62,
+  "hours": "",
+  "created": "1770669512152",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "CRCL",
+  "id": 121,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 4.75,
+  "oi": 2.15,
+  "hours": "",
+  "created": "1767814866811",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "STRC",
+  "id": 156,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.76,
+  "oi": 1.94,
+  "hours": "",
+  "created": "1773948802649",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "NBIS",
+  "id": 189,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.92,
+  "oi": 1.86,
+  "hours": "",
+  "created": "1780590039878",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "AMD",
+  "id": 138,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 3.94,
+  "oi": 1.84,
+  "hours": "",
+  "created": "1770669512153",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "BMNR",
+  "id": 123,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.07,
+  "oi": 1.21,
+  "hours": "",
+  "created": "1767814866914",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "COIN",
+  "id": 109,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 4.32,
+  "oi": 1.16,
+  "hours": "",
+  "created": "1764093549135",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "MSTR",
+  "id": 122,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 3.45,
+  "oi": 1.14,
+  "hours": "",
+  "created": "1767814866816",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "HOOD",
+  "id": 108,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 1.7,
+  "oi": 0.78,
+  "hours": "",
+  "created": "1764093537000",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "IREN",
+  "id": 7829,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.14,
+  "oi": 0.7,
+  "hours": "",
+  "created": "1793814754983",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "CBRS",
+  "id": 175,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.25,
+  "oi": 0.61,
+  "hours": "",
+  "created": "1778781339035",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "DELL",
+  "id": 187,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.6,
+  "hours": "",
+  "created": "1780074018633",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "ORCL",
+  "id": 165,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.13,
+  "oi": 0.59,
+  "hours": "",
+  "created": "1777566285742",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "PLTR",
+  "id": 111,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.48,
+  "oi": 0.56,
+  "hours": "",
+  "created": "1764167981632",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "SNDK",
+  "id": 11649,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 0.4,
+  "oi": 0.54,
+  "hours": "",
+  "created": "1795187716581",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "LITE",
+  "id": 178,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.01,
+  "oi": 0.37,
+  "hours": "",
+  "created": "1779291189910",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "MRVL",
+  "id": 174,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.43,
+  "oi": 0.33,
+  "hours": "",
+  "created": "1778529708248",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "TSM",
+  "id": 168,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.08,
+  "oi": 0.27,
+  "hours": "",
+  "created": "1778090119199",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "CRWV",
+  "id": 167,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.09,
+  "oi": 0.27,
+  "hours": "",
+  "created": "1778090119190",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "IBM",
+  "id": 188,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 9.4,
+  "oi": 0.19,
+  "hours": "",
+  "created": "1780321974317",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "TTWO",
+  "id": 179,
+  "imf": 2000,
+  "mmf": 1200,
+  "vol": 0.01,
+  "oi": 0.2,
+  "hours": "",
+  "created": "1779291190041",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "MRNA",
+  "id": 228,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.03,
+  "oi": 0.14,
+  "hours": "",
+  "created": "1787167960565",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "RKLB",
+  "id": 186,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.52,
+  "oi": 0.09,
+  "hours": "",
+  "created": "1779996271448",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "BE",
+  "id": 196,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.12,
+  "oi": 0.07,
+  "hours": "",
+  "created": "1781190442900",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "AVGO",
+  "id": 210,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.01,
+  "oi": 0.05,
+  "hours": "",
+  "created": "1782318988534",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "AAOI",
+  "id": 207,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.01,
+  "oi": 0.04,
+  "hours": "",
+  "created": "1782318988529",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "ASML",
+  "id": 151,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.03,
+  "hours": "",
+  "created": "1772570399728",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "GME",
+  "id": 176,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.03,
+  "hours": "",
+  "created": "1778529708326",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "NOW",
+  "id": 191,
+  "imf": 2000,
+  "mmf": 1200,
+  "vol": 0.0,
+  "oi": 0.02,
+  "hours": "",
+  "created": "1780593887523",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "GEV",
+  "id": 218,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.0,
+  "hours": "",
+  "created": "1784664162889",
+  "cfg": {
+   "market_margin_mode": 1,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "ARM",
+  "id": 206,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.0,
+  "hours": "",
+  "created": "1782318988526",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": true,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "QCOM",
+  "id": 209,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.0,
+  "hours": "",
+  "created": "1782318988533",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": true,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "WDC",
+  "id": 223,
+  "imf": 1000,
+  "mmf": 600,
+  "vol": 0.0,
+  "oi": 0.0,
+  "hours": "",
+  "created": "1786635163446",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": true,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ },
+ {
+  "sym": "SPCX",
+  "id": 194,
+  "imf": 500,
+  "mmf": 300,
+  "vol": 4.09,
+  "oi": 5.24,
+  "hours": "",
+  "created": "1781268147643",
+  "cfg": {
+   "market_margin_mode": 0,
+   "liquidation_mode": 0,
+   "force_reduce_only": false,
+   "trading_hours": "",
+   "funding_fee_discounts_enabled": false,
+   "hidden": false,
+   "rfq_enabled": true
+  }
+ }
+]
