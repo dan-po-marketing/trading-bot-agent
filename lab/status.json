@@ -2,9 +2,9 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 32,
+   "ok_ticks": 33,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-22T11:36:36Z",
+   "last_tick": "2026-11-22T17:25:51Z",
    "metrics": {
     "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
     "day": 3,
@@ -85,34 +85,34 @@
   },
   "E3": {
    "fails_in_row": 0,
-   "ok_ticks": 3,
+   "ok_ticks": 4,
    "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19",
-   "last_tick": "2026-11-22T11:37:06Z",
+   "last_tick": "2026-11-22T17:26:25Z",
    "metrics": {
-    "headline": "-0.15% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
+    "headline": "-0.22% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 5, \u0440\u0435\u0448\u0435\u043d\u043e 0",
     "day": 0,
     "days": 21,
     "units": 0,
-    "net_pct": -0.0015493177700000049,
+    "net_pct": -0.002209874190000006,
     "monthly_pct": null,
     "control_net_pct": 0.0,
     "t": null,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.0024203675700000048,
-    "net_wo_best_pct": -0.0012199260700000046,
-    "best_event": "KXNFLGAME-26NOV22ARIKC",
+    "net_stress_pct": -0.0032951095600000056,
+    "net_wo_best_pct": -0.001961688910000003,
+    "best_event": "KXNCAAMBGAME-26NOV22EVANMEM",
     "pnl_by_series": {
-     "KXNCAAMBGAME": -0.89,
+     "KXNCAAMBGAME": -1.55,
      "KXNFLGAME": -0.66
     },
-    "positions": 4,
+    "positions": 5,
     "resolved": 0,
     "win_rate": null,
     "mean_fill": null,
     "calibration_gap": null,
     "t_calibration": null,
-    "open_usd": 80.29,
-    "staked_usd": 80.29,
+    "open_usd": 100.34,
+    "staked_usd": 100.34,
     "checkpoint": null,
     "stage_start": "2026-11-22T02:40:46Z",
     "stage_end": "2026-12-13T02:40:46Z",
@@ -141,12 +141,14 @@
    },
    "step": {
     "settled": 0,
-    "processed_hours": 3,
-    "through": "2026-11-22T11:00:00Z",
-    "markets": 120
+    "processed_hours": 6,
+    "through": "2026-11-22T17:00:00Z",
+    "markets": 136,
+    "in_band": 1,
+    "bought": 1
    },
    "error": ""
   }
  },
- "last_tick": "2026-11-22T11:37:06Z"
+ "last_tick": "2026-11-22T17:26:25Z"
 }

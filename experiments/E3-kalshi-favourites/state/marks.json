@@ -1,18 +1,22 @@
 {
  "KXNCAAMBGAME-26NOV22EVANMEM": {
-  "bid": 0.95,
-  "at": "2026-11-22T11:36:36Z"
+  "bid": 0.96,
+  "at": "2026-11-22T17:25:51Z"
  },
  "KXNCAAMBGAME-26NOV22NJITBC": {
   "bid": 0.96,
-  "at": "2026-11-22T11:36:36Z"
+  "at": "2026-11-22T17:25:51Z"
  },
  "KXNFLGAME-26NOV22ARIKC": {
   "bid": 0.91,
-  "at": "2026-11-22T11:36:36Z"
+  "at": "2026-11-22T17:25:51Z"
  },
  "KXNFLGAME-26NOV22MIABUF": {
   "bid": 0.91,
-  "at": "2026-11-22T11:36:36Z"
+  "at": "2026-11-22T17:25:51Z"
+ },
+ "KXNCAAMBGAME-26NOV23IUSBEIU": {
+  "bid": 0.93,
+  "at": "2026-11-22T17:25:51Z"
  }
 }
