@@ -2,9 +2,9 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 30,
+   "ok_ticks": 31,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-22T03:15:45Z",
+   "last_tick": "2026-11-22T08:53:37Z",
    "metrics": {
     "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
     "day": 3,
@@ -85,24 +85,24 @@
   },
   "E3": {
    "fails_in_row": 0,
-   "ok_ticks": 1,
+   "ok_ticks": 2,
    "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19",
-   "last_tick": "2026-11-22T03:16:17Z",
+   "last_tick": "2026-11-22T08:54:07Z",
    "metrics": {
-    "headline": "-0.11% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
+    "headline": "-0.15% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
     "day": 0,
     "days": 21,
     "units": 0,
-    "net_pct": -0.001139050570000005,
+    "net_pct": -0.0015493177700000049,
     "monthly_pct": null,
     "control_net_pct": 0.0,
     "t": null,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.002010100370000005,
-    "net_wo_best_pct": -0.0009069686800000039,
-    "best_event": "KXNCAAMBGAME-26NOV22NJITBC",
+    "net_stress_pct": -0.0024203675700000048,
+    "net_wo_best_pct": -0.0012199260700000046,
+    "best_event": "KXNFLGAME-26NOV22ARIKC",
     "pnl_by_series": {
-     "KXNCAAMBGAME": -0.48,
+     "KXNCAAMBGAME": -0.89,
      "KXNFLGAME": -0.66
     },
     "positions": 4,
@@ -141,14 +141,12 @@
    },
    "step": {
     "settled": 0,
-    "processed_hours": 1,
-    "through": "2026-11-22T03:00:00Z",
-    "markets": 126,
-    "in_band": 4,
-    "bought": 4
+    "processed_hours": 5,
+    "through": "2026-11-22T08:00:00Z",
+    "markets": 120
    },
    "error": ""
   }
  },
- "last_tick": "2026-11-22T03:16:17Z"
+ "last_tick": "2026-11-22T08:54:07Z"
 }
