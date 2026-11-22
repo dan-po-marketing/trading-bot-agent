@@ -1,26 +1,25 @@
-name: network-probe
-on: workflow_dispatch
+name: probe
+# Reachability probe from a GitHub (US) runner: keyless GETs only, prints HTTP status and the first bytes.
+# Used before a design relies on a source (charter hard rule 2). Zero tokens.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated https URLs (public, keyless)"
+        required: true
+permissions:
+  contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Where am I and what can I reach
+      - name: GET each URL
+        env:
+          URLS: ${{ inputs.urls }}
         run: |
-          curl -s https://ipinfo.io/country || true; echo
-          for u in https://fapi.binance.com/fapi/v1/ping https://api.binance.com/api/v3/ping \
-                   "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=2" \
-                   "https://data.binance.vision/?prefix=data/futures/um/daily/klines/BTCUSDT/1h/" \
-                   "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP" \
-                   "https://api.bybit.com/v5/market/tickers?category=linear&symbol=BTCUSDT" \
-                   "https://api.gateio.ws/api/v4/futures/usdt/contracts/BTC_USDT" \
-                   "https://futures.kraken.com/derivatives/api/v3/tickers" "https://api.kraken.com/0/public/Time" \
-                   "https://indexer.dydx.trade/v4/perpetualMarkets?limit=1" "https://www.deribit.com/api/v2/public/get_time" \
-                   "https://gamma-api.polymarket.com/markets?limit=1" https://clob.polymarket.com/time \
-                   "https://data-api.polymarket.com/trades?limit=1" \
-                   "https://api.elections.kalshi.com/trade-api/v2/markets?limit=1" \
-                   "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=5d&interval=1d" \
-                   "https://stooq.com/q/d/l/?s=spy.us&i=d" https://api.coingecko.com/api/v3/ping \
-                   https://api.llama.fi/protocols https://ntfy.sh/ ; do
-            printf '%s %s\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -A 'Mozilla/5.0' "$u")" "$u"
+          for u in $URLS; do
+            case "$u" in https://*) ;; *) echo "skip $u"; continue;; esac
+            code=$(curl -s -o body.txt -w '%{http_code}' --max-time 20 "$u")
+            printf '%s %s\n  %s\n' "$code" "$u" "$(head -c 200 body.txt | tr '\n' ' ')"
           done
-          printf '%s hyperliquid\n' "$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -X POST -H 'Content-Type: application/json' -d '{"type":"meta"}' https://api.hyperliquid.xyz/info)"
