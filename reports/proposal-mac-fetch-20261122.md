@@ -7,7 +7,6 @@ Orchestrator session on 2026-11-22, asked for the plan to be written down before
 **Why.** Some public keyless sources block US runners:
 - Binance `fapi` answers HTTP 451 (`~/agent-hub/platforms/github-actions.md`);
 - Bybit answers 403;
-- Polymarket `data-api` answers 410.
 
 From the Mac, which has a Ukrainian IP, they answer 200. Binance's stock perpetuals are now a main venue (screen M,
 strategy 22).
