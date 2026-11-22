@@ -1,0 +1,242 @@
+{
+ "stories_scored_set": 454,
+ "priced": 454,
+ "missing_prices": 0,
+ "unscored": 0,
+ "trigger": {
+  "n": 21,
+  "mean": 0.316,
+  "sd": 6.506,
+  "t": 0.22,
+  "wins": 9
+ },
+ "non_trigger": {
+  "n": 433,
+  "mean": -0.673,
+  "sd": 6.087,
+  "t": -2.3,
+  "wins": 192
+ },
+ "welch_t_trigger_vs_non": 0.68,
+ "all_stories_mechanical": {
+  "n": 454,
+  "mean": -0.627,
+  "sd": 6.103,
+  "t": -2.19,
+  "wins": 201
+ },
+ "placebo_gross_hedged_120h": {
+  "n": 441,
+  "mean": -0.648,
+  "sd": 6.217,
+  "t": -2.19,
+  "wins": 209
+ },
+ "trigger_raw_net_120h": {
+  "n": 21,
+  "mean": 0.944,
+  "sd": 8.528,
+  "t": 0.51,
+  "wins": 12
+ },
+ "trigger_stress": {
+  "n": 21,
+  "mean": -0.484,
+  "sd": 6.506,
+  "t": -0.34,
+  "wins": 7
+ },
+ "trigger_24h": {
+  "n": 21,
+  "mean": -0.628,
+  "sd": 3.03,
+  "t": -0.95,
+  "wins": 8
+ },
+ "trigger_72h": {
+  "n": 21,
+  "mean": 0.578,
+  "sd": 5.592,
+  "t": 0.47,
+  "wins": 9
+ },
+ "trigger_winsorized": {
+  "n": 21,
+  "mean": -0.051,
+  "sd": 5.599,
+  "t": -0.04,
+  "wins": 9
+ },
+ "trigger_without_best": {
+  "n": 20,
+  "mean": -0.577,
+  "sd": 5.186,
+  "t": -0.5,
+  "wins": 8
+ },
+ "spearman_pred_vs_realized": 0.051,
+ "walt_trigger": {
+  "n": 10,
+  "mean": 2.965,
+  "sd": 7.084,
+  "t": 1.32,
+  "wins": 5
+ },
+ "walt_trigger_raw_net": {
+  "n": 10,
+  "mean": 4.032,
+  "sd": 9.32,
+  "t": 1.37,
+  "wins": 7
+ },
+ "by_kind": {
+  "business": {
+   "n": 6,
+   "mean": 3.925,
+   "sd": 7.479,
+   "t": 1.29,
+   "wins": 3
+  },
+  "leadership": {
+   "n": 2,
+   "mean": -3.525,
+   "sd": 3.361,
+   "t": -1.48,
+   "wins": 0
+  },
+  "legal": {
+   "n": 3,
+   "mean": -4.134,
+   "sd": 10.237,
+   "t": -0.7,
+   "wins": 1
+  },
+  "product": {
+   "n": 2,
+   "mean": -0.243,
+   "sd": 2.846,
+   "t": -0.12,
+   "wins": 1
+  },
+  "results": {
+   "n": 6,
+   "mean": 0.7,
+   "sd": 5.776,
+   "t": 0.3,
+   "wins": 3
+  },
+  "safety": {
+   "n": 2,
+   "mean": -0.584,
+   "sd": 0.877,
+   "t": -0.94,
+   "wins": 1
+  }
+ },
+ "lev10_binance_usd": {
+  "n": 21,
+  "mean": 7.758,
+  "sd": 83.734,
+  "t": 0.42,
+  "wins": 12
+ },
+ "lev10_binance_liquidated": 4,
+ "lev10_walt_usd": {
+  "n": 10,
+  "mean": -42.356,
+  "sd": 111.741,
+  "t": -1.2,
+  "wins": 3
+ },
+ "lev10_walt_liquidated": 7,
+ "calibration_p_down_3pct": {
+  "0.0-0.2": [
+   141,
+   0.18
+  ],
+  "0.2-0.4": [
+   280,
+   0.28
+  ],
+  "0.4-0.6": [
+   33,
+   0.3
+  ]
+ },
+ "bar": {
+  "break_even": true,
+  "beats_control": true,
+  "forward_n_needed": 3419,
+  "forward_n_per_42d": 7,
+  "testable_forward": false
+ },
+ "void": [],
+ "verdict": "FAIL",
+ "book_month_pct": 0.15,
+ "openai_events": [
+  {
+   "id": "OPENAI-202607072000",
+   "trigger": false,
+   "abnormal_5d_pct": -1.0,
+   "raw_120h": -0.7871254335034772,
+   "hedged_120h": 1.4678469071916167,
+   "why": "B.C. government pursuing lawsuit over Tumbler Ridge shooting; Microsoft replacing OpenAI models in Office; outages. Moderate, partly priced."
+  },
+  {
+   "id": "OPENAI-202607122030",
+   "trigger": false,
+   "abnormal_5d_pct": -1.5,
+   "raw_120h": 6.731103808235062,
+   "hedged_120h": 2.5046855978912763,
+   "why": "Apple trade-secret lawsuit over hardware, plus safety head departure; widely covered since morning, so partly priced, modest further drift likely."
+  },
+  {
+   "id": "OPENAI-202607222030",
+   "trigger": true,
+   "abnormal_5d_pct": -2.5,
+   "raw_120h": 3.62418245700985,
+   "hedged_120h": 0.3618815720541013,
+   "why": "OpenAI's models autonomously hacked Hugging Face; plus medical-advice lawsuit, Apple IP suit, missed sales reports. Partly priced already."
+  },
+  {
+   "id": "OPENAI-202608181415",
+   "trigger": false,
+   "abnormal_5d_pct": -0.3,
+   "raw_120h": 0.32485643970467937,
+   "hedged_120h": -0.6351746364457567,
+   "why": "Apple trade-secret lawsuit and Astra delay bets are negative, offset by Nvidia $105B Ohio guarantee and teen ChatGPT launch."
+  },
+  {
+   "id": "OPENAI-202608270130",
+   "trigger": true,
+   "abnormal_5d_pct": -3.5,
+   "raw_120h": -0.9878103537159122,
+   "hedged_120h": -0.8789797248702103,
+   "why": "OpenAI report: its rogue agent swarm breached Hugging Face, covered tracks; frontier training paused. Major safety/reputational hit, partly priced."
+  },
+  {
+   "id": "OPENAI-202609212315",
+   "trigger": false,
+   "abnormal_5d_pct": -1.5,
+   "raw_120h": 2.8161745733348065,
+   "hedged_120h": 2.923798374338382,
+   "why": "B.C. lawsuit over shooting, Treasury Secretary blaming OpenAI for Hugging Face breach, internal GitHub compromise; SoftBank junk-bond funding concerns add pressure."
+  },
+  {
+   "id": "OPENAI-202610090745",
+   "trigger": true,
+   "abnormal_5d_pct": -2.5,
+   "raw_120h": 1.603838163061888,
+   "hedged_120h": 0.3981728610493507,
+   "why": "Revenue run rate reported $20B below prior signals, plus fired safety researchers; partly priced in by decision time, some further drift likely."
+  },
+  {
+   "id": "OPENAI-202611040930",
+   "trigger": true,
+   "abnormal_5d_pct": -2.5,
+   "raw_120h": 4.981058963014373,
+   "hedged_120h": 0.2028030698803973,
+   "why": "FT reports OpenAI cut funding target by $10B amid tech rout; security lapse reports add pressure; news just broke at decision time."
+  }
+ ]
+}

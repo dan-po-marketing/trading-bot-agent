@@ -79,6 +79,12 @@ Read this before designing any new money-making experiment. Items 1-9 come from 
 
 The observer adds one item per closed lab experiment, with its numbers. The first lab experiment is E1, funding carry on OKX, started 2026-11-19.
 
+- **Dev screen, family M, 2026-11-22 (strategy 22): shorts after bad company news, chosen by Claude from headlines. NO.**
+  - 454 news bursts (GDELT headlines, price-blind rule) on 161 names with Binance or Walt perpetuals, July to mid-November, all after the model's cutoff.
+  - Claude shorted 21: +0.3% net a short (t 0.2), 12 of 21 won before hedging; its forecasts ranked outcomes at Spearman 0.05.
+  - After stories Claude called bad, these stocks did not fall further against QQQ (exploratory: −0.8% for a short, t −2.3), much like random times for the same names.
+  - Daniel's 10x on Walt: 7 of 10 shorts liquidated, because a 4% rise inside five days is normal for these names.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
