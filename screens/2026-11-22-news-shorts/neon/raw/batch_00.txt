@@ -1,0 +1,77 @@
+exit 0, 159s
+{"id": "N018-AAPL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Apple Valley is a California town, unrelated to Apple Inc."}
+{"id": "N631-JPM", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine analyst commentary on oil volatility, not material to JPMorgan's fundamentals."}
+{"id": "N296-SNOW", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Guilty plea is a follow-up to a known past breach, already priced in."}
+{"id": "N426-DIS", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.3, "market_move": false, "why": "Individual civil lawsuit creates reputational noise but negligible financial impact on Disney."}
+{"id": "N130-GME", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "CEO commentary on declining physical discs offers no new financial catalyst."}
+{"id": "N430-SONY", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Minor mid-range Xperia phone update is immaterial to Sony's overall financials."}
+{"id": "N831-ASML", "company_move": true, "direction": "up", "abnormal_24h_pct": 4.5, "market_move": false, "why": "ASML earnings beat is a major positive catalyst driving stock outperformance."}
+{"id": "N342-SKHY", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Feature article on long-term AI memory investment lacks a fresh near-term catalyst."}
+{"id": "N1137-HIMS", "company_move": true, "direction": "up", "abnormal_24h_pct": 4.0, "market_move": false, "why": "New Peptides+ product launch expands high-margin growth offerings for volatile Hims & Hers."}
+{"id": "N783-XOM", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.2, "market_move": false, "why": "Reputational climate reporting rarely causes material short-term moves in ExxonMobil stock."}
+{"id": "N615-CRM", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Opinionated conference recap reflects existing AI sentiment rather than new fundamentals."}
+{"id": "N699-MDB", "company_move": true, "direction": "down", "abnormal_24h_pct": -7.5, "market_move": false, "why": "Abrupt CEO departure to Meta creates major leadership uncertainty for MongoDB."}
+{"id": "N1041-CSCO", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Reputational report on defense contracts unlikely to materially impact Cisco's valuation."}
+{"id": "N766-GTLB", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Workplace culture story about previously announced layoffs adds no new financial data."}
+{"id": "N411-TTWO", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine legal action hunting a leaker does not affect GTA VI revenue."}
+{"id": "N823-BSP", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Post-acquisition layoffs match Bending Spoons' standard playbook and are already expected."}
+{"id": "N1152-ANT", "company_move": true, "direction": "up", "abnormal_24h_pct": 6.0, "market_move": false, "why": "Record $100B+ IPO signals massive investor demand and reprices Anthropic's valuation."}
+{"id": "N107-SPCX", "company_move": false, "direction": "down", "abnormal_24h_pct": -1.0, "market_move": false, "why": "Reports ongoing price weakness below IPO level rather than a new catalyst."}
+{"id": "N956-BAC", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.4, "market_move": false, "why": "Political call for a probe lacks confirmed DOJ action or immediate financial impact."}
+{"id": "N813-MCD", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "General competitive commentary on menu items is not a material catalyst."}
+{"id": "N868-NFLX", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Reporting box office figures for one film is immaterial to Netflix's earnings."}
+{"id": "N363-PYPL", "company_move": true, "direction": "up", "abnormal_24h_pct": 7.0, "market_move": false, "why": "Escalating buyout talks with Stripe and Advent imply a takeover premium for PayPal."}
+{"id": "N1042-EBAY", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.3, "market_move": false, "why": "Potential UK under-16 restriction is speculative and affects minimal eBay transaction volume."}
+{"id": "N198-QCOM", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.6, "market_move": false, "why": "Reported processor price hikes are modestly positive for margins but not a major shock."}
+{"id": "N481-TER", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Brief Jim Cramer mention typically produces only minor, short-lived retail flow."}
+{"id": "N786-ADBE", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Industry-wide hiring restriction affects tech broadly, limiting Adobe's move relative to QQQ."}
+{"id": "N1119-BRKB", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine 13F stake increase in Delta is too small to move Berkshire Hathaway."}
+{"id": "N1080-CBRS", "company_move": true, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Earnings release typically causes >2% move in Cerebras, though headline omits direction."}
+{"id": "N187-OPENAI", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.5, "market_move": false, "why": "Morning news roundup recaps prior hack debate without new material OpenAI disclosures."}
+{"id": "N039-MSFT", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "4,800-job restructuring in Xbox is modest relative to Microsoft's massive scale."}
+{"id": "N153-LLY", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.4, "market_move": false, "why": "Competitor false-advertising lawsuit is routine pharma litigation with minimal financial impact."}
+{"id": "N917-MRNA", "company_move": true, "direction": "up", "abnormal_24h_pct": 6.5, "market_move": false, "why": "Strong cancer vaccine clinical data is a major pipeline catalyst for Moderna."}
+{"id": "N884-NKE", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Speculative commentary on Converse divestiture without a confirmed transaction."}
+{"id": "N809-PLTR", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.3, "market_move": false, "why": "Loss of a single regional policing contract is financially immaterial to Palantir."}
+{"id": "N1076-ASTS", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.8, "market_move": false, "why": "Critical tech commentary without new operational or financial disclosures."}
+{"id": "N543-BE", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.8, "market_move": false, "why": "Options volume observation reflects ongoing retail interest rather than new fundamentals."}
+{"id": "N435-NOK", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Licensed feature phone launch is immaterial to Nokia's core telecom business."}
+{"id": "N912-NET", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Executive commentary on AI cybersecurity sentiment has no direct financial impact."}
+{"id": "N1003-SHOP", "company_move": true, "direction": "down", "abnormal_24h_pct": -8.0, "market_move": false, "why": "Revenue and GMV miss in Q3 earnings directly hurts high-multiple Shopify."}
+{"id": "N154-NVO", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "False-advertising lawsuit against a rival has negligible near-term financial impact."}
+{"id": "N558-BX", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Bumble stake exit is negligible relative to Blackstone's total assets under management."}
+{"id": "N190-RIVN", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Tariff refund lawsuit has an uncertain, distant outcome and minimal immediate impact."}
+{"id": "N810-INTC", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.4, "market_move": false, "why": "Broad AI industry warning from CEOs is not an Intel-specific earnings shock."}
+{"id": "N161-TSM", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.8, "market_move": false, "why": "Margin drag from US fabs is a known structural headwind, not breaking news."}
+{"id": "N1009-CRWD", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Incremental AI security feature launch is positive but rarely moves CrowdStrike 2%+."}
+{"id": "N1026-WEN", "company_move": true, "direction": "down", "abnormal_24h_pct": -5.0, "market_move": false, "why": "Rejecting Trian's takeover bid removes near-term buyout premium from Wendy's stock."}
+{"id": "N865-COST", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine grocery price tracker article provides no material earnings surprise for Costco."}
+{"id": "N905-MRK", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "PR thought-leadership interview with an SVP has no financial impact on Merck."}
+{"id": "N355-RKLB", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Weekly space industry roundup contains no new material catalyst for Rocket Lab."}
+{"id": "N930-AMD", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.6, "market_move": false, "why": "Bullish media commentary lacks a fresh fundamental catalyst to move AMD 2%+."}
+{"id": "N731-AVGO", "company_move": true, "direction": "up", "abnormal_24h_pct": 3.0, "market_move": false, "why": "Massive $42B chip-leasing deal with Anthropic materially boosts Broadcom's AI revenue outlook."}
+{"id": "N876-CRWV", "company_move": false, "direction": "down", "abnormal_24h_pct": -1.0, "market_move": false, "why": "Tech commentary on known debt concerns lacks a fresh default or earnings catalyst."}
+{"id": "N168-IBM", "company_move": true, "direction": "down", "abnormal_24h_pct": -2.5, "market_move": false, "why": "Mainframe AI disruption fears after a shocking quarter likely drive continued selling."}
+{"id": "N206-GOOGL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Search indexing of shared Claude links has no financial impact on Alphabet."}
+{"id": "N657-COIN", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Cybersecurity takedown cooperation is good PR but immaterial to Coinbase revenue."}
+{"id": "N472-RDDT", "company_move": true, "direction": "down", "abnormal_24h_pct": -2.5, "market_move": false, "why": "Fresh EU regulatory targeting creates compliance and monetization overhang for volatile Reddit."}
+{"id": "N492-PANW", "company_move": true, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Palo Alto Networks earnings typically trigger >2% moves, though headline omits results."}
+{"id": "N680-TSLA", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.8, "market_move": false, "why": "Long-anticipated Tesla Semi progress is modest relative to Tesla's overall valuation."}
+{"id": "N573-HD", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Influencer campaign over a vendor is unlikely to impact Home Depot sales."}
+{"id": "N592-META", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Safety reporting compliance update in India has no material financial impact."}
+{"id": "N708-OURA", "company_move": true, "direction": "down", "abnormal_24h_pct": -8.0, "market_move": false, "why": "IPO postponement following an AI risk warning directly hits Oura's pre-IPO valuation."}
+{"id": "N446-DKNG", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Newsletter roundup mentioning a co-founder contract lacks a major earnings catalyst."}
+{"id": "N804-GS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine Goldman Sachs macro research note on Italy does not move GS stock."}
+{"id": "N401-SMCI", "company_move": true, "direction": "up", "abnormal_24h_pct": 8.5, "market_move": false, "why": "Clearing the CEO in a $2.5B smuggling probe removes a major overhang for Supermicro."}
+{"id": "N487-NVDA", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Gaming graphics feature explainer is immaterial to Nvidia's data-center-driven valuation."}
+{"id": "N847-KO", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.6, "market_move": false, "why": "KFC fountain win is positive but too small to move low-beta Coca-Cola 2%+."}
+{"id": "N677-ORCL", "company_move": true, "direction": "down", "abnormal_24h_pct": -4.5, "market_move": false, "why": "Force majeure on a Stargate AI data center signals serious execution and revenue delays."}
+{"id": "N062-BABA", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.8, "market_move": false, "why": "Negative reputational report, but lack of DOJ prosecution limits direct financial impact."}
+{"id": "N1059-GEV", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.5, "market_move": false, "why": "Bullish market commentary on GE Vernova lacks a new fundamental catalyst."}
+{"id": "N873-UBER", "company_move": false, "direction": "up", "abnormal_24h_pct": 0.7, "market_move": false, "why": "Dismissal of £340m lawsuit is positive but small relative to Uber's market cap."}
+{"id": "N397-MU", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Feature story on a known Boise fab buildout contains no new financial data."}
+{"id": "N405-WMT", "company_move": false, "direction": "down", "abnormal_24h_pct": -0.3, "market_move": false, "why": "Macro roundup recapping prior Walmart earnings offers no new company catalyst."}
+{"id": "N560-DELL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Consumer laptop price hike is immaterial to Dell's enterprise and AI server business."}
+{"id": "N958-NOW", "company_move": true, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "ServiceNow earnings typically drive >2% abnormal moves, though headline omits direction."}
+{"id": "N1038-NBIS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Pre-earnings commentary from Cramer provides no new financial data for Nebius."}
+{"id": "N051-AMZN", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Internal Alexa AI project details are immaterial to Amazon's core AWS and retail profits."}
