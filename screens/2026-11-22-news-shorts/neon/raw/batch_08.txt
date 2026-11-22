@@ -1,0 +1,22 @@
+exit 0, 58s
+{"id": "N128-UBER", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine competitor CEO interview remark with no material financial or operational impact on Uber."}
+{"id": "N021-INTC", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Refers to Western intelligence agencies, not Intel Corporation; unrelated to the company."}
+{"id": "N549-TSLA", "company_move": false, "direction": "none", "abnormal_24h_pct": -0.2, "market_move": false, "why": "Isolated domestic-abuse app-access story; minor negative PR unlikely to move Tesla shares by 2%."}
+{"id": "N336-MSFT", "company_move": false, "direction": "none", "abnormal_24h_pct": -0.2, "market_move": false, "why": "Routine Windows zero-day disclosure and researcher dispute; immaterial to Microsoft's valuation or near-term revenue."}
+{"id": "N183-NFLX", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Single negative movie review has no material impact on Netflix's subscriber growth or financials."}
+{"id": "N131-PLTR", "company_move": false, "direction": "none", "abnormal_24h_pct": -0.6, "market_move": false, "why": "Negative privacy headline for ICE and Palantir, but lacks contract cancellation or regulatory penalty."}
+{"id": "N073-ORCL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Baseball game brawl at Oracle Park stadium; unrelated to Oracle Corporation's business."}
+{"id": "N126-AAPL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Removing niche abusive apps has negligible revenue or regulatory impact on Apple."}
+{"id": "N338-AMZN", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Minor Twitch creator opt-out policy update; immaterial to Amazon's AI strategy or financials."}
+{"id": "N491-WMT", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Story is about IKEA price cuts; Walmart is mentioned only as industry context."}
+{"id": "N1060-DIS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Minor Disney+ feature addition on Meta Quest VR; negligible impact on Disney's financials."}
+{"id": "N967-RDDT", "company_move": false, "direction": "none", "abnormal_24h_pct": -0.2, "market_move": false, "why": "Speculative commentary on Reddit browsing access without concrete financial guidance or confirmed policy shock."}
+{"id": "N404-GS", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine Goldman Sachs macro commentary on Fed communication; immaterial to GS shares or broader market."}
+{"id": "N003-GOOGL", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Minor Google Search UI tweak for recipe links; no material impact on Alphabet."}
+{"id": "N774-SONY", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine Prime Day shopping deals roundup; no material financial news for Sony."}
+{"id": "N565-OPENAI", "company_move": false, "direction": "none", "abnormal_24h_pct": -0.3, "market_move": false, "why": "Recurring employee AI-safety commentary without operational, leadership, or regulatory impact on OpenAI."}
+{"id": "N662-NVDA", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Article focuses on Nscale's IPO risk rather than new demand or export-control news for Nvidia."}
+{"id": "N704-SPCX", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "News digest mentioning a routine SpaceX rocket launch; no material valuation impact."}
+{"id": "N121-JPM", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Routine JPMorgan market outlook note; immaterial to JPMorgan shares or broader market."}
+{"id": "N1138-COST", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.0, "market_move": false, "why": "Brief tech-outage or localized shopper-surge story unlikely to materially change Costco's quarterly sales."}
+{"id": "N921-META", "company_move": false, "direction": "none", "abnormal_24h_pct": 0.1, "market_move": false, "why": "Positive gadget review for Ray-Ban smart glasses; immaterial to Meta's core ad revenue."}
