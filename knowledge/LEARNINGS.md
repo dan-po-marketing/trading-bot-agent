@@ -84,6 +84,10 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - Claude shorted 21: +0.3% net a short (t 0.2), 12 of 21 won before hedging; its forecasts ranked outcomes at Spearman 0.05.
   - After stories Claude called bad, these stocks did not fall further against QQQ (exploratory: −0.8% for a short, t −2.3), much like random times for the same names.
   - Daniel's 10x on Walt: 7 of 10 shorts liquidated, because a 4% rise inside five days is normal for these names.
+- **Dev screen, family M, 2026-11-22 (strategy 23): blind predictions on single headlines, Daniel's design. NO.**
+  - Claude predicted the 24-hour move for 1,161 negative headlines before any price was fetched (commit 764fc74 before the price step).
+  - Its 26 predicted drops fell ≥ 2% in 11.5% of cases, the same as random times (12%). Shorting them lost 2.2% net a trade (t −2.3), and at 10x $21 per $100.
+  - One price word slipped through the headline filter ("AMD falls on short-seller report"; the pattern lacked "falls"). It was 1 of 26 shorts, and that short won.
 
 ## Method rules that worked (reuse them)
 

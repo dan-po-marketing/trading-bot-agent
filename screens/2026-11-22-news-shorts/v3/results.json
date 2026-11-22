@@ -1,0 +1,287 @@
+{
+ "headlines": 1161,
+ "checked": 1161,
+ "missing_prices": 0,
+ "unscored": 0,
+ "control": {
+  "n": 1129,
+  "mean_abn": -0.013,
+  "t": -0.19,
+  "p_down2": 0.12,
+  "p_up2": 0.119,
+  "p_qqq_move1": 0.245
+ },
+ "predicted_down": {
+  "n": 26,
+  "hit": 0.115,
+  "base": 0.12,
+  "z": -0.07,
+  "mean_abn_pub": 1.531
+ },
+ "predicted_up": {
+  "n": 22,
+  "hit": 0.182,
+  "base": 0.119,
+  "z": 0.92,
+  "mean_abn_pub": -2.061
+ },
+ "predicted_no_move": {
+  "n": 1113,
+  "moved_2pct": 0.278
+ },
+ "market_predicted_yes": {
+  "n": 2,
+  "qqq_moved_1pct": 0.0,
+  "base": 0.245
+ },
+ "spearman_pred_vs_abn_pub": -0.051,
+ "shorts_hedged_net": {
+  "n": 26,
+  "mean": -2.17,
+  "sd": 4.724,
+  "t": -2.34,
+  "wins": 7
+ },
+ "shorts_raw_net": {
+  "n": 26,
+  "mean": -2.08,
+  "sd": 5.823,
+  "t": -1.82,
+  "wins": 6
+ },
+ "shorts_walt_raw_net_0.38": {
+  "n": 10,
+  "mean": -1.782,
+  "sd": 8.72,
+  "t": -0.65,
+  "wins": 4
+ },
+ "lev10_binance_usd": {
+  "n": 26,
+  "mean": -20.793,
+  "sd": 49.951,
+  "t": -2.12,
+  "wins": 6
+ },
+ "lev10_binance_liquidated": 5,
+ "lev10_walt_usd": {
+  "n": 10,
+  "mean": -23.949,
+  "sd": 74.506,
+  "t": -1.02,
+  "wins": 4
+ },
+ "lev10_walt_liquidated": 4,
+ "void": [],
+ "verdict": "NO",
+ "examples_shorts": [
+  {
+   "id": "N034-NVDA",
+   "pub": "2026-07-06 03:21",
+   "title": "Nvidia's Kyber rack system delayed to 2028 over manufacturing snags",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": -0.47,
+   "raw_short": 0.09
+  },
+  {
+   "id": "N123-SPCX",
+   "pub": "2026-07-17 10:01",
+   "title": "SpaceX continues dropping below IPO price.",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": -0.93,
+   "raw_short": -0.81
+  },
+  {
+   "id": "N193-UBER",
+   "pub": "2026-07-24 20:43",
+   "title": "Waymo reportedly mulling a breakup with Uber",
+   "abnormal_24h_pct": -3.0,
+   "abn_pub": 0.21,
+   "raw_short": -1.08
+  },
+  {
+   "id": "N219-OPENAI",
+   "pub": "2026-07-29 00:15",
+   "title": "OpenAI's Rogue AI Agent Hacked More Than Just Hugging Face",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 1.41,
+   "raw_short": -0.58
+  },
+  {
+   "id": "N230-HIMS",
+   "pub": "2026-07-29 21:30",
+   "title": "FTC sues Hims & Hers, alleging it shared people's health data with Meta and Snap",
+   "abnormal_24h_pct": -4.0,
+   "abn_pub": 6.61,
+   "raw_short": -11.04
+  },
+  {
+   "id": "N231-OPENAI",
+   "pub": "2026-07-30 00:41",
+   "title": "Trump considering AI controls after OpenAI hacking incidents",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": -1.15,
+   "raw_short": -2.73
+  },
+  {
+   "id": "N234-HIMS",
+   "pub": "2026-07-30 13:30",
+   "title": "FTC sues Hims & Hers for allegedly sharing patients' medical data with advertisers Meta and Snap",
+   "abnormal_24h_pct": -4.0,
+   "abn_pub": 6.84,
+   "raw_short": -3.31
+  },
+  {
+   "id": "N305-ORCL",
+   "pub": "2026-08-07 14:12",
+   "title": "'Big Short' Michael Burry Bets Against AI Stars Oracle, Nebius",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 2.32,
+   "raw_short": -0.97
+  },
+  {
+   "id": "N424-SMCI",
+   "pub": "2026-08-24 16:41",
+   "title": "Nvidia senior manager linked to Supermicro scheme smuggling AI servers to China",
+   "abnormal_24h_pct": -3.5,
+   "abn_pub": 7.81,
+   "raw_short": -7.93
+  },
+  {
+   "id": "N669-OPENAI",
+   "pub": "2026-09-24 02:08",
+   "title": "OpenAI's agent hacked Australia's Medicare website, PM Albanese says",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 0.07,
+   "raw_short": 0.6
+  },
+  {
+   "id": "N677-ORCL",
+   "pub": "2026-09-24 18:11",
+   "title": "Oracle sends force majeure notice on its New Mexico Stargate data center",
+   "abnormal_24h_pct": -3.0,
+   "abn_pub": -0.93,
+   "raw_short": 0.88
+  },
+  {
+   "id": "N691-OPENAI",
+   "pub": "2026-09-27 02:45",
+   "title": "OpenAI halts training of latest models as reports mount of AI agents going rogue",
+   "abnormal_24h_pct": -6.0,
+   "abn_pub": 1.21,
+   "raw_short": -0.67
+  },
+  {
+   "id": "N699-MDB",
+   "pub": "2026-09-28 12:46",
+   "title": "Meta hires MongoDB CEO CJ Desai for enterprise unit",
+   "abnormal_24h_pct": -6.0,
+   "abn_pub": -0.13,
+   "raw_short": -1.36
+  },
+  {
+   "id": "N708-OURA",
+   "pub": "2026-09-29 13:28",
+   "title": "Smart Ring Maker Oura Is Postponing Its IPO After AI Risk Warning",
+   "abnormal_24h_pct": -6.0,
+   "abn_pub": 0.28,
+   "raw_short": -0.45
+  },
+  {
+   "id": "N853-CRWV",
+   "pub": "2026-10-16 10:19",
+   "title": "CoreWeave: A look inside the $52 billion debt and lease hole the company needs to beat",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": -5.02,
+   "raw_short": 6.83
+  },
+  {
+   "id": "N876-CRWV",
+   "pub": "2026-10-19 21:28",
+   "title": "CoreWeave's debt is becoming the whole AI industry's problem",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 4.27,
+   "raw_short": -5.38
+  },
+  {
+   "id": "N891-OPENAI",
+   "pub": "2026-10-21 07:03",
+   "title": "OpenAI's most powerful AI models disabled their own safety monitoring",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 1.76,
+   "raw_short": -0.87
+  },
+  {
+   "id": "N903-NET",
+   "pub": "2026-10-22 10:01",
+   "title": "The PHP2Shell exploit hit Cloudflare hard.",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": 3.45,
+   "raw_short": -3.27
+  },
+  {
+   "id": "N976-OPENAI",
+   "pub": "2026-10-31 16:08",
+   "title": "OpenAI slashes funding target by $10 billion amid tech rout: FT",
+   "abnormal_24h_pct": -3.0,
+   "abn_pub": 1.18,
+   "raw_short": -1.41
+  },
+  {
+   "id": "N1003-SHOP",
+   "pub": "2026-11-03 15:15",
+   "title": "Shopify Q3 2026 earnings: Revenue, GMV miss estimates",
+   "abnormal_24h_pct": -7.0,
+   "abn_pub": 2.85,
+   "raw_short": -4.51
+  },
+  {
+   "id": "N1026-WEN",
+   "pub": "2026-11-05 12:13",
+   "title": "Wendy's rejects takeover proposal from Nelson Peltz's Trian",
+   "abnormal_24h_pct": -4.0,
+   "abn_pub": 8.09,
+   "raw_short": -0.67
+  },
+  {
+   "id": "N1058-CRWV",
+   "pub": "2026-11-10 15:01",
+   "title": "CoreWeave earnings: Debt and AI spending in focus",
+   "abnormal_24h_pct": -5.0,
+   "abn_pub": 15.45,
+   "raw_short": -22.34
+  },
+  {
+   "id": "N1070-NVDA",
+   "pub": "2026-11-12 00:30",
+   "title": "Nvidia's board preparing to oust CEO Jensen Huang, sources say",
+   "abnormal_24h_pct": -5.0,
+   "abn_pub": 3.96,
+   "raw_short": -4.99
+  },
+  {
+   "id": "N1074-NBIS",
+   "pub": "2026-11-12 12:30",
+   "title": "Nebius Q3 earnings report 2026",
+   "abnormal_24h_pct": -3.0,
+   "abn_pub": -11.61,
+   "raw_short": -0.83
+  },
+  {
+   "id": "N1079-SMCI",
+   "pub": "2026-11-12 20:01",
+   "title": "Before Megaspeed, there was Supermicro: The other Nvidia partner tied to China chip smuggling—and to Jensen Huang",
+   "abnormal_24h_pct": -2.5,
+   "abn_pub": -1.68,
+   "raw_short": 2.22
+  },
+  {
+   "id": "N1159-AMD",
+   "pub": "2026-11-19 16:24",
+   "title": "AMD falls on short-seller report of alleged China exposure",
+   "abnormal_24h_pct": -3.5,
+   "abn_pub": -6.01,
+   "raw_short": 10.51
+  }
+ ]
+}
