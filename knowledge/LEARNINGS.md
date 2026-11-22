@@ -88,6 +88,11 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - Claude predicted the 24-hour move for 1,161 negative headlines before any price was fetched (commit 764fc74 before the price step).
   - Its 26 predicted drops fell ≥ 2% in 11.5% of cases, the same as random times (12%). Shorting them lost 2.2% net a trade (t −2.3), and at 10x $21 per $100.
   - One price word slipped through the headline filter ("AMD falls on short-seller report"; the pattern lacked "falls"). It was 1 of 26 shorts, and that short won.
+- **Dev screen, family M, 2026-11-22 (strategy 24): the same blind predictions by Gemini 4 Neon. NO, and no clear difference from Claude.**
+  - Daniel asked to swap the model through Cursor. Neon (medium effort, no tools) judged 367 of v3's headlines in 10 batches after a leak probe showed it knows nothing after March 2026.
+  - Its 22 predicted drops fell ≥ 2% in 22.7% of cases against 12% (z 1.55, short of 2). Shorting them lost 1.45% net a trade (t −2.1).
+  - On the 140 headlines that did move ≥ 2%, Neon called 10 right and Claude 7 (McNemar p 0.51); the two picked the same direction on 82% of headlines.
+  - Lesson: two frontier models read headlines alike, and neither beats the market's 24-hour reaction. A model comparison is cheap through Cursor (11 calls, about 15 minutes, no Claude tokens), so later LLM-judgment screens can include a second model at little cost.
 
 ## Method rules that worked (reuse them)
 

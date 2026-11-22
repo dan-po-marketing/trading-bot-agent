@@ -1,0 +1,68 @@
+{
+ "headlines": 367,
+ "checked": 367,
+ "unscored": 0,
+ "neon": {
+  "predicted_down": {
+   "n": 22,
+   "hit": 0.227,
+   "base": 0.12,
+   "z": 1.55
+  },
+  "predicted_up": {
+   "n": 21,
+   "hit": 0.238,
+   "base": 0.119
+  },
+  "spearman": -0.035,
+  "shorts_hedged_net": {
+   "n": 22,
+   "mean": -1.447,
+   "t": -2.08,
+   "wins": 7
+  },
+  "shorts_raw_net": {
+   "n": 22,
+   "mean": -1.055,
+   "t": -1.15,
+   "wins": 8
+  }
+ },
+ "claude_same_headlines": {
+  "predicted_down": {
+   "n": 18,
+   "hit": 0.167,
+   "base": 0.12,
+   "z": 0.61
+  },
+  "predicted_up": {
+   "n": 20,
+   "hit": 0.2,
+   "base": 0.119
+  },
+  "spearman": -0.102,
+  "shorts_hedged_net": {
+   "n": 18,
+   "mean": -2.622,
+   "t": -2.0,
+   "wins": 5
+  },
+  "shorts_raw_net": {
+   "n": 18,
+   "mean": -2.417,
+   "t": -1.48,
+   "wins": 4
+  }
+ },
+ "paired_on_moves": {
+  "headlines_moved_2pct": 140,
+  "neon_right": 10,
+  "claude_right": 7,
+  "only_neon": 6,
+  "only_claude": 3,
+  "mcnemar_p": 0.5078
+ },
+ "agreement_direction": 0.82,
+ "verdict_neon": "NO",
+ "verdict_difference": "NO CLEAR DIFFERENCE"
+}

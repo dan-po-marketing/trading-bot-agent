@@ -46,7 +46,7 @@ def main():
     ids = [x["id"] for b in sub["batches"] for x in b]
     neon = {json.loads(l)["id"]: json.loads(l) for l in open(HERE / "predictions.jsonl")}
     chk = {json.loads(l)["id"]: json.loads(l) for l in open(HERE.parent / "v3" / "checked.jsonl")}
-    unscored = [i for i in ids if neon.get(i, {}).get("unscored", True)]
+    unscored = [i for i in ids if i not in neon or neon[i].get("unscored")]
     rows = []
     for i in ids:
         if i in unscored or i not in chk:
