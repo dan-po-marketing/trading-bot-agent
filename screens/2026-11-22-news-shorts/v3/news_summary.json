@@ -1,0 +1,90 @@
+{
+ "pool": 1161,
+ "sampled": 1161,
+ "control": 1129,
+ "walt": 741,
+ "outlets": [
+  [
+   "cnbc.com",
+   184
+  ],
+  [
+   "theguardian.com",
+   146
+  ],
+  [
+   "theverge.com",
+   137
+  ],
+  [
+   "businessinsider.com",
+   135
+  ],
+  [
+   "fortune.com",
+   96
+  ],
+  [
+   "engadget.com",
+   87
+  ],
+  [
+   "techcrunch.com",
+   75
+  ],
+  [
+   "bbc.co.uk",
+   59
+  ],
+  [
+   "latimes.com",
+   54
+  ],
+  [
+   "arstechnica.com",
+   38
+  ]
+ ],
+ "tickers": [
+  [
+   "META",
+   114
+  ],
+  [
+   "OPENAI",
+   106
+  ],
+  [
+   "GOOGL",
+   99
+  ],
+  [
+   "AAPL",
+   97
+  ],
+  [
+   "AMZN",
+   91
+  ],
+  [
+   "MSFT",
+   69
+  ],
+  [
+   "NVDA",
+   54
+  ],
+  [
+   "SPCX",
+   53
+  ],
+  [
+   "TSLA",
+   50
+  ],
+  [
+   "NFLX",
+   48
+  ]
+ ]
+}
