@@ -56,7 +56,7 @@ def main():
             bots += 1
             continue
         cids = sorted({r[2] for r in rec["rows"]})
-        gm = {cid: (cache.get(f"gm:{cid}") or None) for cid in cids}
+        gm = {cid: (cache.get(f"gmc:{cid}") or None) for cid in cids}
         stats[w] = score(rec["rows"], gm)
     elig = [w for w, s in stats.items() if s["events"] >= 20 and s["cost"] >= 1000 and s["pnl"] > 0 and s["t"] is not None]
     ranked = sorted(elig, key=lambda w: (-stats[w]["t"], w))

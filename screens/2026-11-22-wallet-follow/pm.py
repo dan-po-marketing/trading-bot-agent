@@ -1,6 +1,6 @@
 """Shared fetchers for screen L1 (PROTOCOL.md). Keyless GETs only, results cached in one SQLite file so a rerun
 after a crash continues where it stopped. Values are zlib-compressed JSON to keep the cache small."""
-import sys, json, re, sqlite3, threading, zlib, pathlib, datetime as dt
+import sys, json, re, sqlite3, threading, zlib, pathlib, urllib.parse, datetime as dt
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
@@ -82,25 +82,27 @@ def market_min(x: dict) -> dict:
             "volume": x.get("volumeNum")}
 
 
-def gamma_lookup(cache: Cache, cids: list[str]) -> dict:
+def gamma_lookup(cache: Cache, cids: list[str], closed_only: bool = False) -> dict:
     """Markets by condition id, cached per id (None when Gamma has no such market). Gamma returns only open
-    markets unless closed=true is sent, so both are asked."""
+    markets unless closed=true is sent, so both are asked; `closed_only` (formation: resolved by 09-30) asks only
+    closed=true and caches under its own key. 100 ids per request: Gamma's page cap, and 150 answers HTTP 414."""
+    pre, states = ("gmc:", ("true",)) if closed_only else ("gm:", ("true", "false"))
     out, todo = {}, []
     for cid in cids:
-        v = cache.get(f"gm:{cid}")
+        v = cache.get(pre + cid)
         if v is not None:
             out[cid] = v or None
         else:
             todo.append(cid)
-    for i in range(0, len(todo), 20):
-        batch = todo[i:i + 20]
+    for i in range(0, len(todo), 100):
+        batch = todo[i:i + 100]
         found = {}
-        for closed in ("true", "false"):
-            q = "&".join(f"condition_ids={b}" for b in batch)
-            for x in c.get(f"{GAMMA}?{q}", closed=closed, limit=100):
+        for closed in states:
+            q = urllib.parse.urlencode([("condition_ids", b) for b in batch] + [("closed", closed), ("limit", 100)])
+            for x in c.get(f"{GAMMA}?{q}"):
                 found[x["conditionId"]] = market_min(x)
         for cid in batch:
-            cache.put(f"gm:{cid}", found.get(cid) or {})
+            cache.put(pre + cid, found.get(cid) or {})
             out[cid] = found.get(cid)
     return out
 

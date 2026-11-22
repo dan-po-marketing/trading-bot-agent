@@ -79,16 +79,16 @@ def main():
     cids = set()
     with cf.ThreadPoolExecutor(W) as ex:
         for i, rec in enumerate(ex.map(wallet_record, pool)):
-            cids |= {r[2] for r in rec["rows"]}
+            cids |= {r[2] for r in rec["rows"] if not pm.excluded(r[6], r[8])}   # excluded series need no lookup
             if i % 250 == 249:
                 log(f"records {i + 1}/{len(pool)}, markets touched {len(cids)}")
     log(f"looking up {len(cids)} markets on Gamma")
     cl = sorted(cids)
-    chunks = [cl[i:i + 200] for i in range(0, len(cl), 200)]
+    chunks = [cl[i:i + 1000] for i in range(0, len(cl), 1000)]
     with cf.ThreadPoolExecutor(4) as ex:
-        for i, _ in enumerate(ex.map(lambda ch: pm.gamma_lookup(cache, ch), chunks)):
+        for i, _ in enumerate(ex.map(lambda ch: pm.gamma_lookup(cache, ch, closed_only=True), chunks)):
             if i % 25 == 24:
-                log(f"gamma {min(len(cl), (i + 1) * 200)}/{len(cl)}")
+                log(f"gamma {min(len(cl), (i + 1) * 1000)}/{len(cl)}")
     log("formation data complete")
 
 
