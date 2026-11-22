@@ -6,8 +6,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 from lab import common as c  # noqa: E402
 
-# Data API v2: 1,000 requests per 10 s per IP (docs.polymarket.com, Data API rate limits) -> 8/s, under 10% of it.
-c.set_rate("data-api.polymarket.com", 8.0)
+# Data API v2: 1,000 requests per 10 s per IP (docs.polymarket.com, Data API rate limits) -> 25/s, a quarter of it.
+c.set_rate("data-api.polymarket.com", 25.0)
 GAMMA = "https://gamma-api.polymarket.com/markets"     # capped at 4/s in lab/common.py (polymarket.md #18)
 DATA = "https://data-api.polymarket.com/v2"
 

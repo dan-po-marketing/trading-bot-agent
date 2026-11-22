@@ -113,5 +113,6 @@ does not, the result is "real, not forward-testable", and the lab does not regis
 - Zero LLM tokens.
 - Time: about 1,000 market tapes plus up to 4,000 wallet records, about 2.4 s a page.
   That is a few hours in the background on the Mac.
-- Data API v2's published limit is 1,000 requests per 10 s; the screen stays at or below 8 per second. Gamma stays at
+- Data API v2's published limit is 1,000 requests per 10 s; the screen stays at or below 25 per second (raised
+  from 8 on 2026-11-23 for the price step; a quarter of the limit). Gamma stays at
   4 per second (`polymarket.md` #18).
