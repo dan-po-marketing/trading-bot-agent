@@ -2,9 +2,9 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 31,
+   "ok_ticks": 32,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-22T08:53:37Z",
+   "last_tick": "2026-11-22T11:36:36Z",
    "metrics": {
     "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
     "day": 3,
@@ -85,9 +85,9 @@
   },
   "E3": {
    "fails_in_row": 0,
-   "ok_ticks": 2,
+   "ok_ticks": 3,
    "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19",
-   "last_tick": "2026-11-22T08:54:07Z",
+   "last_tick": "2026-11-22T11:37:06Z",
    "metrics": {
     "headline": "-0.15% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
     "day": 0,
@@ -141,12 +141,12 @@
    },
    "step": {
     "settled": 0,
-    "processed_hours": 5,
-    "through": "2026-11-22T08:00:00Z",
+    "processed_hours": 3,
+    "through": "2026-11-22T11:00:00Z",
     "markets": 120
    },
    "error": ""
   }
  },
- "last_tick": "2026-11-22T08:54:07Z"
+ "last_tick": "2026-11-22T11:37:06Z"
 }
