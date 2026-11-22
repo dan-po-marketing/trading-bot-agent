@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22T02:45:34Z",
+ "updated": "2026-11-22T03:16:17Z",
  "budget_pct_7d": 9.1,
  "experiments": [
   {
@@ -18,11 +18,11 @@
    "title": "\u0424\u0430\u0432\u043e\u0440\u0438\u0442\u044b \u043c\u0430\u0442\u0447\u0435\u0439 \u043d\u0430 Kalshi, 90\u201398\u00a2",
    "status": "active",
    "family": "E",
-   "headline": null,
-   "day": null,
-   "days": null,
-   "net_pct": null,
-   "control_net_pct": null
+   "headline": "-0.11% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
+   "day": 0,
+   "days": 21,
+   "net_pct": -0.001139050570000005,
+   "control_net_pct": 0.0
   }
  ]
 }

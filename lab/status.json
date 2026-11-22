@@ -2,9 +2,9 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 29,
+   "ok_ticks": 30,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-22T01:39:54Z",
+   "last_tick": "2026-11-22T03:15:45Z",
    "metrics": {
     "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
     "day": 3,
@@ -78,16 +78,77 @@
     "flags": []
    },
    "step": {
-    "processed": 1,
-    "through": "2026-11-21"
+    "processed": 0,
+    "note": "no new complete day"
    },
    "error": ""
   },
   "E3": {
    "fails_in_row": 0,
-   "ok_ticks": 0,
-   "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19"
+   "ok_ticks": 1,
+   "exp_sha": "cd0eda4057b19360be76774a08ddb9a517fa8e432e74aeab2fd690a56f8d7d19",
+   "last_tick": "2026-11-22T03:16:17Z",
+   "metrics": {
+    "headline": "-0.11% \u0437\u0430 0/21 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 4, \u0440\u0435\u0448\u0435\u043d\u043e 0",
+    "day": 0,
+    "days": 21,
+    "units": 0,
+    "net_pct": -0.001139050570000005,
+    "monthly_pct": null,
+    "control_net_pct": 0.0,
+    "t": null,
+    "luck_bar_now": 2.0,
+    "net_stress_pct": -0.002010100370000005,
+    "net_wo_best_pct": -0.0009069686800000039,
+    "best_event": "KXNCAAMBGAME-26NOV22NJITBC",
+    "pnl_by_series": {
+     "KXNCAAMBGAME": -0.48,
+     "KXNFLGAME": -0.66
+    },
+    "positions": 4,
+    "resolved": 0,
+    "win_rate": null,
+    "mean_fill": null,
+    "calibration_gap": null,
+    "t_calibration": null,
+    "open_usd": 80.29,
+    "staked_usd": 80.29,
+    "checkpoint": null,
+    "stage_start": "2026-11-22T02:40:46Z",
+    "stage_end": "2026-12-13T02:40:46Z",
+    "closed_at": null,
+    "dev": {
+     "about": "Development screen of this rule (screens/2026-11-22-kalshi-maker/, rule E), on point-in-time Kalshi candles. Never counts toward the bar. No open-position cap; one void game added from void_check.py.",
+     "window": "2026-10-23..2026-11-21 (29 days, expected game ends)",
+     "positions": 350,
+     "win_rate": 0.951,
+     "avg_price": 0.944,
+     "net_per_usd": 0.0027,
+     "t": 0.21,
+     "net_stress_per_usd": -0.0079,
+     "bank_net_pct": 0.0188,
+     "monthly_pct": 0.0195,
+     "by_series_n": {
+      "KXNCAAMBGAME": 289,
+      "KXNCAAFGAME": 48,
+      "KXNBAGAME": 11,
+      "KXEPLGAME": 2,
+      "KXNHLGAME": 0,
+      "KXNFLGAME": 0
+     }
+    },
+    "flags": []
+   },
+   "step": {
+    "settled": 0,
+    "processed_hours": 1,
+    "through": "2026-11-22T03:00:00Z",
+    "markets": 126,
+    "in_band": 4,
+    "bought": 4
+   },
+   "error": ""
   }
  },
- "last_tick": "2026-11-22T01:39:54Z"
+ "last_tick": "2026-11-22T03:16:17Z"
 }
