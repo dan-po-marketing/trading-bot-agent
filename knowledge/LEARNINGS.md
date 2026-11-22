@@ -111,7 +111,7 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **A lead for wallet-level data** (director probe 2026-11-22, `screens/2026-11-22-kalshi-maker/polygon_probe.py`): `polygon-bor-rpc.publicnode.com` answers `eth_getLogs` keyless from a runner over a 500-block span (about 17 minutes).
     - `polygon-rpc.com` answers 401, `polygon.drpc.org` 400 at 500 blocks, and `1rpc.io/matic` caps the range at 50 blocks.
     - Polymarket's original CTF Exchange (`0x4bFb…982E`) emitted only 64 logs in those 500 blocks, far fewer than Polymarket's trade count. Its current exchange contracts and event signatures still need identifying before family L can be designed.
-- **API behaviours the lab depends on** (director probes 2026-11-18, `experiments/E2-endgame-favourites/dev/`):
+- **API behaviours the lab depends on** (director probes 2026-11-18, `screens/2026-11-18-director-dev/`):
   - **OKX:** `history-candles` includes the running day with `confirm=0`. Settled funding events show up in `funding-rate-history` within the hour. Some coins settle funding hourly or every 4 h.
   - **Polymarket gamma pages:** `/markets` pages hold at most 100 rows. Without a volume filter, deep offsets answer 422 (thousands of 5- and 15-minute markets share end minutes). With `volume_num_min` set, offsets work.
   - **Polymarket gamma row cap** (director probe 2026-11-19, `screens/2026-11-19-endgame-history/probe.py`): one query returns at most 2,100 rows. Offset 2,100 answers 422, with or without `volume_num_min`. List long windows in time slices and split any slice that fills 2,100 rows.

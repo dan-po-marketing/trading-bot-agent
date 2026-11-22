@@ -38,7 +38,7 @@
    "slug": "E3-kalshi-favourites",
    "family": "E",
    "title": "\u0424\u0430\u0432\u043e\u0440\u0438\u0442\u044b \u043c\u0430\u0442\u0447\u0435\u0439 \u043d\u0430 Kalshi, 90\u201398\u00a2",
-   "status": "active",
+   "status": "killed",
    "registered_at": "2026-11-22T02:40:46Z",
    "frozen": {
     "protocol.md": "bc5ecc740b35310e8970b8d365c28617f85ca0116d19b7aa54cf663bbd3bb0ba",
@@ -57,6 +57,11 @@
      "at": "2026-11-22T02:40:46Z",
      "status": "active",
      "reason": "registered"
+    },
+    {
+     "at": "2026-11-22T18:29:47Z",
+     "status": "killed",
+     "reason": "kill: Stopped 2026-11-22: Kalshi serves US residents only, so Daniel cannot trade it; Daniel asked (relayed by his Orchestrator session) not to test what he cannot buy (Walt, Binance, Polymarket). Not a verdict on the idea."
     }
    ]
   }

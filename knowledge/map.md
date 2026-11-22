@@ -12,6 +12,8 @@ The director keeps this file current. Every change to a probability gets one dat
 
 **Rank** = P ÷ weeks. Tokens lower the rank only when the lab's 7-day spend is above 35% of the weekly limit, because forward slot-time, not tokens, is the scarce resource (charter, "Budget"). The rules for choosing the next experiment are in `lab/director.md`.
 
+**Excluded designs** (2026-11-22, Daniel's approval of an outside review, relayed by his Orchestrator session): no more single-feature taker rules on liquid crypto perpetuals or on Polymarket midpoints. Strategies 3-7, 14, 16 and 18-19 already cover them, and taker costs erased every edge they found.
+
 ## Families
 
 | Family | What it bets on | Evidence so far | P | Weeks | Tokens | Status |
@@ -20,11 +22,11 @@ The director keeps this file current. Every change to a probability gets one dat
 | B. Exchange-event trades | Listings, delistings | Underpowered or flipped (8-9) | 2% | 8+ | 0 | parked |
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
 | D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power: an affordable stage (160-360 forecasts) sees only a ≥ 15-20%/$ edge (log 11-19) | 4% | 4-6 | high | candidate |
-| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$. Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21) | 2% | 3 | 0 | E3 (Kalshi favourites, from 11-22) |
+| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$. Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21) | 2% | 3 | 0 | candidate; E3 stopped 11-22 (Kalshi is US-only, Daniel cannot trade it) |
 | F. Locked arbitrage inside one venue | Mispriced baskets and ladders | Check B: none capturable so far (15). The lab's 2-10 h ticks cannot match Check B's 10-minute scan | 2% | 1 | 0 | open; wait for Check B (~11-25) |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
 | H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. OKX top-30 funding averaged 0-15% APR in Oct-Nov 2026; the bar needs about 90% APR on notional | 3% | 3 | 0 | E1 |
-| I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`E2-endgame-favourites/dev/`), below | 1% | 3 | 0 | parked |
+| I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
 | J. Volatility risk premium | Implied volatility above realized; sell delta-hedged crypto options | 1-day BTC straddles dev-dead (17): 1-day IV 37.6% against 41.0% realized over a year, −0.27% of notional a day. Longer tenors give too few units for a 42-day stage | 2% | 4 | 0 | candidate |
 | K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Kalshi sports, bid on the favourite side with trade-through fills (20): dev-dead, −3.2%/$ (t −1.64); the maker kept about 2.8¢ a dollar over a taker, but fills came as prices fell. Polymarket rewards untested; its paper fills still cannot be simulated honestly | 3% | 4 | 0 | candidate |
 | L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Untested. From GitHub runners, Polymarket `data-api` and `lb-api` answer 410 and Goldsky's public subgraphs 429 (2026-11-18) | 5% | 3 | 0 | blocked: no wallet data |
@@ -36,7 +38,7 @@ The director keeps this file current. Every change to a probability gets one dat
 - 2026-11-18: map created from strategies 1-15. H chosen for E1: the highest P among compute-only families, a first verdict within 3 weeks, and a family the lab has never tested. Of the families above, D is the only one that tests Claude's own judgment where the literature says it can win.
 - 2026-11-18 (director): **H 10% → 3%.**
   - E1's development replay (09-01..11-14): funding $9.86 against fees $43.93, net −3.25%. The all-coins book collected about 1.5-3% APR, depending on the 75-day window.
-  - Per-coin OKX funding on the 30 most liquid shared coins averaged 0-15% APR from 10-02 to 11-17 (`E2-endgame-favourites/dev/feasibility.py`). A vendor report puts the venue-average at about 2.8% APR in Jun-Jul 2026.
+  - Per-coin OKX funding on the 30 most liquid shared coins averaged 0-15% APR from 10-02 to 11-17 (`screens/2026-11-18-director-dev/feasibility.py`). A vendor report puts the venue-average at about 2.8% APR in Jun-Jul 2026.
   - At 1.5 capital per notional, +5% a month needs about 90% APR on notional before fees, so H passes only if funding regimes turn sharply within weeks.
 - 2026-11-18 (director): **I 6% → 1%, parked.**
   - Top-30 coins on OKX, Gate and Hyperliquid, 47 days: Hyperliquid paid +2.3% APR more than OKX on average, with a mean absolute gap of about 6% APR. A top-5 pair book netted −2.3% a month. Even perfect next-day foresight grossed only about 1.5% a month on notional, before costs.
@@ -48,7 +50,7 @@ The director keeps this file current. Every change to a probability gets one dat
   - Supply measured with E2's code: 109 markets in the end-game band, 72 bought at the first tick.
   - Weeks is 4 because E2's power calculation needs a 28-day stage.
 - 2026-11-18 (director): **G 3% → 2%.** Polymarket's taker fees (since 2026-03-30; sports and elections 0.05 × p(1 − p)) plus Kalshi's (0.07 × p(1 − p)) mean a locked cross-venue pair at mid prices must clear about 3¢ before any profit, roughly double the threshold when Polymarket had no fees. A pass may still not be deployable for Daniel (Kalshi is US-only).
-- 2026-11-18 (director): **L stays 5% but is blocked.** No keyless source of wallet-level trades answered from a GitHub runner (`E2-endgame-favourites/dev/wallet_data_probe.py`).
+- 2026-11-18 (director): **L stays 5% but is blocked.** No keyless source of wallet-level trades answered from a GitHub runner (`screens/2026-11-18-director-dev/wallet_data_probe.py`).
 - 2026-11-18 (director), ranking for E2:
   - F 2.0 fails the units check: Check B found nothing capturable at 10-minute scans, and the lab sees 3-5 snapshots a day. L 1.67 fails the data rule.
   - E was ranked at the map's 2-3 weeks (6% ÷ 2.5 = 2.4), clear of G (1.5) and D (1.4), and chosen.
@@ -111,3 +113,7 @@ The director keeps this file current. Every change to a probability gets one dat
   - **The result:** Claude shorted 21 (+0.3% net, t 0.2) and its forecasts barely ranked outcomes (Spearman 0.05). Stories it called bad (258) were followed by the stock beating QQQ, −0.8% for a short (t −2.3), about the same as random times for these names (placebo −0.65%), so bad headlines on these names carried no drift.
   - **Leverage:** at 10x, 7 of the 10 Walt-name shorts were liquidated (Walt's 6% maintenance gives a +4% stop).
   - **Reusable:** GDELT raw GKG files (headline, outlet, tone, 15-minute time) answer from runners and the Mac without limits; the DOC API answered 429 to 13 of 15 requests. Binance stock perps trade around the clock; `fapi` answers 451 on US runners, `data.binance.vision` answers 200. A no-tool Opus call on 40 headlines costs about $0.024.
+- 2026-11-22 (interactive session, Daniel's approval of an outside review, relayed by his Orchestrator session): **E3 stopped; excluded designs recorded.**
+  - E3 (Kalshi sports favourites) was killed after one day. Kalshi serves US residents only, and Daniel asked not to test what he cannot buy (Walt, Binance, Polymarket). This is not a verdict on the idea, and N counts E3.
+  - No more single-feature taker rules on liquid crypto perpetuals or Polymarket midpoints (see the rule under the header).
+  - E2's orphaned folder is gone; its development scripts moved to `screens/2026-11-18-director-dev/`.
