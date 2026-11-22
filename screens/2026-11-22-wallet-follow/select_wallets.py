@@ -46,9 +46,12 @@ def score(rows, gm):
 
 def main():
     pool = cache.get("pool")
-    stats, bots = {}, 0
+    stats, bots, failed = {}, 0, 0
     for w in pool:
         rec = cache.get(f"rec:{w}")
+        if rec.get("error"):
+            failed += 1
+            continue
         if not rec["complete"]:
             bots += 1
             continue
@@ -60,7 +63,7 @@ def main():
     followed = ranked[:50]
     control = random.Random(pm.SEED_CONTROL).sample(ranked[100:], min(50, max(0, len(ranked) - 100)))
     out = {"written": "selection from fills up to 2026-09-30 23:59:59 UTC only; no later trade was requested",
-           "pool": len(pool), "bots_over_20k_fills": bots, "scored": len(stats), "eligible": len(elig),
+           "pool": len(pool), "bots_over_20k_fills": bots, "record_request_failed": failed, "scored": len(stats), "eligible": len(elig),
            "followed": [{"wallet": w, **stats[w]} for w in followed],
            "control": [{"wallet": w, **stats[w]} for w in control]}
     OUT.write_text(json.dumps(out, indent=1) + "\n")

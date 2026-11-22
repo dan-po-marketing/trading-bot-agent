@@ -53,8 +53,11 @@ def wallet_record(w: str) -> dict:
     k = f"rec:{w}"
     v = cache.get(k)
     if v is None:
-        rows, complete = pm.walk_trades(20, user=w, taker_only="false", start=pm.F_START, end=pm.F_END)
-        v = {"complete": complete, "rows": [r[1:] for r in rows] if complete else [], "n": len(rows)}
+        try:
+            rows, complete = pm.walk_trades(20, user=w, taker_only="false", start=pm.F_START, end=pm.F_END)
+            v = {"complete": complete, "rows": [r[1:] for r in rows] if complete else [], "n": len(rows)}
+        except pm.c.Transient as e:          # 3 attempts failed: excluded and counted (PROTOCOL.md)
+            v = {"complete": False, "rows": [], "n": None, "error": str(e)[:120]}
         cache.put(k, v)
     return v
 

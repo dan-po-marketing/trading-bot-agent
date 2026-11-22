@@ -42,6 +42,8 @@ containing `updown` or `up-or-down`, or a title containing "Up or Down"), becaus
 **Each pool wallet's formation record.**
 - `/v2/trades?user=W&taker_only=false&start=2026-07-01&end=2026-09-30 23:59:59`, up to 20 pages of 1,000.
 - A wallet with more than 20,000 fills in the window is excluded: an automated market maker that cannot be followed.
+- A wallet whose record request still fails after 3 attempts (timeouts; added 2026-11-23 during the download, before
+  any scoring) is excluded and counted in `wallets.json`.
 - PnL per wallet and market, for markets resolved by 2026-09-30 and not in the excluded series (any volume): sell
   proceeds − buy cost + net shares × payout. Payout per token comes from Gamma's `clobTokenIds` and `outcomePrices`.
   Splits and merges cancel out of this formula, and fees are ignored here.
