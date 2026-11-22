@@ -1,0 +1,2963 @@
+{
+ "seed": 20261125,
+ "cap_per_company": 10,
+ "n": 367,
+ "batches": [
+  [
+   {
+    "id": "N018-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-07-03 05:02",
+    "domain": "latimes.com",
+    "title": "Woman pregnant with twins dies in Apple Valley crash"
+   },
+   {
+    "id": "N631-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-09-18 17:57",
+    "domain": "bbc.com",
+    "title": "JP Morgan struggling to forecast oil prices due to US-Iran war"
+   },
+   {
+    "id": "N296-SNOW",
+    "ticker": "SNOW",
+    "name": "Snowflake Inc.",
+    "pub": "2026-08-06 16:42",
+    "domain": "techcrunch.com",
+    "title": "Hacker pleads guilty to stealing data from more than 165 Snowflake customers"
+   },
+   {
+    "id": "N426-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-08-24 20:13",
+    "domain": "latimes.com",
+    "title": "Former child actor sues Disney, alleges repeated rapes during filming"
+   },
+   {
+    "id": "N130-GME",
+    "ticker": "GME",
+    "name": "GameStop Corp.",
+    "pub": "2026-07-17 20:20",
+    "domain": "theverge.com",
+    "title": "To GameStop, discs dying \"doesn't matter,\" says CEO."
+   },
+   {
+    "id": "N430-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-08-25 09:51",
+    "domain": "theverge.com",
+    "title": "Sony Xperia 10 VIII: Same specs, new price."
+   },
+   {
+    "id": "N831-ASML",
+    "ticker": "ASML",
+    "name": "ASML Holding N.V.",
+    "pub": "2026-10-14 09:53",
+    "domain": "fortune.com",
+    "title": "Europe, U.S. futures rise as semiconductor supplier ASML beats expectations"
+   },
+   {
+    "id": "N342-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-08-13 09:00",
+    "domain": "cnbc.com",
+    "title": "Inside SK Hynix's $720 billion bet to build enough memory for AI"
+   },
+   {
+    "id": "N1137-HIMS",
+    "ticker": "HIMS",
+    "name": "Hims & Hers Health, Inc.",
+    "pub": "2026-11-18 14:02",
+    "domain": "cnbc.com",
+    "title": "Hims & Hers launches Peptides+ treatments"
+   },
+   {
+    "id": "N783-XOM",
+    "ticker": "XOM",
+    "name": "ExxonMobil Holdings Corporation",
+    "pub": "2026-10-08 14:04",
+    "domain": "arstechnica.com",
+    "title": "ExxonMobil's own scientists doubted climate fixes the company hyped"
+   },
+   {
+    "id": "N615-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-09-17 18:42",
+    "domain": "wired.com",
+    "title": "The AI Slowdown Debate Crashed Salesforce's Party"
+   },
+   {
+    "id": "N699-MDB",
+    "ticker": "MDB",
+    "name": "MongoDB, Inc.",
+    "pub": "2026-09-28 12:46",
+    "domain": "cnbc.com",
+    "title": "Meta hires MongoDB CEO CJ Desai for enterprise unit"
+   },
+   {
+    "id": "N1041-CSCO",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "pub": "2026-11-07 12:45",
+    "domain": "theguardian.com",
+    "title": "A 'customer success story': leaked documents show Cisco doubled down on Israeli military deals during Gaza war | Israel-Gaza war"
+   },
+   {
+    "id": "N766-GTLB",
+    "ticker": "GTLB",
+    "name": "GitLab Inc.",
+    "pub": "2026-10-06 09:47",
+    "domain": "businessinsider.com",
+    "title": "Nike, Meta, GitLab Announced Layoffs Before Workers Knew Who'd Be Cut"
+   },
+   {
+    "id": "N411-TTWO",
+    "ticker": "TTWO",
+    "name": "Take-Two Interactive Software, Inc.",
+    "pub": "2026-08-21 20:47",
+    "domain": "engadget.com",
+    "title": "Take-Two Subpoenas Discord And Microsoft In Hunt For GTA VI Leaker"
+   },
+   {
+    "id": "N823-BSP",
+    "ticker": "BSP",
+    "name": "Bending Spoons S.p.A.",
+    "pub": "2026-10-13 16:35",
+    "domain": "theverge.com",
+    "title": "Bending Spoons lays off Airtable staff one month after acquiring it."
+   },
+   {
+    "id": "N1152-ANT",
+    "ticker": "ANT",
+    "name": "Anthropic, PBC",
+    "pub": "2026-11-19 12:00",
+    "domain": "npr.org",
+    "title": "AI giant Anthropic raises more than $100 billion in record-setting IPO"
+   },
+   {
+    "id": "N107-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-07-15 18:06",
+    "domain": "techcrunch.com",
+    "title": "SpaceX slips below its $135 IPO price ahead of Starship launch"
+   },
+   {
+    "id": "N956-BAC",
+    "ticker": "BAC",
+    "name": "Bank of America Corporation",
+    "pub": "2026-10-29 12:00",
+    "domain": "cnbc.com",
+    "title": "Warren urges DOJ probe of Bank of America money laundering"
+   },
+   {
+    "id": "N813-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-10-12 14:56",
+    "domain": "cnbc.com",
+    "title": "McDonald's chicken and beverage growth faces rivals"
+   },
+   {
+    "id": "N868-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-10-18 15:31",
+    "domain": "latimes.com",
+    "title": "Netflix reports box office numbers for first time with 'La Bola Negra'"
+   },
+   {
+    "id": "N363-PYPL",
+    "ticker": "PYPL",
+    "name": "PayPal Holdings, Inc.",
+    "pub": "2026-08-14 22:43",
+    "domain": "techcrunch.com",
+    "title": "Talks to sell PayPal to Stripe and Advent are heating up"
+   },
+   {
+    "id": "N1042-EBAY",
+    "ticker": "EBAY",
+    "name": "eBay Inc.",
+    "pub": "2026-11-08 10:44",
+    "domain": "bbc.co.uk",
+    "title": "Vinted and eBay could be included in under-16 social media ban, minister says"
+   },
+   {
+    "id": "N198-QCOM",
+    "ticker": "QCOM",
+    "name": "QUALCOMM Incorporated",
+    "pub": "2026-07-25 15:44",
+    "domain": "engadget.com",
+    "title": "Qualcomm Is Reportedly Planning To Raise Processor Prices By The End Of The Summer"
+   },
+   {
+    "id": "N481-TER",
+    "ticker": "TER",
+    "name": "Teradyne, Inc.",
+    "pub": "2026-08-31 22:55",
+    "domain": "cnbc.com",
+    "title": "Cramer's lightning round: 'I think Teradyne is right here'"
+   },
+   {
+    "id": "N786-ADBE",
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pub": "2026-10-08 15:42",
+    "domain": "techcrunch.com",
+    "title": "US bars Microsoft, Adobe, and major IT firms from green card program for skilled foreign workers"
+   },
+   {
+    "id": "N1119-BRKB",
+    "ticker": "BRKB",
+    "name": "Berkshire Hathaway Inc.",
+    "pub": "2026-11-16 22:22",
+    "domain": "cnbc.com",
+    "title": "Berkshire Hathaway raised its stake in Delta Air in the third quarter"
+   },
+   {
+    "id": "N1080-CBRS",
+    "ticker": "CBRS",
+    "name": "Cerebras Systems Inc.",
+    "pub": "2026-11-12 21:07",
+    "domain": "cnbc.com",
+    "title": "Cerebras Systems (CBRS) Q3 earnings report 2026"
+   },
+   {
+    "id": "N187-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-07-24 11:00",
+    "domain": "nbcnews.com",
+    "title": "New tariffs on U.S. trade partners and experts divided on OpenAI hack: Morning Rundown"
+   },
+   {
+    "id": "N039-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-07-06 15:18",
+    "domain": "bbc.co.uk",
+    "title": "Microsoft cuts 4,800 jobs and shrinks Xbox in 'significant restructure'"
+   },
+   {
+    "id": "N153-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-07-21 11:35",
+    "domain": "cnbc.com",
+    "title": "Novo Nordisk sues Eli Lilly over GLP-1 ads"
+   },
+   {
+    "id": "N917-MRNA",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "pub": "2026-10-23 15:23",
+    "domain": "cnbc.com",
+    "title": "Moderna, Merck's cancer vaccine data a major advancement"
+   },
+   {
+    "id": "N884-NKE",
+    "ticker": "NKE",
+    "name": "NIKE, Inc.",
+    "pub": "2026-10-20 10:32",
+    "domain": "fortune.com",
+    "title": "Why Nike may ditch Converse"
+   },
+   {
+    "id": "N809-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-10-12 05:17",
+    "domain": "bbc.co.uk",
+    "title": "Regional policing unit drops controversial Palantir AI technology"
+   },
+   {
+    "id": "N1076-ASTS",
+    "ticker": "ASTS",
+    "name": "AST SpaceMobile, Inc.",
+    "pub": "2026-11-12 18:28",
+    "domain": "arstechnica.com",
+    "title": "Building a rocket is hard. AST SpaceMobile thinks it's \"simple.\""
+   },
+   {
+    "id": "N543-BE",
+    "ticker": "BE",
+    "name": "Bloom Energy Corporation",
+    "pub": "2026-09-08 20:22",
+    "domain": "cnbc.com",
+    "title": "Bloom Energy is trading more options than SpaceX"
+   },
+   {
+    "id": "N435-NOK",
+    "ticker": "NOK",
+    "name": "Nokia Oyj",
+    "pub": "2026-08-25 19:40",
+    "domain": "theverge.com",
+    "title": "Nokia's new dumbphone doubles as a smartphone charger."
+   },
+   {
+    "id": "N912-NET",
+    "ticker": "NET",
+    "name": "Cloudflare, Inc.",
+    "pub": "2026-10-23 09:00",
+    "domain": "businessinsider.com",
+    "title": "Cloudflare, Vercel Leaders Caution Against AI Cyber Panic"
+   },
+   {
+    "id": "N1003-SHOP",
+    "ticker": "SHOP",
+    "name": "Shopify Inc.",
+    "pub": "2026-11-03 15:15",
+    "domain": "cnbc.com",
+    "title": "Shopify Q3 2026 earnings: Revenue, GMV miss estimates"
+   },
+   {
+    "id": "N154-NVO",
+    "ticker": "NVO",
+    "name": "Novo Nordisk A/S",
+    "pub": "2026-07-21 13:47",
+    "domain": "bbc.co.uk",
+    "title": "Ozempic-maker Novo Nordisk sues rival Eli Lilly, accusing it of false advertising"
+   },
+   {
+    "id": "N558-BX",
+    "ticker": "BX",
+    "name": "Blackstone Inc.",
+    "pub": "2026-09-10 09:41",
+    "domain": "businessinsider.com",
+    "title": "Blackstone Is Breaking up With Bumble - Business Insider"
+   },
+   {
+    "id": "N190-RIVN",
+    "ticker": "RIVN",
+    "name": "Rivian Automotive, Inc.",
+    "pub": "2026-07-24 15:16",
+    "domain": "techcrunch.com",
+    "title": "Rivian sues the US government for 'full refund' of Trump tariffs"
+   },
+   {
+    "id": "N810-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-10-12 08:27",
+    "domain": "cnbc.com",
+    "title": "Intel, Broadcom CEOs warn capital crunch could become AI bottleneck"
+   },
+   {
+    "id": "N161-TSM",
+    "ticker": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "pub": "2026-07-22 05:00",
+    "domain": "cnbc.com",
+    "title": "Trump's push for American-made AI chips hits TSMC's margins"
+   },
+   {
+    "id": "N1009-CRWD",
+    "ticker": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "pub": "2026-11-03 19:35",
+    "domain": "cnbc.com",
+    "title": "CrowdStrike launches AI kill switch to control internal agents"
+   },
+   {
+    "id": "N1026-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-11-05 12:13",
+    "domain": "cnbc.com",
+    "title": "Wendy's rejects takeover proposal from Nelson Peltz's Trian"
+   },
+   {
+    "id": "N865-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-10-18 09:39",
+    "domain": "businessinsider.com",
+    "title": "Costco Price Tracker: Mostly Steady, but Big Hikes on Oil and Protein"
+   },
+   {
+    "id": "N905-MRK",
+    "ticker": "MRK",
+    "name": "Merck & Co., Inc.",
+    "pub": "2026-10-22 11:00",
+    "domain": "fortune.com",
+    "title": "Merck Animal Health SVP: to promote human health, invest in protecting animals"
+   },
+   {
+    "id": "N355-RKLB",
+    "ticker": "RKLB",
+    "name": "Rocket Lab Corporation",
+    "pub": "2026-08-14 11:00",
+    "domain": "arstechnica.com",
+    "title": "Rocket Report: Rocket Lab shows off its flexibility; Blue Origin's two-pad plan"
+   },
+   {
+    "id": "N930-AMD",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "pub": "2026-10-26 19:38",
+    "domain": "cnbc.com",
+    "title": "As AI becomes more fractured, one names stands out: AMD"
+   },
+   {
+    "id": "N731-AVGO",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "pub": "2026-10-01 12:20",
+    "domain": "cnbc.com",
+    "title": "Broadcom to lend Anthropic up to $42 billion to lease its chips, filing says"
+   },
+   {
+    "id": "N876-CRWV",
+    "ticker": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "pub": "2026-10-19 21:28",
+    "domain": "theverge.com",
+    "title": "CoreWeave's debt is becoming the whole AI industry's problem"
+   },
+   {
+    "id": "N168-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-07-22 23:47",
+    "domain": "techcrunch.com",
+    "title": "After shocking quarter, IBM insists that AI isn't killing the mainframe"
+   },
+   {
+    "id": "N206-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-27 17:20",
+    "domain": "fortune.com",
+    "title": "Users seemingly private conversations with Anthropic's Claude showed up in Google search results"
+   },
+   {
+    "id": "N657-COIN",
+    "ticker": "COIN",
+    "name": "Coinbase Global, Inc.",
+    "pub": "2026-09-22 15:00",
+    "domain": "fortune.com",
+    "title": "Microsoft and Coinbase help take down 'EvilTokens' phishing network"
+   },
+   {
+    "id": "N472-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-08-31 10:12",
+    "domain": "theverge.com",
+    "title": "Reddit, Roblox, and ChatGPT now targets of EU regulators."
+   },
+   {
+    "id": "N492-PANW",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "pub": "2026-09-01 20:22",
+    "domain": "cnbc.com",
+    "title": "Palo Alto Networks (PANW) Q4 2026 earnings"
+   },
+   {
+    "id": "N680-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-09-25 15:24",
+    "domain": "techcrunch.com",
+    "title": "Tesla finally moves to electrify trucking after a decade of work and delays"
+   },
+   {
+    "id": "N573-HD",
+    "ticker": "HD",
+    "name": "The Home Depot, Inc.",
+    "pub": "2026-09-12 17:24",
+    "domain": "businessinsider.com",
+    "title": "Influencers With 46M Followers Urge Home Depot, Lowe's to Drop Flock"
+   },
+   {
+    "id": "N592-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-09-15 10:28",
+    "domain": "bbc.co.uk",
+    "title": "Meta to report child abuse material directly to Indian authorities"
+   },
+   {
+    "id": "N708-OURA",
+    "ticker": "OURA",
+    "name": "Oura",
+    "pub": "2026-09-29 13:28",
+    "domain": "businessinsider.com",
+    "title": "Smart Ring Maker Oura Is Postponing Its IPO After AI Risk Warning"
+   },
+   {
+    "id": "N446-DKNG",
+    "ticker": "DKNG",
+    "name": "DraftKings Inc.",
+    "pub": "2026-08-27 11:01",
+    "domain": "fortune.com",
+    "title": "Fortune Tech: Meta's record settlement, Nvidia Q2 earnings, DraftKings' co-founder contract"
+   },
+   {
+    "id": "N804-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-10-11 05:00",
+    "domain": "cnbc.com",
+    "title": "Italy's deficit targets raise bond risk, Goldman Sachs warns"
+   },
+   {
+    "id": "N401-SMCI",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "pub": "2026-08-20 20:45",
+    "domain": "fortune.com",
+    "title": "Supermicro investigation clears CEO in $2.5 billion alleged smuggling scheme"
+   },
+   {
+    "id": "N487-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-09-01 13:00",
+    "domain": "theverge.com",
+    "title": "Nvidia's DLSS 5, explained"
+   },
+   {
+    "id": "N847-KO",
+    "ticker": "KO",
+    "name": "The Coca-Cola Company",
+    "pub": "2026-10-15 19:53",
+    "domain": "cnbc.com",
+    "title": "KFC to switch from Pepsi to Coca-Cola in 2027"
+   },
+   {
+    "id": "N677-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-09-24 18:11",
+    "domain": "techcrunch.com",
+    "title": "Oracle sends force majeure notice on its New Mexico Stargate data center"
+   },
+   {
+    "id": "N062-BABA",
+    "ticker": "BABA",
+    "name": "Alibaba Group Holding Limited",
+    "pub": "2026-07-09 22:30",
+    "domain": "cbsnews.com",
+    "title": "Probe of Alibaba unearthed evidence it knowingly let dangerous drugs be sold to U.S. consumers — but DOJ did not prosecute"
+   },
+   {
+    "id": "N1059-GEV",
+    "ticker": "GEV",
+    "name": "GE Vernova Inc.",
+    "pub": "2026-11-10 20:01",
+    "domain": "cnbc.com",
+    "title": "GE Vernova sellers have it all wrong — plus, why Fed rate hike odds are soaring"
+   },
+   {
+    "id": "N873-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-10-19 12:40",
+    "domain": "bbc.co.uk",
+    "title": "Uber wins bid to throw out £340m lawsuits from black cab drivers"
+   },
+   {
+    "id": "N397-MU",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pub": "2026-08-20 11:00",
+    "domain": "cnbc.com",
+    "title": "How Micron's $50 billion Boise buildout is reshaping its hometown"
+   },
+   {
+    "id": "N405-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-08-21 09:50",
+    "domain": "businessinsider.com",
+    "title": "US Consumer Warning Signs: Walmart Earnings, Retail Sales, Job Market"
+   },
+   {
+    "id": "N560-DELL",
+    "ticker": "DELL",
+    "name": "Dell Technologies Inc.",
+    "pub": "2026-09-10 15:09",
+    "domain": "theverge.com",
+    "title": "The Dell XPS 13 is the latest laptop to get a $100 price hike."
+   },
+   {
+    "id": "N958-NOW",
+    "ticker": "NOW",
+    "name": "ServiceNow, Inc.",
+    "pub": "2026-10-29 14:58",
+    "domain": "cnbc.com",
+    "title": "ServiceNow (NOW) earnings Q3 2026"
+   },
+   {
+    "id": "N1038-NBIS",
+    "ticker": "NBIS",
+    "name": "Nebius Group N.V.",
+    "pub": "2026-11-06 23:13",
+    "domain": "cnbc.com",
+    "title": "Cramer: CoreWeave, Nebius earnings test AI data center trade"
+   },
+   {
+    "id": "N051-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-07-08 09:00",
+    "domain": "businessinsider.com",
+    "title": "Amazon Moonraker Project Aims to Make Alexa More Agentic. at a Cost."
+   }
+  ],
+  [
+   {
+    "id": "N1063-BABA",
+    "ticker": "BABA",
+    "name": "Alibaba Group Holding Limited",
+    "pub": "2026-11-11 03:08",
+    "domain": "cnbc.com",
+    "title": "Alibaba announces plans to list T-Head, its Nvidia chip rival"
+   },
+   {
+    "id": "N898-BX",
+    "ticker": "BX",
+    "name": "Blackstone Inc.",
+    "pub": "2026-10-21 22:51",
+    "domain": "techcrunch.com",
+    "title": "Blackstone's Jas Khaira says fears over AI-buildout debt are overblown"
+   },
+   {
+    "id": "N333-CRWV",
+    "ticker": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "pub": "2026-08-12 03:33",
+    "domain": "fortune.com",
+    "title": "CoreWeave CEO Michael Intrator cites 'sold out' capacity and surging backlog for AI infrastructure"
+   },
+   {
+    "id": "N343-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-08-13 09:12",
+    "domain": "fortune.com",
+    "title": "Anthropic plans $2 trillion IPO in October—the largest ever—that will eclipse SpaceX"
+   },
+   {
+    "id": "N606-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-09-16 19:48",
+    "domain": "theverge.com",
+    "title": "Memory chip giant SK Hynix is reportedly in talks with Intel about making chips in the US."
+   },
+   {
+    "id": "N516-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-09-04 12:06",
+    "domain": "nbcnews.com",
+    "title": "FCC asks court to reject Disney lawsuit over ABC TV station licenses"
+   },
+   {
+    "id": "N940-CSCO",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "pub": "2026-10-27 18:21",
+    "domain": "fortune.com",
+    "title": "How Cisco's CMO measures marketing's ROI when a single deal involves 14,500 touchpoints"
+   },
+   {
+    "id": "N522-PYPL",
+    "ticker": "PYPL",
+    "name": "PayPal Holdings, Inc.",
+    "pub": "2026-09-04 19:19",
+    "domain": "latimes.com",
+    "title": "PayPal adds another round of layoffs"
+   },
+   {
+    "id": "N177-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-07-23 15:14",
+    "domain": "businessinsider.com",
+    "title": "Instagram Is Cracking Down on Meta Glasses Creeps"
+   },
+   {
+    "id": "N295-NVO",
+    "ticker": "NVO",
+    "name": "Novo Nordisk A/S",
+    "pub": "2026-08-06 12:31",
+    "domain": "fortune.com",
+    "title": "Weight loss drug Wegovy made Novo Nordisk Europe's most valuable company—finding its next blockbuster drug is proving difficult"
+   },
+   {
+    "id": "N098-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-07-15 05:49",
+    "domain": "businessinsider.com",
+    "title": "SK Hynix's Wild Swings Aren't Only an AI Story"
+   },
+   {
+    "id": "N1002-NKE",
+    "ticker": "NKE",
+    "name": "NIKE, Inc.",
+    "pub": "2026-11-03 14:56",
+    "domain": "bbc.co.uk",
+    "title": "Nike faces religious ban in Libya because it was named after Greek goddess"
+   },
+   {
+    "id": "N886-NET",
+    "ticker": "NET",
+    "name": "Cloudflare, Inc.",
+    "pub": "2026-10-20 16:44",
+    "domain": "cnbc.com",
+    "title": "To AI-proof jobs, think 'build and sell,' says Cloudflare co-founder"
+   },
+   {
+    "id": "N525-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-09-05 17:46",
+    "domain": "engadget.com",
+    "title": "Two More News Organizations Sue OpenAI And Microsoft For Copyright Infringement"
+   },
+   {
+    "id": "N061-AVGO",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "pub": "2026-07-09 20:28",
+    "domain": "arstechnica.com",
+    "title": "Allstate accuses Broadcom of auditing it because it quit VMware, CA"
+   },
+   {
+    "id": "N979-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-10-31 17:37",
+    "domain": "nbcnews.com",
+    "title": "McDonald's must face lawsuit over McRib, judge rules"
+   },
+   {
+    "id": "N427-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-08-24 21:06",
+    "domain": "cnn.com",
+    "title": "Roche, Eli Lilly's Alzheimer's blood test gets FDA clearance"
+   },
+   {
+    "id": "N1090-CRWD",
+    "ticker": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "pub": "2026-11-13 15:26",
+    "domain": "arstechnica.com",
+    "title": "Microsoft's global outage may be worse than Amazon's or CrowdStrike's, expert says"
+   },
+   {
+    "id": "N164-AMD",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "pub": "2026-07-22 14:44",
+    "domain": "theverge.com",
+    "title": "AMD commits up to $5 billion to  Anthropic"
+   },
+   {
+    "id": "N613-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-09-17 15:29",
+    "domain": "cnbc.com",
+    "title": "AI needs to have 'reasonable guidelines,' Palantir's Karp tells CNBC"
+   },
+   {
+    "id": "N424-SMCI",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "pub": "2026-08-24 16:41",
+    "domain": "arstechnica.com",
+    "title": "Nvidia senior manager linked to Supermicro scheme smuggling AI servers to China"
+   },
+   {
+    "id": "N009-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-07-01 23:24",
+    "domain": "nbcnews.com",
+    "title": "Attorney says independent autopsy raises more questions about deadly shooting of 1-year-old outside Mississippi Walmart"
+   },
+   {
+    "id": "N635-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-09-19 00:00",
+    "domain": "theguardian.com",
+    "title": "Uber ordered to pay $40m over death of woman ejected by driver on freeway"
+   },
+   {
+    "id": "N1155-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-11-19 15:17",
+    "domain": "theverge.com",
+    "title": "DistroKid hands over info about AI detection tool to UMG and Sony."
+   },
+   {
+    "id": "N932-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-10-27 03:00",
+    "domain": "cbsnews.com",
+    "title": "LA County rabbi charged with murder after fatal crash at Ventura County Costco gas pumps"
+   },
+   {
+    "id": "N250-RIVN",
+    "ticker": "RIVN",
+    "name": "Rivian Automotive, Inc.",
+    "pub": "2026-07-31 22:00",
+    "domain": "techcrunch.com",
+    "title": "Rivian spinoff Also to start delivering e-bikes after months of delays"
+   },
+   {
+    "id": "N725-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-09-30 17:45",
+    "domain": "theverge.com",
+    "title": "Reddit says it has to cut back access to 'Old Reddit' because of AI bots"
+   },
+   {
+    "id": "N953-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-10-29 08:40",
+    "domain": "nbcnews.com",
+    "title": "Wendy's, struggling with beef prices and growing competition, gets a buyout offer"
+   },
+   {
+    "id": "N1036-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-11-06 15:27",
+    "domain": "theverge.com",
+    "title": "KPop Demon Hunters on 4K Blu-ray costs less than Netflix Premium"
+   },
+   {
+    "id": "N112-TSM",
+    "ticker": "TSM",
+    "name": "Taiwan Semiconductor Manufacturing Company Limited",
+    "pub": "2026-07-16 10:23",
+    "domain": "bbc.com",
+    "title": "TSMC pledges another $100bn to expand US production in Arizona"
+   },
+   {
+    "id": "N066-MU",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pub": "2026-07-10 15:06",
+    "domain": "cnbc.com",
+    "title": "A Micron options trade is a play on SK Hynix listing, Jeff Kilburg says"
+   },
+   {
+    "id": "N834-MRK",
+    "ticker": "MRK",
+    "name": "Merck & Co., Inc.",
+    "pub": "2026-10-14 17:24",
+    "domain": "cnbc.com",
+    "title": "Merck CEO: Cancer vaccine manufacturing time could shrink"
+   },
+   {
+    "id": "N685-KO",
+    "ticker": "KO",
+    "name": "The Coca-Cola Company",
+    "pub": "2026-09-25 20:34",
+    "domain": "cnbc.com",
+    "title": "Coca-Cola hires Rob Gehring from Monster Energy to run its North American operations"
+   },
+   {
+    "id": "N1118-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-11-16 21:41",
+    "domain": "cnbc.com",
+    "title": "JPMorgan Chase experiencing 'technical issue'"
+   },
+   {
+    "id": "N945-DKNG",
+    "ticker": "DKNG",
+    "name": "DraftKings Inc.",
+    "pub": "2026-10-28 12:00",
+    "domain": "cnbc.com",
+    "title": "DraftKings CEO Jason Robins: parents, kids should talk about gambling"
+   },
+   {
+    "id": "N795-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-10-09 14:00",
+    "domain": "theguardian.com",
+    "title": "'This is not an anti-tech town': backlash to datacenter in city once home to IBM | Datacenters – US"
+   },
+   {
+    "id": "N215-EBAY",
+    "ticker": "EBAY",
+    "name": "eBay Inc.",
+    "pub": "2026-07-28 20:31",
+    "domain": "bbc.co.uk",
+    "title": "eBay agrees $56m settlement with bloggers over harassment case"
+   },
+   {
+    "id": "N720-CBRS",
+    "ticker": "CBRS",
+    "name": "Cerebras Systems Inc.",
+    "pub": "2026-09-30 14:30",
+    "domain": "techcrunch.com",
+    "title": "Cerebras Systems' Andrew Feldman joins Disrupt 2026"
+   },
+   {
+    "id": "N1075-COIN",
+    "ticker": "COIN",
+    "name": "Coinbase Global, Inc.",
+    "pub": "2026-11-12 13:44",
+    "domain": "cnbc.com",
+    "title": "Coinbase CEO says industry collaboration can help contain fallout from hacks like Binance breach"
+   },
+   {
+    "id": "N918-NOK",
+    "ticker": "NOK",
+    "name": "Nokia Oyj",
+    "pub": "2026-10-23 18:37",
+    "domain": "cnbc.com",
+    "title": "Ukraine partners with Nokia and ICEYE for Starlink alternative"
+   },
+   {
+    "id": "N817-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-10-12 23:13",
+    "domain": "businessinsider.com",
+    "title": "Elon Musk Calls Waymo Robotaxis 'Pet Destroyers' Says Tesla Has a Fix"
+   },
+   {
+    "id": "N859-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-10-17 02:33",
+    "domain": "bbc.co.uk",
+    "title": "Brazil sees record fall in Amazon deforestation as key election looms"
+   },
+   {
+    "id": "N234-HIMS",
+    "ticker": "HIMS",
+    "name": "Hims & Hers Health, Inc.",
+    "pub": "2026-07-30 13:30",
+    "domain": "techcrunch.com",
+    "title": "FTC sues Hims & Hers for allegedly sharing patients' medical data with advertisers Meta and Snap"
+   },
+   {
+    "id": "N361-BRKB",
+    "ticker": "BRKB",
+    "name": "Berkshire Hathaway Inc.",
+    "pub": "2026-08-14 20:31",
+    "domain": "cnbc.com",
+    "title": "Berkshire Hathaway boosts Alphabet to a top three holding, ups Delta and housing bets"
+   },
+   {
+    "id": "N1123-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-11-17 10:50",
+    "domain": "fortune.com",
+    "title": "Oracle co-CEO says tech made a 'classic mistake' in pitching data centers to the public"
+   },
+   {
+    "id": "N335-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-08-12 14:00",
+    "domain": "cnbc.com",
+    "title": "Google's Pixel 11 puts Gemini at center of AI phone battle with Apple"
+   },
+   {
+    "id": "N1116-BAC",
+    "ticker": "BAC",
+    "name": "Bank of America Corporation",
+    "pub": "2026-11-16 19:38",
+    "domain": "bbc.co.uk",
+    "title": "Outages reported at major US banks including Chase and Bank of America"
+   },
+   {
+    "id": "N942-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-10-28 06:00",
+    "domain": "cnbc.com",
+    "title": "Goldman Sachs: Sovereign debt costs squeeze corporate balance sheets"
+   },
+   {
+    "id": "N453-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-08-28 11:00",
+    "domain": "cnbc.com",
+    "title": "Marc Benioff getting his mojo back as Salesforce lifts AI growth view"
+   },
+   {
+    "id": "N218-NOW",
+    "ticker": "NOW",
+    "name": "ServiceNow, Inc.",
+    "pub": "2026-07-28 23:42",
+    "domain": "businessinsider.com",
+    "title": "ServiceNow Cuts Jobs Amid Global Restructuring and AI Focus"
+   },
+   {
+    "id": "N071-GME",
+    "ticker": "GME",
+    "name": "GameStop Corp.",
+    "pub": "2026-07-11 12:00",
+    "domain": "engadget.com",
+    "title": "Who Needs Scalpers When GameStop Is Marking Up Pokémon Cards By More Than 300 Percent?"
+   },
+   {
+    "id": "N212-ASML",
+    "ticker": "ASML",
+    "name": "ASML Holding N.V.",
+    "pub": "2026-07-28 14:06",
+    "domain": "cnbc.com",
+    "title": "BofA thinks ASML isn't under threat from China"
+   },
+   {
+    "id": "N754-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-10-04 12:00",
+    "domain": "fortune.com",
+    "title": "Nvidia CEO Jensen Huang emerged as the biggest foil to AI doomerism's existential risk to humanity"
+   },
+   {
+    "id": "N104-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-07-15 16:00",
+    "domain": "theverge.com",
+    "title": "OpenAI finally launches hardware… for Codex"
+   },
+   {
+    "id": "N476-GEV",
+    "ticker": "GEV",
+    "name": "GE Vernova Inc.",
+    "pub": "2026-08-31 18:27",
+    "domain": "cnbc.com",
+    "title": "Lilly taps obesity windfall for more M&A. Plus, Elon Musk remarks pull GE Vernova lower"
+   },
+   {
+    "id": "N134-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-18 18:25",
+    "domain": "theverge.com",
+    "title": "Google might not kneecap the Pixel 11a with an old processor"
+   },
+   {
+    "id": "N182-ADBE",
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pub": "2026-07-24 00:15",
+    "domain": "cbsnews.com",
+    "title": "Wildfire burns near Vacaville's Pena Adobe Park"
+   },
+   {
+    "id": "N1145-ANT",
+    "ticker": "ANT",
+    "name": "Anthropic, PBC",
+    "pub": "2026-11-18 21:13",
+    "domain": "nbcnews.com",
+    "title": "Anthropic's IPO will make it worth more than $1 trillion"
+   },
+   {
+    "id": "N1074-NBIS",
+    "ticker": "NBIS",
+    "name": "Nebius Group N.V.",
+    "pub": "2026-11-12 12:30",
+    "domain": "cnbc.com",
+    "title": "Nebius Q3 earnings report 2026"
+   },
+   {
+    "id": "N829-QCOM",
+    "ticker": "QCOM",
+    "name": "QUALCOMM Incorporated",
+    "pub": "2026-10-14 09:42",
+    "domain": "engadget.com",
+    "title": "Qualcomm Wins Lawsuit Against Arm But Will Only Receive Two Bucks"
+   },
+   {
+    "id": "N382-HD",
+    "ticker": "HD",
+    "name": "The Home Depot, Inc.",
+    "pub": "2026-08-18 13:41",
+    "domain": "fortune.com",
+    "title": "Home Depot rides America's housing affordability problem to sales increase on home DIY projects"
+   }
+  ],
+  [
+   {
+    "id": "N220-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-07-29 01:09",
+    "domain": "cnbc.com",
+    "title": "CNBC Daily Open: Iran attacks again, SK Hynix earnings, Japan quake"
+   },
+   {
+    "id": "N537-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-09-08 09:18",
+    "domain": "fortune.com",
+    "title": "Fortune Tech: Tesla Cybercab probe, OpenAI disclosure drama, CTO pay raise"
+   },
+   {
+    "id": "N265-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-08-03 13:30",
+    "domain": "latimes.com",
+    "title": "Walmart's rapid EV charger buildout could reshape where Americans fuel up"
+   },
+   {
+    "id": "N249-COIN",
+    "ticker": "COIN",
+    "name": "Coinbase Global, Inc.",
+    "pub": "2026-07-31 17:21",
+    "domain": "cnbc.com",
+    "title": "Analysts sees Coinbase miss driven by crypto market weakness, not business fundamentals"
+   },
+   {
+    "id": "N1037-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-11-06 16:22",
+    "domain": "cnbc.com",
+    "title": "OpenAI will keep investing in AI data centers despite election results, CFO tells CNBC"
+   },
+   {
+    "id": "N075-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-12 11:45",
+    "domain": "theguardian.com",
+    "title": "'This was a righteous case. A holy war': the lawyer who took on Meta and Google – and won | Social media"
+   },
+   {
+    "id": "N1010-AMD",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "pub": "2026-11-03 20:40",
+    "domain": "cnbc.com",
+    "title": "AMD has been crushed into earnings. Here's one way to trade it"
+   },
+   {
+    "id": "N100-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-07-15 09:56",
+    "domain": "businessinsider.com",
+    "title": "IBM CEO Arvind Krishna Is Facing a Leadership Test"
+   },
+   {
+    "id": "N702-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-09-28 17:30",
+    "domain": "theguardian.com",
+    "title": "Do the British Museum's links with Palantir and BP bring it into disrepute? | British Museum"
+   },
+   {
+    "id": "N999-BX",
+    "ticker": "BX",
+    "name": "Blackstone Inc.",
+    "pub": "2026-11-03 06:36",
+    "domain": "cnbc.com",
+    "title": "More equity needed to fund AI buildout as debt risks grow: Blackstone"
+   },
+   {
+    "id": "N022-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-07-03 16:20",
+    "domain": "theverge.com",
+    "title": "Sony is teasing its first new RX10 superzoom camera in nearly nine years."
+   },
+   {
+    "id": "N741-NKE",
+    "ticker": "NKE",
+    "name": "NIKE, Inc.",
+    "pub": "2026-10-02 11:29",
+    "domain": "cnbc.com",
+    "title": "Nike falls to 13-year low. Analysts say the selling isn't over yet"
+   },
+   {
+    "id": "N936-KO",
+    "ticker": "KO",
+    "name": "The Coca-Cola Company",
+    "pub": "2026-10-27 10:25",
+    "domain": "cnbc.com",
+    "title": "Coca-Cola (KO) Q3 2026 earnings"
+   },
+   {
+    "id": "N277-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-08-04 11:49",
+    "domain": "cnbc.com",
+    "title": "JPMorgan becomes bearish on Nike due to its long turnaround plan"
+   },
+   {
+    "id": "N716-NET",
+    "ticker": "NET",
+    "name": "Cloudflare, Inc.",
+    "pub": "2026-09-30 11:15",
+    "domain": "arstechnica.com",
+    "title": "Cloudflare plans to issue quantum-safe TLS certificates"
+   },
+   {
+    "id": "N659-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-09-22 16:58",
+    "domain": "cnbc.com",
+    "title": "Nvidia options are doing something unusual ahead of two catalysts. Here's how one trader is playing it"
+   },
+   {
+    "id": "N464-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-08-30 12:00",
+    "domain": "cnbc.com",
+    "title": "He beat Big Tobacco. Will the same playbook work against Meta and social media?"
+   },
+   {
+    "id": "N830-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-10-14 09:45",
+    "domain": "theguardian.com",
+    "title": "Netflix's Mike Tyson docuseries offers an incomplete portrait of a troubling figure  | Documentary"
+   },
+   {
+    "id": "N036-BABA",
+    "ticker": "BABA",
+    "name": "Alibaba Group Holding Limited",
+    "pub": "2026-07-06 10:09",
+    "domain": "engadget.com",
+    "title": "Alibaba Gets A Reprieve From US Chinese Military Ban"
+   },
+   {
+    "id": "N885-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-10-20 12:31",
+    "domain": "bbc.co.uk",
+    "title": "Uber driver cleared of murdering vomiting passenger in Essex"
+   },
+   {
+    "id": "N253-NOW",
+    "ticker": "NOW",
+    "name": "ServiceNow, Inc.",
+    "pub": "2026-08-01 10:00",
+    "domain": "latimes.com",
+    "title": "ServiceNow cuts nearly 300 jobs in Silicon Valley"
+   },
+   {
+    "id": "N962-RIVN",
+    "ticker": "RIVN",
+    "name": "Rivian Automotive, Inc.",
+    "pub": "2026-10-29 20:03",
+    "domain": "cnbc.com",
+    "title": "Rivian (RIVN) earnings Q3 2026"
+   },
+   {
+    "id": "N186-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-07-24 10:16",
+    "domain": "cnbc.com",
+    "title": "Novo Nordisk looks to block Eli Lilly weight-loss drug ads"
+   },
+   {
+    "id": "N773-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-10-07 10:55",
+    "domain": "businessinsider.com",
+    "title": "SpaceX Calls Out Other Satellite Operators for Nearly Hitting Starlink"
+   },
+   {
+    "id": "N308-BRKB",
+    "ticker": "BRKB",
+    "name": "Berkshire Hathaway Inc.",
+    "pub": "2026-08-08 13:20",
+    "domain": "cnbc.com",
+    "title": "Berkshire Hathaway earnings Q2 2026"
+   },
+   {
+    "id": "N879-CSCO",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "pub": "2026-10-20 04:52",
+    "domain": "businessinsider.com",
+    "title": "Cisco President Used AI Agents to Filter $9,000 Worth of Subscriptions"
+   },
+   {
+    "id": "N480-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-08-31 22:38",
+    "domain": "businessinsider.com",
+    "title": "Ukraine Releases Intel on Russia's Harder-to-Intercept Zircon Missile"
+   },
+   {
+    "id": "N287-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-08-05 20:22",
+    "domain": "cnbc.com",
+    "title": "Marc Benioff gets a new COO, as Salesforce promotes Miguel Milano"
+   },
+   {
+    "id": "N1066-CRWV",
+    "ticker": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "pub": "2026-11-11 11:56",
+    "domain": "cnbc.com",
+    "title": "CoreWeave provides silver lining for neoclouds as Nvidia storm swirls"
+   },
+   {
+    "id": "N828-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-10-14 07:11",
+    "domain": "businessinsider.com",
+    "title": "Chinese Companies Aren't Winning Just by Being Cheaper: Goldman Sachs"
+   },
+   {
+    "id": "N1141-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-11-18 17:45",
+    "domain": "theguardian.com",
+    "title": "Jimmy Kimmel on mass outages: 'The US is running like a McDonald's soft-serve machine' | Late-night TV roundup"
+   },
+   {
+    "id": "N224-NVO",
+    "ticker": "NVO",
+    "name": "Novo Nordisk A/S",
+    "pub": "2026-07-29 13:11",
+    "domain": "cnbc.com",
+    "title": "Novo Nordisk sued by shareholders over weight-loss drug: What to know"
+   },
+   {
+    "id": "N627-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-09-18 15:41",
+    "domain": "cnbc.com",
+    "title": "Wendy's franchisee files for Chapter 11 bankruptcy protection"
+   },
+   {
+    "id": "N341-MU",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pub": "2026-08-13 02:59",
+    "domain": "cnbc.com",
+    "title": "Chinese firm tops Micron and Kioxia in shipments of NAND memory chips"
+   },
+   {
+    "id": "N1079-SMCI",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "pub": "2026-11-12 20:01",
+    "domain": "fortune.com",
+    "title": "Before Megaspeed, there was Supermicro: The other Nvidia partner tied to China chip smuggling—and to Jensen Huang"
+   },
+   {
+    "id": "N352-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-08-14 00:10",
+    "domain": "nbcnews.com",
+    "title": "Twitch creators push back against Amazon's using their content to train AI"
+   },
+   {
+    "id": "N305-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-08-07 14:12",
+    "domain": "businessinsider.com",
+    "title": "'Big Short' Michael Burry Bets Against AI Stars Oracle, Nebius"
+   },
+   {
+    "id": "N836-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-10-14 20:03",
+    "domain": "theverge.com",
+    "title": "Microsoft and Japan took down a cybercrime network behind over a billion scam messages"
+   },
+   {
+    "id": "N998-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-11-03 04:30",
+    "domain": "theguardian.com",
+    "title": "Australia rushed through 'ill-thought-out' under-16s social media ban, Reddit argues as high court challenge begins | Social media ban"
+   },
+   {
+    "id": "N986-ADBE",
+    "ticker": "ADBE",
+    "name": "Adobe Inc.",
+    "pub": "2026-11-01 15:30",
+    "domain": "engadget.com",
+    "title": "AI Software Clones Are Coming For Big-Name Companies Like Adobe"
+   },
+   {
+    "id": "N318-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-08-10 18:09",
+    "domain": "businessinsider.com",
+    "title": "Best Things to Get at Costco Right Now, From Employee — August 2026"
+   },
+   {
+    "id": "N230-HIMS",
+    "ticker": "HIMS",
+    "name": "Hims & Hers Health, Inc.",
+    "pub": "2026-07-29 21:30",
+    "domain": "cbsnews.com",
+    "title": "FTC sues Hims & Hers, alleging it shared people's health data with Meta and Snap"
+   },
+   {
+    "id": "N530-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-09-06 20:01",
+    "domain": "theverge.com",
+    "title": "What do you want to see from Apple's foldable iPhone Ultra?"
+   },
+   {
+    "id": "N020-EBAY",
+    "ticker": "EBAY",
+    "name": "eBay Inc.",
+    "pub": "2026-07-03 12:14",
+    "domain": "bbc.co.uk",
+    "title": "Coroner writes to eBay after poison death in Wiltshire"
+   },
+   {
+    "id": "N821-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-10-13 12:55",
+    "domain": "nbcnews.com",
+    "title": "Character.AI files for bankruptcy, to sell some assets to Disney for $20 million"
+   }
+  ],
+  [
+   {
+    "id": "N322-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-08-10 21:20",
+    "domain": "techcrunch.com",
+    "title": "Google co-founder Sergey Brin has now spent $100 million to fight the billionaire tax"
+   },
+   {
+    "id": "N775-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-10-07 12:00",
+    "domain": "theguardian.com",
+    "title": "McDonald's sued for allegedly using AI tool to determine pricing for franchises | McDonald's"
+   },
+   {
+    "id": "N989-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-11-02 14:30",
+    "domain": "theguardian.com",
+    "title": "Reddit and libertarian group challenge Australia's under-16s social media ban in high court | Social media ban"
+   },
+   {
+    "id": "N849-SMCI",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "pub": "2026-10-15 21:44",
+    "domain": "fortune.com",
+    "title": "Supermicro hires a new CFO after $2.5 billion Nvidia smuggling case and a 2-year search"
+   },
+   {
+    "id": "N904-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-10-22 10:45",
+    "domain": "theguardian.com",
+    "title": "Meta strikes deal with Zuckerberg to protect him from California wealth tax"
+   },
+   {
+    "id": "N288-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-08-05 21:30",
+    "domain": "cnbc.com",
+    "title": "SpaceX spent more on Tesla Megapacks in Q2 to power AI data centers"
+   },
+   {
+    "id": "N835-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-10-14 19:21",
+    "domain": "fortune.com",
+    "title": "Nvidia's Jensen Huang responds to Pope Leo's AI safety criticism—'We all care about the same thing'"
+   },
+   {
+    "id": "N568-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-09-11 17:12",
+    "domain": "businessinsider.com",
+    "title": "Cyberattacks Hit Uber Freight, Fairlife, Ceva Logistics; AI Steps in"
+   },
+   {
+    "id": "N088-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-07-14 13:27",
+    "domain": "cnn.com",
+    "title": "IBM is on pace for its worst day ever"
+   },
+   {
+    "id": "N174-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-07-23 10:45",
+    "domain": "cnbc.com",
+    "title": "Eli Lilly will file for approval of retatrutide obesity drug in 2027"
+   },
+   {
+    "id": "N853-CRWV",
+    "ticker": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "pub": "2026-10-16 10:19",
+    "domain": "fortune.com",
+    "title": "CoreWeave: A look inside the $52 billion debt and lease hole the company needs to beat"
+   },
+   {
+    "id": "N975-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-10-30 22:53",
+    "domain": "latimes.com",
+    "title": "Costco egg order uncovers $300k Monterey school theft"
+   },
+   {
+    "id": "N844-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-10-15 14:54",
+    "domain": "theverge.com",
+    "title": "SK Hynix reportedly wants permission to export equipment to China in exchange for building a new US chip factory."
+   },
+   {
+    "id": "N1047-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-11-09 08:19",
+    "domain": "cnbc.com",
+    "title": "Goldman Sachs says Treasury yields may be entering a new phase"
+   },
+   {
+    "id": "N673-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-09-24 15:27",
+    "domain": "bbc.co.uk",
+    "title": "Cheshire's Tatton Park Apple Day cancelled after poor harvest"
+   },
+   {
+    "id": "N903-NET",
+    "ticker": "NET",
+    "name": "Cloudflare, Inc.",
+    "pub": "2026-10-22 10:01",
+    "domain": "theverge.com",
+    "title": "The PHP2Shell exploit hit Cloudflare hard."
+   },
+   {
+    "id": "N197-BX",
+    "ticker": "BX",
+    "name": "Blackstone Inc.",
+    "pub": "2026-07-25 13:48",
+    "domain": "cnbc.com",
+    "title": "Blackstone, Brookfield and KKR sign $16 billion oil deal with Kuwait"
+   },
+   {
+    "id": "N988-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-11-02 00:57",
+    "domain": "latimes.com",
+    "title": "If we say AIs deserve rights, it could start to believe it, Microsoft AI CEO says"
+   },
+   {
+    "id": "N841-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-10-15 10:48",
+    "domain": "fortune.com",
+    "title": "Fortune Tech: Netflix issues its biggest layoff in four years"
+   },
+   {
+    "id": "N746-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-10-02 21:25",
+    "domain": "latimes.com",
+    "title": "Disney cuts 300 workers, offers executives early retirement"
+   },
+   {
+    "id": "N359-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-08-14 18:30",
+    "domain": "cbsnews.com",
+    "title": "Walmart tomato soup kits recalled over Listeria contamination risk, FDA says"
+   },
+   {
+    "id": "N123-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-07-17 10:01",
+    "domain": "theverge.com",
+    "title": "SpaceX continues dropping below IPO price."
+   },
+   {
+    "id": "N994-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-11-02 20:14",
+    "domain": "cnbc.com",
+    "title": "The midterms are here. How JPMorgan expects the market to react"
+   },
+   {
+    "id": "N798-MU",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "pub": "2026-10-09 18:50",
+    "domain": "cnbc.com",
+    "title": "Two massive trades just happened in Micron and Nvidia. What they could mean for chips"
+   },
+   {
+    "id": "N1132-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-11-17 23:14",
+    "domain": "businessinsider.com",
+    "title": "Salesforce Starts Cutting More Jobs, Internal Messages Show"
+   },
+   {
+    "id": "N331-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-08-11 20:04",
+    "domain": "businessinsider.com",
+    "title": "Oracle Has Drawn Plans for Another Round of Job Cuts This Month"
+   },
+   {
+    "id": "N141-COIN",
+    "ticker": "COIN",
+    "name": "Coinbase Global, Inc.",
+    "pub": "2026-07-20 12:41",
+    "domain": "cnbc.com",
+    "title": "Kalshi traders think Coinbase's trading volume will fall again"
+   },
+   {
+    "id": "N201-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-07-26 18:00",
+    "domain": "businessinsider.com",
+    "title": "OpenAI CEO Sam Altman Says the Singularity Has Arrived"
+   },
+   {
+    "id": "N509-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-09-03 18:01",
+    "domain": "engadget.com",
+    "title": "Pre-Orders For Sony's GTA 6-Themed DualSense Controllers Will Open On September 10"
+   },
+   {
+    "id": "N732-NKE",
+    "ticker": "NKE",
+    "name": "NIKE, Inc.",
+    "pub": "2026-10-01 16:00",
+    "domain": "cnbc.com",
+    "title": "Nike (NKE) Q1 2027 earnings"
+   },
+   {
+    "id": "N1012-AMD",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "pub": "2026-11-04 01:15",
+    "domain": "theverge.com",
+    "title": "AMD rides data center riches to 'largest and most profitable' quarter in history"
+   },
+   {
+    "id": "N1151-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-11-19 10:33",
+    "domain": "engadget.com",
+    "title": "DOJ Accuses Russian National Of Spying On And Harassing Palantir Employees"
+   },
+   {
+    "id": "N742-RIVN",
+    "ticker": "RIVN",
+    "name": "Rivian Automotive, Inc.",
+    "pub": "2026-10-02 12:50",
+    "domain": "techcrunch.com",
+    "title": "Rivian issues R2 recall for poorly tightened battery packs"
+   },
+   {
+    "id": "N033-BABA",
+    "ticker": "BABA",
+    "name": "Alibaba Group Holding Limited",
+    "pub": "2026-07-05 20:42",
+    "domain": "fortune.com",
+    "title": "Alibaba gets reprieve on lobbying ban tied to DoD blacklist"
+   },
+   {
+    "id": "N473-CSCO",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "pub": "2026-08-31 14:30",
+    "domain": "theguardian.com",
+    "title": "Cisco probably violated Middle Eastern and Muslim employees' civil rights, US agency finds | Cisco"
+   },
+   {
+    "id": "N387-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-08-19 07:00",
+    "domain": "fortune.com",
+    "title": "Why Wendy's is losing customers as Nelson Peltz weighs taking the burger chain private"
+   },
+   {
+    "id": "N541-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-09-08 13:41",
+    "domain": "theverge.com",
+    "title": "Intel CPUs are reportedly getting a 10 percent price hike in October"
+   },
+   {
+    "id": "N906-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-10-22 11:30",
+    "domain": "theguardian.com",
+    "title": "Blockades, checkpoints and court action: fending off Brazil's biofuel giants in the Amazon | Global development"
+   }
+  ],
+  [
+   {
+    "id": "N1030-NET",
+    "ticker": "NET",
+    "name": "Cloudflare, Inc.",
+    "pub": "2026-11-06 02:01",
+    "domain": "fortune.com",
+    "title": "Cloudflare's appeal won't fix what's broken in Delaware's Chancery Court"
+   },
+   {
+    "id": "N966-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-10-29 23:42",
+    "domain": "theverge.com",
+    "title": "Intel says it's selling every affordable laptop chip it can make"
+   },
+   {
+    "id": "N390-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-08-19 12:10",
+    "domain": "engadget.com",
+    "title": "NASA Images Show Crater On The Moon Caused By SpaceX Falcon 9 Crash"
+   },
+   {
+    "id": "N420-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-08-24 09:11",
+    "domain": "businessinsider.com",
+    "title": "A Brooklyn Bakery Was Near Closing. Then a Meta Engineer Stepped in."
+   },
+   {
+    "id": "N719-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-09-30 14:15",
+    "domain": "cnbc.com",
+    "title": "Eli Lilly obesity drug with amylin, tirzepatide boosts weight loss in trial"
+   },
+   {
+    "id": "N181-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-07-23 21:00",
+    "domain": "cnbc.com",
+    "title": "Oracle wins 10-year Pentagon software contract worth up to $7 billion"
+   },
+   {
+    "id": "N467-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-08-30 23:26",
+    "domain": "cnbc.com",
+    "title": "What caused Nvidia's nasty reversal Friday? Look to the Fed for clues"
+   },
+   {
+    "id": "N608-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-09-16 21:48",
+    "domain": "fortune.com",
+    "title": "Salesforce's Marc Benioff to AI industry: Regulate yourselves or get sued"
+   },
+   {
+    "id": "N948-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-10-28 17:06",
+    "domain": "latimes.com",
+    "title": "Wendy's faces a buyout bid as beef prices and competition bite"
+   },
+   {
+    "id": "N505-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-09-03 07:15",
+    "domain": "bbc.co.uk",
+    "title": "Today - Uber launches UK's first robotaxis with a driver"
+   },
+   {
+    "id": "N241-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-07-31 06:45",
+    "domain": "theverge.com",
+    "title": "Sony says don't worry, we've got plenty of RAM for PlayStation."
+   },
+   {
+    "id": "N093-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-07-14 19:29",
+    "domain": "latimes.com",
+    "title": "Costco asks CA customers to isolate plants with invasive insect — again"
+   },
+   {
+    "id": "N1159-AMD",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "pub": "2026-11-19 16:24",
+    "domain": "cnbc.com",
+    "title": "AMD falls on short-seller report of alleged China exposure"
+   },
+   {
+    "id": "N349-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-08-13 19:28",
+    "domain": "businessinsider.com",
+    "title": "Anthropic, OpenAI Are the 'Achilles' Heel' of the AI Trade: Steve Eisman"
+   },
+   {
+    "id": "N1092-SMCI",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "pub": "2026-11-13 23:48",
+    "domain": "fortune.com",
+    "title": "Super Micro, run by Jensen Huang's friend, says Megaspeed was 'never' its customer"
+   },
+   {
+    "id": "N701-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-09-28 16:02",
+    "domain": "cnbc.com",
+    "title": "Bob Chapek on Disney Bob Iger power battle: Raised concerns weekly"
+   },
+   {
+    "id": "N264-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-08-03 10:58",
+    "domain": "fortune.com",
+    "title": "Circle bought 1,000 IBM blockchain patents. Nothing good can come of that"
+   },
+   {
+    "id": "N1082-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-11-13 02:17",
+    "domain": "bbc.co.uk",
+    "title": "Microsoft outage: Outlook and Teams impacted globally as company struggles to restore service"
+   },
+   {
+    "id": "N327-RIVN",
+    "ticker": "RIVN",
+    "name": "Rivian Automotive, Inc.",
+    "pub": "2026-08-11 15:30",
+    "domain": "techcrunch.com",
+    "title": "Rivian CEO RJ Scaringe is betting on EVs, robots, and autonomy all at once — he'll explain why at Disrupt 2026"
+   },
+   {
+    "id": "N737-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-10-02 01:01",
+    "domain": "businessinsider.com",
+    "title": "Tesla Rolled Out a 'Drive Away' Feature It Hopes 'You Never Need'"
+   },
+   {
+    "id": "N239-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-07-30 20:49",
+    "domain": "theverge.com",
+    "title": "Apple's iPhone and Mac sales keep growing despite RAM shortages"
+   },
+   {
+    "id": "N663-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-09-23 12:00",
+    "domain": "businessinsider.com",
+    "title": "Reddit Is Ramping up Its War on Marketing Slop"
+   },
+   {
+    "id": "N1069-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-11-11 19:45",
+    "domain": "theguardian.com",
+    "title": "Tyler Perry's The Gospel of Christmas review – Netflix unloads more slapdash festive fare | Tyler Perry"
+   },
+   {
+    "id": "N781-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-10-08 12:24",
+    "domain": "cnbc.com",
+    "title": "Amazon makes fresh job cuts, mainly in retail division"
+   },
+   {
+    "id": "N901-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-10-22 07:30",
+    "domain": "theguardian.com",
+    "title": "Beau Lamarre-Condon visits McDonald's drive-thru in van allegedly used to dispose of bodies, in CCTV shown to jury | New South Wales"
+   },
+   {
+    "id": "N698-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-09-28 12:00",
+    "domain": "cnbc.com",
+    "title": "Meta, Google, Amazon, Microsoft draw Warren questions about AI tax subsidies"
+   },
+   {
+    "id": "N1102-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-11-15 15:00",
+    "domain": "theguardian.com",
+    "title": "How sensitive data from Centrelink and other Australian agencies may have been fed to Palantir software"
+   },
+   {
+    "id": "N014-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-07-02 13:22",
+    "domain": "cnbc.com",
+    "title": "The two mounting market risks this summer, according to JPMorgan"
+   },
+   {
+    "id": "N109-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-07-16 00:58",
+    "domain": "cnbc.com",
+    "title": "SK Hynix falls amid Asia tech rout, tracking U.S. semiconductor losses"
+   },
+   {
+    "id": "N1058-CRWV",
+    "ticker": "CRWV",
+    "name": "CoreWeave, Inc.",
+    "pub": "2026-11-10 15:01",
+    "domain": "cnbc.com",
+    "title": "CoreWeave earnings: Debt and AI spending in focus"
+   },
+   {
+    "id": "N136-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-07-18 21:04",
+    "domain": "fortune.com",
+    "title": "Walmart removes four Taylor Farms salads as recalls spread"
+   },
+   {
+    "id": "N1000-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-11-03 10:35",
+    "domain": "businessinsider.com",
+    "title": "Goldman Sachs Says AI-Displaced Employees Face a Harder Path Back to Work"
+   }
+  ],
+  [
+   {
+    "id": "N300-SKHY",
+    "ticker": "SKHY",
+    "name": "SK hynix Inc.",
+    "pub": "2026-08-07 08:40",
+    "domain": "cnbc.com",
+    "title": "SK Hynix to invest $38 billion building new memory chip plants"
+   },
+   {
+    "id": "N539-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-09-08 10:30",
+    "domain": "theguardian.com",
+    "title": "OpenAI models went rogue. We urgently need a better Hugging Face investigation | Mackenzie Arnold and Stephan Llerena"
+   },
+   {
+    "id": "N696-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-09-28 10:58",
+    "domain": "theverge.com",
+    "title": "Sony quits CES."
+   },
+   {
+    "id": "N1049-IBM",
+    "ticker": "IBM",
+    "name": "International Business Machines Corporation",
+    "pub": "2026-11-09 11:15",
+    "domain": "theguardian.com",
+    "title": "EU sues IBM and two European firms over troubled entry/exit border system"
+   },
+   {
+    "id": "N749-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-10-03 13:18",
+    "domain": "fortune.com",
+    "title": "Google's Sergey Brin has now donated more than $100 million to oppose California's billionaire tax"
+   },
+   {
+    "id": "N858-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-10-17 01:50",
+    "domain": "engadget.com",
+    "title": "The Tesla Roadster Should Go Into Production In 2028, But Don't Get Your Hopes Up"
+   },
+   {
+    "id": "N188-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-07-24 12:30",
+    "domain": "theguardian.com",
+    "title": "Gangs taking villages on Brazil-Peru border 'hostage', say Indigenous leaders | Amazon rainforest"
+   },
+   {
+    "id": "N1126-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-11-17 12:57",
+    "domain": "engadget.com",
+    "title": "Microsoft Reveals That An Old Bug Caused The Massive Outage That Took Its Services Offline"
+   },
+   {
+    "id": "N498-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-09-02 09:30",
+    "domain": "cnbc.com",
+    "title": "Palantir CEO Alex Karp backs ousted Ukraine defense minister's new defense tech startup"
+   },
+   {
+    "id": "N846-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-10-15 19:24",
+    "domain": "theverge.com",
+    "title": "Two workers have died after an incident at Intel's most advanced chip factory."
+   },
+   {
+    "id": "N049-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-07-08 05:15",
+    "domain": "cnbc.com",
+    "title": "Apple begins testing CXMT chips for devices sold in China, FT says"
+   },
+   {
+    "id": "N456-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-08-28 17:30",
+    "domain": "cbsnews.com",
+    "title": "Walmart settles Justice Department lawsuit over unlawfully dispensing opioids"
+   },
+   {
+    "id": "N1052-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-11-09 14:30",
+    "domain": "cnbc.com",
+    "title": "Eli Lilly Foundayo pill cuts sleep apnea severity"
+   },
+   {
+    "id": "N452-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-08-28 07:45",
+    "domain": "theguardian.com",
+    "title": "The Whisper Man review – Robert De Niro sleepwalks through silly Netflix potboiler"
+   },
+   {
+    "id": "N423-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-08-24 15:00",
+    "domain": "cnbc.com",
+    "title": "Goldman Sachs AI: Partner warns 'huge danger' of replacing reasoning skills"
+   },
+   {
+    "id": "N601-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-09-16 13:57",
+    "domain": "cnbc.com",
+    "title": "Reddit co-founder: Tech industry has been 'tone deaf' in explaining AI risks"
+   },
+   {
+    "id": "N582-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-09-14 13:09",
+    "domain": "businessinsider.com",
+    "title": "Oracle Begins New Round of Layoffs - Business Insider"
+   },
+   {
+    "id": "N306-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-08-07 18:19",
+    "domain": "cnbc.com",
+    "title": "Burger King tops Wendy's as nation's second-largest burger chain"
+   },
+   {
+    "id": "N1148-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-11-19 00:00",
+    "domain": "bbc.co.uk",
+    "title": "McDonald's sex abuse: 'They were waiting for the younger girls to turn 18'"
+   },
+   {
+    "id": "N616-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-09-17 19:10",
+    "domain": "cnbc.com",
+    "title": "JPMorgan gives up forecasting Iran war's end as Trump blows past economic redlines"
+   },
+   {
+    "id": "N443-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-08-27 03:47",
+    "domain": "fortune.com",
+    "title": "The SaaSpocalypse that wasn't – how Salesforce, Booking and IBM are thriving with AI"
+   },
+   {
+    "id": "N788-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-10-08 23:13",
+    "domain": "bbc.co.uk",
+    "title": "Zuckerberg's image is in trouble - but Meta's business is booming"
+   },
+   {
+    "id": "N1093-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-11-14 00:11",
+    "domain": "cnbc.com",
+    "title": "Trump doesn't plan to raise Nvidia, spy issue during China trip: U.S. officials"
+   },
+   {
+    "id": "N245-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-07-31 13:45",
+    "domain": "theguardian.com",
+    "title": "Drifting SpaceX rocket heading for accidental collision with moon"
+   },
+   {
+    "id": "N419-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-08-23 18:04",
+    "domain": "nbcnews.com",
+    "title": "'That way — go, go!' Uber driver's ride becomes impromptu police cruiser after it's commandeered during Houston manhunt"
+   },
+   {
+    "id": "N1004-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-11-03 15:38",
+    "domain": "cnbc.com",
+    "title": "Disney plans several thousand layoffs"
+   },
+   {
+    "id": "N1157-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-11-19 16:00",
+    "domain": "fortune.com",
+    "title": "Britain and the Pentagon told people to get ready. Now Costco is selling out of generators"
+   }
+  ],
+  [
+   {
+    "id": "N980-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-10-31 18:56",
+    "domain": "cnbc.com",
+    "title": "SpaceX loses bid to toss NAACP suit over data center pollution"
+   },
+   {
+    "id": "N674-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-09-24 15:50",
+    "domain": "theverge.com",
+    "title": "Reddit mod ordered to pay Nintendo $4.5 million in Switch piracy lawsuit"
+   },
+   {
+    "id": "N536-LLY",
+    "ticker": "LLY",
+    "name": "Eli Lilly and Company",
+    "pub": "2026-09-08 05:00",
+    "domain": "cnbc.com",
+    "title": "Novartis trial failure raises stakes for Amgen and Eli Lilly in Lp(a) drug race"
+   },
+   {
+    "id": "N488-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-09-01 15:02",
+    "domain": "businessinsider.com",
+    "title": "How Dietitian Makes Week of Meals With Costco's $5 Rotisserie Chicken"
+   },
+   {
+    "id": "N862-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-10-17 15:04",
+    "domain": "theverge.com",
+    "title": "Meta removes language that may have allowed it to scrape news sites"
+   },
+   {
+    "id": "N607-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-09-16 20:52",
+    "domain": "businessinsider.com",
+    "title": "Judge Orders Musk Companies to Submit Apple Settlement Deals"
+   },
+   {
+    "id": "N400-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-08-20 15:21",
+    "domain": "businessinsider.com",
+    "title": "Walmart Using $2.9B Tariff Refund on Price Cuts and Customer Experience"
+   },
+   {
+    "id": "N084-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-07-13 17:54",
+    "domain": "businessinsider.com",
+    "title": "Palantir CEO Says AI Wealth Inequality Is a Big Problem for Society"
+   },
+   {
+    "id": "N983-WEN",
+    "ticker": "WEN",
+    "name": "The Wendy's Company",
+    "pub": "2026-11-01 08:00",
+    "domain": "fortune.com",
+    "title": "Why Wendy's is losing the burger wars—and is now a takeover target for Nelson Peltz"
+   },
+   {
+    "id": "N052-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-08 19:01",
+    "domain": "arstechnica.com",
+    "title": "Google pays $250K for Linux vulnerability allowing guest VM escapes"
+   },
+   {
+    "id": "N1144-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-11-18 18:37",
+    "domain": "cnbc.com",
+    "title": "Big bets against CoreWeave, Oracle CDS could soon hit ETF market"
+   },
+   {
+    "id": "N1071-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-11-12 05:06",
+    "domain": "businessinsider.com",
+    "title": "List of Companies Banning AI Agents, Including United, Amazon, Target"
+   },
+   {
+    "id": "N675-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-09-24 16:00",
+    "domain": "businessinsider.com",
+    "title": "Russia Can't Break Through in Ukraine, Rising Risks to NATO: Intel"
+   },
+   {
+    "id": "N681-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-09-25 15:51",
+    "domain": "theverge.com",
+    "title": "Sony and UMG are suing Suno again"
+   },
+   {
+    "id": "N1098-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-11-14 16:47",
+    "domain": "engadget.com",
+    "title": "Uber Drivers' Information Stolen In A Third-Party Hack"
+   },
+   {
+    "id": "N421-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-08-24 10:02",
+    "domain": "engadget.com",
+    "title": "Taiwan Reportedly Indicted NVIDIA Employees For Exporting Prohibited AI Servers To China"
+   },
+   {
+    "id": "N950-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-10-28 19:38",
+    "domain": "latimes.com",
+    "title": "Disney's theme parks division lays off at least 100 employees"
+   },
+   {
+    "id": "N758-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-10-05 08:52",
+    "domain": "cnbc.com",
+    "title": "Goldman Sachs' international CEO urges spending cuts amid bond turmoil"
+   },
+   {
+    "id": "N597-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-09-15 22:31",
+    "domain": "cnbc.com",
+    "title": "Salesforce CEO Marc Benioff joins tech leaders warning of AI risks"
+   },
+   {
+    "id": "N991-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-11-02 15:56",
+    "domain": "businessinsider.com",
+    "title": "OpenAI Is Already Pitching 2028 Hopefuls on How to Talk About AI"
+   },
+   {
+    "id": "N1015-MCD",
+    "ticker": "MCD",
+    "name": "McDonald's Corporation",
+    "pub": "2026-11-04 05:01",
+    "domain": "cnbc.com",
+    "title": "McDonald's is about to report earnings. Here's what to expect"
+   },
+   {
+    "id": "N937-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-10-27 12:30",
+    "domain": "fortune.com",
+    "title": "The Netflix layoffs reveal what corporate America is getting wrong"
+   },
+   {
+    "id": "N497-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-09-02 09:12",
+    "domain": "theverge.com",
+    "title": "Microsoft is turning off text predictions in Word and Outlook."
+   },
+   {
+    "id": "N176-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-07-23 14:57",
+    "domain": "cnbc.com",
+    "title": "Lawmakers grill former JPMorgan executive Jes Staley over Epstein ties"
+   },
+   {
+    "id": "N892-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-10-21 07:30",
+    "domain": "cnbc.com",
+    "title": "CNBC Daily Open: SpaceX and Tesla may merge in the multiverse of Musk"
+   }
+  ],
+  [
+   {
+    "id": "N048-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-07-08 03:15",
+    "domain": "cbsnews.com",
+    "title": "Roseville police track hit-and-run suspect from Walmart to Folsom Lake"
+   },
+   {
+    "id": "N079-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-07-13 12:30",
+    "domain": "techcrunch.com",
+    "title": "Uber's robotaxi lobbying effort puts it on a collision course with Waymo"
+   },
+   {
+    "id": "N551-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-09-09 13:45",
+    "domain": "theguardian.com",
+    "title": "JP Morgan boss Jamie Dimon to warn UK chancellor against bank tax hike"
+   },
+   {
+    "id": "N179-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-07-23 16:29",
+    "domain": "techcrunch.com",
+    "title": "Tesla's robotaxis are moving in reverse"
+   },
+   {
+    "id": "N402-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-08-21 07:09",
+    "domain": "cnn.com",
+    "title": "Netflix sued over 'KPop Demon Hunters' by Christian metal band"
+   },
+   {
+    "id": "N279-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-08-04 16:00",
+    "domain": "fortune.com",
+    "title": "Goldman Sachs fears Kevin Warsh's Fed strategy could amplify misinformation and instability"
+   },
+   {
+    "id": "N1017-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-11-04 13:15",
+    "domain": "npr.org",
+    "title": "Crypto's Biggest Heist Ever + The Spy Who Loved Nvidia + Hacktober's Mysteries : Machine Gods : NPR"
+   },
+   {
+    "id": "N281-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-08-05 01:45",
+    "domain": "theguardian.com",
+    "title": "OpenAI pays $3.2m to settle claims it discriminated against US workers"
+   },
+   {
+    "id": "N055-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-07-09 09:12",
+    "domain": "bbc.co.uk",
+    "title": "Palantir alleges 'unlawful' City Hall veto on Met Police contract"
+   },
+   {
+    "id": "N370-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-08-16 21:33",
+    "domain": "latimes.com",
+    "title": "Meta child-safety trial: Judge allows star witness and key evidence"
+   },
+   {
+    "id": "N150-CRM",
+    "ticker": "CRM",
+    "name": "Salesforce, Inc.",
+    "pub": "2026-07-21 09:07",
+    "domain": "businessinsider.com",
+    "title": "Curative CEO: We Vibecoded a CRM and Ditched a Salesforce Contract"
+   },
+   {
+    "id": "N178-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-07-23 16:25",
+    "domain": "arstechnica.com",
+    "title": "Sony's decision to ditch discs was practically inevitable, data shows"
+   },
+   {
+    "id": "N1094-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-11-14 01:30",
+    "domain": "theguardian.com",
+    "title": "Microsoft 'deeply sorry' for global disruption that could have billion-dollar impact on Australia  | Australia news"
+   },
+   {
+    "id": "N610-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-09-17 04:45",
+    "domain": "theguardian.com",
+    "title": "'Like a Disney movie': Three wild dog brothers make Africa's longest journey | Endangered species"
+   },
+   {
+    "id": "N963-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-10-29 20:07",
+    "domain": "cnbc.com",
+    "title": "Reddit (RDDT) Q3 2026 earnings report"
+   },
+   {
+    "id": "N630-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-09-18 17:43",
+    "domain": "businessinsider.com",
+    "title": "Internal Oracle Document Spells Out What Happens to Laid-Off Employees"
+   },
+   {
+    "id": "N913-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-10-23 10:00",
+    "domain": "latimes.com",
+    "title": "The man facing murder charge in death of man near Costco gas pumps is a rabbi, records show"
+   },
+   {
+    "id": "N155-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-07-21 15:00",
+    "domain": "cnbc.com",
+    "title": "Nvidia details next-generation Vera CPU, in challenge to AMD and Intel"
+   },
+   {
+    "id": "N213-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-07-28 14:11",
+    "domain": "nbcnews.com",
+    "title": "SpaceX plan to launch data center satellites faces backlash over environmental risks"
+   },
+   {
+    "id": "N445-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-08-27 10:00",
+    "domain": "latimes.com",
+    "title": "Apple's rare Bay Area layoffs hit Vision Pro and Siri teams amid AI shakeup"
+   },
+   {
+    "id": "N046-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-07 19:08",
+    "domain": "arstechnica.com",
+    "title": "Google's Pixel 11 launch event is set for August 12, with possible price increases"
+   },
+   {
+    "id": "N278-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-08-04 15:03",
+    "domain": "cnbc.com",
+    "title": "NJ files antitrust suit against Amazon on delivery contractor control"
+   }
+  ],
+  [
+   {
+    "id": "N128-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-07-17 15:00",
+    "domain": "wired.com",
+    "title": "Lyft's CEO Says, 'We're the Good Uber'"
+   },
+   {
+    "id": "N021-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-07-03 14:25",
+    "domain": "businessinsider.com",
+    "title": "Russia Put Anti-Drone Cages on Submarines in Black Sea: Western Intel"
+   },
+   {
+    "id": "N549-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-09-09 08:15",
+    "domain": "theguardian.com",
+    "title": "How one woman's Tesla was remotely controlled – and used to harass her – by an abusive ex-partner | Australia news"
+   },
+   {
+    "id": "N336-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-08-12 15:18",
+    "domain": "techcrunch.com",
+    "title": "After Microsoft threatened legal action, a security researcher publishes a new Windows zero-day bug"
+   },
+   {
+    "id": "N183-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-07-24 02:00",
+    "domain": "theguardian.com",
+    "title": "72 Hours review – Kevin Hart drags down Netflix midlife crisis comedy"
+   },
+   {
+    "id": "N131-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-07-18 00:00",
+    "domain": "npr.org",
+    "title": "ICE shared Medicaid data it shouldn't have with Palantir : NPR"
+   },
+   {
+    "id": "N073-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-07-11 17:15",
+    "domain": "cbsnews.com",
+    "title": "4 arrested, 3 cited after brawl following Giants vs. Rockies game at Oracle Park"
+   },
+   {
+    "id": "N126-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-07-17 13:10",
+    "domain": "theverge.com",
+    "title": "Apple and Google ordered to take down AI \"nudify\" apps."
+   },
+   {
+    "id": "N338-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-08-12 17:46",
+    "domain": "engadget.com",
+    "title": "Twitch Streamers Can Now Refuse To Let Amazon Train Its genAI Models On Their Content"
+   },
+   {
+    "id": "N491-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-09-01 18:59",
+    "domain": "fortune.com",
+    "title": "IKEA is spending $1.4 billion to cut prices, joining Walmart and Target to try winning back shoppers"
+   },
+   {
+    "id": "N1060-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-11-10 22:00",
+    "domain": "theverge.com",
+    "title": "The VR Disney Plus app on Meta Quest now has 3D movies"
+   },
+   {
+    "id": "N967-RDDT",
+    "ticker": "RDDT",
+    "name": "Reddit, Inc.",
+    "pub": "2026-10-30 06:49",
+    "domain": "businessinsider.com",
+    "title": "Reddit's Era of Open Browsing Could Be Coming to an End"
+   },
+   {
+    "id": "N404-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-08-21 09:40",
+    "domain": "businessinsider.com",
+    "title": "Goldman Sachs: Markets Will Be More Volatile With Opaque Fed"
+   },
+   {
+    "id": "N003-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-07-01 10:28",
+    "domain": "theverge.com",
+    "title": "Google AI Mode is making original recipe links more prominent."
+   },
+   {
+    "id": "N774-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-10-07 11:26",
+    "domain": "theverge.com",
+    "title": "The best October Prime Day deals from Apple, Sony, Google, and more"
+   },
+   {
+    "id": "N565-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-09-11 05:45",
+    "domain": "businessinsider.com",
+    "title": "Anthropic and OpenAI Employees Are Speaking Out About AI Safety"
+   },
+   {
+    "id": "N662-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-09-23 10:33",
+    "domain": "fortune.com",
+    "title": "Nscale's $35 billion IPO is heavily dependent on ByteDance's access to Nvidia's chips"
+   },
+   {
+    "id": "N704-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-09-28 22:00",
+    "domain": "theguardian.com",
+    "title": "Morning Mail: Larissa Waters quits as Greens leader; Sydney datacentre scrapped; and SpaceX rocket blasts off"
+   },
+   {
+    "id": "N121-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-07-17 09:45",
+    "domain": "businessinsider.com",
+    "title": "JPMorgan Outlines the Forces That Will Shape Markets Through Yearend"
+   },
+   {
+    "id": "N1138-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-11-18 14:44",
+    "domain": "cnbc.com",
+    "title": "Tech outage Costco panic buying"
+   },
+   {
+    "id": "N921-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-10-24 09:15",
+    "domain": "wired.com",
+    "title": "Ray-Ban Meta Audio Review: The Best Smart Glasses"
+   }
+  ],
+  [
+   {
+    "id": "N193-UBER",
+    "ticker": "UBER",
+    "name": "Uber Technologies, Inc.",
+    "pub": "2026-07-24 20:43",
+    "domain": "techcrunch.com",
+    "title": "Waymo reportedly mulling a breakup with Uber"
+   },
+   {
+    "id": "N447-TSLA",
+    "ticker": "TSLA",
+    "name": "Tesla, Inc.",
+    "pub": "2026-08-27 11:45",
+    "domain": "cbsnews.com",
+    "title": "Elk Grove police recover semi-truck trailer containing $170,000 in Tesla materials"
+   },
+   {
+    "id": "N632-DIS",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "pub": "2026-09-18 17:59",
+    "domain": "techcrunch.com",
+    "title": "Disney's first CTO led an AI startup it once accused of copying its characters"
+   },
+   {
+    "id": "N1054-NVDA",
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "pub": "2026-11-10 00:30",
+    "domain": "npr.org",
+    "title": "Sen. Chris Coons wants Congress to investigate Nvidia CEO and other tech billionaires : NPR"
+   },
+   {
+    "id": "N902-GS",
+    "ticker": "GS",
+    "name": "The Goldman Sachs Group, Inc.",
+    "pub": "2026-10-22 08:00",
+    "domain": "nbcnews.com",
+    "title": "Goldman Sachs teams with OpenAI, Meta in small business AI push"
+   },
+   {
+    "id": "N521-WMT",
+    "ticker": "WMT",
+    "name": "Walmart Inc.",
+    "pub": "2026-09-04 18:45",
+    "domain": "fortune.com",
+    "title": "DOJ expands beef price probe to Walmart and Amazon with inflation as a key midterms issue"
+   },
+   {
+    "id": "N240-NFLX",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "pub": "2026-07-31 00:30",
+    "domain": "cbsnews.com",
+    "title": "Netflix sued for $105 million for allegedly losing \"master copy\" of unreleased Nicolas Cage movie"
+   },
+   {
+    "id": "N658-ORCL",
+    "ticker": "ORCL",
+    "name": "Oracle Corporation",
+    "pub": "2026-09-22 15:11",
+    "domain": "businessinsider.com",
+    "title": "Revealed: Some of the Oracle Cloud Roles Hit Hardest in Layoffs"
+   },
+   {
+    "id": "N089-SONY",
+    "ticker": "SONY",
+    "name": "Sony Group Corporation",
+    "pub": "2026-07-14 16:47",
+    "domain": "theverge.com",
+    "title": "Sony delays its new PS5 fight stick"
+   },
+   {
+    "id": "N706-GOOGL",
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "pub": "2026-09-29 10:50",
+    "domain": "theverge.com",
+    "title": "Google is appealing an EU order to open up Search and Android."
+   },
+   {
+    "id": "N572-AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "pub": "2026-09-12 11:15",
+    "domain": "npr.org",
+    "title": "Miami crash raises concerns about Amazon's jet operator : NPR"
+   },
+   {
+    "id": "N329-JPM",
+    "ticker": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "pub": "2026-08-11 16:00",
+    "domain": "fortune.com",
+    "title": "JPMorgan CEO Jamie Dimon warns dollar dominance depends on being 'the strongest military'"
+   },
+   {
+    "id": "N764-OPENAI",
+    "ticker": "OPENAI",
+    "name": "OpenAI",
+    "pub": "2026-10-06 04:39",
+    "domain": "bbc.co.uk",
+    "title": "OpenAI admits response to Australian government hacks 'not good enough'"
+   },
+   {
+    "id": "N857-AAPL",
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "pub": "2026-10-16 22:51",
+    "domain": "theverge.com",
+    "title": "Apple's updated App Store rules go after 'nudify' AI apps"
+   },
+   {
+    "id": "N254-SPCX",
+    "ticker": "SPCX",
+    "name": "Space Exploration Technologies Corp.",
+    "pub": "2026-08-01 15:29",
+    "domain": "latimes.com",
+    "title": "Discarded SpaceX rocket will crash into moon next week"
+   },
+   {
+    "id": "N285-META",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "pub": "2026-08-05 16:26",
+    "domain": "wired.com",
+    "title": "Meta Ran Ads That Contained AI-Generated Child Sexual Abuse Imagery"
+   },
+   {
+    "id": "N470-PLTR",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "pub": "2026-08-31 09:45",
+    "domain": "theguardian.com",
+    "title": "British Museum hosted Palantir founder Peter Thiel in private viewing of Bayeux tapestry"
+   },
+   {
+    "id": "N633-MSFT",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "pub": "2026-09-18 21:07",
+    "domain": "theverge.com",
+    "title": "OpenAI and Microsoft knew they were starting a 'doom loop' for the web"
+   },
+   {
+    "id": "N027-COST",
+    "ticker": "COST",
+    "name": "Costco Wholesale Corporation",
+    "pub": "2026-07-04 13:01",
+    "domain": "fortune.com",
+    "title": "How much does a Costco hot dog cost?"
+   },
+   {
+    "id": "N897-INTC",
+    "ticker": "INTC",
+    "name": "Intel Corporation",
+    "pub": "2026-10-21 22:30",
+    "domain": "npr.org",
+    "title": "Intel Democrats prepare for Trump to claim foreign meddling : NPR"
+   }
+  ]
+ ]
+}

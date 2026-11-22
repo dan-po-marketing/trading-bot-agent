@@ -1,0 +1,47 @@
+[
+ {
+  "id": "N271-PLTR",
+  "ticker": "PLTR",
+  "name": "Palantir Technologies Inc.",
+  "pub": "2026-08-03 18:34",
+  "domain": "cnbc.com",
+  "title": "Can Palantir pull off a Microsoft-style comeback? Here's what options say",
+  "abn_pub": 25.68
+ },
+ {
+  "id": "N303-SPCX",
+  "ticker": "SPCX",
+  "name": "Space Exploration Technologies Corp.",
+  "pub": "2026-08-07 12:05",
+  "domain": "theverge.com",
+  "title": "SpaceX leaves its mark on the moon.",
+  "abn_pub": 14.97
+ },
+ {
+  "id": "N949-GOOGL",
+  "ticker": "GOOGL",
+  "name": "Alphabet Inc.",
+  "pub": "2026-10-28 17:46",
+  "domain": "arstechnica.com",
+  "title": "Google AI gets cagey when asked who won the 2020 elections",
+  "abn_pub": -11.74
+ },
+ {
+  "id": "N001-META",
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "pub": "2026-07-01 00:51",
+  "domain": "theverge.com",
+  "title": "Meta is adding ridiculous 'rate limits' and a soft paywall to its smart glasses",
+  "abn_pub": 9.93
+ },
+ {
+  "id": "N223-META",
+  "ticker": "META",
+  "name": "Meta Platforms, Inc.",
+  "pub": "2026-07-29 11:47",
+  "domain": "cnn.com",
+  "title": "Meta CEO Zuckerberg warns US shouldn't ban Chinese AI models",
+  "abn_pub": -9.88
+ }
+]
