@@ -1,6 +1,6 @@
 # Lab charter
 
-Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below).
+Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2).
 
 > Start from a clean slate. Build the process, decide when the observer steps in, measure the results. Run at least 3-5 experiments in parallel, but add them one at a time. No limits on ideas: adapt, test different ideas, go outside the frame. Estimate the probabilities of where to go, and change the paradigm when needed, instead of only tuning one idea locally.
 
@@ -11,7 +11,10 @@ Can Claude, running this lab on its own, find a way to make money on markets tha
 1. **Paper only.**
    - No orders, keys, wallets or accounts on any venue, including Walt (Daniel's real-money Telegram wallet; the lab is not connected to it).
    - If an experiment is confirmed, Daniel alone decides whether to use real money.
-2. **Public keyless data only,** reachable from GitHub's US runners. The list of reachable sources is in `knowledge/LEARNINGS.md`, "Ops".
+2. **Public keyless data only.**
+   - By default the data must be reachable from GitHub's US runners. The list of reachable sources is in `knowledge/LEARNINGS.md`, "Ops".
+   - Where the runners are blocked (Binance `fapi` 451, Bybit 403, Polymarket `data-api` 410), keyless public data fetched from Daniel's Mac are allowed: GET requests only, no keys, no accounts. Still paper only.
+   - The Mac fetcher is planned in `reports/proposal-mac-fetch-20261122.md`. Until it is built and running, no experiment may depend on it.
 3. **Pre-register before data.**
    - Each experiment's `protocol.md` and its other frozen files are hashed when it is registered (`lab/tick.py --register`).
    - Changing a frozen file voids the experiment.
@@ -38,7 +41,11 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 - Tokens are plentiful.
 - So history screens ideas before they get a slot:
   - **Development screen.** When an idea can be replayed honestly on point-in-time history (prices, funding, resolved markets; never LLM judgment on pre-cutoff data), the director replays it first, at zero tokens.
-  - It registers the idea only if the replay is at least break-even after primary costs and beats its control.
+  - **Register an experiment only if all three hold,** and its replay (when one is possible) beats its control:
+    1. **Venue.** It trades on a venue Daniel can use: Walt, Binance or Polymarket.
+    2. **Screen.** The development replay is net positive at the stress costs stated in its protocol, not merely break-even. An idea that cannot be replayed honestly skips this condition.
+    3. **Power.** Its power calculation shows the bar's effect is detectable within the stage.
+  - **An empty slot is fine.** Neither the number of live experiments nor the chance that one passes is a reason to register.
   - Ideas that fail the screen get a "dev-dead" row in `knowledge/strategies.md` and never get a slot.
   - A development result never counts toward the bar.
 - **Early stop.** Every protocol states two rules that `metrics()` checks at each weekly checkpoint:
@@ -47,7 +54,8 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 - **No look without a reason.** A checkpoint with no decision flag is recorded as a mechanical continue and costs no tokens.
 
 ## Scale
-- Keep **3 to 5 experiments active**.
+- **No target count.** At most 5 experiments live; zero is fine.
+- **When the director adds one:** when no experiment is live, and at its weekly map review. In either case it registers only a candidate that meets the three conditions under "Funnel".
 - Add **one at a time**: the director registers at most one new experiment per run, and at most one a day. The last one must have completed one tick without error before the next is added.
 - **Paradigm diversity.** At most 2 active experiments may come from the same family in `knowledge/map.md`.
 - **Pivot rule.** After two experiments in a row from one family die, that family's P must be revised down in the map, and the next experiment must come from another family.
@@ -55,8 +63,8 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 
 ## Budget: spend it as an investor
 - **Ceiling:** at most **50% of the weekly all-models limit** over any rolling 7 days (Daniel, 2026-11-18). `lab/tick.py` enforces it from measured run costs (`lab/state/usage.jsonl`, `lab/state/budget.json`). LLM calls made inside experiments count too.
-- **The return on the budget is one measurable number:** the chance that at least one live experiment passes. That is 1 − Π(1 − p) over the live experiments' prior probabilities `p` (the map's P, recorded at registration with `--p`). Every daily digest shows it.
-- **Spend where tokens move that number.**
+- **For information only,** the daily digest shows the chance that at least one live experiment passes: 1 − Π(1 − p) over the live experiments' prior probabilities `p` (recorded at registration with `--p`). It is not a goal and never a reason to register.
+- **Spend where tokens can produce an experiment that meets the three registration conditions, or bring a live one to its verdict sooner.**
   - **Yes:**
     - building and screening the next idea (the director runs at max effort);
     - LLM judgment inside an experiment when Claude's judgment is the edge being tested.
@@ -79,7 +87,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - an integrity check fails;
   - the weekly lab review comes due.
 - **Director** (`lab/director.md`, Opus): keeps the research map, chooses and builds the next experiment, and repairs broken ones. It steps in when one of these fires:
-  - a slot is free and the 2-day gap has passed;
+  - no experiment is live, and the gaps under "Scale" have passed;
   - an experiment has failed 3 ticks in a row;
   - the observer asks;
   - the weekly map review comes due.

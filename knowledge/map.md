@@ -121,3 +121,7 @@ The director keeps this file current. Every change to a probability gets one dat
   - 1,161 negative headlines (major outlets, no price words, 07-01..11-19) on tradable names. Claude predicted each one's 24-h move before any price was fetched (commit 764fc74).
   - It expected a 2% move for only 48. Its 26 predicted drops fell ≥ 2% in 11.5% of cases against 12% at random times, and rose +1.5% on average; its 22 predicted rises fell 2.1% on average. Shorting the drops lost 2.2% net (t −2.3).
   - Two screens, two designs (bursts and single headlines), the same answer: on these large, watched names Claude's reading of headlines does not predict the price.
+- 2026-11-22 (interactive session, Daniel's own confirmation in chat): **charter changed; no P changes.**
+  - No target count of live experiments (at most 5, zero is fine). Registration needs a venue Daniel can use (Walt, Binance, Polymarket), a replay net positive at stress costs, and power to see the bar within the stage. The chance 1 − Π(1 − p) is for information only.
+  - The director looks for a new experiment only when none is live, and at its weekly map review.
+  - Keyless data fetched from Daniel's Mac are allowed where US runners are blocked, once the fetcher (`reports/proposal-mac-fetch-20261122.md`) is built.

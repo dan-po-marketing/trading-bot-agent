@@ -210,8 +210,8 @@ def due_roles(reg: dict, st: dict, rl: dict) -> dict[str, list[str]]:
     proven = newest is None or st.get("experiments", {}).get(newest["id"], {}).get("ok_ticks", 0) >= 1 \
         or newest["status"] not in LIVE
     cool = c.parse(rl.get("slot_cooldown_until", "2000-01-01")) > t
-    if len(lv) < MAX_ACTIVE and gap_ok and proven and not cool:
-        dirr.append(f"slot free: {len(lv)} live, target 3-5")
+    if not lv and gap_ok and proven and not cool:   # charter "Scale": look for a new one only when none is live
+        dirr.append("slot free: no experiment is live")
     return {"observer": obs, "director": dirr}
 
 
@@ -313,7 +313,7 @@ def ru_date(s: str) -> str:
 
 def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
     lv = live(reg)
-    lines = [f"Лаборатория, {ru_date(c.iso(c.now()))}. Живых экспериментов: {len(lv)} (цель 3-5)."]
+    lines = [f"Лаборатория, {ru_date(c.iso(c.now()))}. Живых экспериментов: {len(lv)}."]
     for e in lv:
         m = st.get("experiments", {}).get(e["id"], {}).get("metrics", {})
         lines.append(f"- {e['id']} {e.get('title', '')}: {m.get('headline', 'данных пока нет')}")
@@ -325,7 +325,7 @@ def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
         miss = 1.0
         for x in ps:
             miss *= 1 - x
-        lines.append(f"Шанс, что хоть один живой эксперимент пройдёт планку (по априорным оценкам): ~{1 - miss:.0%}.")
+        lines.append(f"Шанс, что хоть один живой эксперимент пройдёт планку (по априорным оценкам, для справки): ~{1 - miss:.0%}.")
     lines.append(f"Токены за 7 дней: ~{pct(spent_7d()):.0f}% недельного лимита (потолок {c.read_json(BUDGET)['ceiling_pct']}%)"
                  + "".join(f", {k} {pct(v):.0f}%" for k, v in spend_by_role().items() if v) + ".")
     nxt = [f"наблюдатель {ru_date(rl['observer_next_review'])}" if rl.get("observer_next_review") else None]
