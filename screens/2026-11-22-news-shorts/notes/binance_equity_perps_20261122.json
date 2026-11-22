@@ -1,0 +1,2348 @@
+[
+{
+"sym": "TSLAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-01-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "INTCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "HOODUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MSTRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMZNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRCLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "COINUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PLTRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-02-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EWYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-16",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EWJUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-19",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PAYPUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-23",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "METAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NVDAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GOOGLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-03-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "QQQUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SPYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AAPLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TSMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-07",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SNDKUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-07",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MSFTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AVGOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BABAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-04-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "QCOMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "USARUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "LITEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ORCLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DISUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "UBERUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CSCOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "HDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SOXLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MRVLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-15",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRWVUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "WMTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "JPMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "VUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BRKBUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "FLNCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DRAMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RKLBUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CBRSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-19",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SPCXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "OPENAIUSDT",
+"type": "PREMARKET",
+"sub": [
+"Pre-IPO",
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NBISUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "WDCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ARMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "COHRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "QNTXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-05-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "LLYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NVOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BBXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NOKUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EWTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ASTSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-01",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DELLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IBMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NOWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IRENUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ONDSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "HPEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMATUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRWDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRDOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AAOIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IWMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AXTIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-08",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NFLXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "COSTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "URNMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "HIMSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EBAYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ZMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DKNGUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RIVNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GMEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "XLEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EWZUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BMNRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "UVXYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ADBEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GLWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "STXXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ASMLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-11",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "LRCXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "KLACUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ALABUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SMCIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CIENUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "KORUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SONYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MVLLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TQQQUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SQQQUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-06-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "STRCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CATUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TXNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "FLEXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TERUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TTWOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "KSTRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BSPUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BOTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "WENUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "INTWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SNXXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "XBIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BNCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "FWDIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-09",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GEVUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "VRTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SNOWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "APPUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SKHYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-10",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MUUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-16",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SOXSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-16",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TZAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-16",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SPCXUSD1",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SHAZUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SOFIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PANWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PENGUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TMFUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-27",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TBTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-27",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BITOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-27",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PYPLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SMHUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-07-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "KOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RDDTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GDXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NETUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "VSTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SHOPUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "LYTEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SKUUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SKDDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RAMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DJTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MRNAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TEMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MRKUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IONQUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MARAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PDDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-08-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NVDLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TSLLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "DDOGUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TEAMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MDBUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ZSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GTLBUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-02",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "GPROUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-03",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PATHUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CYPHUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ANETUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "HUTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "APLDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AGPUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MOONSHOTUSDT",
+"type": "PREMARKET",
+"sub": [
+"TradFi",
+"Pre-IPO"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-22",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "OURAUSDT",
+"type": "PREMARKET",
+"sub": [
+"Pre-IPO",
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-23",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "OKLOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "TWSTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CVNAUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RUMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "XOMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-28",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CRMLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BWETUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ACNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MPUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SECZUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "UNHUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NKEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-09-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "USDEXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "VKTXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MCDUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AKAMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-06",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ZCSHUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MSTUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SNPSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "RDWUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CEGUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "BACUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IBKRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MDTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-21",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PREDICTUSDT",
+"type": "PREMARKET",
+"sub": [
+"Pre-Market"
+],
+"ct": "PERPETUAL",
+"onboard": "2026-10-25",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EIDOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EQTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "STMUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ABBVUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-26",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "EWZSUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SMRUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "OXYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMGNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "PFEUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "MELIUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-10-29",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NUUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "FRHCUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-12",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ANTUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-17",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "SOXXUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IGVUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ARTYUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "IBITUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "CCJUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "ETNUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-18",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "JNJUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "AMDLUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-20",
+"maint": "2.5000",
+"req": "5.0000"
+},
+{
+"sym": "NIOUSDT",
+"type": "EQUITY",
+"sub": [
+"TradFi"
+],
+"ct": "TRADIFI_PERPETUAL",
+"onboard": "2026-11-20",
+"maint": "2.5000",
+"req": "5.0000"
+}
+]

@@ -1,0 +1,1328 @@
+{
+"AAOI": {
+"binance": "2026-06-08",
+"exch": "NGM",
+"lighter": "2026-06-24",
+"name": "Applied Optoelectronics, Inc.",
+"qt": "EQUITY"
+},
+"AAPL": {
+"binance": "2026-04-06",
+"exch": "NMS",
+"lighter": "2025-11-28",
+"name": "Apple Inc.",
+"qt": "EQUITY"
+},
+"ABBV": {
+"binance": "2026-10-26",
+"exch": "NYQ",
+"name": "AbbVie Inc.",
+"qt": "EQUITY"
+},
+"ACN": {
+"binance": "2026-09-29",
+"exch": "NYQ",
+"name": "Accenture plc",
+"qt": "EQUITY"
+},
+"ADBE": {
+"binance": "2026-06-11",
+"exch": "NMS",
+"name": "Adobe Inc.",
+"qt": "EQUITY"
+},
+"AGPU": {
+"binance": "2026-09-18",
+"exch": "NCM",
+"name": "Axe Compute Inc.",
+"qt": "EQUITY"
+},
+"AKAM": {
+"binance": "2026-10-06",
+"exch": "NMS",
+"name": "Akamai Technologies, Inc.",
+"qt": "EQUITY"
+},
+"ALAB": {
+"binance": "2026-06-22",
+"exch": "NMS",
+"name": "Astera Labs, Inc.",
+"qt": "EQUITY"
+},
+"AMAT": {
+"binance": "2026-06-08",
+"exch": "NMS",
+"name": "Applied Materials, Inc.",
+"qt": "EQUITY"
+},
+"AMC": {
+"binance": "2026-09-18",
+"exch": "NYQ",
+"name": "AMC Entertainment Holdings, Inc.",
+"qt": "EQUITY"
+},
+"AMD": {
+"binance": "2026-05-06",
+"exch": "NMS",
+"lighter": "2026-02-09",
+"name": "Advanced Micro Devices, Inc.",
+"qt": "EQUITY"
+},
+"AMDL": {
+"binance": "2026-11-20",
+"exch": "NGM",
+"name": "GraniteShares 2x Long AMD Daily ETF",
+"qt": "ETF"
+},
+"AMGN": {
+"binance": "2026-10-29",
+"exch": "NMS",
+"name": "Amgen Inc.",
+"qt": "EQUITY"
+},
+"AMZN": {
+"binance": "2026-02-09",
+"exch": "NMS",
+"lighter": "2025-11-28",
+"name": "Amazon.com, Inc.",
+"qt": "EQUITY"
+},
+"ANET": {
+"binance": "2026-09-18",
+"exch": "NYQ",
+"name": "Arista Networks, Inc.",
+"qt": "EQUITY"
+},
+"ANT": {
+"binance": "2026-11-17",
+"exch": "NMS",
+"name": "Anthropic, PBC",
+"qt": "EQUITY"
+},
+"APLD": {
+"binance": "2026-09-18",
+"exch": "NMS",
+"name": "Applied Digital Corporation",
+"qt": "EQUITY"
+},
+"APP": {
+"binance": "2026-07-10",
+"exch": "NMS",
+"name": "AppLovin Corporation",
+"qt": "EQUITY"
+},
+"ARM": {
+"binance": "2026-05-26",
+"exch": "NMS",
+"lighter": "2026-06-24",
+"name": "Arm Holdings plc",
+"qt": "EQUITY"
+},
+"ARTY": {
+"binance": "2026-11-18",
+"exch": "PCX",
+"name": "iShares Future AI & Tech ETF",
+"qt": "ETF"
+},
+"ASML": {
+"binance": "2026-06-11",
+"exch": "NMS",
+"lighter": "2026-03-03",
+"name": "ASML Holding N.V.",
+"qt": "EQUITY"
+},
+"ASTS": {
+"binance": "2026-06-01",
+"exch": "NMS",
+"name": "AST SpaceMobile, Inc.",
+"qt": "EQUITY"
+},
+"AVGO": {
+"binance": "2026-04-20",
+"exch": "NMS",
+"lighter": "2026-06-24",
+"name": "Broadcom Inc.",
+"qt": "EQUITY"
+},
+"AXTI": {
+"binance": "2026-06-08",
+"exch": "NMS",
+"name": "AXT, Inc.",
+"qt": "EQUITY"
+},
+"BABA": {
+"binance": "2026-04-20",
+"exch": "NYQ",
+"lighter": "2026-05-20",
+"name": "Alibaba Group Holding Limited",
+"qt": "EQUITY"
+},
+"BAC": {
+"binance": "2026-10-21",
+"exch": "NYQ",
+"name": "Bank of America Corporation",
+"qt": "EQUITY"
+},
+"BBX": {
+"binance": "2026-06-01",
+"exch": null,
+"name": null,
+"qt": null
+},
+"BE": {
+"binance": "2026-05-26",
+"exch": "NYQ",
+"lighter": "2026-06-11",
+"name": "Bloom Energy Corporation",
+"qt": "EQUITY"
+},
+"BITO": {
+"binance": "2026-07-27",
+"exch": "PCX",
+"name": "ProShares Bitcoin ETF",
+"qt": "ETF"
+},
+"BMNR": {
+"binance": "2026-06-11",
+"exch": "NYQ",
+"lighter": "2026-01-07",
+"name": "Bitmine Immersion Technologies, Inc.",
+"qt": "EQUITY"
+},
+"BNC": {
+"binance": "2026-07-09",
+"exch": "NCM",
+"name": "BNB Standard Corporation",
+"qt": "EQUITY"
+},
+"BOT": {
+"binance": "2026-07-09",
+"exch": "NGM",
+"name": "Robostrategy, Inc.",
+"qt": "EQUITY"
+},
+"BRKB": {
+"binance": "2026-05-18",
+"exch": "NYQ",
+"name": "Berkshire Hathaway Inc.",
+"qt": "EQUITY"
+},
+"BSP": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"name": "Bending Spoons S.p.A.",
+"qt": "EQUITY"
+},
+"BWET": {
+"binance": "2026-09-29",
+"exch": "PCX",
+"name": "Breakwave Tanker Shipping ETF",
+"qt": "ETF"
+},
+"BX": {
+"binance": "2026-06-08",
+"exch": "NYQ",
+"name": "Blackstone Inc.",
+"qt": "EQUITY"
+},
+"CAT": {
+"binance": "2026-07-02",
+"exch": "NYQ",
+"name": "Caterpillar Inc.",
+"qt": "EQUITY"
+},
+"CBRS": {
+"binance": "2026-05-19",
+"exch": "NMS",
+"lighter": "2026-05-14",
+"name": "Cerebras Systems Inc.",
+"qt": "EQUITY"
+},
+"CCJ": {
+"binance": "2026-11-18",
+"exch": "NYQ",
+"name": "Cameco Corporation",
+"qt": "EQUITY"
+},
+"CEG": {
+"binance": "2026-10-21",
+"exch": "NMS",
+"name": "Constellation Energy Corporation",
+"qt": "EQUITY"
+},
+"CIEN": {
+"binance": "2026-06-22",
+"exch": "NYQ",
+"name": "Ciena Corporation",
+"qt": "EQUITY"
+},
+"COHR": {
+"binance": "2026-05-26",
+"exch": "NYQ",
+"name": "Coherent Corp.",
+"qt": "EQUITY"
+},
+"COIN": {
+"binance": "2026-02-09",
+"exch": "NMS",
+"lighter": "2025-11-25",
+"name": "Coinbase Global, Inc.",
+"qt": "EQUITY"
+},
+"COST": {
+"binance": "2026-06-09",
+"exch": "NMS",
+"name": "Costco Wholesale Corporation",
+"qt": "EQUITY"
+},
+"CRCL": {
+"binance": "2026-02-09",
+"exch": "NYQ",
+"lighter": "2026-01-07",
+"name": "Circle Internet Group",
+"qt": "EQUITY"
+},
+"CRDO": {
+"binance": "2026-06-08",
+"exch": "NMS",
+"name": "Credo Technology Group Holding Ltd",
+"qt": "EQUITY"
+},
+"CRM": {
+"binance": "2026-06-03",
+"exch": "NYQ",
+"name": "Salesforce, Inc.",
+"qt": "EQUITY"
+},
+"CRML": {
+"binance": "2026-09-29",
+"exch": "NGM",
+"name": "Critical Metals Corp.",
+"qt": "EQUITY"
+},
+"CRWD": {
+"binance": "2026-06-08",
+"exch": "NMS",
+"name": "CrowdStrike Holdings, Inc.",
+"qt": "EQUITY"
+},
+"CRWV": {
+"binance": "2026-05-18",
+"exch": "NMS",
+"lighter": "2026-05-06",
+"name": "CoreWeave, Inc.",
+"qt": "EQUITY"
+},
+"CSCO": {
+"binance": "2026-05-15",
+"exch": "NMS",
+"name": "Cisco Systems, Inc.",
+"qt": "EQUITY"
+},
+"CVNA": {
+"binance": "2026-09-28",
+"exch": "NYQ",
+"name": "Carvana Co.",
+"qt": "EQUITY"
+},
+"CYPH": {
+"binance": "2026-09-18",
+"exch": "NCM",
+"name": "Cypherpunk Technologies Inc.",
+"qt": "EQUITY"
+},
+"DDOG": {
+"binance": "2026-09-02",
+"exch": "NMS",
+"name": "Datadog, Inc.",
+"qt": "EQUITY"
+},
+"DELL": {
+"binance": "2026-06-03",
+"exch": "NYQ",
+"lighter": "2026-05-29",
+"name": "Dell Technologies Inc.",
+"qt": "EQUITY"
+},
+"DIS": {
+"binance": "2026-05-15",
+"exch": "NYQ",
+"name": "The Walt Disney Company",
+"qt": "EQUITY"
+},
+"DJT": {
+"binance": "2026-08-25",
+"exch": "NGM",
+"name": "Trump Media & Technology Group Corp.",
+"qt": "EQUITY"
+},
+"DKNG": {
+"binance": "2026-06-10",
+"exch": "NMS",
+"name": "DraftKings Inc.",
+"qt": "EQUITY"
+},
+"DRAM": {
+"binance": "2026-05-18",
+"exch": "BTS",
+"name": "Roundhill Memory ETF",
+"qt": "ETF"
+},
+"EBAY": {
+"binance": "2026-06-09",
+"exch": "NMS",
+"name": "eBay Inc.",
+"qt": "EQUITY"
+},
+"EIDO": {
+"binance": "2026-10-26",
+"exch": "PCX",
+"name": "iShares MSCI Indonesia ETF",
+"qt": "ETF"
+},
+"EQT": {
+"binance": "2026-10-26",
+"exch": "NYQ",
+"name": "EQT Corporation",
+"qt": "EQUITY"
+},
+"ETN": {
+"binance": "2026-11-18",
+"exch": "NYQ",
+"name": "Eaton Corporation plc",
+"qt": "EQUITY"
+},
+"EWJ": {
+"binance": "2026-03-19",
+"exch": "PCX",
+"name": "iShares MSCI Japan ETF",
+"qt": "ETF"
+},
+"EWT": {
+"binance": "2026-06-01",
+"exch": "PCX",
+"name": "iShares MSCI Taiwan ETF",
+"qt": "ETF"
+},
+"EWY": {
+"binance": "2026-03-16",
+"exch": "PCX",
+"lighter": "2026-04-30",
+"name": "iShares MSCI South Korea ETF",
+"qt": "ETF"
+},
+"EWZ": {
+"binance": "2026-06-10",
+"exch": "PCX",
+"name": "iShares MSCI Brazil ETF",
+"qt": "ETF"
+},
+"EWZS": {
+"binance": "2026-10-29",
+"exch": "NGM",
+"name": "iShares MSCI Brazil Small-Cap ETF",
+"qt": "ETF"
+},
+"FLEX": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"name": "Flex Ltd.",
+"qt": "EQUITY"
+},
+"FLNC": {
+"binance": "2026-05-18",
+"exch": "NMS",
+"name": "Fluence Energy, Inc.",
+"qt": "EQUITY"
+},
+"FRHC": {
+"binance": "2026-11-12",
+"exch": "NCM",
+"name": "Freedom Holdings Corp.",
+"qt": "EQUITY"
+},
+"FWDI": {
+"binance": "2026-07-09",
+"exch": "NCM",
+"name": "Forward Industries, Inc.",
+"qt": "EQUITY"
+},
+"GDX": {
+"binance": "2026-08-17",
+"exch": "PCX",
+"name": "VanEck Gold Miners ETF",
+"qt": "ETF"
+},
+"GEV": {
+"binance": "2026-07-10",
+"exch": "NYQ",
+"lighter": "2026-07-21",
+"name": "GE Vernova Inc.",
+"qt": "EQUITY"
+},
+"GLW": {
+"binance": "2026-06-11",
+"exch": "NYQ",
+"name": "Corning Incorporated",
+"qt": "EQUITY"
+},
+"GME": {
+"binance": "2026-06-10",
+"exch": "NYQ",
+"lighter": "2026-05-11",
+"name": "GameStop Corp.",
+"qt": "EQUITY"
+},
+"GOOGL": {
+"binance": "2026-03-26",
+"exch": "NMS",
+"lighter": "2025-11-28",
+"name": "Alphabet Inc.",
+"qt": "EQUITY"
+},
+"GPRO": {
+"binance": "2026-09-03",
+"exch": "NMS",
+"name": "GoPro, Inc.",
+"qt": "EQUITY"
+},
+"GS": {
+"binance": "2026-07-29",
+"exch": "NYQ",
+"name": "The Goldman Sachs Group, Inc.",
+"qt": "EQUITY"
+},
+"GTLB": {
+"binance": "2026-09-02",
+"exch": "NMS",
+"name": "GitLab Inc.",
+"qt": "EQUITY"
+},
+"HD": {
+"binance": "2026-05-15",
+"exch": "NYQ",
+"name": "The Home Depot, Inc.",
+"qt": "EQUITY"
+},
+"HIMS": {
+"binance": "2026-06-09",
+"exch": "NYQ",
+"name": "Hims & Hers Health, Inc.",
+"qt": "EQUITY"
+},
+"HOOD": {
+"binance": "2026-02-02",
+"exch": "NMS",
+"lighter": "2025-11-25",
+"name": "Robinhood Markets, Inc.",
+"qt": "EQUITY"
+},
+"HPE": {
+"binance": "2026-06-08",
+"exch": "NYQ",
+"name": "Hewlett Packard Enterprise Company",
+"qt": "EQUITY"
+},
+"HUT": {
+"binance": "2026-09-18",
+"exch": "NMS",
+"name": "Hut 8 Corp.",
+"qt": "EQUITY"
+},
+"IBIT": {
+"binance": "2026-11-18",
+"exch": "NGM",
+"name": "iShares Bitcoin Trust ETF",
+"qt": "ETF"
+},
+"IBKR": {
+"binance": "2026-10-21",
+"exch": "NMS",
+"name": "Interactive Brokers Group, Inc.",
+"qt": "EQUITY"
+},
+"IBM": {
+"binance": "2026-06-03",
+"exch": "NYQ",
+"lighter": "2026-06-01",
+"name": "International Business Machines Corporation",
+"qt": "EQUITY"
+},
+"IGV": {
+"binance": "2026-11-18",
+"exch": "BTS",
+"name": "iShares Expanded Tech-Software Sector ETF",
+"qt": "ETF"
+},
+"INTC": {
+"binance": "2026-02-02",
+"exch": "NMS",
+"lighter": "2026-02-09",
+"name": "Intel Corporation",
+"qt": "EQUITY"
+},
+"INTW": {
+"binance": "2026-07-09",
+"exch": "NGM",
+"name": "GraniteShares 2x Long INTC Daily ETF",
+"qt": "ETF"
+},
+"IONQ": {
+"binance": "2026-08-28",
+"exch": "NYQ",
+"name": "IonQ, Inc.",
+"qt": "EQUITY"
+},
+"IREN": {
+"binance": "2026-06-03",
+"exch": "NMS",
+"lighter": "2026-11-04",
+"name": "IREN Limited",
+"qt": "EQUITY"
+},
+"IWM": {
+"binance": "2026-06-08",
+"exch": "PCX",
+"lighter": "2026-03-03",
+"name": "iShares Russell 2000 ETF",
+"qt": "ETF"
+},
+"JNJ": {
+"binance": "2026-11-20",
+"exch": "NYQ",
+"name": "Johnson & Johnson",
+"qt": "EQUITY"
+},
+"JPM": {
+"binance": "2026-05-18",
+"exch": "NYQ",
+"name": "JPMorgan Chase & Co.",
+"qt": "EQUITY"
+},
+"KLAC": {
+"binance": "2026-06-22",
+"exch": "NMS",
+"name": "KLA Corporation",
+"qt": "EQUITY"
+},
+"KO": {
+"binance": "2026-08-06",
+"exch": "NYQ",
+"name": "The Coca-Cola Company",
+"qt": "EQUITY"
+},
+"KORU": {
+"binance": "2026-06-22",
+"exch": "PCX",
+"name": "Direxion Daily South Korea Bull 3X Shares",
+"qt": "ETF"
+},
+"KSTR": {
+"binance": "2026-07-02",
+"exch": "PCX",
+"name": "KraneShares China Technology & Semiconductor STAR 50 Index ETF",
+"qt": "ETF"
+},
+"LITE": {
+"binance": "2026-05-15",
+"exch": "NMS",
+"lighter": "2026-05-20",
+"name": "Lumentum Holdings Inc.",
+"qt": "EQUITY"
+},
+"LLY": {
+"binance": "2026-06-01",
+"exch": "NYQ",
+"name": "Eli Lilly and Company",
+"qt": "EQUITY"
+},
+"LRCX": {
+"binance": "2026-06-22",
+"exch": "NMS",
+"name": "Lam Research Corporation",
+"qt": "EQUITY"
+},
+"LYTE": {
+"binance": "2026-08-17",
+"exch": "BTS",
+"name": "Roundhill Photonics & Optics ET",
+"qt": "ETF"
+},
+"MARA": {
+"binance": "2026-08-28",
+"exch": "NCM",
+"name": "MARA Holdings, Inc.",
+"qt": "EQUITY"
+},
+"MCD": {
+"binance": "2026-10-06",
+"exch": "NYQ",
+"name": "McDonald's Corporation",
+"qt": "EQUITY"
+},
+"MDB": {
+"binance": "2026-09-02",
+"exch": "NGM",
+"name": "MongoDB, Inc.",
+"qt": "EQUITY"
+},
+"MDT": {
+"binance": "2026-10-21",
+"exch": "NYQ",
+"name": "Medtronic plc",
+"qt": "EQUITY"
+},
+"MELI": {
+"binance": "2026-10-29",
+"exch": "NMS",
+"name": "MercadoLibre, Inc.",
+"qt": "EQUITY"
+},
+"META": {
+"binance": "2026-03-26",
+"exch": "NMS",
+"lighter": "2025-11-28",
+"name": "Meta Platforms, Inc.",
+"qt": "EQUITY"
+},
+"MOONSHOT": {
+"binance": "2026-09-22",
+"exch": null,
+"name": null,
+"qt": null
+},
+"MP": {
+"binance": "2026-09-29",
+"exch": "NYQ",
+"name": "MP Materials Corp.",
+"qt": "EQUITY"
+},
+"MRK": {
+"binance": "2026-08-28",
+"exch": "NYQ",
+"name": "Merck & Co., Inc.",
+"qt": "EQUITY"
+},
+"MRNA": {
+"binance": "2026-08-25",
+"exch": "NMS",
+"lighter": "2026-08-19",
+"name": "Moderna, Inc.",
+"qt": "EQUITY"
+},
+"MRVL": {
+"binance": "2026-05-15",
+"exch": "NMS",
+"lighter": "2026-05-11",
+"name": "Marvell Technology, Inc.",
+"qt": "EQUITY"
+},
+"MSFT": {
+"binance": "2026-04-20",
+"exch": "NMS",
+"lighter": "2025-11-28",
+"name": "Microsoft Corporation",
+"qt": "EQUITY"
+},
+"MSTR": {
+"binance": "2026-02-09",
+"exch": "NMS",
+"lighter": "2026-01-07",
+"name": "Strategy Inc",
+"qt": "EQUITY"
+},
+"MSTU": {
+"binance": "2026-10-12",
+"exch": "BTS",
+"name": "T-Rex 2X Long MSTR Daily Target",
+"qt": "ETF"
+},
+"MU": {
+"binance": "2026-04-07",
+"exch": "NMS",
+"lighter": "2026-04-30",
+"name": "Micron Technology, Inc.",
+"qt": "EQUITY"
+},
+"MUU": {
+"binance": "2026-07-16",
+"exch": "NGM",
+"name": "Direxion Daily MU Bull 2X Shares",
+"qt": "ETF"
+},
+"MVLL": {
+"binance": "2026-06-29",
+"exch": "NGM",
+"name": "GraniteShares 2x Long MRVL Daily ETF",
+"qt": "ETF"
+},
+"NBIS": {
+"binance": "2026-05-26",
+"exch": "NMS",
+"lighter": "2026-06-04",
+"name": "Nebius Group N.V.",
+"qt": "EQUITY"
+},
+"NET": {
+"binance": "2026-08-17",
+"exch": "NYQ",
+"name": "Cloudflare, Inc.",
+"qt": "EQUITY"
+},
+"NFLX": {
+"binance": "2026-06-09",
+"exch": "NMS",
+"name": "Netflix, Inc.",
+"qt": "EQUITY"
+},
+"NIO": {
+"binance": "2026-11-20",
+"exch": "NYQ",
+"name": "NIO Inc.",
+"qt": "EQUITY"
+},
+"NKE": {
+"binance": "2026-09-29",
+"exch": "NYQ",
+"name": "NIKE, Inc.",
+"qt": "EQUITY"
+},
+"NOK": {
+"binance": "2026-06-01",
+"exch": "NYQ",
+"name": "Nokia Oyj",
+"qt": "EQUITY"
+},
+"NOW": {
+"binance": "2026-06-03",
+"exch": "NYQ",
+"lighter": "2026-06-04",
+"name": "ServiceNow, Inc.",
+"qt": "EQUITY"
+},
+"NU": {
+"binance": "2026-11-12",
+"exch": "NYQ",
+"name": "Nu Holdings Ltd.",
+"qt": "EQUITY"
+},
+"NVDA": {
+"binance": "2026-03-26",
+"exch": "NMS",
+"lighter": "2025-11-26",
+"name": "NVIDIA Corporation",
+"qt": "EQUITY"
+},
+"NVDL": {
+"binance": "2026-09-02",
+"exch": "NGM",
+"name": "GraniteShares 2x Long NVDA Daily ETF",
+"qt": "ETF"
+},
+"NVO": {
+"binance": "2026-06-01",
+"exch": "NYQ",
+"name": "Novo Nordisk A/S",
+"qt": "EQUITY"
+},
+"OKLO": {
+"binance": "2026-09-28",
+"exch": "NYQ",
+"name": "Oklo Inc.",
+"qt": "EQUITY"
+},
+"ONDS": {
+"binance": "2026-06-03",
+"exch": "NCM",
+"name": "Ondas Inc.",
+"qt": "EQUITY"
+},
+"OPENAI": {
+"binance": "2026-05-26",
+"exch": null,
+"name": null,
+"qt": null
+},
+"ORCL": {
+"binance": "2026-05-15",
+"exch": "NYQ",
+"lighter": "2026-04-30",
+"name": "Oracle Corporation",
+"qt": "EQUITY"
+},
+"OURA": {
+"binance": "2026-09-23",
+"exch": null,
+"name": null,
+"qt": null
+},
+"OXY": {
+"binance": "2026-10-29",
+"exch": "NYQ",
+"name": "Occidental Petroleum Corporation",
+"qt": "EQUITY"
+},
+"PANW": {
+"binance": "2026-07-21",
+"exch": "NMS",
+"name": "Palo Alto Networks, Inc.",
+"qt": "EQUITY"
+},
+"PATH": {
+"binance": "2026-09-18",
+"exch": "NYQ",
+"name": "UiPath, Inc.",
+"qt": "EQUITY"
+},
+"PAYP": {
+"binance": "2026-03-23",
+"exch": "NMS",
+"name": "PayPay Corporation",
+"qt": "EQUITY"
+},
+"PDD": {
+"binance": "2026-08-28",
+"exch": "NMS",
+"name": "PDD Holdings Inc.",
+"qt": "EQUITY"
+},
+"PENG": {
+"binance": "2026-07-21",
+"exch": "NMS",
+"name": "Penguin Solutions, Inc.",
+"qt": "EQUITY"
+},
+"PFE": {
+"binance": "2026-10-29",
+"exch": "NYQ",
+"name": "Pfizer Inc.",
+"qt": "EQUITY"
+},
+"PLTR": {
+"binance": "2026-02-09",
+"exch": "NMS",
+"lighter": "2025-11-26",
+"name": "Palantir Technologies Inc.",
+"qt": "EQUITY"
+},
+"PREDICT": {
+"binance": "2026-10-25",
+"exch": null,
+"name": null,
+"qt": null
+},
+"PYPL": {
+"binance": "2026-07-29",
+"exch": "NMS",
+"name": "PayPal Holdings, Inc.",
+"qt": "EQUITY"
+},
+"QCOM": {
+"binance": "2026-05-06",
+"exch": "NMS",
+"lighter": "2026-06-24",
+"name": "QUALCOMM Incorporated",
+"qt": "EQUITY"
+},
+"QNTX": {
+"binance": "2026-05-29",
+"exch": null,
+"name": null,
+"qt": null
+},
+"QQQ": {
+"binance": "2026-04-06",
+"exch": "NGM",
+"lighter": "2026-01-22",
+"name": "Invesco QQQ Trust",
+"qt": "ETF"
+},
+"RAM": {
+"binance": "2026-08-25",
+"exch": "BTS",
+"name": "Roundhill T-REX 2x Long DRAM Daily Target ETF",
+"qt": "ETF"
+},
+"RDDT": {
+"binance": "2026-08-06",
+"exch": "NYQ",
+"name": "Reddit, Inc.",
+"qt": "EQUITY"
+},
+"RDW": {
+"binance": "2026-10-12",
+"exch": "NYQ",
+"name": "Redwire Corporation",
+"qt": "EQUITY"
+},
+"RIVN": {
+"binance": "2026-06-10",
+"exch": "NMS",
+"name": "Rivian Automotive, Inc.",
+"qt": "EQUITY"
+},
+"RKLB": {
+"binance": "2026-05-18",
+"exch": "NMS",
+"lighter": "2026-05-28",
+"name": "Rocket Lab Corporation",
+"qt": "EQUITY"
+},
+"RUM": {
+"binance": "2026-09-28",
+"exch": "NGM",
+"name": "RUM Group Inc.",
+"qt": "EQUITY"
+},
+"SECZ": {
+"binance": "2026-09-29",
+"exch": "NYQ",
+"name": "Securitize Corp.",
+"qt": "EQUITY"
+},
+"SHAZ": {
+"binance": "2026-07-21",
+"exch": "NCM",
+"name": "SharonAI Holdings Inc.",
+"qt": "EQUITY"
+},
+"SHOP": {
+"binance": "2026-08-17",
+"exch": "NMS",
+"name": "Shopify Inc.",
+"qt": "EQUITY"
+},
+"SKDD": {
+"binance": "2026-08-25",
+"exch": "NGM",
+"name": "GraniteShares 2x Short SK Hynix Daily ETF",
+"qt": "ETF"
+},
+"SKHY": {
+"binance": "2026-07-10",
+"exch": "NMS",
+"name": "SK hynix Inc.",
+"qt": "EQUITY"
+},
+"SKUU": {
+"binance": "2026-08-25",
+"exch": "NGM",
+"name": "GraniteShares 2x Long SK Hynix Daily ETF",
+"qt": "ETF"
+},
+"SMCI": {
+"binance": "2026-06-22",
+"exch": "NMS",
+"name": "Super Micro Computer, Inc.",
+"qt": "EQUITY"
+},
+"SMH": {
+"binance": "2026-07-29",
+"exch": "NGM",
+"name": "VanEck Semiconductor ETF",
+"qt": "ETF"
+},
+"SMR": {
+"binance": "2026-10-29",
+"exch": "NYQ",
+"name": "NuScale Power Corporation",
+"qt": "EQUITY"
+},
+"SNDK": {
+"binance": "2026-04-07",
+"exch": "NMS",
+"lighter": "2026-11-20",
+"name": "Sandisk Corporation",
+"qt": "EQUITY"
+},
+"SNOW": {
+"binance": "2026-07-10",
+"exch": "NYQ",
+"name": "Snowflake Inc.",
+"qt": "EQUITY"
+},
+"SNPS": {
+"binance": "2026-10-12",
+"exch": "NMS",
+"name": "Synopsys, Inc.",
+"qt": "EQUITY"
+},
+"SNXX": {
+"binance": "2026-07-09",
+"exch": "BTS",
+"name": "Tradr 2X Long Sndk Daily ETF",
+"qt": "ETF"
+},
+"SOFI": {
+"binance": "2026-07-21",
+"exch": "NMS",
+"name": "SoFi Technologies, Inc.",
+"qt": "EQUITY"
+},
+"SONY": {
+"binance": "2026-06-22",
+"exch": "NYQ",
+"name": "Sony Group Corporation",
+"qt": "EQUITY"
+},
+"SOXL": {
+"binance": "2026-05-15",
+"exch": "PCX",
+"lighter": "2026-06-11",
+"name": "Direxion Daily Semiconductor Bull 3X Shares",
+"qt": "ETF"
+},
+"SOXS": {
+"binance": "2026-07-16",
+"exch": "PCX",
+"name": "Direxion Daily Semiconductor Bear 3X Shares",
+"qt": "ETF"
+},
+"SOXX": {
+"binance": "2026-11-18",
+"exch": "NGM",
+"name": "iShares Semiconductor ETF",
+"qt": "ETF"
+},
+"SPCX": {
+"binance": "2026-05-21",
+"exch": "NMS",
+"lighter": "2026-06-12",
+"name": "Space Exploration Technologies Corp.",
+"qt": "EQUITY"
+},
+"SPCXUSD1": {
+"binance": "2026-07-20",
+"exch": null,
+"name": null,
+"qt": null
+},
+"SPY": {
+"binance": "2026-04-06",
+"exch": "PCX",
+"lighter": "2026-01-22",
+"name": "State Street SPDR S&P 500 ETF Trust",
+"qt": "ETF"
+},
+"SQQQ": {
+"binance": "2026-06-29",
+"exch": "NGM",
+"name": "ProShares UltraPro Short QQQ",
+"qt": "ETF"
+},
+"STM": {
+"binance": "2026-10-26",
+"exch": "NYQ",
+"name": "STMicroelectronics N.V.",
+"qt": "EQUITY"
+},
+"STRC": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"lighter": "2026-03-19",
+"name": "Strategy Inc",
+"qt": "EQUITY"
+},
+"STXX": {
+"binance": "2026-06-11",
+"exch": "BTS",
+"name": "Tradr 2X Long STX Daily ETF",
+"qt": "ETF"
+},
+"TBT": {
+"binance": "2026-07-27",
+"exch": "PCX",
+"name": "ProShares UltraShort 20+ Year Treasury",
+"qt": "ETF"
+},
+"TEAM": {
+"binance": "2026-09-02",
+"exch": "NMS",
+"name": "Atlassian Corporation",
+"qt": "EQUITY"
+},
+"TEM": {
+"binance": "2026-08-28",
+"exch": "NMS",
+"name": "Tempus AI, Inc.",
+"qt": "EQUITY"
+},
+"TER": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"name": "Teradyne, Inc.",
+"qt": "EQUITY"
+},
+"TMF": {
+"binance": "2026-07-27",
+"exch": "PCX",
+"name": "Direxion Daily 20+ Year Treasury Bull 3X Shares",
+"qt": "ETF"
+},
+"TQQQ": {
+"binance": "2026-06-29",
+"exch": "NGM",
+"name": "ProShares UltraPro QQQ",
+"qt": "ETF"
+},
+"TSLA": {
+"binance": "2026-01-28",
+"exch": "NMS",
+"lighter": "2025-11-26",
+"name": "Tesla, Inc.",
+"qt": "EQUITY"
+},
+"TSLL": {
+"binance": "2026-09-02",
+"exch": "NGM",
+"name": "Direxion Daily TSLA Bull 2X Shares",
+"qt": "ETF"
+},
+"TSM": {
+"binance": "2026-04-06",
+"exch": "NYSE",
+"lighter": "2026-05-06",
+"name": "Taiwan Semiconductor Manufacturing Company Limited",
+"qt": "EQUITY"
+},
+"TTWO": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"lighter": "2026-05-20",
+"name": "Take-Two Interactive Software, Inc.",
+"qt": "EQUITY"
+},
+"TWST": {
+"binance": "2026-09-28",
+"exch": "NMS",
+"name": "Twist Bioscience Corporation",
+"qt": "EQUITY"
+},
+"TXN": {
+"binance": "2026-07-02",
+"exch": "NMS",
+"name": "Texas Instruments Incorporated",
+"qt": "EQUITY"
+},
+"TZA": {
+"binance": "2026-07-16",
+"exch": "PCX",
+"name": "Direxion Daily Small Cap Bear 3X Shares",
+"qt": "ETF"
+},
+"UBER": {
+"binance": "2026-05-15",
+"exch": "NYQ",
+"name": "Uber Technologies, Inc.",
+"qt": "EQUITY"
+},
+"UNH": {
+"binance": "2026-09-29",
+"exch": "NYQ",
+"name": "UnitedHealth Group Incorporated",
+"qt": "EQUITY"
+},
+"URNM": {
+"binance": "2026-06-09",
+"exch": "PCX",
+"name": "Sprott Uranium Miners ETF",
+"qt": "ETF"
+},
+"USAR": {
+"binance": "2026-05-06",
+"exch": "NGM",
+"name": "USA Rare Earth, Inc.",
+"qt": "EQUITY"
+},
+"USDEX": {
+"binance": "2026-10-06",
+"exch": null,
+"name": null,
+"qt": null
+},
+"UVXY": {
+"binance": "2026-06-11",
+"exch": "BTS",
+"name": "ProShares Ultra VIX Short-Term Futures ETF",
+"qt": "ETF"
+},
+"V": {
+"binance": "2026-05-18",
+"exch": "NYQ",
+"name": "Visa Inc.",
+"qt": "EQUITY"
+},
+"VKTX": {
+"binance": "2026-10-06",
+"exch": "NCM",
+"name": "Viking Therapeutics, Inc.",
+"qt": "EQUITY"
+},
+"VRT": {
+"binance": "2026-07-10",
+"exch": "NYQ",
+"name": "Vertiv Holdings Co",
+"qt": "EQUITY"
+},
+"VST": {
+"binance": "2026-08-17",
+"exch": "NYQ",
+"name": "Vistra Corp.",
+"qt": "EQUITY"
+},
+"WDC": {
+"binance": "2026-05-26",
+"exch": "NMS",
+"lighter": "2026-08-13",
+"name": "Western Digital Corporation",
+"qt": "EQUITY"
+},
+"WEN": {
+"binance": "2026-07-09",
+"exch": "NMS",
+"name": "The Wendy's Company",
+"qt": "EQUITY"
+},
+"WMT": {
+"binance": "2026-05-18",
+"exch": "NMS",
+"name": "Walmart Inc.",
+"qt": "EQUITY"
+},
+"XBI": {
+"binance": "2026-07-09",
+"exch": "PCX",
+"name": "State Street SPDR S&P Biotech ETF",
+"qt": "ETF"
+},
+"XLE": {
+"binance": "2026-06-10",
+"exch": "PCX",
+"name": "State Street Energy Select Sector SPDR ETF",
+"qt": "ETF"
+},
+"XOM": {
+"binance": "2026-09-28",
+"exch": "NYQ",
+"name": "ExxonMobil Holdings Corporation",
+"qt": "EQUITY"
+},
+"ZCSH": {
+"binance": "2026-10-12",
+"exch": "PCX",
+"name": "The Zcash ETF",
+"qt": "ETF"
+},
+"ZM": {
+"binance": "2026-06-10",
+"exch": "NMS",
+"name": "Zoom Communications, Inc.",
+"qt": "EQUITY"
+},
+"ZS": {
+"binance": "2026-09-02",
+"exch": "NMS",
+"name": "Zscaler, Inc.",
+"qt": "EQUITY"
+}
+}
