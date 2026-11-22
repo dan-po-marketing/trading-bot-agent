@@ -600,7 +600,8 @@ def cmd_status() -> None:
                       "spent_7d_pct_of_weekly": round(pct(spent_7d()), 1), "cap_usd": round(cap_usd(), 2),
                       "observer_next_review": rl.get("observer_next_review"),
                       "director_next_review": rl.get("director_next_review"),
-                      "metrics": {k: v.get("metrics", {}).get("headline") for k, v in st.get("experiments", {}).items()}},
+                      "metrics": {k: v.get("metrics", {}).get("headline") for k, v in st.get("experiments", {}).items()
+                                  if k in {e["id"] for e in live(reg)}}},   # closed experiments: see "closed"
                      indent=1, ensure_ascii=False))
 
 
