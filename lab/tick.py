@@ -430,12 +430,25 @@ def strategy_numbers() -> list[str]:
     return re.findall(r"^\| (\d+) \|", (c.ROOT / "knowledge" / "strategies.md").read_text(), re.M)
 
 
+def dropped_results(plain: dict) -> dict[int, dict]:
+    """Strategy number -> its result line in plain.json "dropped": ref "S<n>", or a "strategy" field on later ideas."""
+    out = {}
+    for g in plain.get("dropped", []):
+        for i in g.get("ideas", []):
+            m = re.fullmatch(r"S(\d+)", str(i.get("ref") or ""))
+            n = i.get("strategy") or (int(m.group(1)) if m else None)
+            if n:
+                out[int(n)] = {"result": i.get("result"), "note": i.get("note"), "history": bool(i.get("history"))}
+    return out
+
+
 def why_not(plain: dict, fams: dict) -> tuple[dict, list[str]]:
     """Why nothing has passed: strategies counted by reason class, and the end test Daniel set on 2026-11-23
     (the lab ends only when models are shown insufficient). Data: knowledge/plain.json "reasons" and families."""
     rs, pf, gaps = plain.get("reasons", {}), plain.get("families", {}), []
     labels, strat = rs.get("classes", {}), rs.get("strategies", {})
     classes = {k: {"key": k, "label": v, "count": 0, "ideas": []} for k, v in labels.items()}
+    results = dropped_results(plain)
     running = []
     for n in strategy_numbers():
         s = strat.get(n)
@@ -446,7 +459,10 @@ def why_not(plain: dict, fams: dict) -> tuple[dict, list[str]]:
             v = s.get(f) or ""
             if not v or len(v) > PLAIN_MAX or JARGON.search(v):
                 gaps.append(f"strategy {n}: '{f}' is missing, too long or uses jargon")
-        idea = {"n": int(n), "family": s.get("family"), "name": s.get("name"), "revive": s.get("revive")}
+        idea = {"n": int(n), "family": s.get("family"), "name": s.get("name"), "revive": s.get("revive"),
+                **results.get(int(n), {"result": None, "note": None, "history": False})}
+        if s.get("class") is not None and int(n) not in results:
+            gaps.append(f"strategy {n}: no idea in knowledge/plain.json 'dropped' has ref S{n} or strategy {n}")
         if s.get("class") is None:
             running.append(idea)
         elif s["class"] in classes:
@@ -476,13 +492,34 @@ def why_not(plain: dict, fams: dict) -> tuple[dict, list[str]]:
               and now - c.parse(pf[k]["added"] + "T00:00:00Z") < timedelta(days=END_SEARCH_DAYS)]
     cheap = [int(n) for n, s in strat.items() if s.get("cheap")]
     last = max((pf[k].get("added") for k in fams if pf.get(k, {}).get("added")), default=None)
-    test = {"coverage": {"ok": not open_f, "open": open_f},
-            "models": {"ok": all(e["ok"] for e in edge) and bool(edge), "families": edge},
+    # The quiet month counts from the newest family with P >= 2%; it cannot hold before quiet_from.
+    newest = max((pf[k]["added"] for k in recent), default=None)
+    since_new = (now - c.parse(newest + "T00:00:00Z")).days if newest else END_SEARCH_DAYS
+    test = {"coverage": {"ok": not open_f, "open": open_f, "total": len(fams), "closed": len(fams) - len(open_f)},
+            "models": {"ok": all(e["ok"] for e in edge) and bool(edge), "families": edge, "need": 2,
+                       "missing": sum(max(0, 2 - len(e["models"])) for e in edge)},
             "search": {"ok": not recent and not cheap, "new_families_28d": recent, "last_family_added": last,
-                       "cheap_revives_untried": sorted(cheap)}}
+                       "cheap_revives_untried": sorted(cheap),
+                       "quiet_days": min(since_new, END_SEARCH_DAYS), "quiet_need": END_SEARCH_DAYS,
+                       "quiet_from": (c.parse(newest + "T00:00:00Z") + timedelta(days=END_SEARCH_DAYS)).date().isoformat()
+                       if newest else None,
+                       "cheap": [{"n": n, "name": strat[str(n)].get("name"), "revive": strat[str(n)].get("revive")}
+                                 for n in sorted(cheap)]}}
     test["met"] = sum(v["ok"] for v in test.values())
     test["of"] = 3
     return {"classes": [v for v in classes.values()], "running": running, "end_test": test}, gaps
+
+
+def pace() -> dict:
+    """For the Lab page: screens done, the next screen's bar and earliest start, 7-day spend against the charter's caps
+    (screens are the director's runs, as in due_roles)."""
+    rl, by = roles(), spend_by_role()
+    after = rl.get("screen_next_after")
+    return {"screens_done": screens_so_far(), "next_bar_t": round(screen_bar(), 2),
+            "next_after": after if after and c.parse(after) > c.now() else None,
+            "spend_7d_pct": round(pct(spent_7d()), 1), "spend_cap_pct": c.read_json(BUDGET)["ceiling_pct"],
+            "screens_7d_pct": round(pct(by["директор"]), 1), "screens_cap_pct": SCREEN_CAP_PCT,
+            "director_next_review": rl.get("director_next_review")}
 
 
 def tracker(reg: dict, st: dict) -> dict:
@@ -582,7 +619,7 @@ def tracker(reg: dict, st: dict) -> dict:
     return {"v": 1, "updated": c.iso(c.now()), "chance": round(1 - miss, 4),
             "chance_next": round(1 - miss * (1 - first), 4) if first else None,
             "passed": passed, "running": running, "next": nxt, "queue": queue, "paused": paused,
-            "dropped": dropped, "why_not": wn, "gaps": gaps}
+            "dropped": dropped, "why_not": wn, "pace": pace(), "gaps": gaps}
 
 
 def write_tracker(reg: dict, st: dict) -> list[str]:
