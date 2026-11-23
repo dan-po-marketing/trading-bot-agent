@@ -1,0 +1,126 @@
+{
+ "signals_raw": 34705,
+ "excluded_series": 3064,
+ "delay_1h": {
+  "eligible": 13489,
+  "missing_price": 160,
+  "marked_at_11_22": 331,
+  "missing_share": 0.012,
+  "primary": {
+   "followed": {
+    "n": 1332,
+    "events": 778,
+    "wallets": 25,
+    "mean": -0.126,
+    "t": -3.65,
+    "wins": 712,
+    "mean_without_best_event": -0.1382,
+    "best_event": "itf-biro1-beviz1-2026-10-07"
+   },
+   "control": {
+    "n": 5432,
+    "events": 2683,
+    "wallets": 34,
+    "mean": -0.0499,
+    "t": -2.72,
+    "wins": 3049,
+    "mean_without_best_event": -0.0571,
+    "best_event": "what-price-will-bitcoin-hit-before-2027"
+   },
+   "welch_t_followed_minus_control": -0.88
+  },
+  "stress": {
+   "followed": {
+    "n": 1315,
+    "events": 768,
+    "wallets": 25,
+    "mean": -0.1448,
+    "t": -4.28,
+    "wins": 695,
+    "mean_without_best_event": -0.1567,
+    "best_event": "itf-biro1-beviz1-2026-10-07"
+   },
+   "control": {
+    "n": 5316,
+    "events": 2658,
+    "wallets": 34,
+    "mean": -0.0724,
+    "t": -4.06,
+    "wins": 2921,
+    "mean_without_best_event": -0.079,
+    "best_event": "what-price-will-bitcoin-hit-before-2027"
+   },
+   "welch_t_followed_minus_control": -0.9
+  }
+ },
+ "delay_6h": {
+  "eligible": 7961,
+  "missing_price": 3508,
+  "marked_at_11_22": 328,
+  "missing_share": 0.441,
+  "primary": {
+   "followed": {
+    "n": 218,
+    "events": 153,
+    "wallets": 18,
+    "mean": -0.074,
+    "t": -0.87,
+    "wins": 112,
+    "mean_without_best_event": -0.1288,
+    "best_event": "lol-tp2-tsc-2026-10-01"
+   },
+   "control": {
+    "n": 3158,
+    "events": 1591,
+    "wallets": 30,
+    "mean": -0.0075,
+    "t": -0.27,
+    "wins": 1881,
+    "mean_without_best_event": -0.0181,
+    "best_event": "what-price-will-bitcoin-hit-on-october-29-2026"
+   },
+   "welch_t_followed_minus_control": 0.26
+  },
+  "stress": {
+   "followed": {
+    "n": 217,
+    "events": 152,
+    "wallets": 18,
+    "mean": -0.0964,
+    "t": -1.2,
+    "wins": 111,
+    "mean_without_best_event": -0.1448,
+    "best_event": "lol-tp2-tsc-2026-10-01"
+   },
+   "control": {
+    "n": 3074,
+    "events": 1575,
+    "wallets": 30,
+    "mean": -0.0334,
+    "t": -1.28,
+    "wins": 1785,
+    "mean_without_best_event": -0.0429,
+    "best_event": "what-price-will-bitcoin-hit-before-2027"
+   },
+   "welch_t_followed_minus_control": 0.26
+  }
+ },
+ "bank": {
+  "peak_dollars_at_risk": 61,
+  "monthly_pct_on_peak": {
+   "2026-10": -286.64,
+   "2026-11": -25.56
+  }
+ },
+ "entry_validation": {
+  "checked": 76,
+  "median_taker_minus_p": 0.008,
+  "mean_taker_minus_p": 0.0107
+ },
+ "void": [],
+ "verdict": "FAIL",
+ "power": {
+  "t_needed_for_42_day_stage": 2.7,
+  "forward_testable": false
+ }
+}

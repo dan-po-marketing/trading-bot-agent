@@ -94,6 +94,12 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - On the 140 headlines that did move ≥ 2%, Neon called 10 right and Claude 7 (McNemar p 0.51); the two picked the same direction on 82% of headlines.
   - Lesson: two frontier models read headlines alike, and neither beats the market's 24-hour reaction. A model comparison is cheap through Cursor (11 calls, about 15 minutes, no Claude tokens), so later LLM-judgment screens can include a second model at little cost.
 
+- **Dev screen, family L, 2026-11-23 (strategy 25): following Polymarket's most consistent wallets. NO.**
+  - Wallets chosen only from Jul-Sep fills (4,000-wallet pool, 1,317 eligible, top 50 by event-level t), committed before any October trade was fetched.
+  - Copying their taker buys 1 hour later at the taker's price lost 14.5% a dollar (t −4.3, 1,315 buys on 768 events); random eligible wallets lost 7.2%. The "skilled" wallets were worse to copy than random ones.
+  - Why, as far as the data show: their profit came from the price they got (fast or maker fills) or from harvesting near-certain outcomes at 0.1% an event; an hour later, a taker pays for what they already took.
+  - Data note: Data API v2 serves every fill with its wallet, and `prices-history` with `as_of` gives point-in-time prices at 5-minute grain for about 60 days back. Other takers paid a median 0.8¢ above that price within ±10 minutes, so it behaves like a midpoint.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
