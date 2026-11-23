@@ -22,13 +22,13 @@ The director keeps this file current. Every change to a probability gets one dat
 | B. Exchange-event trades | Listings, delistings | Underpowered or flipped (8-9) | 2% | 8+ | 0 | parked |
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
 | D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power: an affordable stage (160-360 forecasts) sees only a ≥ 15-20%/$ edge (log 11-19) | 4% | 4-6 | high | candidate |
-| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$. Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21) | 2% | 3 | 0 | candidate; E3 stopped 11-22 (Kalshi is US-only, Daniel cannot trade it) |
+| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21) | 2% | 3 | 0 | candidate; E3 stopped 11-22 (Kalshi is US-only, Daniel cannot trade it) |
 | F. Locked arbitrage inside one venue | Mispriced baskets and ladders | Check B: none capturable so far (15). The lab's 2-10 h ticks cannot match Check B's 10-minute scan | 2% | 1 | 0 | open; wait for Check B (~11-25) |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
 | H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. OKX top-30 funding averaged 0-15% APR in Oct-Nov 2026; the bar needs about 90% APR on notional | 3% | 3 | 0 | E1 |
 | I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
 | J. Volatility risk premium | Implied volatility above realized; sell delta-hedged crypto options | 1-day BTC straddles dev-dead (17): 1-day IV 37.6% against 41.0% realized over a year, −0.27% of notional a day. Longer tenors give too few units for a 42-day stage | 2% | 4 | 0 | candidate |
-| K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Kalshi sports, bid on the favourite side with trade-through fills (20): dev-dead, −3.2%/$ (t −1.64); the maker kept about 2.8¢ a dollar over a taker, but fills came as prices fell. Polymarket rewards untested; its paper fills still cannot be simulated honestly | 3% | 4 | 0 | candidate |
+| K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Two maker screens dev-dead, both from adverse selection. Kalshi sports favourite side (20): −3.2%/$ (t −1.64). Polymarket weather long shots (26): 7,140 trade-through fills, −0.17%/$ (t −0.47), while buckets that never filled carried the whole long-shot premium (+2.8%/$ at the midpoint). Polymarket paper fills are now honest (Data API v2 maker rows); its liquidity rewards are paid on quotes sampled every minute, which a lab ticking every 2-10 h cannot simulate | 1% | 3 | 0 | parked: fills adversely selected twice; rewards need minute-level quoting |
 | L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Untested. Polymarket Data API v2 serves full trade tapes with wallet addresses, keyless, from US runners (probe 11-22); the 11-18 "block" was v1's retirement | 1% | 3 | 0 | parked: screen L1 dev-dead (strategy 25) |
 | M. LLM reading of company news | Headline or filing tone predicts the next days' stock move | News screens dev-dead (22, 23). Blind predictions (23): Claude's 26 predicted drops fell ≥ 2% as often as random times (11.5% vs 12%), shorts −2.2%. Bursts (22): 454 headline stories on 161 names with Binance or Walt perpetuals; Claude's 21 shorts +0.3% net (t 0.2), forecast vs realized Spearman 0.05; shorting every story Claude called bad lost −0.8% (exploratory). Filings route: Walt names carry no bad items (log 11-22) | 1% | 4 | mid | exhausted for headlines on perp-listed names |
 | N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing | Known, small, mostly arbitraged | 2% | 8+ | 0 | parked |
@@ -128,3 +128,26 @@ The director keeps this file current. Every change to a probability gets one dat
 - 2026-11-22 (interactive session, Orchestrator's relay of Daniel): **L unblocked, P stays 5%.** The 410s that blocked L on 11-18 came from Polymarket retiring Data API v1. Data API v2 answers keyless from a US runner (`probe` workflow) and from the Mac, with full per-market trade tapes and per-wallet activity, so a point-in-time history screen of wallet-following is possible.
 - 2026-11-23 (interactive session, Daniel's model-comparison request): **M stays 1%; strategy 24 dev-dead.** Gemini 4 Neon on 367 of v3's headlines: predicted drops hit 22.7% vs 12% (z 1.55), shorts −1.45% (t −2.1); paired with Claude, 10 vs 7 right on the 140 moves (p 0.51). Two models, same answer.
 - 2026-11-23 (interactive session): **L 5% → 1%, parked.** Screen L1 (strategy 25): copying the 50 most consistent Jul-Sep wallets 1 h later at the taker's price lost 14.5% a dollar (t −4.3) in Oct-early Nov, worse than random wallets (−7.2%). Their edge sits in the price they get, which a delayed follower cannot share. Revive only with a selection built on what a follower can capture, or minute-level following.
+- 2026-11-23 (director, next screen S = 11): **K weeks 4 → 3.** A maker design on markets that resolve within two days
+  answers in a standard 21-day stage, as the 11-22 report already estimated for Kalshi games. At 3% ÷ 3 = 1.0, K was the
+  best-ranked family that could be screened at zero tokens. F, G, H and D ranked level or higher, but failed for these
+  reasons (report `director-20261123-1526.md`):
+  - F: locked baskets need simultaneous asks, which history lacks, and Check B is still running;
+  - G: the locked pair needs Kalshi;
+  - H: E1 is live, and the bar needs about 90% APR;
+  - D: LLM judgment cannot be replayed at zero tokens.
+- 2026-11-23 (director): **K 3% → 1%, parked.** Screen `2026-11-23-weather-maker` (strategies #26, the revive of #19
+  as a maker): dev-dead.
+  - **Data:** Polymarket's Data API v2 lists every maker fill at its own price, so trade-through fills are honest there
+    now.
+  - **Result:** hourly NO bids on 3-15¢ temperature buckets filled 7,140 times over 81 days: −0.17% a dollar (t −0.47),
+    stress −0.76%. Taking the same NO lost −1.12%.
+  - **Why:** the long-shot premium is real (+1¢ at midpoints), but it sits on buckets that never filled (+2.8% a dollar
+    at the first order's midpoint, t 8.7). Filled buckets made +0.04%. Fills came when buyers pushed a long shot up,
+    and those came in more often.
+  - **The pattern:** the same adverse selection killed #20 on Kalshi. So makers lose their spread to informed or
+    lucky buyers in both the sharpest and the most retail market tried.
+  - **What is left in K:** Polymarket's liquidity rewards. They are paid on quotes sampled every minute, which a lab
+    ticking every 2-10 h can neither simulate on history nor run forward.
+- 2026-11-23 (director): **E unchanged (2%).** Screen 26's control repeated #19 over 81 days and 9,818 buckets. NO on
+  3-15¢ buckets won 93.2% at a 92.2¢ midpoint (+1¢), and lost −1.1% a dollar after a 2¢ half-spread (t −4.4).

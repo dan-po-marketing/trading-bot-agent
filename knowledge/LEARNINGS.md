@@ -100,6 +100,17 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - Why, as far as the data show: their profit came from the price they got (fast or maker fills) or from harvesting near-certain outcomes at 0.1% an event; an hour later, a taker pays for what they already took.
   - Data note: Data API v2 serves every fill with its wallet, and `prices-history` with `as_of` gives point-in-time prices at 5-minute grain for about 60 days back. Other takers paid a median 0.8¢ above that price within ±10 minutes, so it behaves like a midpoint.
 
+- **Dev screen, family K, 2026-11-23 (strategy 26): resting NO bids on Polymarket weather long shots. NO.**
+  - Director, screen S = 11 (bar t ≥ 2.19), the revive of #19 as a maker (`screens/2026-11-23-weather-maker/`).
+  - **The rule:** an ask half a cent above the midpoint on 3-15¢ buckets, re-placed hourly through the day before the
+    target date. A fill counts only when a maker fill in the public tape shows a taker trading through the price.
+  - **Result:** 7,140 fills over 81 days made −0.17% a dollar (t −0.47). Taking the same NO lost −1.1%.
+  - **Lesson:** the premium was real, but buckets that never filled held all of it (+2.8% a dollar at the midpoint,
+    t 8.7), and filled ones none (+0.04%).
+    - A resting order is filled when buyers push a long shot up, and those long shots come in more often.
+    - With #20 on Kalshi, two maker screens died the same way, in the sharpest market tried and in the most retail
+      one.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -123,6 +134,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 - **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
 - **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403).
   - **Correction 2026-11-22:** Polymarket's `data-api` and `lb-api` 410s were not a block. Polymarket retired Data API v1, and every v1 route answers 410 from anywhere. **Data API v2** (`https://data-api.polymarket.com/v2/...`: `trades`, `activity`, `positions`, `leaderboard`, `prices-history`, `user-pnl`) answers keyless with HTTP 200 from a US runner (`probe` workflow, run 45074185082) and from the Mac. Full trade tapes with wallet addresses go back to each market's creation. Goldsky's public subgraphs still answered 429 (2026-11-18).
+  - **Data API v2 trade tapes** (director, 2026-11-23, `screens/2026-11-23-weather-maker/probe*.py`):
+    - **Rate limit:** `/v2/trades` is published at 300 requests per 10 s, and all v2 endpoints at 800 per 10 s
+      (docs.polymarket.com, quickstart/introduction/rate-limits).
+      - At 40/s and 25/s a runner drew HTTP 429s; 12/s drew none.
+      - A failed fetch must not be cached, so a rerun fills it.
+    - **No time filter by condition:** `start` and `end` do not filter a `condition=` query. Fetch the whole tape,
+      newest first, by `next_cursor`.
+    - **Taker rows:** `taker_only=true` gives one row per taker transaction. `side` is the taker's side, and `price` is
+      the size-weighted average of the maker prices it hit (probe 3). It is not a price level.
+    - **Maker rows:** `taker_only=false` adds every maker fill, at its own price.
+      - The taker row is the one that matches the taker tape (same transaction hash, wallet, token and side).
+      - A mint or merge match shows its maker in the other token, at 1 − p.
+      - These maker rows make honest trade-through fills possible on Polymarket.
+    - **Cost:** 11,386 weather buckets, both tapes each, took about 28 minutes in three passes.
+    - **Weather market settings:** tick 0.001 near the extremes, `rewardsMinSize` 100, `rewardsMaxSpread` 4.5¢, and
+      `feeSchedule.takerOnly` true (makers pay nothing).
   - **A lead for wallet-level data** (director probe 2026-11-22, `screens/2026-11-22-kalshi-maker/polygon_probe.py`): `polygon-bor-rpc.publicnode.com` answers `eth_getLogs` keyless from a runner over a 500-block span (about 17 minutes).
     - `polygon-rpc.com` answers 401, `polygon.drpc.org` 400 at 500 blocks, and `1rpc.io/matic` caps the range at 50 blocks.
     - Polymarket's original CTF Exchange (`0x4bFb…982E`) emitted only 64 logs in those 500 blocks, far fewer than Polymarket's trade count. Its current exchange contracts and event signatures still need identifying before family L can be designed.

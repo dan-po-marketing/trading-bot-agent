@@ -1,0 +1,271 @@
+{
+ "_design": {
+  "window": [
+   "2026-09-01",
+   "2026-11-20"
+  ],
+  "orders_local": "08:00 on D-1 to 00:00 on D",
+  "band": [
+   0.03,
+   0.15
+  ],
+  "per_event": 3,
+  "stake": 10.0,
+  "quote_up": 0.005,
+  "stress": {
+   "beyond": 0.01,
+   "cost_per_share": 0.005
+  },
+  "control": {
+   "h": 0.02,
+   "rate": 0.01,
+   "h_stress": 0.03,
+   "rate_stress": 0.05
+  },
+  "events": 3969,
+  "skipped": {
+   "city without a time zone": 62
+  },
+  "ever_eligible_buckets": 11386,
+  "incomplete_tapes": 0,
+  "dropped_transactions": 0
+ },
+ "_protocol_hashes": [
+  {
+   "phase": "list",
+   "at": "2026-11-23T15:43:17Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "hist",
+   "at": "2026-11-23T15:43:44Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "hist",
+   "at": "2026-11-23T16:03:32Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "tapes",
+   "at": "2026-11-23T16:05:02Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "tapes",
+   "at": "2026-11-23T16:23:29Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "tapes",
+   "at": "2026-11-23T16:33:16Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  },
+  {
+   "phase": "sim",
+   "at": "2026-11-23T16:33:38Z",
+   "sha256": "10aad193eff7fea28ced153dcc7da547ac0029ef9fc85fda5729229999507f6e"
+  }
+ ],
+ "maker_primary": {
+  "n": 7140,
+  "events": 3757,
+  "days": 81,
+  "no_win": 0.9118,
+  "mean_no_price_paid": 0.9131,
+  "mean_no_mid": 0.9204,
+  "net_per_usd": -0.00165,
+  "t_event": -0.47,
+  "t_date": -0.44,
+  "net_wo_best_event": -0.00172,
+  "dollars": 65751.0,
+  "pnl_usd": -198.54
+ },
+ "maker_stress": {
+  "n": 6638,
+  "events": 3688,
+  "days": 81,
+  "no_win": 0.9087,
+  "mean_no_price_paid": 0.9155,
+  "mean_no_mid": 0.9177,
+  "net_per_usd": -0.00758,
+  "t_event": -2.07,
+  "t_date": -1.96,
+  "net_wo_best_event": -0.00765,
+  "dollars": 61341.5,
+  "pnl_usd": -530.01
+ },
+ "control_primary": {
+  "n": 9818,
+  "events": 3956,
+  "days": 81,
+  "no_win": 0.9321,
+  "mean_no_price_paid": 0.9421,
+  "mean_no_mid": 0.9221,
+  "net_per_usd": -0.01116,
+  "t_event": -4.38,
+  "t_date": -4.03,
+  "net_wo_best_event": -0.0112,
+  "dollars": 98236.9,
+  "pnl_usd": -1096.36
+ },
+ "control_stress": {
+  "n": 9818,
+  "events": 3956,
+  "days": 81,
+  "no_win": 0.9321,
+  "mean_no_price_paid": 0.952,
+  "mean_no_mid": 0.9221,
+  "net_per_usd": -0.02328,
+  "t_event": -9.25,
+  "t_date": -8.53,
+  "net_wo_best_event": -0.02332,
+  "dollars": 98415.5,
+  "pnl_usd": -2291.32
+ },
+ "orders": {
+  "bucket_hours_with_an_order": 57760,
+  "filled": 7140,
+  "buckets_ordered": 10806,
+  "buckets_filled": 7140
+ },
+ "cuts_primary": {
+  "band_3_6": {
+   "n": 2737,
+   "events": 2261,
+   "days": 81,
+   "no_win": 0.9529,
+   "mean_no_price_paid": 0.9516,
+   "mean_no_mid": 0.9585,
+   "net_per_usd": 0.0013,
+   "t_event": 0.31,
+   "t_date": 0.29,
+   "net_wo_best_event": 0.00122,
+   "dollars": 25461.3,
+   "pnl_usd": 22.71
+  },
+  "band_6_10": {
+   "n": 1997,
+   "events": 1737,
+   "days": 81,
+   "no_win": 0.9114,
+   "mean_no_price_paid": 0.9159,
+   "mean_no_mid": 0.9232,
+   "net_per_usd": -0.005,
+   "t_event": -0.73,
+   "t_date": -0.81,
+   "net_wo_best_event": -0.00515,
+   "dollars": 18547.6,
+   "pnl_usd": -92.01
+  },
+  "band_10_15": {
+   "n": 2406,
+   "events": 2033,
+   "days": 81,
+   "no_win": 0.8653,
+   "mean_no_price_paid": 0.8672,
+   "mean_no_mid": 0.8746,
+   "net_per_usd": -0.00223,
+   "t_event": -0.28,
+   "t_date": -0.27,
+   "net_wo_best_event": -0.00243,
+   "dollars": 21742.1,
+   "pnl_usd": -129.23
+  },
+  "unit_C": {
+   "n": 5446,
+   "events": 2890,
+   "days": 81,
+   "no_win": 0.9122,
+   "mean_no_price_paid": 0.9126,
+   "mean_no_mid": 0.9198,
+   "net_per_usd": -0.00052,
+   "t_event": -0.13,
+   "t_date": -0.14,
+   "net_wo_best_event": -0.00061,
+   "dollars": 50153.4,
+   "pnl_usd": -89.71
+  },
+  "unit_F": {
+   "n": 1694,
+   "events": 867,
+   "days": 81,
+   "no_win": 0.9103,
+   "mean_no_price_paid": 0.9149,
+   "mean_no_mid": 0.9222,
+   "net_per_usd": -0.00527,
+   "t_event": -0.73,
+   "t_date": -0.63,
+   "net_wo_best_event": -0.00553,
+   "dollars": 15597.6,
+   "pnl_usd": -108.82
+  },
+  "first_half": {
+   "n": 3648,
+   "events": 1850,
+   "days": 40,
+   "no_win": 0.912,
+   "mean_no_price_paid": 0.9159,
+   "mean_no_mid": 0.9228,
+   "net_per_usd": -0.00446,
+   "t_event": -0.92,
+   "t_date": -0.76,
+   "net_wo_best_event": -0.0046,
+   "dollars": 33872.0,
+   "pnl_usd": -182.4
+  },
+  "second_half": {
+   "n": 3492,
+   "events": 1907,
+   "days": 41,
+   "no_win": 0.9115,
+   "mean_no_price_paid": 0.9102,
+   "mean_no_mid": 0.9178,
+   "net_per_usd": 0.00129,
+   "t_event": 0.26,
+   "t_date": 0.27,
+   "net_wo_best_event": 0.00116,
+   "dollars": 31879.0,
+   "pnl_usd": -16.14
+  }
+ },
+ "adverse_selection_no_at_mid_first_order": {
+  "filled": {
+   "n": 7140,
+   "mean": 0.00042,
+   "t": 0.12
+  },
+  "never_filled": {
+   "n": 3666,
+   "mean": 0.02834,
+   "t": 8.72
+  }
+ },
+ "maker_primary_ret_mid_at_fill": -0.00947,
+ "bank_primary": {
+  "positions_per_day": 88.1,
+  "peak_open_usd": 2809.0,
+  "pnl_usd": -198.5,
+  "monthly_pct_on_1000": -7.35
+ },
+ "bank_stress": {
+  "positions_per_day": 82.0,
+  "peak_open_usd": 2599.0,
+  "pnl_usd": -530.0,
+  "monthly_pct_on_1000": -19.63
+ },
+ "bank_control": {
+  "positions_per_day": 121.2,
+  "peak_open_usd": 3862.0,
+  "pnl_usd": -1096.4,
+  "monthly_pct_on_1000": -40.61
+ },
+ "_gate": {
+  "bar_t": 2.19,
+  "t_min": -0.47,
+  "1_primary_positive_t": false,
+  "2_stress_positive": false,
+  "3_beats_control": true,
+  "verdict": "FAIL"
+ }
+}

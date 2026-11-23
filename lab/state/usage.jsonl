@@ -1617,3 +1617,4 @@
 {"at": "2026-11-22T18:42:54Z", "role": "exp:screen-M-news-v3", "ok": true, "error": "", "seconds": 3, "cost_usd_notional": 0.0099886, "input": 2, "output": 77, "turns": 1}
 {"at": "2026-11-22T18:42:54Z", "role": "exp:screen-M-news-v3", "ok": true, "error": "", "seconds": 3, "cost_usd_notional": 0.010336600000000001, "input": 2, "output": 90, "turns": 1}
 {"at": "2026-11-22T18:42:55Z", "role": "exp:screen-M-news-v3", "ok": true, "error": "", "seconds": 3, "cost_usd_notional": 0.0103166, "input": 2, "output": 89, "turns": 1}
+{"at": "2026-11-23T15:26:13Z", "role": "director", "ok": true, "error": "", "reasons": ["next screen: S = 11, bar t >= 2.19"], "seconds": 4327, "cost_usd_notional": 8.4611705, "input": 152, "output": 151765, "cache_read": 15488896, "cache_write": 290876, "turns": 115}
