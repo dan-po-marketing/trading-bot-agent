@@ -333,6 +333,14 @@ def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
     if cps:
         nxt.append(f"ближайший чекпойнт {ru_date(cps[0])}")
     lines.append("Дальше: " + ", ".join(x for x in nxt if x) + ".")
+    try:
+        wn, _ = why_not(c.read_json(PLAIN, {}), map_families())
+        short = {"no_signal": "нет сигнала", "costs": "съели издержки", "no_answer": "нет ответа",
+                 "no_data": "нет данных", "venue": "площадка недоступна"}
+        lines.append("Почему не выходит, идей: " + ", ".join(f"{short.get(k['key'], k['key'])} {k['count']}"
+                     for k in wn["classes"]) + f". Вывод «моделей недостаточно»: условий {wn['end_test']['met']} из 3.")
+    except Exception:  # noqa: BLE001  the digest must go out even if this line cannot be built
+        pass
     if gaps:
         lines.append(f"Страница Lab в DANO: {len(gaps)} пробел(ов) в простых словах (lab/tracker.json, gaps), "
                      "роли допишут при следующем запуске.")
@@ -386,6 +394,69 @@ def since(e: dict) -> str | None:
         elif at is None:
             at = h.get("at")
     return at or e.get("registered_at")
+
+
+CLOSING = ("no_signal", "costs")          # a clean "no"; no_answer / no_data close a family only with a recorded proof
+END_SEARCH_DAYS = 28                       # four weekly map reviews without a new family
+
+
+def strategy_numbers() -> list[str]:
+    return re.findall(r"^\| (\d+) \|", (c.ROOT / "knowledge" / "strategies.md").read_text(), re.M)
+
+
+def why_not(plain: dict, fams: dict) -> tuple[dict, list[str]]:
+    """Why nothing has passed: strategies counted by reason class, and the end test Daniel set on 2026-11-23
+    (the lab ends only when models are shown insufficient). Data: knowledge/plain.json "reasons" and families."""
+    rs, pf, gaps = plain.get("reasons", {}), plain.get("families", {}), []
+    labels, strat = rs.get("classes", {}), rs.get("strategies", {})
+    classes = {k: {"key": k, "label": v, "count": 0, "ideas": []} for k, v in labels.items()}
+    running = []
+    for n in strategy_numbers():
+        s = strat.get(n)
+        if not s:
+            gaps.append(f"strategy {n}: no entry in knowledge/plain.json reasons.strategies")
+            continue
+        for f in ("name", "revive"):
+            v = s.get(f) or ""
+            if not v or len(v) > PLAIN_MAX or JARGON.search(v):
+                gaps.append(f"strategy {n}: '{f}' is missing, too long or uses jargon")
+        idea = {"n": int(n), "family": s.get("family"), "name": s.get("name"), "revive": s.get("revive")}
+        if s.get("class") is None:
+            running.append(idea)
+        elif s["class"] in classes:
+            classes[s["class"]]["count"] += 1
+            classes[s["class"]]["ideas"].append(idea)
+        else:
+            gaps.append(f"strategy {n}: unknown class '{s.get('class')}'")
+    # (a) coverage: every map family closed with a clean "no", or with a proof that its effect cannot be seen
+    open_f = []
+    for k in sorted(fams):
+        w = pf.get(k, {})
+        if not w.get("next"):
+            gaps.append(f"family {k}: 'next' is missing in knowledge/plain.json")
+        closed = w.get("class") in CLOSING or (w.get("class") in ("no_answer", "no_data") and w.get("proof"))
+        if not closed:
+            open_f.append({"key": k, "name": w.get("name"), "class": w.get("class"), "next": w.get("next")})
+    # (b) models: every family where the model's judgment is the edge tested with at least two models
+    edge = []
+    for k in sorted(fams):
+        if not pf.get(k, {}).get("model_edge"):
+            continue
+        ms = sorted({m for s in strat.values() if s.get("family") == k and s.get("class") in CLOSING for m in s.get("models", [])})
+        edge.append({"key": k, "name": pf[k].get("name"), "models": ms, "ok": len(ms) >= 2})
+    # (c) search: no new family with P >= 2% in the last four weeks, and no cheap revive left untried
+    now = c.now()
+    recent = [k for k, f in fams.items() if f["p"] >= 0.02 and pf.get(k, {}).get("added")
+              and now - c.parse(pf[k]["added"] + "T00:00:00Z") < timedelta(days=END_SEARCH_DAYS)]
+    cheap = [int(n) for n, s in strat.items() if s.get("cheap")]
+    last = max((pf[k].get("added") for k in fams if pf.get(k, {}).get("added")), default=None)
+    test = {"coverage": {"ok": not open_f, "open": open_f},
+            "models": {"ok": all(e["ok"] for e in edge) and bool(edge), "families": edge},
+            "search": {"ok": not recent and not cheap, "new_families_28d": recent, "last_family_added": last,
+                       "cheap_revives_untried": sorted(cheap)}}
+    test["met"] = sum(v["ok"] for v in test.values())
+    test["of"] = 3
+    return {"classes": [v for v in classes.values()], "running": running, "end_test": test}, gaps
 
 
 def tracker(reg: dict, st: dict) -> dict:
@@ -480,10 +551,12 @@ def tracker(reg: dict, st: dict) -> dict:
     for r in running:
         miss *= 1 - (r["chance"] or 0)
     first = next((n["chance"] for n in nxt if n["chance"]), None)
+    wn, wgaps = why_not(plain, fams)
+    gaps += wgaps
     return {"v": 1, "updated": c.iso(c.now()), "chance": round(1 - miss, 4),
             "chance_next": round(1 - miss * (1 - first), 4) if first else None,
             "passed": passed, "running": running, "next": nxt, "queue": queue, "paused": paused,
-            "dropped": dropped, "gaps": gaps}
+            "dropped": dropped, "why_not": wn, "gaps": gaps}
 
 
 def write_tracker(reg: dict, st: dict) -> list[str]:
