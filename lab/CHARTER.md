@@ -13,7 +13,7 @@ Can Claude, running this lab on its own, find a way to make money on markets tha
    - If an experiment is confirmed, Daniel alone decides whether to use real money.
 2. **Public keyless data only.**
    - By default the data must be reachable from GitHub's US runners. The list of reachable sources is in `knowledge/LEARNINGS.md`, "Ops".
-   - Where the runners are blocked (Binance `fapi` 451, Bybit 403, Polymarket `data-api` 410), keyless public data fetched from Daniel's Mac are allowed: GET requests only, no keys, no accounts. Still paper only.
+   - Where the runners are blocked (Binance `fapi` 451, Bybit 403), keyless public data fetched from Daniel's Mac are allowed: GET requests only, no keys, no accounts. Still paper only.
    - The Mac fetcher is planned in `reports/proposal-mac-fetch-20261122.md`. Until it is built and running, no experiment may depend on it.
 3. **Pre-register before data.**
    - Each experiment's `protocol.md` and its other frozen files are hashed when it is registered (`lab/tick.py --register`).
