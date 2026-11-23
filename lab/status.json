@@ -2,26 +2,26 @@
  "experiments": {
   "E1": {
    "fails_in_row": 0,
-   "ok_ticks": 35,
+   "ok_ticks": 36,
    "exp_sha": "6c0232cbbfbfbbd803aea190bd36a8e136c8c6fc14d9d5915a54243f7b029e7f",
-   "last_tick": "2026-11-22T22:49:26Z",
+   "last_tick": "2026-11-23T00:54:12Z",
    "metrics": {
-    "headline": "-0.23% \u0437\u0430 3/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.37%",
-    "day": 3,
+    "headline": "-0.23% \u0437\u0430 4/21 \u0434\u043d, \u0432\u0441\u0435 \u043c\u043e\u043d\u0435\u0442\u044b -0.38%",
+    "day": 4,
     "days": 21,
-    "units": 3,
-    "net_pct": -0.002287667888509537,
-    "monthly_pct": -0.02287667888509537,
-    "net_stress_pct": -0.004137457926095767,
-    "net_wo_best_pct": -0.0020224678885095316,
-    "best_coin": "NEAR",
-    "funding_usd": 0.06398383282544978,
+    "units": 4,
+    "net_pct": -0.0022791492126560398,
+    "monthly_pct": -0.017093619094920298,
+    "net_stress_pct": -0.0041289392502422695,
+    "net_wo_best_pct": -0.00198394921265608,
+    "best_coin": "HYPE",
+    "funding_usd": 0.07281636254033888,
     "fees_usd": 2.3124251604530093,
-    "price_pnl_usd": -0.03922656088205492,
+    "price_pnl_usd": -0.03954041474347028,
     "liquidations": 0,
-    "control_net_pct": -0.0036911924019878972,
-    "t": 1.0471429522623954,
-    "t_vs_zero": -1.38587448705862,
+    "control_net_pct": -0.00375624235627936,
+    "t": 1.1160374098007417,
+    "t_vs_zero": -1.3122225407678278,
     "held": [
      "HYPE",
      "LTC",
@@ -78,8 +78,8 @@
     "flags": []
    },
    "step": {
-    "processed": 0,
-    "note": "no new complete day"
+    "processed": 1,
+    "through": "2026-11-22"
    },
    "error": ""
   },
@@ -150,5 +150,5 @@
    "error": ""
   }
  },
- "last_tick": "2026-11-22T22:49:26Z"
+ "last_tick": "2026-11-23T00:54:12Z"
 }
