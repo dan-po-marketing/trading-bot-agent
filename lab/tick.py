@@ -19,6 +19,7 @@ Costs zero tokens unless a role is due.
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 import shutil
@@ -87,6 +88,26 @@ def spend_by_role() -> dict:
             k = {"director": "директор", "observer": "наблюдатель"}.get(r.get("role"), "эксперименты")
             out[k] += r.get("cost_usd_notional") or 0
     return out
+
+
+SCREEN_CAP_PCT = 30          # charter "Funnel": screens spend at most 30% of the weekly limit over any 7 days
+SCREEN_SPACING_H = 6         # at least this long between two "next screen" director runs
+
+
+def screens_so_far() -> int:
+    """S in the screen bar: strategies rows whose test was a development screen (knowledge/strategies.md)."""
+    n = 0
+    for line in (c.ROOT / "knowledge" / "strategies.md").read_text().splitlines():
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(cells) >= 5 and cells[0].isdigit() and "dev screen" in cells[4].lower():
+            n += 1
+    return n
+
+
+def screen_bar(s: int | None = None) -> float:
+    """Charter "Funnel": a screen passes only at t >= max(2, sqrt(2 ln S)), S counting this screen too."""
+    s = (screens_so_far() + 1) if s is None else s
+    return max(2.0, math.sqrt(2 * math.log(max(s, 1))))
 
 
 def cap_usd() -> float:
@@ -212,6 +233,11 @@ def due_roles(reg: dict, st: dict, rl: dict) -> dict[str, list[str]]:
     cool = c.parse(rl.get("slot_cooldown_until", "2000-01-01")) > t
     if not lv and gap_ok and proven and not cool:   # charter "Scale": look for a new one only when none is live
         dirr.append("slot free: no experiment is live")
+    # charter "Funnel": screens run back to back, within their own 30% cap and the overall ceiling
+    screen_ok = pct(spend_by_role()["директор"]) < SCREEN_CAP_PCT and spent_7d() < cap_usd()
+    spaced = c.parse(rl.get("screen_next_after", "2000-01-01")) <= t
+    if not dirr and screen_ok and spaced:
+        dirr.append(f"next screen: S = {screens_so_far() + 1}, bar t >= {screen_bar():.2f}")
     return {"observer": obs, "director": dirr}
 
 
@@ -673,6 +699,8 @@ def cmd_status() -> None:
                       "spent_7d_pct_of_weekly": round(pct(spent_7d()), 1), "cap_usd": round(cap_usd(), 2),
                       "observer_next_review": rl.get("observer_next_review"),
                       "director_next_review": rl.get("director_next_review"),
+                      "screens_so_far": screens_so_far(), "next_screen_bar_t": round(screen_bar(), 2),
+                      "director_7d_pct": round(pct(spend_by_role()["директор"]), 1), "screen_cap_pct": SCREEN_CAP_PCT,
                       "metrics": {k: v.get("metrics", {}).get("headline") for k, v in st.get("experiments", {}).items()
                                   if k in {e["id"] for e in live(reg)}}},   # closed experiments: see "closed"
                      indent=1, ensure_ascii=False))
@@ -724,6 +752,8 @@ def tick(no_llm: bool, dry: bool) -> None:
             after = {e["id"]: e["status"] for e in registry()["experiments"]}
             if role == "director" and any(r.startswith("slot free") for r in reasons) and len(after) == len(before):
                 rl["slot_cooldown_until"] = c.iso(c.now() + timedelta(days=ADD_GAP_DAYS))   # it chose not to add
+            if role == "director" and any(r.startswith("next screen") for r in reasons):
+                rl["screen_next_after"] = c.iso(c.now() + timedelta(hours=SCREEN_SPACING_H))
             changed = {k: v for k, v in after.items() if before.get(k) != v}
             prio = 5 if "passed" in changed.values() else 4 if {"killed", "void"} & set(changed.values()) else 3
             title = f"Lab {role}: " + (", ".join(f"{k} {v}" for k, v in changed.items()) or "review")

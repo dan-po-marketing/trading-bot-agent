@@ -28,6 +28,13 @@ Your job is to decide where the lab looks for money, to build experiments that a
       - Re-rank the families and apply the charter's pivot rule.
       - If a candidate meets all three registration conditions and fewer than 5 experiments are live, you may build and register it in this run (below).
    4. **`slot free`.** This reason appears only when no experiment is live. Choose and build at most one new experiment (below), or decide that none meets the three conditions and say why. The lab then waits a day before asking you again.
+   5. **`next screen: S = <n>, bar t >= <x>`.** Screens run back to back (charter, "Funnel"). Run one development screen to its verdict in this run:
+      - Take the best-ranked candidate (below, steps 1-4). It must name a mechanism not yet in `knowledge/strategies.md`, or a revive condition from `knowledge/plain.json` "reasons" that now holds; write which in the protocol.
+      - Write the screen's protocol in `screens/<YYYY-MM-DD>-<slug>/PROTOCOL.md` and commit it before any data. Its bar uses the t shown in the reason, not 2.0.
+      - Finish within the run. If the data take longer, write down where it stopped in your report; the next `next screen` run continues it before starting another.
+      - Record the verdict: a row in `knowledge/strategies.md` whose "How it was tested" starts with "Dev screen" (that is how the lab counts S), and its entry in `knowledge/plain.json` "reasons" (below).
+      - If it passes and meets the three registration conditions, build and register the experiment in this run (below), within the charter's "Scale" rules.
+      - If no candidate qualifies, say so in your report; the lab asks again after 6 hours, and the screens stop at 30% of the weekly limit.
 3. **Write the report** (below).
 
 ## Choosing the next experiment
@@ -110,6 +117,7 @@ Registration freezes those files by hash. Changing a frozen file later voids the
 `knowledge/plain.json` holds the Russian words Daniel reads in DANO's Lab page; `lab/tick.py` joins them with the registry, the metrics and the map every run. Daniel knows nothing about markets. Each field is one plain Russian sentence or phrase of at most 140 characters, with no jargon (`tick.py` rejects words like фандинг, спред, плечо, шорт, арбитраж, волатильность, протокол). Numbers use a decimal comma and say their unit and period in words: "−1,2% за 21 день", "+2,6% за 28 месяцев".
 - **When you create an experiment folder,** add `experiments.E<n>` at once: `family` (the map letter), `name` (what it is, ≤ 45 characters), `bet` (what we bet on and why it could pay). Optional: `start` (the first forward day, `YYYY-MM-DD`) and `history_metric` (the dotted path in its `metrics` to the replay's monthly result, such as `dev.carry.monthly_pct`). The page shows a built, unregistered experiment as the next to start.
 - **When you add a family or change its status in `knowledge/map.md`,** add or update `families.<letter>`: `name` and `bet`; for a parked or blocked family also `why` (a short phrase).
+- **For every new row in `knowledge/strategies.md`,** add `reasons.strategies.<n>` in `knowledge/plain.json`: `family`, `class` (one of `reasons.classes`; null only while it still runs), `name` and `revive` in plain Russian, `models` (the models that made the judgment in a clean test, if any), and `cheap: true` when reviving it costs under 5% of a week and can be done now. When a family's status changes, update its `class`, `next` and, for a closure without a clean no, `proof`. `--tracker` lists what is missing.
 - **When a screen kills an idea ("dev-dead"),** add it under `dropped`: into its family's group, or a new group at the top of the list (`family`, `name`, `why`), as `{"ref": "<screen folder date>", "name", "result", "history": true}`.
 - Then run `.venv/bin/python -I lab/tick.py --tracker` and fix every gap it lists.
 

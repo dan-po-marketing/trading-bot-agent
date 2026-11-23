@@ -46,7 +46,8 @@ Checkpoints without a flag are continued mechanically. Be exact and brief: the v
      - Name any spend that bought nothing that could change a decision, and queue the director to stop it.
      - Compare each closed experiment's recorded p with its outcome: is the director over- or under-confident?
    - whether the director's choices follow the map's ranking and the charter's diversity and pivot rules;
-   - whether the map's P values move with the evidence.
+   - whether the map's P values move with the evidence;
+   - **the end test** (charter, "When the lab ends"): read `why_not.end_test` in `lab/tracker.json` and say in `lab/state/summary.txt` how many of the 3 conditions hold and what is missing. Check what the code cannot: in condition 2, that the newest model generation is among those tested and that each test had the power to see the bar's effect. When all three hold, write the conclusion with the number of ideas in each reason class and push it to Daniel at priority 4; the lab stops only after he confirms.
 
    If the director should act, queue it with `--request director "<what and why>"`. If you need the next lab review sooner than in 7 days, set it with `--set-review observer <ISO>`.
 7. **For every experiment you close** (kill, done or confirmed):

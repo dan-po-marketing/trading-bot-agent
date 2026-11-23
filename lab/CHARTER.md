@@ -1,6 +1,6 @@
 # Lab charter
 
-Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2).
+Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2). On 2026-11-23 he added when the lab ends ("When the lab ends") and back-to-back screens ("Funnel").
 
 > Start from a clean slate. Build the process, decide when the observer steps in, measure the results. Run at least 3-5 experiments in parallel, but add them one at a time. No limits on ideas: adapt, test different ideas, go outside the frame. Estimate the probabilities of where to go, and change the paradigm when needed, instead of only tuning one idea locally.
 
@@ -48,6 +48,11 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - **An empty slot is fine.** Neither the number of live experiments nor the chance that one passes is a reason to register.
   - Ideas that fail the screen get a "dev-dead" row in `knowledge/strategies.md` and never get a slot.
   - A development result never counts toward the bar.
+  - **Screens run back to back** (Daniel, 2026-11-23). Development screens do not hold a slot. The director runs them back to back: when a screen reaches its verdict, it starts the next-ranked candidate from the map, within the budget ceiling.
+    - Screens spend at most 30% of the weekly limit over any 7 days.
+    - A screen passes only at t ≥ max(2, √(2 ln S)), where S is the number of screens run so far (`lab/tick.py --status` shows S and the bar).
+    - Each screen names a mechanism not yet in `knowledge/strategies.md`, or a revive condition that now holds.
+    - The three registration conditions for live experiments do not change.
 - **Early stop.** Every protocol states two rules that `metrics()` checks at each weekly checkpoint:
   - **Early pass (flag `early_pass`):** all four pass conditions hold, with the luck bar raised by 1.0. The experiment then moves to confirming at once.
   - **Futility (flag `futile`):** a mechanical test shows the money bar is out of reach by the end date. The experiment is then killed.
@@ -55,7 +60,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 
 ## Scale
 - **No target count.** At most 5 experiments live; zero is fine.
-- **When the director adds one:** when no experiment is live, and at its weekly map review. In either case it registers only a candidate that meets the three conditions under "Funnel".
+- **When the director adds one:** when no experiment is live, at its weekly map review, and when a screen passes. In every case it registers only a candidate that meets the three conditions under "Funnel".
 - Add **one at a time**: the director registers at most one new experiment per run, and at most one a day. The last one must have completed one tick without error before the next is added.
 - **Paradigm diversity.** At most 2 active experiments may come from the same family in `knowledge/map.md`.
 - **Pivot rule.** After two experiments in a row from one family die, that family's P must be revised down in the map, and the next experiment must come from another family.
@@ -88,9 +93,19 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - the weekly lab review comes due.
 - **Director** (`lab/director.md`, Opus): keeps the research map, chooses and builds the next experiment, and repairs broken ones. It steps in when one of these fires:
   - no experiment is live, and the gaps under "Scale" have passed;
+  - the next screen is due ("Funnel": the last screen has its verdict and the screens' 30% cap allows);
   - an experiment has failed 3 ticks in a row;
   - the observer asks;
   - the weekly map review comes due.
+
+## When the lab ends
+Daniel, 2026-11-23: the lab runs until it is objectively clear that current models are not enough to find patterns in market data that make money. It does not end for lack of capital, time, budget pauses or a run of failures. Until then experiments continue.
+- **End test.** The lab may end only when all three hold. `lab/tick.py` computes them every run (`why_not` in `lab/tracker.json`, from `knowledge/plain.json` "reasons") and the Lab page shows them.
+  1. **Coverage.** Every family in `knowledge/map.md` is closed with a clean no: no signal, or a signal that costs erase. "Not enough data or power", "data not public" and "venue not open to Daniel" close a family only with a recorded proof that its effect cannot be seen with data available within six months, or that the data do not exist publicly.
+  2. **Models.** Every family where the model's own judgment is the edge was tested by at least two different frontier models, the newest generation available among them, under a frozen protocol with power to see the bar's effect.
+  3. **Search.** Four weekly map reviews in a row added no family with P ≥ 2%, and no revive condition that costs under 5% of the weekly limit is left untried.
+- The observer reports the end test at every weekly review. When all three hold, it writes the conclusion with the number of ideas in each reason class. The lab stops only after Daniel confirms.
+- A new model generation reopens the families where the model's judgment is the edge.
 
 ## Reporting
 - Daniel reads on his phone, in Russian, through ntfy:
