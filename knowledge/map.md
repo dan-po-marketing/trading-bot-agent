@@ -23,7 +23,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
 | D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power: an affordable stage (160-360 forecasts) sees only a ≥ 15-20%/$ edge (log 11-19) | 4% | 4-6 | high | candidate |
 | E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21) | 2% | 3 | 0 | candidate; E3 stopped 11-22 (Kalshi is US-only, Daniel cannot trade it) |
-| F. Locked arbitrage inside one venue | Mispriced baskets and ladders | Check B: none capturable so far (15). The lab's 2-10 h ticks cannot match Check B's 10-minute scan | 2% | 1 | 0 | open; wait for Check B (~11-25) |
+| F. Locked arbitrage inside one venue | Mispriced baskets and ladders; outcomes already settled by public data | Check B: none capturable so far (15). Settlement lag dev-dead (27): temperature buckets the airport has ruled out are bought by fast takers within 5 minutes (+0.8-1.8% a dollar); a maker quoting every 6 h made +1.5% a month on $1,000. The lab's 2-10 h ticks cannot match either | 1% | 3 | 0 | open; wait for Check B (~11-25) |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
 | H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. OKX top-30 funding averaged 0-15% APR in Oct-Nov 2026; the bar needs about 90% APR on notional | 3% | 3 | 0 | E1 |
 | I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
@@ -151,3 +151,17 @@ The director keeps this file current. Every change to a probability gets one dat
     ticking every 2-10 h can neither simulate on history nor run forward.
 - 2026-11-23 (director): **E unchanged (2%).** Screen 26's control repeated #19 over 81 days and 9,818 buckets. NO on
   3-15¢ buckets won 93.2% at a 92.2¢ midpoint (+1¢), and lost −1.1% a dollar after a 2¢ half-spread (t −4.4).
+- 2026-11-24 (director, next screen S = 12): **F 2% → 1%, weeks 1 → 3.** Screen `2026-11-24-dead-buckets`
+  (strategies #27) tested a new F mechanism, settlement lag. It is dev-dead on the money gate.
+  - **Why F:** at 2% ÷ 1 week, F was the best-ranked family. Its basket design cannot be replayed. But an outcome that
+    public data have already settled is a single-leg locked gain, and the public fill tape replays that honestly.
+  - **The rule:** 1,008 city-days (11-01..11-21) gave 5,746 buckets ruled out by routine METARs, using the market's
+    own rounding rule. A resting YES ask, re-placed every 6 h, filled 104 times, and every fill won: +0.12% a dollar
+    (t 12.5). That is +1.5% a month on $1,000, and +0.44% at stress.
+  - **Where the money is:** takers bought $1.2M of NO within 15 minutes of each report, at 98.9¢. Exploratory: 0-2
+    minutes +1.8% a dollar, 2-5 minutes +0.8%, about $600 a day of gains in all. Another $1.08M was bought in the
+    hour before the report, at 93.4¢. So processes acting within minutes, some on faster data than the hourly report,
+    take the gain.
+  - **Weeks 1 → 3:** a forward F test needs the standard 21-day stage.
+  - **What is left in F:** Check B's basket and ladder scan, reporting about 11-25. Both F mechanisms need action
+    within minutes, which the lab's ticks cannot give.

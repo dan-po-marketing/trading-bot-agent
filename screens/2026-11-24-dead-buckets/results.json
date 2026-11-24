@@ -1,0 +1,288 @@
+{
+ "_design": {
+  "window": [
+   "2026-11-01",
+   "2026-11-21"
+  ],
+  "grid_hours": 6,
+  "cap_shares": 100.0,
+  "bank": 1000.0,
+  "runs": {
+   "primary": {
+    "margin": 0,
+    "latency": 1200,
+    "beyond": 0.0,
+    "fee_rate": 0.0
+   },
+   "stress": {
+    "margin": 1,
+    "latency": 3600,
+    "beyond": 0.002,
+    "fee_rate": 0.01
+   }
+  },
+  "events": 1008,
+  "skipped": {
+   "no station code": 21
+  },
+  "ruled_out_buckets_primary": 5746,
+  "incomplete_tapes": 0,
+  "dropped_transactions": 0,
+  "buckets_total": 11088
+ },
+ "_protocol_hashes": [
+  {
+   "phase": "list",
+   "at": "2026-11-24T02:55:14Z",
+   "sha256": "f6d3b401dfd1d3e6f220dbf0c38ed39f06bd9c9dccee18a7a4de00a5b6e813b8"
+  },
+  {
+   "phase": "metar",
+   "at": "2026-11-24T02:55:24Z",
+   "sha256": "f6d3b401dfd1d3e6f220dbf0c38ed39f06bd9c9dccee18a7a4de00a5b6e813b8"
+  },
+  {
+   "phase": "tapes",
+   "at": "2026-11-24T02:57:27Z",
+   "sha256": "f6d3b401dfd1d3e6f220dbf0c38ed39f06bd9c9dccee18a7a4de00a5b6e813b8"
+  },
+  {
+   "phase": "hist",
+   "at": "2026-11-24T02:57:28Z",
+   "sha256": "f6d3b401dfd1d3e6f220dbf0c38ed39f06bd9c9dccee18a7a4de00a5b6e813b8"
+  },
+  {
+   "phase": "sim",
+   "at": "2026-11-24T03:14:19Z",
+   "sha256": "f6d3b401dfd1d3e6f220dbf0c38ed39f06bd9c9dccee18a7a4de00a5b6e813b8"
+  }
+ ],
+ "maker_primary": {
+  "n": 104,
+  "events": 73,
+  "days": 18,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "mean_ask": 0.00124,
+  "shares": 8160.1,
+  "share_weighted_ask": 0.00128,
+  "net_per_usd": 0.001243,
+  "t_event": 12.48,
+  "t_date": 13.03,
+  "dollars": 8149.7,
+  "pnl_usd": 10.475,
+  "monthly_pct_on_1000": 1.496,
+  "monthly_pct_wo_best_event": 1.354,
+  "best_event_pnl": 1.0,
+  "fills_cut_or_skipped_by_bank": 3,
+  "peak_open_usd": 1000.0,
+  "raw_fills": 106
+ },
+ "maker_stress": {
+  "n": 30,
+  "events": 24,
+  "days": 13,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "mean_ask": 0.0012,
+  "shares": 2626.6,
+  "share_weighted_ask": 0.00119,
+  "net_per_usd": 0.00119,
+  "t_event": 8.52,
+  "t_date": 9.54,
+  "dollars": 2623.5,
+  "pnl_usd": 3.106,
+  "monthly_pct_on_1000": 0.444,
+  "monthly_pct_wo_best_event": 0.373,
+  "best_event_pnl": 0.495,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 559.29,
+  "raw_fills": 30
+ },
+ "info_taker_arm": {
+  "n": 209,
+  "events": 45,
+  "days": 15,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "mean_ask": 0.0019,
+  "shares": 4876.4,
+  "share_weighted_ask": 0.00147,
+  "net_per_usd": 0.00191,
+  "t_event": 2.48,
+  "t_date": 2.63,
+  "dollars": 4869.3,
+  "pnl_usd": 7.098,
+  "monthly_pct_on_1000": 1.014,
+  "monthly_pct_wo_best_event": 0.812,
+  "best_event_pnl": 1.416,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 938.99,
+  "raw_fills": 209
+ },
+ "info_supply_after_ruling_out": {
+  "by_delay": {
+   "le15m": {
+    "yes_bought_shares": 328635.9,
+    "yes_bought_usd": 3591.2,
+    "no_bought_shares": 1212237.2,
+    "no_bought_usd": 1199474.3,
+    "yes_sold_shares": 124036.1,
+    "yes_sold_usd": 467.2
+   },
+   "15-60m": {
+    "yes_bought_shares": 131544.6,
+    "yes_bought_usd": 347.2,
+    "no_bought_shares": 169105.8,
+    "no_bought_usd": 168559.0,
+    "yes_sold_shares": 9131.8,
+    "yes_sold_usd": 19.1
+   },
+   "1-6h": {
+    "yes_bought_shares": 359735.4,
+    "yes_bought_usd": 655.2,
+    "no_bought_shares": 217251.8,
+    "no_bought_usd": 216922.9,
+    "yes_sold_shares": 5952.6,
+    "yes_sold_usd": 10.3
+   },
+   "gt6h": {
+    "yes_bought_shares": 441862.1,
+    "yes_bought_usd": 641.1,
+    "no_bought_shares": 104494.6,
+    "no_bought_usd": 104335.1,
+    "yes_sold_shares": 5254.0,
+    "yes_sold_usd": 6.0
+   }
+  },
+  "yes_bought_usd_by_price": {
+   "0.001": 864.2,
+   "0.002-0.009": 1167.0,
+   "0.01-0.049": 1309.1,
+   "0.05+": 1894.5
+  }
+ },
+ "cuts_primary": {
+  "unit_C": {
+   "n": 90,
+   "events": 60,
+   "days": 16,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.00126,
+   "shares": 7029.3,
+   "share_weighted_ask": 0.0013,
+   "net_per_usd": 0.001258,
+   "t_event": 11.14,
+   "t_date": 12.29,
+   "dollars": 7020.2,
+   "pnl_usd": 9.145,
+   "monthly_pct_on_1000": 1.306,
+   "monthly_pct_wo_best_event": 1.164,
+   "best_event_pnl": 1.0
+  },
+  "unit_F": {
+   "n": 14,
+   "events": 13,
+   "days": 9,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.00114,
+   "shares": 1130.8,
+   "share_weighted_ask": 0.00118,
+   "net_per_usd": 0.001144,
+   "t_event": 7.91,
+   "t_date": 7.52,
+   "dollars": 1129.5,
+   "pnl_usd": 1.331,
+   "monthly_pct_on_1000": 0.19,
+   "monthly_pct_wo_best_event": 0.147,
+   "best_event_pnl": 0.3
+  },
+  "ask_0.001": {
+   "n": 92,
+   "events": 69,
+   "days": 17,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.001,
+   "shares": 7144.9,
+   "share_weighted_ask": 0.001,
+   "net_per_usd": 0.001001,
+   "t_event": 198942155442787.84,
+   "t_date": 239271620575383.6,
+   "dollars": 7137.8,
+   "pnl_usd": 7.145,
+   "monthly_pct_on_1000": 1.021,
+   "monthly_pct_wo_best_event": 0.964,
+   "best_event_pnl": 0.4
+  },
+  "ask_0.002-0.009": {
+   "n": 12,
+   "events": 10,
+   "days": 7,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.00308,
+   "shares": 1015.2,
+   "share_weighted_ask": 0.00328,
+   "net_per_usd": 0.003095,
+   "t_event": 6.87,
+   "t_date": 8.53,
+   "dollars": 1011.9,
+   "pnl_usd": 3.33,
+   "monthly_pct_on_1000": 0.476,
+   "monthly_pct_wo_best_event": 0.333,
+   "best_event_pnl": 1.0
+  },
+  "ask_0.01+": {
+   "n": 0
+  },
+  "first_half": {
+   "n": 78,
+   "events": 50,
+   "days": 9,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.00128,
+   "shares": 5718.1,
+   "share_weighted_ask": 0.00135,
+   "net_per_usd": 0.001284,
+   "t_event": 10.15,
+   "t_date": 10.29,
+   "dollars": 5710.4,
+   "pnl_usd": 7.733,
+   "monthly_pct_on_1000": 1.105,
+   "monthly_pct_wo_best_event": 0.962,
+   "best_event_pnl": 1.0
+  },
+  "second_half": {
+   "n": 26,
+   "events": 23,
+   "days": 9,
+   "no_win": 1.0,
+   "false_rulings_out": 0,
+   "mean_ask": 0.00112,
+   "shares": 2442.0,
+   "share_weighted_ask": 0.00112,
+   "net_per_usd": 0.001117,
+   "t_event": 9.55,
+   "t_date": 10.07,
+   "dollars": 2439.3,
+   "pnl_usd": 2.742,
+   "monthly_pct_on_1000": 0.392,
+   "monthly_pct_wo_best_event": 0.335,
+   "best_event_pnl": 0.4
+  }
+ },
+ "false_rulings_out_primary": [],
+ "_gate": {
+  "bar_t": 2.23,
+  "t_min": 12.48,
+  "1_primary_positive_t": true,
+  "2_stress_positive": true,
+  "3_beats_cash": true,
+  "4_money": false,
+  "verdict": "FAIL"
+ }
+}

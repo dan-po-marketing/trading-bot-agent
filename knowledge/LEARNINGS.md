@@ -111,6 +111,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - With #20 on Kalshi, two maker screens died the same way, in the sharpest market tried and in the most retail
       one.
 
+- **Dev screen, family F, 2026-11-24 (strategy 27): selling YES on temperature buckets the airport has already ruled
+  out. NO: real, but too small for a slow lab.**
+  - Director, screen S = 12 (bar t ≥ 2.23), a new mechanism: settlement lag (`screens/2026-11-24-dead-buckets/`).
+  - **The rule:** once a routine METAR on the local date shows a value above a bucket (by the market's own rounding
+    rule), that bucket's NO is certain. A resting YES ask at the midpoint rounded down, re-placed every 6 h, fills only
+    on trade-through.
+  - **Result:** 104 fills over 21 days, all winners, and no false ruling-out among 5,746 buckets. That is +0.12% a
+    dollar (t 12.5), but only +1.5% a month on $1,000 (+0.44% at stress), against the +5% bar.
+  - **Lesson: settled outcomes are harvested within minutes.**
+    - Takers bought $1.2M of NO in the first 15 minutes after each report, at 98.9¢: +1.8% a dollar in the first
+      2 minutes, +0.8% in minutes 2-5.
+    - Another $1.08M was bought in the hour before the report, at 93.4¢.
+    - After an hour, NO trades at about 99.85¢.
+    - So a lab acting every few hours gets about 0.1-0.15% a dollar. Anything that public data settle needs action
+      within minutes.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -200,6 +216,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
+    - **The exact rule** (market text, director probe 2026-11-24, `screens/2026-11-24-dead-buckets/probe2.py`):
+      - the value is the highest T-group (tenths of °C) of any routine report on the station's local date;
+      - SPECI reports are excluded, but routine reports off the hour count;
+      - a report without a T-group counts at its body's whole °C;
+      - the value is rounded half up to whole degrees, and for °F buckets it is converted first (°C × 9/5 + 32);
+      - the market resolves at the next local day's first METAR (`automaticallyResolved`). So `closedTime` comes
+        minutes to about an hour after local midnight, and the money comes back then.
+      - Hong Kong's events name no station code.
+    - **METAR history** (same probes): the IEM archive answers keyless from a runner, with raw text.
+      - The call is `mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=<ICAO>&data=metar&format=onlycomma`
+        with date fields. One request per station covers 23 days.
+      - `report_type=3` gives routine hourly reports, and `2` adds the half-hourly ones (EHAM's :25), which IEM files
+        as type 4.
+      - All 48 stations had 23 days of reports.
+      - `aviationweather.gov/api/data/metar?ids=…&format=json&date=…&hours=…` also answers from a runner. It carries
+        `metarType` (METAR or SPECI) and reaches back at least 23 days.
     - Buckets are in °F for US cities and °C elsewhere.
     - `screens/2026-11-19-weather-probe/stations.json` maps 48 of 49 cities to their ICAO station and coordinates. Hong Kong names no airport.
   - **Polymarket sports `endDate`** is usually the scheduled start of the game. Some esports markets end after the match has already started.

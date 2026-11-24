@@ -1,0 +1,64 @@
+{
+ "0-2m": {
+  "trades": 4988,
+  "no_usd": 465136.0,
+  "mean_no_price": 0.98224,
+  "gain_per_usd": 0.01808,
+  "gross_gain_usd": 8410.0
+ },
+ "2-5m": {
+  "trades": 4147,
+  "no_usd": 469194.0,
+  "mean_no_price": 0.99207,
+  "gain_per_usd": 0.008,
+  "gross_gain_usd": 3752.0
+ },
+ "5-10m": {
+  "trades": 1889,
+  "no_usd": 221892.0,
+  "mean_no_price": 0.99827,
+  "gain_per_usd": 0.00173,
+  "gross_gain_usd": 384.0
+ },
+ "10-15m": {
+  "trades": 857,
+  "no_usd": 43253.0,
+  "mean_no_price": 0.99499,
+  "gain_per_usd": 0.00503,
+  "gross_gain_usd": 218.0
+ },
+ "15-30m": {
+  "trades": 1561,
+  "no_usd": 72851.0,
+  "mean_no_price": 0.99826,
+  "gain_per_usd": 0.00175,
+  "gross_gain_usd": 127.0
+ },
+ "30-60m": {
+  "trades": 1682,
+  "no_usd": 95708.0,
+  "mean_no_price": 0.99564,
+  "gain_per_usd": 0.00438,
+  "gross_gain_usd": 420.0
+ },
+ "1-6h": {
+  "trades": 6790,
+  "no_usd": 216923.0,
+  "mean_no_price": 0.99849,
+  "gain_per_usd": 0.00152,
+  "gross_gain_usd": 329.0
+ },
+ "gt6h": {
+  "trades": 1613,
+  "no_usd": 104335.0,
+  "mean_no_price": 0.99847,
+  "gain_per_usd": 0.00153,
+  "gross_gain_usd": 160.0
+ },
+ "last_hour_before_report": {
+  "no_usd": 1080360.0,
+  "mean_no_price": 0.9341
+ },
+ "_first_15m_gain_usd_per_day": 608.0,
+ "_buckets": 5746
+}
