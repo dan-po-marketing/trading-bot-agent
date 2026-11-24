@@ -127,6 +127,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - So a lab acting every few hours gets about 0.1-0.15% a dollar. Anything that public data settle needs action
       within minutes.
 
+- **Dev screen, family E, 2026-11-24 (strategy 28): Polymarket sports favourites at a real 90-98¢ ask before the
+  game. NO on the luck gate, but the first clean Polymarket favourite measurement leans the other way from #16.**
+  - Director, screen S = 13 (bar t ≥ 2.26), #21's cheap revive (`screens/2026-11-24-sports-favourites/`).
+  - **The rule:** hourly from 26 h to 2 h before the start, buy the favourite of a game's moneyline market when its
+    ask is 90-98¢, $10, one position a game. The ask is the latest price a taker paid for it in the previous hour, at
+    least the midpoint + ½¢. All sports, games starting 11-09..11-22, without the events #16 sampled.
+  - **Result:** 400 positions won 95.4% at a 93.9¢ mean entry: +1.3% a dollar (t 0.94), stress +0.3%. The money gate
+    held (+11.5% a month on $1,000); the luck gate did not.
+  - **Lessons:**
+    - At the bare midpoint, the same favourites were cheap (95.4% won at 91.5¢). #16's opposite finding for sports
+      came from its method: a final-volume filter that looked ahead, and midpoints of one-sided or wide books.
+    - Taker prices evidenced from the tape sat 2.4¢ above the midpoint on average. So a replay priced at the
+      midpoint + 1¢, as #16 was, overstates what a taker gets on these favourites.
+    - Only about 29 games a day qualified, far fewer than the 740 game listings a day suggested, because heavy
+      favourites with a taker in the hour before are rare. Size a sports screen's window from that rate.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -235,6 +251,24 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - Buckets are in °F for US cities and °C elsewhere.
     - `screens/2026-11-19-weather-probe/stations.json` maps 48 of 49 cities to their ICAO station and coordinates. Hong Kong names no airport.
   - **Polymarket sports `endDate`** is usually the scheduled start of the game. Some esports markets end after the match has already started.
+  - **Polymarket sports games** (director probes 2026-11-24, `screens/2026-11-24-sports-favourites/probe*.py`):
+    - A game event has `gameId`, `startTime`, `sport` (a dict; the league code is `sport.sport`, e.g. `nba`, `cbb`,
+      `ucl`, `cs2`) and `teams`. One game can span several events (main markets, halftime, exact score), all with
+      the same `gameId`.
+    - Markets carry `sportsMarketType` (`moneyline`, `spreads`, `totals`, …) and `gameStartTime`
+      (`2026-10-20 19:00:00+00`). A US-style moneyline is one market with the two teams as outcomes; soccer has three
+      Yes/No moneyline markets (A wins, draw, B wins). Tournament-winner markets are also `moneyline` but have no
+      `gameId`.
+    - `gamma /events?tag_slug=sports&end_date_min&end_date_max` lists 800-2,300 game events a day (Nov 2026). For
+      table tennis (Setka Cup), tennis and darts, the event's `endDate` can be up to 7 days after `startTime`, so list
+      a start window with an end window that reaches a week further.
+    - Fees: moneyline markets are mostly `sports_fees_v3`, 0.05 × p(1 − p) for takers; some NFL and college
+      football markets were at 0.03 (`sports_fees_nfl_cfb_oct26`) and a few at 0.
+    - Data API v2 `/v2/trades` ignores `start`, `end`, `start_ts`, `end_ts`, `before` and `after`. `asset` and
+      `token_id` are ignored too (it returns the global latest trades). Taker rows carry `outcome_index` and
+      `token_id`. An NBA game's whole taker tape was 6 pages of 1,000.
+    - Cost: 7,957 midpoint histories (24 threads) and 3,459 whole taker tapes (16 threads, 12/s) took about
+      5 minutes each, with no errors.
   - **Polymarket gamma by id:** a closed market is returned only with `closed=true`.
   - **Polymarket resolution:** gamma's `umaResolutionStatuses` still reads "proposed" ten days after resolution. The reliable signal is the CLOB `markets/{conditionId}` field `tokens[].winner`.
   - **Polymarket CLOB books:** bids are listed lowest first and asks highest first. Sort them; never take the first row as the best price.
