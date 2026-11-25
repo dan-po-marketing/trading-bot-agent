@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-25T12:56:20Z",
+ "updated": "2026-11-25T16:44:41Z",
  "chance": 0.03,
  "chance_next": null,
  "passed": [],
@@ -736,9 +736,9 @@
   "screens_done": 14,
   "next_bar_t": 2.33,
   "next_after": null,
-  "spend_7d_pct": 20.0,
+  "spend_7d_pct": 20.9,
   "spend_cap_pct": 50,
-  "screens_7d_pct": 15.0,
+  "screens_7d_pct": 15.9,
   "screens_cap_pct": 30,
   "director_next_review": "2026-11-25T20:27:00Z"
  },
