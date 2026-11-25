@@ -6,7 +6,8 @@
  "requests": {
   "director": []
  },
- "director_fails": 0,
+ "director_fails": 1,
  "slot_cooldown_until": "2026-11-22T01:14:05Z",
- "screen_next_after": "2026-11-25T12:43:30Z"
+ "screen_next_after": "2026-11-25T12:43:30Z",
+ "director_backoff_until": "2026-11-25T15:56:20Z"
 }
