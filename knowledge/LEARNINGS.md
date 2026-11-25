@@ -143,6 +143,20 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - Only about 29 games a day qualified, far fewer than the 740 game listings a day suggested, because heavy
       favourites with a taker in the hour before are rare. Size a sports screen's window from that rate.
 
+- **Dev screen, family E, 2026-11-25 (strategy 29): #28's rule replicated on unseen games. NO: the favourite bias is
+  real at the midpoint, but a taker pays more than it.**
+  - Director, screen S = 14 (bar t ≥ 2.30), #28's cheap revive (`screens/2026-11-25-sports-favourites-rep/`).
+  - **The test:** #28's rule unchanged, on 75,046 games starting 08-01..11-08, with #16's sampled events dropped.
+  - **Result:** 3,065 positions on 99 dates won 92.4% at a 92.7¢ mean entry: −0.69% a dollar (t −1.55), stress
+    −1.71%, bank −6.4% a month. Pooled with #28: −0.45% (t −1.07).
+  - **Lessons:**
+    - At the bare midpoint the same favourites made +2.1% (t 4.54). Heavy sports favourites on Polymarket are about
+      2¢ cheap at the midpoint, and the ask a taker pays sits about 2¢ above it. A strong t at the midpoint says
+      nothing about the price a taker gets.
+    - #28's +1.3% (t 0.94, 400 positions in 14 days) was luck: seven times the positions gave −0.7%. A first screen
+      that nearly passes on a short window mostly regresses.
+    - Supply held through the seasons: about 31 positions a day from August to November.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -269,6 +283,14 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       `token_id`. An NBA game's whole taker tape was 6 pages of 1,000.
     - Cost: 7,957 midpoint histories (24 threads) and 3,459 whole taker tapes (16 threads, 12/s) took about
       5 minutes each, with no errors.
+    - (director, 2026-11-25, `screens/2026-11-25-sports-favourites-rep/`) **`endDate` can lie 7-8 days after the
+      start for MLB and pickleball too,** so list with an end window 10 days past the start window. July 2026 games
+      still had 1-minute midpoints and whole taker tapes in late November.
+    - **A 100-day sports screen fits one role run** if its phases run side by side as separate `--run` processes, each
+      waiting for the one before through a marker file. 111 days of events listed in about 15 minutes (4 threads,
+      gamma 4/s). Then 98,840 midpoint histories (32 threads, about 40/s) and 35,293 taker tapes (Data API at 18/s;
+      none failed after the lab's retries, but retried 429s were not logged) took about 48 minutes in all. Store only what the rule reads, such as each
+      market's midpoint at its decision times, not 1,560 points a market.
   - **Polymarket gamma by id:** a closed market is returned only with `closed=true`.
   - **Polymarket resolution:** gamma's `umaResolutionStatuses` still reads "proposed" ten days after resolution. The reliable signal is the CLOB `markets/{conditionId}` field `tokens[].winner`.
   - **Polymarket CLOB books:** bids are listed lowest first and asks highest first. Sort them; never take the first row as the best price.

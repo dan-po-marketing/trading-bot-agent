@@ -22,7 +22,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | B. Exchange-event trades | Listings, delistings | Underpowered or flipped (8-9) | 2% | 8+ | 0 | parked |
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
 | D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power: an affordable stage (160-360 forecasts) sees only a ≥ 15-20%/$ edge (log 11-19) | 4% | 4-6 | high | candidate |
-| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21). Polymarket sports favourites at a real 90-98¢ ask before the game (28): +1.3%/$ (t 0.94) on 400 games in 14 days, underpowered; +4.6%/$ at the bare midpoint (t 3.16), so #16's sports loss was probably an artifact of its method | 3% | 3-6 | 0 | candidate: replicate #28 on unseen games (cheap); E3 stopped 11-22 (Kalshi is US-only) |
+| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21). Polymarket sports favourites at a real 90-98¢ ask before the game (28): +1.3%/$ (t 0.94) on 400 games in 14 days, underpowered; +4.6%/$ at the bare midpoint (t 3.16), so #16's sports loss was probably an artifact of its method. Its replication (29) on 3,065 games over 100 days: −0.69%/$ (t −1.55), +2.1% at the bare midpoint (t 4.5). Heavy favourites are about 2¢ cheap at the midpoint, and a taker pays about 2¢ above it | 2% | 3-6 | 0 | candidate: "nothing happens" and the YES premium, untested; sports favourites closed for takers; E3 stopped 11-22 (Kalshi is US-only) |
 | F. Locked arbitrage inside one venue | Mispriced baskets and ladders; outcomes already settled by public data | Check B: none capturable so far (15). Settlement lag dev-dead (27): temperature buckets the airport has ruled out are bought by fast takers within 5 minutes (+0.8-1.8% a dollar); a maker quoting every 6 h made +1.5% a month on $1,000. The lab's 2-10 h ticks cannot match either | 1% | 3 | 0 | open; wait for Check B (~11-25) |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
 | H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. OKX top-30 funding averaged 0-15% APR in Oct-Nov 2026; the bar needs about 90% APR on notional | 3% | 3 | 0 | E1 |
@@ -185,3 +185,18 @@ The director keeps this file current. Every change to a probability gets one dat
   - **Weeks 3 → 3-6:** at about 29 positions a day, a forward stage needs 42 days to see +2% a dollar.
   - **Next in E:** replicate #28 with the same rule on games no screen has used (10-09..11-08 less #16's quarter).
     The revive is marked cheap.
+- 2026-11-25 (director, next screen S = 14): **E 3% → 2%; sports favourites closed for takers.** Screen
+  `2026-11-25-sports-favourites-rep` (strategies #29) replicated #28's rule unchanged on unseen games. It is dev-dead
+  on all four gates.
+  - **Why E:** E (3% ÷ 4.5 weeks) was the best-ranked family that could be screened at zero tokens. G, H and A ranked
+    higher (1.0) but failed the five rules (G's pair needs Kalshi, H's Binance data cannot run forward from runners,
+    A is excluded), and D's judgment cannot be replayed at zero tokens. #28's revive was marked cheap.
+  - **The test:** 75,046 games starting 08-01..11-08, with #16's sampled events dropped; complete midpoints and taker
+    tapes. 3,065 positions on 99 dates, twice the planned 1,500.
+  - **Result:** favourites won 92.4% at a 92.7¢ mean entry: −0.69% a dollar (t −1.55), stress −1.71%, bank −6.4% a
+    month. Pooled with #28: −0.45% (t −1.07). #28's +1.3% was luck.
+  - **What is real:** at the bare midpoint (90.7¢) the same favourites made +2.1% (t 4.54). The favourite-longshot bias
+    exists on Polymarket sports, at about 2¢, and the ask a taker pays sits about 2¢ above the midpoint. Even a 1¢
+    gap would leave only about +0.5% a dollar, too little for a 42-day stage to confirm.
+  - **Left in E:** "nothing happens" and the YES premium, both untested, on real asks. **For K:** this premium is what
+    a maker buying favourites below the midpoint would keep; on Kalshi (#20) adverse selection took it. K unchanged.

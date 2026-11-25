@@ -2,11 +2,11 @@
  "observer_next_review": "2026-11-25T20:27:00Z",
  "director_next_review": "2026-11-25T20:27:00Z",
  "handled": {},
- "last_digest_day": "2026-11-24",
+ "last_digest_day": "2026-11-25",
  "requests": {
   "director": []
  },
  "director_fails": 0,
  "slot_cooldown_until": "2026-11-22T01:14:05Z",
- "screen_next_after": "2026-11-24T19:32:52Z"
+ "screen_next_after": "2026-11-25T12:43:30Z"
 }
