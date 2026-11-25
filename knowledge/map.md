@@ -18,18 +18,18 @@ The director keeps this file current. Every change to a probability gets one dat
 
 | Family | What it bets on | Evidence so far | P | Weeks | Tokens | Status |
 |---|---|---|---|---|---|---|
-| A. Price patterns on liquid crypto | Momentum, reversal, trend, ensembles | 5 clean tests, all below costs (strategies 3-7) | 1% | 1 | 0 | exhausted |
+| A. Price patterns on liquid crypto | Momentum, reversal, trend, ensembles | 5 clean tests, all below costs (strategies 3-7) | 1% | 3 | 0 | exhausted |
 | B. Exchange-event trades | Listings, delistings | Underpowered or flipped (8-9) | 2% | 8+ | 0 | parked |
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
-| D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power: an affordable stage (160-360 forecasts) sees only a ≥ 15-20%/$ edge (log 11-19) | 4% | 4-6 | high | candidate |
-| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21). Polymarket sports favourites at a real 90-98¢ ask before the game (28): +1.3%/$ (t 0.94) on 400 games in 14 days, underpowered; +4.6%/$ at the bare midpoint (t 3.16), so #16's sports loss was probably an artifact of its method. Its replication (29) on 3,065 games over 100 days: −0.69%/$ (t −1.55), +2.1% at the bare midpoint (t 4.5). Heavy favourites are about 2¢ cheap at the midpoint, and a taker pays about 2¢ above it | 2% | 3-6 | 0 | candidate: "nothing happens" and the YES premium, untested; sports favourites closed for takers; E3 stopped 11-22 (Kalshi is US-only) |
+| D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power (logs 11-19, 11-25): the bar's effect is about +5% a dollar, which needs about 3,200 resolved independent forecasts at 80% power; a ≤ 42-day stage supplies and affords a few hundred to about 1,000, so it sees only an edge of about 9-16%/$ or more | 2% | 6 | high | candidate, blocked on power: no forward design meets the registration condition. A replay on questions opened after the model's cutoff, with news fed point in time, could reach the units, but screens cannot call a model; it needs an LLM-enabled screen workflow |
+| E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21). Polymarket sports favourites at a real 90-98¢ ask before the game (28): +1.3%/$ (t 0.94) on 400 games in 14 days, underpowered; +4.6%/$ at the bare midpoint (t 3.16), so #16's sports loss was probably an artifact of its method. Its replication (29) on 3,065 games over 100 days: −0.69%/$ (t −1.55), +2.1% at the bare midpoint (t 4.5). Heavy favourites are about 2¢ cheap at the midpoint, and a taker pays about 2¢ above it. "Nothing happens" (30): void, 241 positions against 300 needed; information only, −8.9%/$ (t −2.06 by event), NO about 3¢ overpriced at the midpoint, and only about 2.4 qualifying positions a day | 1% | 3-6 | 0 | parked: every bias measured at a real ask sat at or below break-even; "nothing happens" is too rare for a 42-day stage and leaned against the idea; E3 stopped 11-22 (Kalshi is US-only) |
 | F. Locked arbitrage inside one venue | Mispriced baskets and ladders; outcomes already settled by public data | Check B: none capturable so far (15). Settlement lag dev-dead (27): temperature buckets the airport has ruled out are bought by fast takers within 5 minutes (+0.8-1.8% a dollar); a maker quoting every 6 h made +1.5% a month on $1,000. The lab's 2-10 h ticks cannot match either | 1% | 3 | 0 | open; wait for Check B (~11-25) |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
-| H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. OKX top-30 funding averaged 0-15% APR in Oct-Nov 2026; the bar needs about 90% APR on notional | 3% | 3 | 0 | E1 |
+| H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1's 75-day replay: funding $9.86 against fees $43.93, −3.25%. E1's first 6 forward days: funding $0.19 against fees $2.95. Binance paid what OKX paid on E1's 25 coins (5.1% vs 4.7% a year, Sep-Oct 2026; E1's rule 7.8% vs 7.4% gross); of 761 Binance perps, 3 averaged ≥ 90% a year in October, none both hedgeable and liquid. The bar needs about 90% APR on notional | 1% | 3 | 0 | E1 (ends 12-10); its verdict transfers to Binance at current funding levels |
 | I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
 | J. Volatility risk premium | Implied volatility above realized; sell delta-hedged crypto options | 1-day BTC straddles dev-dead (17): 1-day IV 37.6% against 41.0% realized over a year, −0.27% of notional a day. Longer tenors give too few units for a 42-day stage | 2% | 4 | 0 | candidate |
 | K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Two maker screens dev-dead, both from adverse selection. Kalshi sports favourite side (20): −3.2%/$ (t −1.64). Polymarket weather long shots (26): 7,140 trade-through fills, −0.17%/$ (t −0.47), while buckets that never filled carried the whole long-shot premium (+2.8%/$ at the midpoint). Polymarket paper fills are now honest (Data API v2 maker rows); its liquidity rewards are paid on quotes sampled every minute, which a lab ticking every 2-10 h cannot simulate | 1% | 3 | 0 | parked: fills adversely selected twice; rewards need minute-level quoting |
-| L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Untested. Polymarket Data API v2 serves full trade tapes with wallet addresses, keyless, from US runners (probe 11-22); the 11-18 "block" was v1's retirement | 1% | 3 | 0 | parked: screen L1 dev-dead (strategy 25) |
+| L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Screen L1 dev-dead (25): copying the 50 most consistent Jul-Sep wallets 1 h later at the taker's price lost −14.5% a dollar (t −4.3), worse than 50 random wallets (−7.2%); their edge sits in the price they get. Data API v2 serves full trade tapes with wallet addresses, keyless, from US runners | 1% | 3 | 0 | parked: screen L1 dev-dead (strategy 25) |
 | M. LLM reading of company news | Headline or filing tone predicts the next days' stock move | News screens dev-dead (22, 23). Blind predictions (23): Claude's 26 predicted drops fell ≥ 2% as often as random times (11.5% vs 12%), shorts −2.2%. Bursts (22): 454 headline stories on 161 names with Binance or Walt perpetuals; Claude's 21 shorts +0.3% net (t 0.2), forecast vs realized Spearman 0.05; shorting every story Claude called bad lost −0.8% (exploratory). Filings route: Walt names carry no bad items (log 11-22) | 1% | 4 | mid | exhausted for headlines on perp-listed names |
 | N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing | Known, small, mostly arbitraged | 2% | 8+ | 0 | parked |
 | O. Weather markets vs public forecasts | Polymarket daily-temperature buckets priced by retail traders; a public model forecast (ECMWF/GFS) prices them better 1-2 days ahead | Dev-dead (18): over 2,115 city-days the market's prices scored far better than a calibrated ECMWF forecast (log score −1.24 vs −1.75, t −27.5); the rule lost −15.9%/$. Midpoints calibrated within about 1¢ in every band (19) | 1% | 4 | 0 | parked |
@@ -200,3 +200,46 @@ The director keeps this file current. Every change to a probability gets one dat
     gap would leave only about +0.5% a dollar, too little for a 42-day stage to confirm.
   - **Left in E:** "nothing happens" and the YES premium, both untested, on real asks. **For K:** this premium is what
     a maker buying favourites below the midpoint would keep; on Kalshi (#20) adverse selection took it. K unchanged.
+- 2026-11-25 (director, weekly map review, the first since 11-18). The evidence since then is screens #16-29, each
+  logged on its day, E1's first forward days, and two checks run today (report `director-20261125-2235.md`).
+  - **H 3% → 1%.**
+    - E1's first 6 forward days collected funding of $0.19 against fees of $2.95 (net −0.27%).
+    - `screens/2026-11-25-map-review/binance_funding.py` (zero tokens, 2026-09-01..10-31): E1's 25 coins paid 5.1% a
+      year on Binance and 4.7% on OKX. E1's rule, run on each venue's own funding, collected 7.8% a year gross on
+      Binance and 7.4% on OKX.
+    - Of 761 Binance USDT perps in October, the median paid 6.5% a year. Three paid ≥ 90%: a natural-gas perp, which
+      has no spot leg to hedge, and two thin tokens with no daily turnover in the archive.
+    - So E1's verdict transfers to Binance at current funding levels (the observer's question). The bar needs about
+      90% a year on notional. Revive H only when the top coins pay near that for weeks.
+  - **D 4% → 2%, weeks 4-6 → 6.** The arithmetic, not a market result, answers the observer's request for D's forward
+    power plan.
+    - The bar's effect is about +5% a dollar: +5% a month on the bank, with money tied up about a month a bet.
+    - At a per-dollar sd of about 1 (mid-priced bets held to the result), 80% power for t ≥ 2 needs about 3,200
+      resolved independent forecasts. An edge of 10% a dollar needs about 800, and 15% about 360.
+    - A ≤ 42-day stage resolves a few hundred to about 1,000 questions opened early enough (an estimate). With web
+      research, the lab affords 160-360 Opus forecasts in four weeks (log 11-19). So no forward D design meets the power condition;
+      a stage sees only an edge of about 9-16% a dollar or more.
+    - A replay on questions opened after the model's cutoff (July-October 2026), with news fed point in time as in
+      screens 22-23, could reach 3,200 units at about $0.02-0.06 a forecast without tools (strategy 22: $0.024).
+      Screens cannot call a model, though: it needs an LLM-enabled screen workflow, which only an interactive session
+      can add.
+  - **A: weeks 1 → 3,** because a forward test needs the standard 21-day stage, as for F on 11-24. Its rank falls from
+    1.0 to 0.33; A stays excluded.
+  - **L:** the evidence cell now shows screen L1 (strategy 25). P is unchanged.
+  - **F unchanged (1%):** Check B's report is not in the repository (the scan runs on the Mac, `research/`). F stays
+    open until it is.
+  - **Unchanged, with no new evidence since their last log line:** B, C, G, I, J, K, M, N, O. G's "venue" class does
+    not close it in the end test (`tick.py` closes only on no_signal or costs, or no_answer or no_data with a proof).
+  - **No new family.** No research this week showed a mechanism the map lacks.
+  - **E 2% → 1%, status candidate → parked.** Screen 15, run in this review from a fresh protocol
+    (`screens/2026-11-25-nothing-happens-v2/`, strategies #30), is VOID by its own rule: 241 positions, below the 300
+    required, with every midpoint history and tape complete.
+    - **Information only:** NO on default-NO questions won 75.5% at a 78.1¢ midpoint and an 81.7¢ entry, −8.9% a dollar
+      (t −2.06 by event, −2.38 by day). The 95% interval reaches only about −0.4%. So the sample leaned against the
+      "nothing happens" premium.
+    - **Supply:** of 400,676 markets, 2,366 passed the text rules and about 2.4 positions a day met the entry rule. A
+      42-day stage would hold about 100 and see only an edge of about 15% a dollar.
+    - With #14, #16, #19, #21 and #28-29, every Polymarket or Kalshi bias measured at a real ask sat at or below
+      break-even. What is left in E is a bias nobody has named yet.
+  - **Ranks after the review:** G 1.0 (fails the venue and power rules), C 0.67 (exhausted), J 0.5, then A, D, F, H, I,
+    K and L at 0.33, B, M, N and O at 0.25, and E at 0.22.

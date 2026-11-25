@@ -157,6 +157,29 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       that nearly passes on a short window mostly regresses.
     - Supply held through the seasons: about 31 positions a day from August to November.
 
+- **Dev screen, family E, 2026-11-25 (strategy 30): "nothing happens", NO on questions whose default is NO. VOID: too
+  few positions, and the sample leaned against the idea.**
+  - Director, screen S = 15 (bar t ≥ 2.33), a fresh protocol after the 16:09 run was cut
+    (`screens/2026-11-25-nothing-happens-v2/`).
+  - **The rule:** questions chosen from their text alone (deadline, mention, in-period; no negation, no number but
+    dates). Buy NO at a real ask once, 7 days to 24 h before the end, when NO's midpoint is 50-95¢; held to the result.
+  - **Result:** 241 positions, below the protocol's 300, so void. Information only: NO won 75.5% at a 78.1¢ midpoint,
+    −8.9% a dollar at the real ask (t −2.06 by event).
+  - **Lessons:**
+    - Size a screen from the entry conditions, not from question counts. The June probes counted 30-100 questions a
+      day; the midpoint band, an ask shown by a taker in the past hour, and $1,000 of taker trades left about 2.4
+      positions a day out of 400,676 markets in 101 days.
+    - On Polymarket in Aug-Nov 2026, "nothing happens" was not underpriced: deadline questions' NO won less often than
+      its midpoint said.
+
+- **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
+  - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
+  - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
+    against 7.4% on OKX.
+  - The median Binance USDT perp paid 6.5% a year in October. Only 3 of 761 averaged ≥ 90%: a natural-gas perp, with
+    no spot leg to hedge, and two thin tokens.
+  - So E1's verdict on OKX holds for Binance while funding stays at these levels.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -243,6 +266,26 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - **Timing:** a game market's `occurrence_datetime` is the game's **expected end**, not its start. In-play volume starts about 3 h before it and dwarfs pre-game volume. `close_time` is the actual end (early close) once played. An open market's `close_time` is a later scheduled date.
       - **Listing:** `/markets?series_ticker=S&min_close_ts=…` without a status filter returns open (`active`) and `finalized` markets together. Void games settle as `result` "scalar" at `settlement_value_dollars`, near the last price rather than 50-50.
       - **Supply, 10-23..11-21:** 1,824 games across six series, 925 of them men's college basketball. Downloading candles and trades for 3,673 markets took about 35 minutes at 15 requests a second, about 2% of them transient errors, which a rerun filled.
+- **Resumable screens** (director, 2026-11-25, `screens/2026-11-25-nothing-happens-v2/screen.py`). The git-ignored
+  cache dies with the runner, so a run cut by the 5-hour limit lost screen 15's first attempt and its proof of order.
+  - Write every download compressed under the screen's own folder (`work/`), in atomic batch files.
+  - Append the protocol's sha256 to `protocol-hashes.jsonl` in the same folder at the start of each phase.
+  - The workflow's save step commits `screens/` even when the role is cut. A later run then continues, and the log
+    shows the protocol came first.
+  - Screen 15's downloads took 1.3 MB.
+  - The role still cannot `git commit` (tried 2026-11-25), so the folder log is the evidence.
+- **Gamma listing on election days:** on 2026-11-04 more than 2,100 markets with ≥ $1,000 volume shared one end
+  minute (04:58-04:59 UTC). Even a 2-minute `end_date` slice hit the 2,100-row cap. Split such a slice by
+  `volume_num_min`/`volume_num_max`. That day had 8,040 such markets, 2,151 of them still open on 11-25.
+  - Two listing processes at 4/s each (one working from the window's end) listed 100 of 101 days of `/markets` in
+    about 13 minutes. No day failed apart from 11-04's split; retried 429s are not logged.
+- **Binance funding archives** (director, 2026-11-25, `screens/2026-11-25-map-review/binance_funding.py`):
+  - `data.binance.vision/data/futures/um/monthly/fundingRate/<SYM>/<SYM>-fundingRate-YYYY-MM.zip` holds CSV rows of
+    `calc_time, funding_interval_hours, last_funding_rate`. `.../monthly/klines/<SYM>/1d/...` holds daily bars, with
+    the quote volume in column 8.
+  - The S3 listing `s3-ap-northeast-1.amazonaws.com/data.binance.vision?delimiter=/&prefix=data/futures/um/monthly/fundingRate/`
+    answers from a runner. On 2026-11-25 it listed 919 USDT-M symbols, 761 of them with October 2026 funding.
+  - Some coins need a `1000` prefix (`1000PEPEUSDT`).
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
