@@ -79,6 +79,11 @@ Read this before designing any new money-making experiment. Items 1-9 come from 
 
 The observer adds one item per closed lab experiment, with its numbers. The first lab experiment is E1, funding carry on OKX, started 2026-11-19.
 
+- **E1, family H, killed 2026-11-26 (strategy 31): funding carry on OKX, falsifier fired at forward day 7.**
+  - 7 forward days (11-19..11-25): net −0.29% (stress −0.55%); funding $0.31 against fees $3.28, so the carry did not pay for its own entries; price P&L +$0.06 (the hedge held), 0 liquidations.
+  - Selection beat the hold-everything control (−0.44%) only by noise: t 1.08 against a bar of 2.0. The control itself collected net negative funding (−$2.31 over 7 days) on its 25 coins.
+  - General lesson: at late-2026 funding levels, one entry (0.15% fees + 0.10% slippage of a pair's notional, per side; $1.67 on day 1 alone) takes weeks of top-5 funding to earn back; the money bar needs about 90% a year on notional. Funding-carry ideas need the level, not a better selection rule.
+
 - **Dev screen, family M, 2026-11-22 (strategy 22): shorts after bad company news, chosen by Claude from headlines. NO.**
   - 454 news bursts (GDELT headlines, price-blind rule) on 161 names with Binance or Walt perpetuals, July to mid-November, all after the model's cutoff.
   - Claude shorted 21: +0.3% net a short (t 0.2), 12 of 21 won before hedging; its forecasts ranked outcomes at Spearman 0.05.
@@ -171,6 +176,23 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       positions a day out of 400,676 markets in 101 days.
     - On Polymarket in Aug-Nov 2026, "nothing happens" was not underpriced: deadline questions' NO won less often than
       its midpoint said.
+
+- **Dev screen, family K, 2026-11-26 (strategy 32): resting bids on heavy Polymarket sports favourites before the
+  game. NO: a slow maker keeps about 1% a dollar, too little to tell from luck.**
+  - Director, screen S = 16 (bar t ≥ 2.35), #29's revive ("entries near the midpoint")
+    (`screens/2026-11-26-sports-maker/`).
+  - **The rule:** hourly from 26 h to 2 h before the start, a $10 bid ½¢ below the favourite's midpoint (88-97¢),
+    resting one hour. A fill counts only when a later trade shows a seller below the bid. Games starting
+    10-01..11-23.
+  - **Result:** 1,336 fills (42% of 3,206 eligible games) made +1.21% a dollar (t 1.56), +7.9% a month on $1,000.
+    At stress (fills ≥ 1¢ through, +0.5¢) they made −0.42%.
+  - **Lessons:**
+    - The favourite premium at the midpoint held for the third time: +2.8% a dollar (t 5.57) on all eligible games.
+    - Adverse selection took most of it, as in #20 and #26. Games that never filled made +3.7% at the midpoint,
+      filled ones +1.5%. People who sell a heavy favourite before the game know something.
+    - Making beat taking by about 1% a dollar (+1.2% against +0.2%), on Polymarket as on Kalshi (#20, +2.8%).
+    - A result near +1% a dollar cannot be confirmed in a 42-day stage (about 30% power). Screens of small edges on
+      favourites should state that before the data.
 
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
@@ -334,6 +356,13 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       gamma 4/s). Then 98,840 midpoint histories (32 threads, about 40/s) and 35,293 taker tapes (Data API at 18/s;
       none failed after the lab's retries, but retried 429s were not logged) took about 48 minutes in all. Store only what the rule reads, such as each
       market's midpoint at its decision times, not 1,560 points a market.
+    - (director, 2026-11-26, `screens/2026-11-26-sports-maker/`) **Full tapes are cheap for pre-game windows.** Of
+      3,643 full Data API v2 tapes (`taker_only=false`, walked newest first until 27 h before the start), 90% were
+      one page and 2 reached 20 pages. A 54-day screen (45,379 games, 58,938 midpoint histories) downloaded in
+      about 28 minutes with three phases side by side.
+    - **One full tape is enough for trade-through fills on a bid.** A BUY of the side below the bid, or a SELL of the
+      other token above 1 − bid, means a seller reached below the bid. That holds for taker and maker rows alike, so
+      the taker-only tape is not needed to tell them apart.
   - **Polymarket gamma by id:** a closed market is returned only with `closed=true`.
   - **Polymarket resolution:** gamma's `umaResolutionStatuses` still reads "proposed" ten days after resolution. The reliable signal is the CLOB `markets/{conditionId}` field `tokens[].winner`.
   - **Polymarket CLOB books:** bids are listed lowest first and asks highest first. Sort them; never take the first row as the best price.

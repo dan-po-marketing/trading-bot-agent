@@ -1,212 +1,219 @@
 {
  "carry": {
-  "eq_p": 997.3457026821169,
-  "eq_s": 994.9854759030655,
+  "eq_p": 997.0876235394377,
+  "eq_s": 994.4615467720168,
   "pos": {
    "HYPE": {
     "q": 1.9906142537933647,
-    "spot_ref": 59.955,
-    "swap_ref": 59.921,
+    "spot_ref": 61.725,
+    "swap_ref": 61.702,
     "swap_entry": 66.95,
     "since": 1795046400000
    },
    "NEAR": {
     "q": 40.3673428196589,
-    "spot_ref": 2.89,
-    "swap_ref": 2.888,
+    "spot_ref": 3.053,
+    "swap_ref": 3.052,
     "swap_entry": 3.301,
     "since": 1795046400000
    },
    "ZEC": {
     "q": 0.17504698167659427,
-    "spot_ref": 739.71,
-    "swap_ref": 739.41,
+    "spot_ref": 771.28,
+    "swap_ref": 771.2,
     "swap_entry": 759.68,
     "since": 1795219200000
+   },
+   "PUMP": {
+    "q": 54432.8395514868,
+    "spot_ref": 0.002579,
+    "swap_ref": 0.002576,
+    "swap_entry": 0.002441,
+    "since": 1795564800000
    }
   },
-  "last_day": 1795478400000
+  "last_day": 1795564800000
  },
  "all": {
-  "eq_p": 995.6270721114249,
-  "eq_s": 994.2946573409473,
+  "eq_p": 995.5832766413064,
+  "eq_s": 994.2508618708288,
   "pos": {
    "BTC": {
     "q": 0.0004228066114269829,
-    "spot_ref": 59827.3,
-    "swap_ref": 59796.8,
+    "spot_ref": 60458.1,
+    "swap_ref": 60432.7,
     "swap_entry": 63035.0,
     "since": 1795046400000
    },
    "ETH": {
     "q": 0.015005974253499676,
-    "spot_ref": 1680.08,
-    "swap_ref": 1679.29,
+    "spot_ref": 1692.64,
+    "swap_ref": 1691.76,
     "swap_entry": 1776.31,
     "since": 1795046400000
    },
    "ZEC": {
     "q": 0.029190794682896752,
-    "spot_ref": 739.71,
-    "swap_ref": 739.41,
+    "spot_ref": 771.28,
+    "swap_ref": 771.2,
     "swap_entry": 913.28,
     "since": 1795046400000
    },
    "SOL": {
     "q": 0.3621712164425733,
-    "spot_ref": 69.7,
-    "swap_ref": 69.65,
+    "spot_ref": 70.48,
+    "swap_ref": 70.45,
     "swap_entry": 73.59,
     "since": 1795046400000
    },
    "MMT": {
     "q": 116.55011655011656,
-    "spot_ref": 0.2203,
-    "swap_ref": 0.2198,
+    "spot_ref": 0.3224,
+    "swap_ref": 0.3215,
     "swap_entry": 0.2286,
     "since": 1795046400000
    },
    "XRP": {
     "q": 27.559597629874606,
-    "spot_ref": 0.9251,
-    "swap_ref": 0.9244,
+    "spot_ref": 0.9377,
+    "swap_ref": 0.9373,
     "swap_entry": 0.967,
     "since": 1795046400000
    },
    "HYPE": {
     "q": 0.39812285075867293,
-    "spot_ref": 59.955,
-    "swap_ref": 59.921,
+    "spot_ref": 61.725,
+    "swap_ref": 61.702,
     "swap_entry": 66.95,
     "since": 1795046400000
    },
    "DOGE": {
     "q": 453.59188070533537,
-    "spot_ref": 0.05532,
-    "swap_ref": 0.05528,
+    "spot_ref": 0.05605,
+    "swap_ref": 0.05601,
     "swap_entry": 0.05874,
     "since": 1795046400000
    },
    "BREV": {
     "q": 325.1239535072747,
-    "spot_ref": 0.06029,
-    "swap_ref": 0.06013,
+    "spot_ref": 0.05981,
+    "swap_ref": 0.05963,
     "swap_entry": 0.08064,
     "since": 1795046400000
    },
    "PEPE": {
     "q": 7103534.008169064,
-    "spot_ref": 3.4543e-06,
-    "swap_ref": 3.453e-06,
+    "spot_ref": 3.4854e-06,
+    "swap_ref": 3.4818e-06,
     "swap_entry": 3.7526e-06,
     "since": 1795046400000
    },
    "NEAR": {
     "q": 8.07346856393178,
-    "spot_ref": 2.89,
-    "swap_ref": 2.888,
+    "spot_ref": 3.053,
+    "swap_ref": 3.052,
     "swap_entry": 3.301,
     "since": 1795046400000
    },
    "PUMP": {
     "q": 10256.410256410258,
-    "spot_ref": 0.002444,
-    "swap_ref": 0.002441,
+    "spot_ref": 0.002579,
+    "swap_ref": 0.002576,
     "swap_entry": 0.002598,
     "since": 1795046400000
    },
    "UNI": {
     "q": 5.14105777263672,
-    "spot_ref": 4.72,
-    "swap_ref": 4.716,
+    "spot_ref": 4.748,
+    "swap_ref": 4.744,
     "swap_entry": 5.182,
     "since": 1795046400000
    },
    "LIT": {
     "q": 9.806084675541175,
-    "spot_ref": 2.3882,
-    "swap_ref": 2.3919,
+    "spot_ref": 2.3989,
+    "swap_ref": 2.4027,
     "swap_entry": 2.7213,
     "since": 1795046400000
    },
    "WLD": {
     "q": 102.21029768749202,
-    "spot_ref": 0.2359,
-    "swap_ref": 0.2356,
+    "spot_ref": 0.24,
+    "swap_ref": 0.2398,
     "swap_entry": 0.2606,
     "since": 1795046400000
    },
    "SUI": {
     "q": 37.03189371846503,
-    "spot_ref": 0.6485,
-    "swap_ref": 0.6481,
+    "spot_ref": 0.6674,
+    "swap_ref": 0.6671,
     "swap_entry": 0.7197,
     "since": 1795046400000
    },
    "ENA": {
     "q": 238.20157808545483,
-    "spot_ref": 0.0983,
-    "swap_ref": 0.09826,
+    "spot_ref": 0.10096,
+    "swap_ref": 0.10094,
     "swap_entry": 0.11187,
     "since": 1795046400000
    },
    "FIL": {
     "q": 46.824700029265436,
-    "spot_ref": 0.5349,
-    "swap_ref": 0.5346,
+    "spot_ref": 0.5483,
+    "swap_ref": 0.5482,
     "swap_entry": 0.5689,
     "since": 1795046400000
    },
    "BNB": {
     "q": 0.04576711404020641,
-    "spot_ref": 548.66,
-    "swap_ref": 548.41,
+    "spot_ref": 554.04,
+    "swap_ref": 553.66,
     "swap_entry": 582.38,
     "since": 1795046400000
    },
    "TRUMP": {
     "q": 28.15909890883492,
-    "spot_ref": 0.8387,
-    "swap_ref": 0.8376,
+    "spot_ref": 0.8889,
+    "swap_ref": 0.8885,
     "swap_entry": 0.946,
     "since": 1795046400000
    },
    "ADA": {
     "q": 176.01760176017603,
-    "spot_ref": 0.1446,
-    "swap_ref": 0.1444,
+    "spot_ref": 0.1459,
+    "swap_ref": 0.1458,
     "swap_entry": 0.1513,
     "since": 1795046400000
    },
    "AAVE": {
     "q": 0.24370925485895328,
-    "spot_ref": 94.09,
-    "swap_ref": 94.03,
+    "spot_ref": 95.42,
+    "swap_ref": 95.34,
     "swap_entry": 109.34,
     "since": 1795046400000
    },
    "HUMA": {
     "q": 3137.6240342001024,
-    "spot_ref": 0.008031,
-    "swap_ref": 0.008018,
+    "spot_ref": 0.007524,
+    "swap_ref": 0.00751,
     "swap_entry": 0.008477,
     "since": 1795046400000
    },
    "LINK": {
     "q": 2.935887555506624,
-    "spot_ref": 8.852,
-    "swap_ref": 8.848,
+    "spot_ref": 9.054,
+    "swap_ref": 9.05,
     "swap_entry": 9.077,
     "since": 1795046400000
    },
    "LTC": {
     "q": 0.6053726825576996,
-    "spot_ref": 40.89,
-    "swap_ref": 40.85,
+    "spot_ref": 42.79,
+    "swap_ref": 42.75,
     "swap_entry": 44.02,
     "since": 1795046400000
    }
   },
-  "last_day": 1795478400000
+  "last_day": 1795564800000
  }
 }

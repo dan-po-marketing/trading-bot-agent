@@ -5,7 +5,7 @@
    "slug": "E1-funding-carry",
    "family": "H",
    "title": "\u0424\u0430\u043d\u0434\u0438\u043d\u0433-\u043a\u0430\u0440\u0440\u0438 OKX (\u0434\u0435\u043b\u044c\u0442\u0430-\u043d\u0435\u0439\u0442\u0440\u0430\u043b\u044c\u043d\u043e)",
-   "status": "active",
+   "status": "killed",
    "registered_at": "2026-11-18T20:26:31Z",
    "frozen": {
     "protocol.md": "12ab8cf44a6cfd9017c67fd7416d65fc5070f3f570a8f45636c64e52c80e35d6",
@@ -29,6 +29,11 @@
      "at": "2026-11-18T21:23:31Z",
      "status": "active",
      "reason": "p_prior 0.03 added (the field was introduced after registration; the map's H after the director's 11-18 review)"
+    },
+    {
+     "at": "2026-11-26T00:44:05Z",
+     "status": "killed",
+     "reason": "kill: falsifier fired at forward day 7 (11-19..11-25): net -0.29% < 0 and funding $0.31 < fees $3.28 (primary, incl. slippage). Control -0.44%, t vs control 1.08 (bar 2.0), stress -0.55%, price P&L +$0.06, 0 liquidations. Recomputed from days.jsonl; metrics agree."
     }
    ],
    "p_prior": 0.03

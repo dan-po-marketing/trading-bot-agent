@@ -1,14 +1,16 @@
 {
  "observer_next_review": "2026-12-02T22:35:44Z",
  "director_next_review": "2026-12-02T23:12:13Z",
- "handled": {},
+ "handled": {
+  "E1:flag:falsified": "2026-11-26T00:45:12Z"
+ },
  "last_digest_day": "2026-11-25",
  "requests": {
   "director": [],
   "observer": []
  },
  "director_fails": 0,
- "slot_cooldown_until": "2026-11-22T01:14:05Z",
+ "slot_cooldown_until": "2026-11-27T01:31:58Z",
  "screen_next_after": "2026-11-25T12:43:30Z",
  "director_backoff_until": "2026-11-25T19:44:41Z",
  "observer_fails": 0
