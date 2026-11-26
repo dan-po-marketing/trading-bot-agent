@@ -1,0 +1,13 @@
+{"phase": "pool", "file": "PROTOCOL.md", "at": "2026-11-26T15:36:40Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "records", "file": "PROTOCOL.md", "at": "2026-11-26T15:41:25Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "fmarkets", "file": "PROTOCOL.md", "at": "2026-11-26T15:49:34Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "fprices", "file": "PROTOCOL.md", "at": "2026-11-26T15:56:42Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "fprices", "file": "PROTOCOL.md", "at": "2026-11-26T16:14:52Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "select", "file": "PROTOCOL.md", "at": "2026-11-26T16:17:11Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "selection", "file": "selection.json", "at": "2026-11-26T16:17:14Z", "sha256": "a86a1ee74177514632636ce5765cf33b21c11ad82100637b633a4c4c9ff214d5"}
+{"phase": "trecords", "file": "PROTOCOL.md", "at": "2026-11-26T16:17:22Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "tmarkets", "file": "PROTOCOL.md", "at": "2026-11-26T16:17:36Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "tprices", "file": "PROTOCOL.md", "at": "2026-11-26T16:18:54Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "score", "file": "PROTOCOL.md", "at": "2026-11-26T16:37:03Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "score", "file": "PROTOCOL.md", "at": "2026-11-26T16:41:13Z", "sha256": "5b8224595912bca42dd44bd2081770ccff1da69a7af010ceaf096a239f36f351"}
+{"phase": "results", "file": "results.json", "at": "2026-11-26T16:41:15Z", "sha256": "f382807a2edf3f9d7091bd21dab46c6c1da03eb3b669208aa7465a50841d51a2"}

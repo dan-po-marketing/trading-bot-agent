@@ -29,7 +29,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
 | J. Volatility risk premium | Implied volatility above realized; sell delta-hedged crypto options | 1-day BTC straddles dev-dead (17): 1-day IV 37.6% against 41.0% realized over a year, −0.27% of notional a day. Longer tenors give too few units for a 42-day stage | 2% | 4 | 0 | candidate |
 | K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Three maker screens dev-dead, all from adverse selection. Kalshi sports favourite side (20): −3.2%/$ (t −1.64). Polymarket weather long shots (26): 7,140 trade-through fills, −0.17%/$ (t −0.47), while buckets that never filled carried the whole long-shot premium (+2.8%/$ at the midpoint). Polymarket heavy sports favourites before the game (32): 1,336 fills, +1.21%/$ (t 1.56), stress −0.42%; a taker on the same games +0.2%; games that never filled +3.7%/$ at the midpoint, filled ones +1.5%. Polymarket paper fills are now honest (Data API v2 maker rows); its liquidity rewards are paid on quotes sampled every minute, which a lab ticking every 2-10 h cannot simulate | 1% | 3 | 0 | parked: fills adversely selected three times; a slow maker keeps about 1% a dollar at most; rewards and fast cancels need minute-level quoting |
-| L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Screen L1 dev-dead (25): copying the 50 most consistent Jul-Sep wallets 1 h later at the taker's price lost −14.5% a dollar (t −4.3), worse than 50 random wallets (−7.2%); their edge sits in the price they get. Data API v2 serves full trade tapes with wallet addresses, keyless, from US runners | 1% | 3 | 0 | parked: screen L1 dev-dead (strategy 25) |
+| L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Two screens dev-dead. L1 (25): copying the 50 most consistent Jul-Sep wallets 1 h later at the taker's price lost −14.5% a dollar (t −4.3), worse than 50 random wallets (−7.2%); their edge sits in the price they get. L2 (34): the 50 wallets whose buys a 2-minute follower would have profited from in Aug-Sep (+32.5% a dollar in-sample) lost −3.1% a dollar copied in Oct-Nov (t −3.76, 14,299 copies), the same as random wallets (−2.9%). Later copies paid more (1 minute −2.2%, 10 minutes −4.4%): buys lead the price for minutes, by less than a follower's costs. Data API v2 serves wallet trades keyless from US runners, 4-14 s behind live | 0.5% | 3 | 0 | parked: two screens dev-dead (25, 34); wallets picked on past copies did no better than random ones |
 | M. LLM reading of company news | Headline or filing tone predicts the next days' stock move | News screens dev-dead (22, 23). Blind predictions (23): Claude's 26 predicted drops fell ≥ 2% as often as random times (11.5% vs 12%), shorts −2.2%. Bursts (22): 454 headline stories on 161 names with Binance or Walt perpetuals; Claude's 21 shorts +0.3% net (t 0.2), forecast vs realized Spearman 0.05; shorting every story Claude called bad lost −0.8% (exploratory). Filings route: Walt names carry no bad items (log 11-22) | 1% | 4 | mid | exhausted for headlines on perp-listed names |
 | N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing | Known, small, mostly arbitraged | 2% | 8+ | 0 | parked |
 | O. Weather markets vs public forecasts | Polymarket daily-temperature buckets priced by retail traders; a public model forecast (ECMWF/GFS) prices them better 1-2 days ahead | Dev-dead (18): over 2,115 city-days the market's prices scored far better than a calibrated ECMWF forecast (log score −1.24 vs −1.75, t −27.5); the rule lost −15.9%/$. Midpoints calibrated within about 1¢ in every band (19) | 1% | 4 | 0 | parked |
@@ -296,3 +296,24 @@ The director keeps this file current. Every change to a probability gets one dat
   - **P 1% → 0.5%:** settlement lag is closed at any speed the lab can record. What is left in F is Check B's basket
     and ladder scan, whose report is still not in the repository. A locked basket needs simultaneous asks, which no
     replay can show.
+- 2026-11-26 (director, next screen S = 18): **L 1% → 0.5%.** Screen `2026-11-26-wallet-follow-fast` (strategies
+  #34), #25's revive, is dev-dead on all five gates.
+  - **Why L:** with F at 0.5% (rank 0.17), the best ranks were G 1.0, C 0.67, J 0.5 and then A, D, H, I, K and L at
+    0.33. G, C and J still have no design that passes the five rules and the power check (reports 11-26 00:45 and
+    05:05). In the 0.33 group:
+    - A is excluded, H is closed, I died on costs, and D needs a model;
+    - K's revive (cancel a bid within minutes of bad news) cannot be replayed honestly. A trade-through fill on a bid at
+      the best bid means the price fell in that same minute, so a cancel rule at 1-minute grain protects nothing;
+    - L's revive could be replayed at zero tokens, so L won. N (0.25) was the next candidate.
+  - **The rule:** each wallet was scored on what a follower made buying its first buy in each event 2 minutes later,
+    at the 1-minute midpoint + 1¢ and the taker fee, held to the result (Aug 1 - Sep 24, markets closed by Sep 30).
+    The 50 best by t, out of 1,723 eligible wallets, were followed the same way in Oct 1 - Nov 15, with 50 random
+    eligible wallets as the control. The selection's hash was logged before any test request.
+  - **Result:** 14,299 copies on 8,523 events from 39 active wallets lost −3.13% a dollar (t −3.76), −5.60% at stress.
+    The control lost −2.90% (Welch t 0.08). In formation the followed wallets had made +32.5% a dollar.
+  - **Information:** copies 1, 2 and 10 minutes late lost −2.2%, −3.1% and −4.4%. The buys lead the price for
+    minutes, by less than a follower's costs. 96% of the copies were in sports-fee markets; the 517 others made +8.5%
+    (t 1.59), a sub-group seen after the data.
+  - **P 1% → 0.5%:** two selections, one on own profit (#25) and one on a follower's profit (#34), both copied no
+    better than random wallets. What is left in L is speed in seconds, which the 1-minute midpoint history cannot
+    replay, or a new way to select wallets.

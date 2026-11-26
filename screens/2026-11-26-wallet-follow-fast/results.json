@@ -1,0 +1,241 @@
+{
+ "windows": {
+  "formation": "2026-08-01..09-24, closed by 09-30",
+  "test": "2026-10-01..11-15, cutoff 11-25"
+ },
+ "bar_t": 2.4,
+ "followed": {
+  "primary": {
+   "n": 14299,
+   "events": 8523,
+   "wallets": 39,
+   "mean": -0.03127,
+   "t": -3.758,
+   "wins": 8602,
+   "mean_price": 0.592,
+   "marked": 22,
+   "best_event": "ecu1-mur-man-2026-11-03",
+   "mean_without_best_event": -0.03264,
+   "t_without_best_event": -3.976
+  },
+  "stress": {
+   "n": 13873,
+   "events": 8323,
+   "wallets": 39,
+   "mean": -0.05604,
+   "t": -6.808,
+   "wins": 8265,
+   "mean_price": 0.5862,
+   "marked": 22,
+   "best_event": "nba-chi-min-2026-11-14",
+   "mean_without_best_event": -0.05693,
+   "t_without_best_event": -6.955
+  },
+  "d60": {
+   "n": 14440,
+   "events": 8595,
+   "wallets": 39,
+   "mean": -0.02217,
+   "t": -2.57,
+   "wins": 8684,
+   "mean_price": 0.5893,
+   "marked": 22,
+   "best_event": "bra-cap-cam-2026-10-08",
+   "mean_without_best_event": -0.02441,
+   "t_without_best_event": -2.929
+  },
+  "d600": {
+   "n": 13376,
+   "events": 8083,
+   "wallets": 39,
+   "mean": -0.04367,
+   "t": -4.788,
+   "wins": 7905,
+   "mean_price": 0.5829,
+   "marked": 22,
+   "best_event": "sui-lau-thu-2026-11-01",
+   "mean_without_best_event": -0.04504,
+   "t_without_best_event": -4.994
+  },
+  "counts": {
+   "primary": {
+    "ok": 14299,
+    "no_price:facts": 263,
+    "no_price:entry": 162,
+    "skip:band": 174
+   },
+   "stress": {
+    "ok": 13873,
+    "skip:band": 635,
+    "no_price:facts": 263,
+    "no_price:entry": 127
+   },
+   "d60": {
+    "ok": 14440,
+    "no_price:facts": 263,
+    "no_price:entry": 155,
+    "skip:band": 40
+   },
+   "d600": {
+    "ok": 13376,
+    "skip:band": 1114,
+    "no_price:facts": 263,
+    "no_price:entry": 145
+   }
+  },
+  "signals": 14898,
+  "wallets_with_signals": 39
+ },
+ "control": {
+  "primary": {
+   "n": 19926,
+   "events": 12157,
+   "wallets": 35,
+   "mean": -0.02897,
+   "t": -3.309,
+   "wins": 10604,
+   "mean_price": 0.5181,
+   "marked": 42,
+   "best_event": "acle-sad-aas-2026-11-02-more-markets",
+   "mean_without_best_event": -0.03015,
+   "t_without_best_event": -3.474
+  },
+  "stress": {
+   "n": 19219,
+   "events": 11836,
+   "wallets": 35,
+   "mean": -0.06513,
+   "t": -7.761,
+   "wins": 10093,
+   "mean_price": 0.5153,
+   "marked": 42,
+   "best_event": "nba-orl-nyk-2026-10-25",
+   "mean_without_best_event": -0.06618,
+   "t_without_best_event": -7.944
+  },
+  "d60": {
+   "n": 20388,
+   "events": 12379,
+   "wallets": 35,
+   "mean": 0.02808,
+   "t": 2.857,
+   "wins": 10982,
+   "mean_price": 0.5099,
+   "marked": 42,
+   "best_event": "scop-fal-cel-2026-11-01-exact-score",
+   "mean_without_best_event": 0.02678,
+   "t_without_best_event": 2.749
+  },
+  "d600": {
+   "n": 18636,
+   "events": 11569,
+   "wallets": 35,
+   "mean": -0.05155,
+   "t": -5.795,
+   "wins": 9781,
+   "mean_price": 0.5158,
+   "marked": 42,
+   "best_event": "bun-elv-aug-2026-10-17-more-markets",
+   "mean_without_best_event": -0.05305,
+   "t_without_best_event": -6.049
+  },
+  "counts": {
+   "primary": {
+    "ok": 19926,
+    "skip:band": 699,
+    "no_price:entry": 279,
+    "no_price:facts": 100
+   },
+   "stress": {
+    "ok": 19219,
+    "skip:band": 1400,
+    "no_price:entry": 285,
+    "no_price:facts": 100
+   },
+   "d60": {
+    "ok": 20388,
+    "skip:band": 270,
+    "no_price:entry": 246,
+    "no_price:facts": 100
+   },
+   "d600": {
+    "ok": 18636,
+    "skip:band": 1991,
+    "no_price:entry": 277,
+    "no_price:facts": 100
+   }
+  },
+  "signals": 21004,
+  "wallets_with_signals": 35
+ },
+ "followed_minus_control": {
+  "diff": -0.0023,
+  "welch_t_event_means": 0.083
+ },
+ "bank": {
+  "taken": 2194,
+  "skipped_no_cash": 12105,
+  "pnl_usd": -931.66,
+  "monthly_pct": -50.818
+ },
+ "bank_without_best_event": {
+  "taken": 2194,
+  "skipped_no_cash": 12102,
+  "pnl_usd": -931.66,
+  "monthly_pct": -50.818
+ },
+ "info_by_fee": {
+  "fee>=0.03": {
+   "n": 13782,
+   "events": 8175,
+   "wallets": 39,
+   "mean": -0.03564,
+   "t": -4.246,
+   "wins": 8301,
+   "mean_price": 0.5937,
+   "marked": 11,
+   "best_event": "ecu1-mur-man-2026-11-03",
+   "mean_without_best_event": -0.03706,
+   "t_without_best_event": -4.479
+  },
+  "fee<0.03": {
+   "n": 517,
+   "events": 349,
+   "wallets": 22,
+   "mean": 0.08509,
+   "t": 1.594,
+   "wins": 301,
+   "mean_price": 0.5466,
+   "marked": 11,
+   "best_event": "highest-temperature-in-sao-paulo-on-october-11-2026",
+   "mean_without_best_event": 0.06403,
+   "t_without_best_event": 1.303
+  }
+ },
+ "power": {
+  "event_sd_stress": 0.82,
+  "effect_stress": -0.06126,
+  "events_per_42d": 7599,
+  "events_needed_80pct_t2": null,
+  "forward_testable": false
+ },
+ "gates": {
+  "1_luck": false,
+  "2_stress": false,
+  "3_control": false,
+  "4_money": false,
+  "5_not_one_bet": false
+ },
+ "void": [],
+ "no_price_share_followed": 0.0285,
+ "verdict": "FAIL",
+ "formation_followed": {
+  "n_wallets": 50,
+  "mean_of_means": 0.3252,
+  "t_range": [
+   1.6334,
+   2.9387
+  ]
+ },
+ "formation_control_mean_of_means": -0.0433
+}

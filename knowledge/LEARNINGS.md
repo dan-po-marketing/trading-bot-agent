@@ -214,6 +214,26 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       record appears, if the record carries its own publication time. That opens fast mechanisms whose data say when
       they were published.
 
+- **Dev screen, family L, 2026-11-26 (strategy 34): following the wallets whose buys a 2-minute follower would have
+  profited from. NO: picked wallets copied no better than random ones.**
+  - Director, screen S = 18 (bar t ≥ 2.40), #25's revive (`screens/2026-11-26-wallet-follow-fast/`).
+  - **The rule:**
+    - Each wallet was scored on its first buy in each event (Aug 1 - Sep 24, markets closed by Sep 30), copied 2
+      minutes later at the 1-minute midpoint + 1¢ plus the taker fee and held to the result.
+    - The 50 best of 1,723 by t were followed the same way in Oct 1 - Nov 15, against 50 random eligible wallets.
+  - **Result:** 14,299 copies on 8,523 events lost −3.13% a dollar (t −3.76), −5.60% at stress. The random wallets
+    lost −2.90%; the difference had a Welch t of 0.08.
+  - **Lessons:**
+    - **Forty bets a wallet cannot tell skill from luck.** The 50 picked wallets had made +32.5% a dollar in-sample and
+      lost −3.1% out of sample. The best t among 1,723 wallets (2.94) was about what noise alone gives.
+    - **The most active wallets are sports bettors.** 96% of the copies were in sports-fee markets. There, a follower's
+      fee and half-spread (about 2% and 1.7% a dollar at 59¢, by arithmetic) exceed what the buy still tells after
+      2 minutes.
+    - **Buys do lead the price for minutes:** copies made 1, 2 and 10 minutes late lost −2.2%, −3.1% and −4.4%.
+    - **A 1-minute delay cannot be replayed from the 1-minute midpoint history.** The latest point at 60 s can predate
+      the trade itself, which flatters the follower. The control's 1-minute line (+2.8%, against −2.9% at 2 minutes)
+      looks like that artifact. Use 2 minutes or more, or the fill tape.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -259,6 +279,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - A mint or merge match shows its maker in the other token, at 1 − p.
       - These maker rows make honest trade-through fills possible on Polymarket.
     - **Cost:** 11,386 weather buckets, both tapes each, took about 28 minutes in three passes.
+    - **By wallet** (director, 2026-11-26, `screens/2026-11-26-wallet-follow-fast/probe.py`):
+      - `/v2/trades?user=<wallet>&taker_only=true&side=BUY&start=<epoch>&end=<epoch>` does filter by time, unlike
+        `condition=` queries. `start_ts`/`end_ts` and `after`/`before` are ignored. Pages hold 1,000 rows.
+      - The global tape ran 4-14 seconds behind live, so a follower polling it sees a fill within about a minute.
+      - Cost: 2,000 wallets' 55-day buy records took about 7 minutes at 18/s with no failures, and 100 wallets'
+        46-day records under a minute.
+    - **CLOB windows at scale:** 104,801 `/prices-history` windows (12 minutes at `fidelity=1`) took about 30 minutes at
+      60/s with 48 threads, with no failures.
+    - **Gamma `condition_ids`:** repeated parameters, 100 a request. 48,939 markets took about 2 minutes at 4/s.
+    - **Bulky screen downloads** (tens of MB of token and condition ids) can go to the git-ignored `logs/` folder. The
+      screen folder then keeps only what proves the order and the result: the sample, the selection with its logged
+      hash, results and compact units. If a run is cut, the next run downloads again.
     - **Weather market settings:** tick 0.001 near the extremes, `rewardsMinSize` 100, `rewardsMaxSpread` 4.5¢, and
       `feeSchedule.takerOnly` true (makers pay nothing).
   - **A lead for wallet-level data** (director probe 2026-11-22, `screens/2026-11-22-kalshi-maker/polygon_probe.py`): `polygon-bor-rpc.publicnode.com` answers `eth_getLogs` keyless from a runner over a 500-block span (about 17 minutes).
