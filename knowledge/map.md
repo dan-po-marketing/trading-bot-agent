@@ -23,7 +23,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | C. LLM judgment late in a market's life | Claude reads news better than the price | Market better (11-13) | 2% | 3 | mid | exhausted |
 | D. LLM judgment early in a market's life | TimeSeek: LLMs beat prices early, lose near the close | Untested. Power (logs 11-19, 11-25): the bar's effect is about +5% a dollar, which needs about 3,200 resolved independent forecasts at 80% power; a ≤ 42-day stage supplies and affords a few hundred to about 1,000, so it sees only an edge of about 9-16%/$ or more | 2% | 6 | high | candidate, blocked on power: no forward design meets the registration condition. A replay on questions opened after the model's cutoff, with news fed point in time, could reach the units, but screens cannot call a model; it needs an LLM-enabled screen workflow |
 | E. Mechanical prediction-market biases | Favourite/longshot, "nothing happens", YES premium | Check A soft no (14). E2's rule dev-dead (16): 90-98¢ favourites in the last 48 h won 89.3% at a 93.1% midpoint, −5.4%/$ (t −10), sports worst. Weather long shots (19): overpriced by about 1¢ at midpoints, less than the 2¢ a taker pays, −1.3%/$; repeated over 81 days as screen 26's control, −1.1%/$ (t −4.4). Kalshi sports favourites at a real 90-98¢ ask (21): break-even, +0.27%/$ (t 0.21). Polymarket sports favourites at a real 90-98¢ ask before the game (28): +1.3%/$ (t 0.94) on 400 games in 14 days, underpowered; +4.6%/$ at the bare midpoint (t 3.16), so #16's sports loss was probably an artifact of its method. Its replication (29) on 3,065 games over 100 days: −0.69%/$ (t −1.55), +2.1% at the bare midpoint (t 4.5). Heavy favourites are about 2¢ cheap at the midpoint, and a taker pays about 2¢ above it; screen 32 saw the same on 3,206 games (10-01..11-23): +2.8%/$ at the midpoint (t 5.57), +0.2% for a taker. "Nothing happens" (30): void, 241 positions against 300 needed; information only, −8.9%/$ (t −2.06 by event), NO about 3¢ overpriced at the midpoint, and only about 2.4 qualifying positions a day | 1% | 3-6 | 0 | parked: every bias measured at a real ask sat at or below break-even; "nothing happens" is too rare for a 42-day stage and leaned against the idea; E3 stopped 11-22 (Kalshi is US-only) |
-| F. Locked arbitrage inside one venue | Mispriced baskets and ladders; outcomes already settled by public data | Check B: none capturable so far (15). Settlement lag dev-dead (27): temperature buckets the airport has ruled out are bought by fast takers within 5 minutes (+0.8-1.8% a dollar); a maker quoting every 6 h made +1.5% a month on $1,000. The lab's 2-10 h ticks cannot match either | 1% | 3 | 0 | open; wait for Check B (~11-25) |
+| F. Locked arbitrage inside one venue | Mispriced baskets and ladders; outcomes already settled by public data | Check B: none capturable so far (15). Settlement lag dev-dead twice. #27: a maker quoting every 6 h on temperature buckets the airport had ruled out made +1.5% a month on $1,000. #33: a bot buying one minute after the public feed published each report made +0.73% a month (all fills won). Takers paid 95¢ on average before publication, and NO traded at 99.8-99.9¢ from the first minute after it | 0.5% | 3 | 0 | open: settlement lag closed (harvested before the report is public); wait for Check B's basket report |
 | G. Cross-venue prediction markets | Polymarket vs Kalshi gaps on one event | Untested. Kalshi is US-only, so a pass may not be deployable for Daniel. Since 2026-03-30 both venues charge takers about rate × p(1 − p), so a locked pair at mid prices must clear about 3¢ of fees. Kalshi's public trade tape answers from runners (probe 11-21), so a replay is possible | 2% | 2 | low | candidate |
 | H. Crypto carry (funding premium) | Leveraged longs pay shorts; collect it delta-neutral | E1 killed 2026-11-26 by its falsifier at forward day 7 (strategy 31): funding $0.31 against fees $3.28, net −0.29% (stress −0.55%); the hold-everything control −0.44%, t 1.08 against it. Its 75-day replay: −3.8%, funding $9.14 against fees $47.25. Binance paid what OKX paid on E1's 25 coins (5.1% vs 4.7% a year, Sep-Oct 2026; E1's rule 7.8% vs 7.4% gross); of 761 Binance perps, 3 averaged ≥ 90% a year in October, none both hedgeable and liquid. The bar needs about 90% APR on notional | 1% | 3 | 0 | closed (costs): E1 dead, and its verdict holds for Binance at current funding. Revive only when hedgeable liquid coins pay near 90% a year for weeks |
 | I. Cross-exchange funding spreads | The same coin pays different funding on OKX, Gate, Hyperliquid | Dev checks 2026-11-18 (`screens/2026-11-18-director-dev/`), below | 1% | 3 | 0 | parked |
@@ -272,3 +272,27 @@ The director keeps this file current. Every change to a probability gets one dat
   - **What is left in K:** liquidity rewards, and cancelling bids within minutes of bad news. Both need minute-level
     quoting, which the lab cannot run or replay.
   - **E unchanged (1%):** the midpoint premium is real (#28, #29, #32), but neither takers nor slow makers keep it.
+- 2026-11-26 (director, next screen S = 17): **F 1% → 0.5%.** Screen `2026-11-26-dead-buckets-fast` (strategies
+  #33), the revive of #27, is dev-dead on its money gates.
+  - **Why F:** G (1.0), C (0.67) and J (0.5) ranked higher, but none had a design that passes the five rules and the
+    power check (report `director-20261126-0505.md`):
+    - G one-legged (Kalshi's price only as a signal): 80% power needs an edge of about 10-18% a dollar at mid
+      prices, or about 5% on heavy favourites;
+    - C is exhausted and cannot be replayed at zero tokens;
+    - J has no Binance options data reachable from runners, and needs a daily Sharpe of about 0.44.
+    In the 0.33 group, only F and L could be screened; F had the stronger measured mechanism (#27). Its revive ("act
+    within minutes of each report") can be replayed honestly: aviationweather.gov records when it published each
+    report, and the tape records every fill.
+  - **The rule:** one minute after publication, a NO bid at 99.7¢ on each ruled-out bucket, $50 a bucket.
+    - It fills only from NO that takers bought at ≤ 99.7¢ after the decision, half of each trade, always at 99.7¢.
+    - $1,000 bank; target dates 10-29..11-24; 1,295 city-days and 7,405 ruled-out buckets.
+  - **Result:** 159 fills, all won: +0.30% a dollar, but only $2,198 filled in 27 days, so +0.73% a month (stress
+    +0.07%, the 6 fresh dates +0.69%).
+  - **Why it fails:** the race ends before the report is public. Takers bought $2.4M of NO before publication, at 95¢
+    on average. From the first minute after it, NO traded at 99.8-99.9¢, and only about $33k changed hands at ≤ 99.7¢
+    in 27 days.
+    - #27's delay table measured from the report's time stamp, not from publication. Publication comes 0.5-16 minutes
+      later (3-4 at US airports), so the "first 5 minutes" it saw had mostly gone to traders with faster sources.
+  - **P 1% → 0.5%:** settlement lag is closed at any speed the lab can record. What is left in F is Check B's basket
+    and ladder scan, whose report is still not in the repository. A locked basket needs simultaneous asks, which no
+    replay can show.

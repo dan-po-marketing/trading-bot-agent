@@ -1,0 +1,397 @@
+{
+ "_design": {
+  "window": [
+   "2026-10-29",
+   "2026-11-24"
+  ],
+  "fresh": [
+   "2026-10-29",
+   "2026-10-30",
+   "2026-10-31",
+   "2026-11-22",
+   "2026-11-23",
+   "2026-11-24"
+  ],
+  "p_max": 0.997,
+  "cap_usd": 50.0,
+  "bank": 1000.0,
+  "runs": {
+   "primary": {
+    "margin": 0,
+    "latency": 60,
+    "phi": 0.5,
+    "beyond": 0.0,
+    "fee_rate": 0.01
+   },
+   "stress": {
+    "margin": 1,
+    "latency": 300,
+    "phi": 0.25,
+    "beyond": 0.001,
+    "fee_rate": 0.05
+   }
+  },
+  "events": 1295,
+  "listed_in_window": 1322,
+  "skipped": {
+   "no station code": 27
+  },
+  "reports_dropped": {
+   "no value": 3,
+   "not METAR (SPECI)": 2306
+  },
+  "ruled_out_buckets_primary": 7405,
+  "incomplete_tapes": 0,
+  "buckets_total": 14245
+ },
+ "_protocol_hashes": [
+  {
+   "phase": "list",
+   "at": "2026-11-26T05:25:11Z",
+   "sha256": "772cbe8a3b130eb245ef4bbe6da40931a42dc82beed1dde5956f51ed3adaa27b"
+  },
+  {
+   "phase": "metar",
+   "at": "2026-11-26T05:25:32Z",
+   "sha256": "772cbe8a3b130eb245ef4bbe6da40931a42dc82beed1dde5956f51ed3adaa27b"
+  },
+  {
+   "phase": "tapes",
+   "at": "2026-11-26T05:30:05Z",
+   "sha256": "772cbe8a3b130eb245ef4bbe6da40931a42dc82beed1dde5956f51ed3adaa27b"
+  },
+  {
+   "phase": "sim",
+   "at": "2026-11-26T05:39:13Z",
+   "sha256": "772cbe8a3b130eb245ef4bbe6da40931a42dc82beed1dde5956f51ed3adaa27b"
+  }
+ ],
+ "primary": {
+  "n": 159,
+  "events": 60,
+  "dates_with_fills": 20,
+  "dates": 27,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "shares": 2204.1,
+  "dollars": 2197.6,
+  "mean_price": 0.997,
+  "net_per_usd": 0.002979,
+  "t_event": "inf",
+  "t_date": "inf",
+  "t_daily_bank": 5.02,
+  "pnl_usd": 6.546,
+  "monthly_pct_on_1000": 0.727,
+  "monthly_pct_wo_best_event": 0.645,
+  "monthly_pct_wo_best_city": 0.645,
+  "best_event": [
+   "1330023",
+   0.745
+  ],
+  "best_city": [
+   "shenzhen",
+   0.745
+  ],
+  "median_hours_to_close": 16.09,
+  "median_s_after_receipt": 1954,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 384.27,
+  "raw_fills": 159
+ },
+ "stress": {
+  "n": 19,
+  "events": 5,
+  "dates_with_fills": 3,
+  "dates": 27,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "shares": 221.5,
+  "dollars": 220.9,
+  "mean_price": 0.997,
+  "net_per_usd": 0.002859,
+  "t_event": "inf",
+  "t_date": "inf",
+  "t_daily_bank": 1.09,
+  "pnl_usd": 0.631,
+  "monthly_pct_on_1000": 0.07,
+  "monthly_pct_wo_best_event": 0.007,
+  "monthly_pct_wo_best_city": 0.007,
+  "best_event": [
+   "1330023",
+   0.572
+  ],
+  "best_city": [
+   "shenzhen",
+   0.572
+  ],
+  "median_hours_to_close": 24.05,
+  "median_s_after_receipt": 905,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 202.54,
+  "raw_fills": 19
+ },
+ "fresh_dates_primary": {
+  "n": 46,
+  "events": 15,
+  "dates_with_fills": 4,
+  "dates": 6,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "shares": 465.3,
+  "dollars": 463.9,
+  "mean_price": 0.997,
+  "net_per_usd": 0.002979,
+  "t_event": "inf",
+  "t_date": "inf",
+  "t_daily_bank": 1.89,
+  "pnl_usd": 1.382,
+  "monthly_pct_on_1000": 0.691,
+  "monthly_pct_wo_best_event": 0.617,
+  "monthly_pct_wo_best_city": 0.542,
+  "best_event": [
+   "1264077",
+   0.149
+  ],
+  "best_city": [
+   "lucknow",
+   0.298
+  ],
+  "median_hours_to_close": 13.21,
+  "median_s_after_receipt": 1686
+ },
+ "cuts_primary": {
+  "unit_C": {
+   "n": 138,
+   "events": 45,
+   "false_rulings_out": 0,
+   "dollars": 1826.3,
+   "pnl_usd": 5.441,
+   "monthly_pct_on_1000": 0.605
+  },
+  "unit_F": {
+   "n": 21,
+   "events": 15,
+   "false_rulings_out": 0,
+   "dollars": 371.2,
+   "pnl_usd": 1.106,
+   "monthly_pct_on_1000": 0.123
+  },
+  "first_half": {
+   "n": 132,
+   "events": 48,
+   "false_rulings_out": 0,
+   "dollars": 1749.8,
+   "pnl_usd": 5.213,
+   "monthly_pct_on_1000": 0.579
+  },
+  "second_half": {
+   "n": 27,
+   "events": 12,
+   "false_rulings_out": 0,
+   "dollars": 447.8,
+   "pnl_usd": 1.334,
+   "monthly_pct_on_1000": 0.148
+  },
+  "seen_dates": {
+   "n": 113,
+   "events": 45,
+   "false_rulings_out": 0,
+   "dollars": 1733.6,
+   "pnl_usd": 5.164,
+   "monthly_pct_on_1000": 0.574
+  }
+ },
+ "info_own_price": {
+  "n": 159,
+  "events": 60,
+  "dates_with_fills": 20,
+  "dates": 27,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "shares": 2211.8,
+  "dollars": 2195.2,
+  "mean_price": 0.99245,
+  "net_per_usd": 0.007843,
+  "t_event": 6.46,
+  "t_date": 5.66,
+  "t_daily_bank": 3.21,
+  "pnl_usd": 16.534,
+  "monthly_pct_on_1000": 1.837,
+  "monthly_pct_wo_best_event": 1.574,
+  "monthly_pct_wo_best_city": 1.574,
+  "best_event": [
+   "1330023",
+   2.364
+  ],
+  "best_city": [
+   "shenzhen",
+   2.364
+  ],
+  "median_hours_to_close": 16.09,
+  "median_s_after_receipt": 1954,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 384.1,
+  "raw_fills": 159
+ },
+ "info_with_yes_sells": {
+  "n": 158,
+  "events": 60,
+  "dates_with_fills": 20,
+  "dates": 27,
+  "no_win": 1.0,
+  "false_rulings_out": 0,
+  "shares": 2204.9,
+  "dollars": 2198.3,
+  "mean_price": 0.997,
+  "net_per_usd": 0.002979,
+  "t_event": "inf",
+  "t_date": "inf",
+  "t_daily_bank": 5.02,
+  "pnl_usd": 6.549,
+  "monthly_pct_on_1000": 0.728,
+  "monthly_pct_wo_best_event": 0.645,
+  "monthly_pct_wo_best_city": 0.645,
+  "best_event": [
+   "1330023",
+   0.745
+  ],
+  "best_city": [
+   "shenzhen",
+   0.745
+  ],
+  "median_hours_to_close": 15.2,
+  "median_s_after_receipt": 2033,
+  "fills_cut_or_skipped_by_bank": 0,
+  "peak_open_usd": 384.27,
+  "raw_fills": 158
+ },
+ "info_no_bought_by_delay_after_publication": {
+  "before_publication": {
+   "trades": 49532,
+   "usd": 2424776,
+   "mean_price": 0.95066,
+   "gain_per_usd": 0.0519,
+   "usd_at_or_below_pmax": 1352541
+  },
+  "0-1m": {
+   "trades": 3434,
+   "usd": 492783,
+   "mean_price": 0.99822,
+   "gain_per_usd": 0.00179,
+   "usd_at_or_below_pmax": 37440
+  },
+  "1-2m": {
+   "trades": 548,
+   "usd": 49244,
+   "mean_price": 0.9986,
+   "gain_per_usd": 0.0014,
+   "usd_at_or_below_pmax": 2321
+  },
+  "2-5m": {
+   "trades": 873,
+   "usd": 52722,
+   "mean_price": 0.99842,
+   "gain_per_usd": 0.00159,
+   "usd_at_or_below_pmax": 2029
+  },
+  "5-10m": {
+   "trades": 1220,
+   "usd": 54595,
+   "mean_price": 0.99837,
+   "gain_per_usd": 0.00163,
+   "usd_at_or_below_pmax": 4008
+  },
+  "10-30m": {
+   "trades": 2296,
+   "usd": 109810,
+   "mean_price": 0.99853,
+   "gain_per_usd": 0.00147,
+   "usd_at_or_below_pmax": 4850
+  },
+  "30-60m": {
+   "trades": 2238,
+   "usd": 92306,
+   "mean_price": 0.99844,
+   "gain_per_usd": 0.00156,
+   "usd_at_or_below_pmax": 5225
+  },
+  "1-6h": {
+   "trades": 7729,
+   "usd": 242433,
+   "mean_price": 0.9986,
+   "gain_per_usd": 0.0014,
+   "usd_at_or_below_pmax": 8018
+  },
+  "gt6h": {
+   "trades": 1714,
+   "usd": 112911,
+   "mean_price": 0.99848,
+   "gain_per_usd": 0.00152,
+   "usd_at_or_below_pmax": 6124
+  }
+ },
+ "info_station_median_publication_delay_s": {
+  "CYYZ": 491,
+  "EDDM": 214,
+  "EFHK": 95,
+  "EGLC": 312,
+  "EHAM": 141,
+  "EPWA": 143,
+  "FACT": 316,
+  "KATL": 268,
+  "KAUS": 211,
+  "KDAL": 212,
+  "KDEN": 211,
+  "KHOU": 211,
+  "KLAX": 212,
+  "KLGA": 189,
+  "KMIA": 212,
+  "KORD": 189,
+  "KSEA": 212,
+  "KSFO": 253,
+  "LEMD": 261,
+  "LFPB": 143,
+  "LIMC": 326,
+  "LLBG": 75,
+  "LTAC": 967,
+  "LTFM": 479,
+  "MMMX": 954,
+  "MPMG": 221,
+  "NZWN": 267,
+  "OEJN": 29,
+  "OPKC": 88,
+  "RCSS": 395,
+  "RJTT": 478,
+  "RKPK": 272,
+  "RKSI": 272,
+  "RPLL": 388,
+  "SAEZ": 247,
+  "SBGR": -133,
+  "UUWW": 368,
+  "VILK": 255,
+  "WMKK": 500,
+  "WSSS": 58,
+  "ZBAA": 329,
+  "ZGGG": 328,
+  "ZGSZ": 380,
+  "ZHHH": 383,
+  "ZSPD": 331,
+  "ZSQD": 382,
+  "ZUCK": 383,
+  "ZUUU": 380
+ },
+ "false_rulings_out_primary": [],
+ "_gate": {
+  "bar_t": 2.38,
+  "1_primary_positive_t": true,
+  "2_stress_positive": true,
+  "3_beats_cash": true,
+  "4_money": false,
+  "5_fresh_dates_money": false,
+  "void_reasons": {
+   "incomplete_tape_share": 0.0,
+   "no_data_event_share": 0.0204
+  },
+  "verdict": "FAIL"
+ }
+}

@@ -194,6 +194,26 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - A result near +1% a dollar cannot be confirmed in a 42-day stage (about 30% power). Screens of small edges on
       favourites should state that before the data.
 
+- **Dev screen, family F, 2026-11-26 (strategy 33): buying NO on ruled-out temperature buckets one minute after the
+  report is published. NO: the race ends before publication.**
+  - Director, screen S = 17 (bar t ≥ 2.38), #27's revive (`screens/2026-11-26-dead-buckets-fast/`).
+  - **The rule:** one minute after aviationweather.gov received a routine report that ruled a bucket out
+    (`receiptTime`), a NO bid at 99.7¢, $50 a bucket.
+    - It fills only from NO that takers bought at ≤ 99.7¢ after that, half of each trade, always at 99.7¢.
+    - Target dates 10-29..11-24: 1,295 city-days, 7,405 ruled-out buckets.
+  - **Result:** 159 fills, all won (+0.30% a dollar), but only $2,198 filled in 27 days: +0.73% a month on $1,000.
+  - **Lessons:**
+    - **Measure a race from publication, not from the report's time stamp.**
+      - aviationweather.gov publishes 0.5-16 minutes after the time stamp: 3-4 at US airports, 5-6 in China and Japan.
+      - #27's table, measured from the time stamp, put +0.8-1.8% a dollar in the first 5 minutes. Measured from
+        publication, takers had already paid 95¢ on average for $2.4M of NO before the report was public. From the
+        first minute after it, NO traded at 99.8-99.9¢.
+    - **Settled outcomes are harvested by traders with faster sources** than the public feed, or by traders who buy
+      while the temperature is still rising. The lab can neither record when such sources publish nor join that race.
+    - **The catch-up design itself works.** A forward experiment can replay decisions made minutes after a public
+      record appears, if the record carries its own publication time. That opens fast mechanisms whose data say when
+      they were published.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -327,6 +347,19 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - All 48 stations had 23 days of reports.
       - `aviationweather.gov/api/data/metar?ids=…&format=json&date=…&hours=…` also answers from a runner. It carries
         `metarType` (METAR or SPECI) and reaches back at least 23 days.
+    - **Publication times** (director, 2026-11-26, `screens/2026-11-26-dead-buckets-fast/probe*.py`):
+      - aviationweather.gov's JSON (`/api/data/metar?ids=…&format=json&date=<end>&hours=<n>`) carries `receiptTime`
+        (when it received the report, ISO with milliseconds), `obsTime` (epoch), `metarType` and `rawOb`.
+      - It answers about 30 days back: on 11-26 shortly before 05:25 UTC a window starting 10-28 00:00 answered, one
+        starting 10-24 gave 400. A request returns at most 400 rows, so fetch 96-hour chunks.
+      - 48 stations × 8 chunks took 4 minutes at 1.5/s (published limit 100 a minute), with no errors.
+      - Median publication delay: 0.5 minutes at Jeddah to 16 at Ankara and Mexico City, 3-4 at US airports.
+        São Paulo's reports arrive about 2 minutes before their time stamp.
+    - **Resolution source switch:** highest-temperature events for target dates up to 10-22 resolved on NOAA's
+      timeseries page (`weather.gov/wrh/timeseries`, every observation, whole degrees, Weather Underground as
+      fallback). From 10-23 they resolve on aviationweather.gov METARs (`ids=XXXX`). Replays of the METAR rule must
+      start at D = 10-23.
+    - Taker-only Data API v2 tapes of 7,405 ruled-out buckets took 7 minutes at 18/s, with no errors.
     - Buckets are in °F for US cities and °C elsewhere.
     - `screens/2026-11-19-weather-probe/stations.json` maps 48 of 49 cities to their ICAO station and coordinates. Hong Kong names no airport.
   - **Polymarket sports `endDate`** is usually the scheduled start of the game. Some esports markets end after the match has already started.
