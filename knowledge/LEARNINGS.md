@@ -273,6 +273,29 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Binance's November funding can be rebuilt from premium-index hours:** on 2,534 October settlements of 81
       symbols, the estimator of screen 19 missed the archive by 0.10% a year on average.
 
+- **Dev screen, family G, 2026-11-27 (strategy 38): Kalshi's price as a signal for Polymarket's heavy favourites.
+  VOID: the gaps sat in Polymarket books nobody traded.**
+  - Director, screen S = 22 (bar t ≥ 2.49), a new mechanism: one venue's executable price as a signal on another
+    (`screens/2026-11-27-kalshi-signal/`).
+  - **The rule:** hourly from 26 h to 2 h before a game, when a team's Kalshi mid was 85-97¢ and Polymarket's
+    midpoint sat ≥ 2¢ under Kalshi's bid, rest a Polymarket bid at Kalshi's bid − 1¢ for an hour, filled only by
+    trade-through. 3,639 games matched by names and times in six US leagues, starts 09-29..11-24.
+  - **Result:** 1,074 bids, 14 fills (1.3%), all won: void (150 needed), +1.0% a month on $1,000.
+  - **Information:** 395 games signalled, all college games, with a mean gap of 7.2¢. At the signal, Polymarket's
+    midpoint returned +13.4% a dollar (t 8.72), Kalshi's bid +4.4% (t 3.07), and band games never signalled +0.6%.
+  - **Lessons:**
+    - **A midpoint gap against a sharper venue is not a price.**
+      - Only 15 of the 395 signalled games traded at all on Polymarket in the next hour.
+      - Live on 11-27, Polymarket's best ask sat above Kalshi's bid on 52 of 54 heavy favourites (median +3¢).
+      - A wide, untraded book's midpoint can sit far from fair value with nobody able to buy there. Check fills or
+        trades at the flagged prices before believing a gap.
+    - **Polymarket's pro-league games track Kalshi:** NBA, NHL and NFL never showed a 2¢ midpoint gap in 57 days.
+      College games on Polymarket are thin before the game.
+    - **Kalshi prices thin college games better than Polymarket's quotes.** Its favourites were slightly cheap even
+      at its own bid there, but Kalshi is not open to Daniel.
+    - **Count real units before ruling a family out or in.** The rough power count of 11-26 guessed 10-30% of games
+      would show a gap. Real counts took one run: 11% of matched games signalled, and 1.3% of bids filled.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -379,6 +402,39 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - **Timing:** a game market's `occurrence_datetime` is the game's **expected end**, not its start. In-play volume starts about 3 h before it and dwarfs pre-game volume. `close_time` is the actual end (early close) once played. An open market's `close_time` is a later scheduled date.
       - **Listing:** `/markets?series_ticker=S&min_close_ts=…` without a status filter returns open (`active`) and `finalized` markets together. Void games settle as `result` "scalar" at `settlement_value_dollars`, near the last price rather than 50-50.
       - **Supply, 10-23..11-21:** 1,824 games across six series, 925 of them men's college basketball. Downloading candles and trades for 3,673 markets took about 35 minutes at 15 requests a second, about 2% of them transient errors, which a rerun filled.
+    - (director, 2026-11-27, `screens/2026-11-27-kalshi-signal/probe*.py`, `screen.py`) **Kalshi history and game
+      markets:**
+      - **Two routes for settled data:** `/historical/cutoff` answered `market_settled_ts` and `trades_created_ts`
+        2026-09-28. Older settled markets are under `/historical/markets` (it answered). The live `/markets` route
+        still listed settled game markets closing from about 09-19.
+      - **Sports series:** `/series?category=Sports` lists about 100 game series, including every US league, college
+        sports, about 40 soccer leagues, tennis down to ITF, darts, CS2, Valorant and cricket.
+      - **Game market fields:**
+        - the ticker ends with the team code (`KXNBAGAME-26NOV02DETCHA-DET`);
+        - `title` is "Detroit wins", and `yes_sub_title` is the team: the city for pro leagues, the school for
+          college;
+        - the event's `sub_title` reads "DET vs CHA (Nov 2)";
+        - `custom_strike` holds a team UUID;
+        - `occurrence_datetime` is the expected end (an NBA game at 00:00 UTC shows 03:30).
+      - **`/events?series_ticker=…&status=settled&with_nested_markets=true`** returns events with their markets, 200
+        a page.
+      - **Candles:**
+        - `/series/<S>/markets/<T>/candlesticks?period_interval=1` returned about 1,300 one-minute candles for 30 hours
+          of a liquid game, with gaps up to about an hour.
+        - The route answered HTTP 429 to about 13% of requests at about 4.6 a second from 12 threads, well under the
+          lab's 15/s cap.
+        - 7,278 25-hour candle sets took three reruns and about 35 minutes; 9 failed three times. Use about 4 a second,
+          or plan retry passes.
+      - **Supply, games settled from about 09-19 to 11-26:** college football about 18 a day in season, men's and
+        women's college basketball about 45 a day each from 11-01, NHL and NBA about 6-7 a day, CS2 about 48 a day,
+        ATP and WTA about 10 a day each.
+    - **Matching Kalshi games to Polymarket games** (same run): names and times alone matched 3,639 of 4,120 games
+      in six US leagues. The rule is in the screen's `PROTOCOL.md`: the same league, a start within 8 hours before
+      Kalshi's expected end, scored name matches, and Polymarket team entries linked to each outcome.
+      - Polymarket's outcomes are nicknames in pro leagues ("Suns"), school plus nickname in college basketball
+        ("Brown Bears") and school names in college football.
+      - `teams` entries carry `name`, `alias`, `abbreviation` and `ordering` (home or away).
+      - Kalshi uses cities for pro teams ("Golden State"), so pro games often match on the code or on one team.
 - **Resumable screens** (director, 2026-11-25, `screens/2026-11-25-nothing-happens-v2/screen.py`). The git-ignored
   cache dies with the runner, so a run cut by the 5-hour limit lost screen 15's first attempt and its proof of order.
   - Write every download compressed under the screen's own folder (`work/`), in atomic batch files.

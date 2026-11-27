@@ -1,0 +1,59 @@
+{
+ "pm_games_in_window": {
+  "nhl": 384,
+  "nfl": 116,
+  "cfb": 951,
+  "nba": 324,
+  "cbb": 1297,
+  "cwbb": 1250
+ },
+ "pm_skipped": {
+  "start missing or outside the window": 1001,
+  "unresolved": 4
+ },
+ "kalshi_events": {
+  "nba": 337,
+  "nhl": 399,
+  "nfl": 119,
+  "cfb": 970,
+  "cbb": 1172,
+  "cwbb": 1123
+ },
+ "by_league": {
+  "cbb": {
+   "unmatched": 135,
+   "ambiguous": 8,
+   "pm game claimed twice": 8,
+   "matched strong": 951,
+   "matched weak": 70
+  },
+  "cfb": {
+   "unmatched": 155,
+   "ambiguous": 12,
+   "matched strong": 789,
+   "pm game claimed twice": 14
+  },
+  "cwbb": {
+   "unmatched": 97,
+   "ambiguous": 10,
+   "matched strong": 953,
+   "matched weak": 59,
+   "pm game claimed twice": 4
+  },
+  "nba": {
+   "unmatched": 16,
+   "matched strong": 321
+  },
+  "nfl": {
+   "unmatched": 3,
+   "matched strong": 102,
+   "matched weak": 14
+  },
+  "nhl": {
+   "unmatched": 19,
+   "matched strong": 291,
+   "matched weak": 89
+  }
+ },
+ "matched_total": 3639
+}
