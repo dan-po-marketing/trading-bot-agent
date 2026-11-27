@@ -1,0 +1,807 @@
+{
+ "params": {
+  "bank": 1000.0,
+  "leg": 400.0,
+  "k": 5,
+  "enter": 0.25,
+  "exit": 0.1,
+  "lookback_d": 7,
+  "pm_hours_min": 0.9,
+  "fee": 0.0005,
+  "slip": 0.0005,
+  "slip_stress": 0.0015,
+  "maint": 0.05,
+  "liq_fee": 0.01,
+  "b_min_gap": 0.006,
+  "b_k": 5,
+  "bar_a": 2.45,
+  "bar_b": 2.47,
+  "money": 0.05,
+  "wo_best": 0.025,
+  "power_weekly_sharpe": 1.16,
+  "identity_max": 0.02
+ },
+ "pairs": [
+  {
+   "pm_id": 2,
+   "pm": "GOLD-USD",
+   "base": "GOLD",
+   "bn": "XAUUSDT",
+   "category": "commodity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 5,
+   "pm": "SILVER-USD",
+   "base": "SILVER",
+   "bn": "XAGUSDT",
+   "category": "commodity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 6,
+   "pm": "BTC-USD",
+   "base": "BTC",
+   "bn": "BTCUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 50
+  },
+  {
+   "pm_id": 7,
+   "pm": "ETH-USD",
+   "base": "ETH",
+   "bn": "ETHUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 50
+  },
+  {
+   "pm_id": 8,
+   "pm": "SOL-USD",
+   "base": "SOL",
+   "bn": "SOLUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 9,
+   "pm": "SPCX-USD",
+   "base": "SPCX",
+   "bn": "SPCXUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 10,
+   "pm": "HYPE-USD",
+   "base": "HYPE",
+   "bn": "HYPEUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 11,
+   "pm": "MU-USD",
+   "base": "MU",
+   "bn": "MUUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 13,
+   "pm": "SKHY-USD",
+   "base": "SKHY",
+   "bn": "SKHYUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 14,
+   "pm": "SKHYNIX-USD",
+   "base": "SKHYNIX",
+   "bn": "SKHYNIXUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 15,
+   "pm": "AAPL-USD",
+   "base": "AAPL",
+   "bn": "AAPLUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 16,
+   "pm": "MSFT-USD",
+   "base": "MSFT",
+   "bn": "MSFTUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 17,
+   "pm": "GOOG-USD",
+   "base": "GOOGL",
+   "bn": "GOOGLUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 18,
+   "pm": "AMZN-USD",
+   "base": "AMZN",
+   "bn": "AMZNUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 19,
+   "pm": "NVDA-USD",
+   "base": "NVDA",
+   "bn": "NVDAUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 20,
+   "pm": "META-USD",
+   "base": "META",
+   "bn": "METAUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 21,
+   "pm": "TSLA-USD",
+   "base": "TSLA",
+   "bn": "TSLAUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 22,
+   "pm": "AMD-USD",
+   "base": "AMD",
+   "bn": "AMDUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 23,
+   "pm": "INTC-USD",
+   "base": "INTC",
+   "bn": "INTCUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 24,
+   "pm": "AVGO-USD",
+   "base": "AVGO",
+   "bn": "AVGOUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 25,
+   "pm": "QCOM-USD",
+   "base": "QCOM",
+   "bn": "QCOMUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 26,
+   "pm": "ARM-USD",
+   "base": "ARM",
+   "bn": "ARMUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 27,
+   "pm": "TSM-USD",
+   "base": "TSM",
+   "bn": "TSMUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 28,
+   "pm": "ASML-USD",
+   "base": "ASML",
+   "bn": "ASMLUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 29,
+   "pm": "SNDK-USD",
+   "base": "SNDK",
+   "bn": "SNDKUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 30,
+   "pm": "DRAM-USD",
+   "base": "DRAM",
+   "bn": "DRAMUSDT",
+   "category": "index",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 31,
+   "pm": "PUMP-USD",
+   "base": "PUMP",
+   "bn": "PUMPUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 32,
+   "pm": "ZEC-USD",
+   "base": "ZEC",
+   "bn": "ZECUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 33,
+   "pm": "XRP-USD",
+   "base": "XRP",
+   "bn": "XRPUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 34,
+   "pm": "LIT-USD",
+   "base": "LIT",
+   "bn": "LITUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 35,
+   "pm": "KPEPE-USD",
+   "base": "KPEPE",
+   "bn": "1000PEPEUSDT",
+   "category": "crypto",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 36,
+   "pm": "HOOD-USD",
+   "base": "HOOD",
+   "bn": "HOODUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 37,
+   "pm": "MSTR-USD",
+   "base": "MSTR",
+   "bn": "MSTRUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 38,
+   "pm": "STRC-USD",
+   "base": "STRC",
+   "bn": "STRCUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 39,
+   "pm": "CRCL-USD",
+   "base": "CRCL",
+   "bn": "CRCLUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 40,
+   "pm": "COIN-USD",
+   "base": "COIN",
+   "bn": "COINUSDT",
+   "category": "equity",
+   "ui_live": 1785542400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 41,
+   "pm": "RKLB-USD",
+   "base": "RKLB",
+   "bn": "RKLBUSDT",
+   "category": "equity",
+   "ui_live": 1786966357000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 42,
+   "pm": "LITE-USD",
+   "base": "LITE",
+   "bn": "LITEUSDT",
+   "category": "equity",
+   "ui_live": 1786966372000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 43,
+   "pm": "NBIS-USD",
+   "base": "NBIS",
+   "bn": "NBISUSDT",
+   "category": "equity",
+   "ui_live": 1786966391000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 44,
+   "pm": "ORCL-USD",
+   "base": "ORCL",
+   "bn": "ORCLUSDT",
+   "category": "equity",
+   "ui_live": 1786966405000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 45,
+   "pm": "PLTR-USD",
+   "base": "PLTR",
+   "bn": "PLTRUSDT",
+   "category": "equity",
+   "ui_live": 1786966419000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 47,
+   "pm": "BABA-USD",
+   "base": "BABA",
+   "bn": "BABAUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 48,
+   "pm": "ZM-USD",
+   "base": "ZM",
+   "bn": "ZMUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 49,
+   "pm": "DELL-USD",
+   "base": "DELL",
+   "bn": "DELLUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 50,
+   "pm": "CXMT-USD",
+   "base": "CXMT",
+   "bn": "CXMTUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 52,
+   "pm": "SAMSUNG-USD",
+   "base": "SAMSUNG",
+   "bn": "SAMSUNGUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 53,
+   "pm": "CRWV-USD",
+   "base": "CRWV",
+   "bn": "CRWVUSDT",
+   "category": "equity",
+   "ui_live": 1786982400000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 54,
+   "pm": "AAVE-USD",
+   "base": "AAVE",
+   "bn": "AAVEUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 55,
+   "pm": "UNI-USD",
+   "base": "UNI",
+   "bn": "UNIUSDT",
+   "category": "crypto",
+   "ui_live": 1787773569258,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 56,
+   "pm": "WLD-USD",
+   "base": "WLD",
+   "bn": "WLDUSDT",
+   "category": "crypto",
+   "ui_live": 1787773570444,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 57,
+   "pm": "NEAR-USD",
+   "base": "NEAR",
+   "bn": "NEARUSDT",
+   "category": "crypto",
+   "ui_live": 1787773571587,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 58,
+   "pm": "KSHIB-USD",
+   "base": "KSHIB",
+   "bn": "1000SHIBUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 59,
+   "pm": "FARTCOIN-USD",
+   "base": "FARTCOIN",
+   "bn": "FARTCOINUSDT",
+   "category": "crypto",
+   "ui_live": 1787773572926,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 60,
+   "pm": "DOGE-USD",
+   "base": "DOGE",
+   "bn": "DOGEUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 61,
+   "pm": "ENA-USD",
+   "base": "ENA",
+   "bn": "ENAUSDT",
+   "category": "crypto",
+   "ui_live": 1787773574046,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 62,
+   "pm": "ONDO-USD",
+   "base": "ONDO",
+   "bn": "ONDOUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 63,
+   "pm": "SUI-USD",
+   "base": "SUI",
+   "bn": "SUIUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 64,
+   "pm": "VVV-USD",
+   "base": "VVV",
+   "bn": "VVVUSDT",
+   "category": "crypto",
+   "ui_live": 1787773575174,
+   "pm_max_lev": 3
+  },
+  {
+   "pm_id": 65,
+   "pm": "TAO-USD",
+   "base": "TAO",
+   "bn": "TAOUSDT",
+   "category": "crypto",
+   "ui_live": 1787773576275,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 66,
+   "pm": "ADA-USD",
+   "base": "ADA",
+   "bn": "ADAUSDT",
+   "category": "crypto",
+   "ui_live": 1787773577450,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 67,
+   "pm": "ZRO-USD",
+   "base": "ZRO",
+   "bn": "ZROUSDT",
+   "category": "crypto",
+   "ui_live": 1787774127651,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 68,
+   "pm": "BNB-USD",
+   "base": "BNB",
+   "bn": "BNBUSDT",
+   "category": "crypto",
+   "ui_live": 1787772225512,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 69,
+   "pm": "PONS-USD",
+   "base": "PONS",
+   "bn": "PONSUSDT",
+   "category": "crypto",
+   "ui_live": 1789068819000,
+   "pm_max_lev": 3
+  },
+  {
+   "pm_id": 71,
+   "pm": "USELESS-USD",
+   "base": "USELESS",
+   "bn": "USELESSUSDT",
+   "category": "crypto",
+   "ui_live": 1789070299000,
+   "pm_max_lev": 3
+  },
+  {
+   "pm_id": 72,
+   "pm": "KAITO-USD",
+   "base": "KAITO",
+   "bn": "KAITOUSDT",
+   "category": "crypto",
+   "ui_live": 1789070319000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 73,
+   "pm": "ARB-USD",
+   "base": "ARB",
+   "bn": "ARBUSDT",
+   "category": "crypto",
+   "ui_live": 1789063810000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 74,
+   "pm": "LDO-USD",
+   "base": "LDO",
+   "bn": "LDOUSDT",
+   "category": "crypto",
+   "ui_live": 1789070333000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 75,
+   "pm": "AVAX-USD",
+   "base": "AVAX",
+   "bn": "AVAXUSDT",
+   "category": "crypto",
+   "ui_live": 1789061080000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 76,
+   "pm": "LTC-USD",
+   "base": "LTC",
+   "bn": "LTCUSDT",
+   "category": "crypto",
+   "ui_live": 1789068906000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 77,
+   "pm": "XPL-USD",
+   "base": "XPL",
+   "bn": "XPLUSDT",
+   "category": "crypto",
+   "ui_live": 1789068962000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 78,
+   "pm": "XMR-USD",
+   "base": "XMR",
+   "bn": "XMRUSDT",
+   "category": "crypto",
+   "ui_live": 1789062050000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 79,
+   "pm": "LINK-USD",
+   "base": "LINK",
+   "bn": "LINKUSDT",
+   "category": "crypto",
+   "ui_live": 1789069013000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 80,
+   "pm": "VIRTUAL-USD",
+   "base": "VIRTUAL",
+   "bn": "VIRTUALUSDT",
+   "category": "crypto",
+   "ui_live": 1789070351000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 81,
+   "pm": "JUP-USD",
+   "base": "JUP",
+   "bn": "JUPUSDT",
+   "category": "crypto",
+   "ui_live": 1789069078000,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 82,
+   "pm": "ETHFI-USD",
+   "base": "ETHFI",
+   "bn": "ETHFIUSDT",
+   "category": "crypto",
+   "ui_live": 1789070365000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 83,
+   "pm": "PENDLE-USD",
+   "base": "PENDLE",
+   "bn": "PENDLEUSDT",
+   "category": "crypto",
+   "ui_live": 1789070380000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 84,
+   "pm": "MORPHO-USD",
+   "base": "MORPHO",
+   "bn": "MORPHOUSDT",
+   "category": "crypto",
+   "ui_live": 1789070395000,
+   "pm_max_lev": 5
+  },
+  {
+   "pm_id": 85,
+   "pm": "CBRS-USD",
+   "base": "CBRS",
+   "bn": "CBRSUSDT",
+   "category": "equity",
+   "ui_live": 1789579473163,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 86,
+   "pm": "MRVL-USD",
+   "base": "MRVL",
+   "bn": "MRVLUSDT",
+   "category": "equity",
+   "ui_live": 1789579891729,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 87,
+   "pm": "EWY-USD",
+   "base": "EWY",
+   "bn": "EWYUSDT",
+   "category": "index",
+   "ui_live": 1789579895727,
+   "pm_max_lev": 20
+  },
+  {
+   "pm_id": 89,
+   "pm": "SOXL-USD",
+   "base": "SOXL",
+   "bn": "SOXLUSDT",
+   "category": "index",
+   "ui_live": 1789579477019,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 90,
+   "pm": "UNITREE-USD",
+   "base": "UNITREE",
+   "bn": "UNITREEUSDT",
+   "category": "equity",
+   "ui_live": 1789583780154,
+   "pm_max_lev": 10
+  },
+  {
+   "pm_id": 96,
+   "pm": "PRL-USD",
+   "base": "PRL",
+   "bn": "PRLUSDT",
+   "category": "crypto",
+   "ui_live": 1792281600000,
+   "pm_max_lev": 3
+  }
+ ],
+ "skipped": [
+  [
+   "SP500",
+   "excluded before data"
+  ],
+  [
+   "WTIOIL",
+   "excluded before data"
+  ],
+  [
+   "NAS100",
+   "excluded before data"
+  ],
+  [
+   "BRENTOIL",
+   "excluded before data"
+  ],
+  [
+   "CASHCAT",
+   "CASHCATUSDT not on BN"
+  ],
+  [
+   "NCLD",
+   "NCLDUSDT not on BN"
+  ],
+  [
+   "ANT",
+   "excluded before data"
+  ],
+  [
+   "H100",
+   "excluded before data"
+  ]
+ ]
+}

@@ -253,6 +253,26 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Weekend moves may partly reverse** (information only): the Monday move on the demeaned weekend move had a
       slope of −0.48 (t −1.48 by weekend, 952 name-weekends).
 
+- **Dev screens, families I and N, 2026-11-27 (strategies 36, 37): Polymarket Perps against Binance. NO and VOID:
+  the two venues stay aligned.**
+  - Director, slot-free run, S = 20 and 21 (`screens/2026-11-27-pm-perps-carry/`), one protocol and one download
+    for two rules on 81 pairs of the same asset (coins, stocks, gold, silver), 08-08..11-24.
+  - **A, funding carry (I):** up to 5 pairs with the largest trailing 7-day funding spread (≥ 25% a year), short the
+    dearer venue and long the other, made +0.48% a month on $1,000 (t 0.61), −1.42% at stress.
+  - **B, weekend convergence (N):** void. The venues' prices of one stock differed by 0.12% on average at Sunday
+    19:00 UTC; only 4 of 267 name-weekends reached 0.6%, all on thin names, and all lost.
+  - **Lessons:**
+    - **Funding spreads between venues fade within days, even on a new retail venue.** The average absolute spread
+      (10.6% a year) looks large, and 11% of pair-days passed 25%, but entering on the trailing week's spread
+      collected little more than a round trip. Same answer as OKX, Gate and Hyperliquid on 11-18.
+    - **Market makers tie a new venue to Binance through the weekend.** A stock perp on two 24/7 venues had nothing
+      to converge at Monday's open.
+    - **Check field units with a pre-registered rule.** The protocol fixed how to read Polymarket's funding rate
+      (hourly fraction, or an 8-hour scale divided by 8) before the data; the median crypto rate was exactly the
+      0.01%/8 h baseline divided by 8 (1.25e-5), so no rescaling applied.
+    - **Binance's November funding can be rebuilt from premium-index hours:** on 2,534 October settlements of 81
+      symbols, the estimator of screen 19 missed the archive by 0.10% a year on average.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -396,6 +416,31 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     Monday. From July on, about half of the listed US single stocks had under $1M of perp volume over a weekend.
   - **Cost:** 137 symbols' hourly klines (up to 7 monthly and 24 daily files each) took about 13 minutes at the lab's
     5/s with 8 threads, with no missing file; 81 symbols' funding and premium files about 1.5 minutes.
+- **Polymarket Perps** (director, 2026-11-27, `screens/2026-11-27-pm-perps-probe/probe.py`,
+  `screens/2026-11-27-pm-perps-carry/screen.py`):
+  - **API:** `https://api.perpetuals.polymarket.com/v1/info/...` answers keyless from a US runner: `instruments`
+    (91 on 11-27: category, `base_asset`, `ui_live_time`, `max_leverage`, `funding_interval` 1h), `klines`
+    (`instrument_id`, `interval`, `start_timestamp`/`end_timestamp` in ms, up to 1,000 rows
+    `[open_ms, open, high, low, close, base volume, trades]`, ascending from the start), `funding` (100 rows a
+    request, `{funding_rate, timestamp}` one an hour), `trades` (100 a request, with `side`), `book`, `tickers`
+    (index, mark, mid, funding, open interest, long and short counts). No published rate limit: 4 requests a second
+    over 6 threads drew HTTP 429 on 2 of 83 instruments, which a rerun filled. 83 instruments' candles and funding
+    (08-01..11-25) took about 15 minutes.
+  - **History:** candles from 2026-05-29 (beta); public launch 2026-08-01 (`ui_live_time`); later listings in
+    August-October. Candles exist only for hours with trades: stocks had one in about 70-75% of hours, coins in
+    about 99%.
+  - **Rules (docs, 11-27):** funding F_8h = scale × (P + clamp(0.0001 − P, ±0.0005)), charged F_8h / 8 each hour,
+    capped at ±4% an hour; scale 1.0 for crypto and 0.5 for others. `funding_rate` is the hourly fraction (median
+    crypto 1.25e-5). Taker 0.05%, maker 0.02% at the $0 tier; liquidation fee 1%; withdrawals keep 10% of open
+    notional. Sessions Regular, Overnight, Weekend; trading is 24/7.
+  - **Who may trade:** orders are refused from the US, Canada, Cuba, Iran, North Korea, Syria, Crimea, Donetsk and
+    Luhansk (FAQ). The rest of Ukraine is allowed.
+  - **Liquidity rewards:** $325 a day on 23 core markets, $100 on 45 others, $3,000 for ANT (Anthropic pre-IPO) until
+    11-30; only for firms with ≥ 1% of their tier's maker volume, $1,000-5,000 a side within 0.10% of the midpoint,
+    and 50-70% uptime. Open-interest rewards are not part of it.
+- **Lighter (Walt's venue)** answered `api/v1/orderBooks` keyless from a US runner (probe 2026-11-27). News reports
+  (11-27 search) say its equity perps trade 24/5, closed at weekends; its funding formula, like Binance's, is a
+  clamped premium plus 0.01% per 8 h.
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
