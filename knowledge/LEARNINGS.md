@@ -67,7 +67,10 @@ Read this before designing any new money-making experiment. Items 1-9 come from 
      - So the NO for favourites is softer than its t says. A favourite edge big enough to pass the bar (about +2 points in politics) would show up as the observed −1.2 if upsets were about 24% likelier to pass the filter.
      - "Longshots are underpriced" is not established either: their apparent profit sits in the $1M+ markets, where the bias is strongest.
      - A clean retest needs volume measured before entry (for example from trade history) and a hold-out on fresh markets, because the political hold-out has been seen.
-   - **Check B, arbitrage scan:** running until about 2026-11-25. The first scans found only YES baskets, which are not locked, and no NO baskets or date ladders with locked profit after fees.
+   - **Check B, arbitrage scan: NO** (`research/results/arbscan.md`, written 2026-11-24 22:38 UTC). 563 of about 1,008 10-minute scans ran in 7 days; the rest were lost to Mac sleep or errors.
+     - 113 scans found legs cheaper than the payout: 98 YES baskets and 15 date ladders. A YES basket is not locked: it pays only if some listed outcome must win.
+     - No NO basket or date ladder held two scans in a row (10+ minutes) with at least $1 per $100. The median one lasted 0 minutes.
+     - A $1,000 bank made +0.0% a month in days 4-7, against the +5% bar.
 
 **Bottom line:**
 - Price-pattern and announcement rules on liquid crypto carry real but tiny signal, smaller than costs, and unstable across time.
