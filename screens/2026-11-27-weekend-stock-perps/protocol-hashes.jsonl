@@ -1,0 +1,5 @@
+{"phase": "list", "at": "2026-11-27T00:52:43Z", "sha256": "2306347968adc0f302f4587e4d36e67d1c01c519de13a5d8e91fc4f0efb7fadd"}
+{"phase": "klines", "at": "2026-11-27T00:52:48Z", "sha256": "2306347968adc0f302f4587e4d36e67d1c01c519de13a5d8e91fc4f0efb7fadd"}
+{"phase": "books", "at": "2026-11-27T01:06:05Z", "sha256": "2306347968adc0f302f4587e4d36e67d1c01c519de13a5d8e91fc4f0efb7fadd"}
+{"phase": "funding", "at": "2026-11-27T01:06:09Z", "sha256": "2306347968adc0f302f4587e4d36e67d1c01c519de13a5d8e91fc4f0efb7fadd"}
+{"phase": "sim", "at": "2026-11-27T01:07:38Z", "sha256": "2306347968adc0f302f4587e4d36e67d1c01c519de13a5d8e91fc4f0efb7fadd"}

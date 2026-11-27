@@ -1,0 +1,1218 @@
+{
+ "params": {
+  "min_names": 20,
+  "quintile": 5,
+  "min_k": 4,
+  "bank": 1000.0,
+  "gross": 3.0,
+  "min_listed_days": 28,
+  "sigma_days": 20,
+  "sigma_min": 15,
+  "min_quote_vol": 1000000.0,
+  "cost_primary": 0.001,
+  "cost_stress": 0.002,
+  "split_lo": 0.55,
+  "split_hi": 1.8,
+  "placebo_draws": 200,
+  "seed": 20261127,
+  "screen_bar": 2.43,
+  "power_sharpe": 1.16
+ },
+ "universe": [
+  {
+   "sym": "TSLAUSDT",
+   "onboard": "2026-01-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "INTCUSDT",
+   "onboard": "2026-02-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AMZNUSDT",
+   "onboard": "2026-02-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PLTRUSDT",
+   "onboard": "2026-02-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "METAUSDT",
+   "onboard": "2026-03-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NVDAUSDT",
+   "onboard": "2026-03-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GOOGLUSDT",
+   "onboard": "2026-03-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AAPLUSDT",
+   "onboard": "2026-04-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TSMUSDT",
+   "onboard": "2026-04-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MUUSDT",
+   "onboard": "2026-04-07",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SNDKUSDT",
+   "onboard": "2026-04-07",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MSFTUSDT",
+   "onboard": "2026-04-20",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AVGOUSDT",
+   "onboard": "2026-04-20",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "BABAUSDT",
+   "onboard": "2026-04-20",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AMDUSDT",
+   "onboard": "2026-05-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "QCOMUSDT",
+   "onboard": "2026-05-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "USARUSDT",
+   "onboard": "2026-05-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "LITEUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ORCLUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "DISUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "UBERUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CSCOUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "HDUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MRVLUSDT",
+   "onboard": "2026-05-15",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CRWVUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "WMTUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "JPMUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "VUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "BRKBUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "FLNCUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "RKLBUSDT",
+   "onboard": "2026-05-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NBISUSDT",
+   "onboard": "2026-05-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "WDCUSDT",
+   "onboard": "2026-05-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ARMUSDT",
+   "onboard": "2026-05-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "BEUSDT",
+   "onboard": "2026-05-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "COHRUSDT",
+   "onboard": "2026-05-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "LLYUSDT",
+   "onboard": "2026-06-01",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NVOUSDT",
+   "onboard": "2026-06-01",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NOKUSDT",
+   "onboard": "2026-06-01",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ASTSUSDT",
+   "onboard": "2026-06-01",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "DELLUSDT",
+   "onboard": "2026-06-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "IBMUSDT",
+   "onboard": "2026-06-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NOWUSDT",
+   "onboard": "2026-06-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CRMUSDT",
+   "onboard": "2026-06-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ONDSUSDT",
+   "onboard": "2026-06-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "BXUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "HPEUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AMATUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CRWDUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CRDOUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AAOIUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AXTIUSDT",
+   "onboard": "2026-06-08",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NFLXUSDT",
+   "onboard": "2026-06-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "COSTUSDT",
+   "onboard": "2026-06-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "HIMSUSDT",
+   "onboard": "2026-06-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "EBAYUSDT",
+   "onboard": "2026-06-09",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ZMUSDT",
+   "onboard": "2026-06-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "DKNGUSDT",
+   "onboard": "2026-06-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "RIVNUSDT",
+   "onboard": "2026-06-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GMEUSDT",
+   "onboard": "2026-06-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ADBEUSDT",
+   "onboard": "2026-06-11",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GLWUSDT",
+   "onboard": "2026-06-11",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ASMLUSDT",
+   "onboard": "2026-06-11",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "LRCXUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "KLACUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ALABUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SMCIUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CIENUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SONYUSDT",
+   "onboard": "2026-06-22",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CATUSDT",
+   "onboard": "2026-07-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TXNUSDT",
+   "onboard": "2026-07-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "FLEXUSDT",
+   "onboard": "2026-07-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TERUSDT",
+   "onboard": "2026-07-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TTWOUSDT",
+   "onboard": "2026-07-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GEVUSDT",
+   "onboard": "2026-07-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "VRTUSDT",
+   "onboard": "2026-07-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SNOWUSDT",
+   "onboard": "2026-07-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "APPUSDT",
+   "onboard": "2026-07-10",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SOFIUSDT",
+   "onboard": "2026-07-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PANWUSDT",
+   "onboard": "2026-07-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PENGUSDT",
+   "onboard": "2026-07-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PYPLUSDT",
+   "onboard": "2026-07-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GSUSDT",
+   "onboard": "2026-07-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "KOUSDT",
+   "onboard": "2026-08-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "RDDTUSDT",
+   "onboard": "2026-08-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NETUSDT",
+   "onboard": "2026-08-17",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "VSTUSDT",
+   "onboard": "2026-08-17",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SHOPUSDT",
+   "onboard": "2026-08-17",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MRNAUSDT",
+   "onboard": "2026-08-25",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TEMUSDT",
+   "onboard": "2026-08-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MRKUSDT",
+   "onboard": "2026-08-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "IONQUSDT",
+   "onboard": "2026-08-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PDDUSDT",
+   "onboard": "2026-08-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "DDOGUSDT",
+   "onboard": "2026-09-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TEAMUSDT",
+   "onboard": "2026-09-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MDBUSDT",
+   "onboard": "2026-09-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ZSUSDT",
+   "onboard": "2026-09-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GTLBUSDT",
+   "onboard": "2026-09-02",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "GPROUSDT",
+   "onboard": "2026-09-03",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PATHUSDT",
+   "onboard": "2026-09-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AMCUSDT",
+   "onboard": "2026-09-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ANETUSDT",
+   "onboard": "2026-09-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "APLDUSDT",
+   "onboard": "2026-09-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "OKLOUSDT",
+   "onboard": "2026-09-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "TWSTUSDT",
+   "onboard": "2026-09-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CVNAUSDT",
+   "onboard": "2026-09-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "RUMUSDT",
+   "onboard": "2026-09-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "XOMUSDT",
+   "onboard": "2026-09-28",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CRMLUSDT",
+   "onboard": "2026-09-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ACNUSDT",
+   "onboard": "2026-09-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MPUSDT",
+   "onboard": "2026-09-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "UNHUSDT",
+   "onboard": "2026-09-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NKEUSDT",
+   "onboard": "2026-09-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "VKTXUSDT",
+   "onboard": "2026-10-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MCDUSDT",
+   "onboard": "2026-10-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AKAMUSDT",
+   "onboard": "2026-10-06",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SNPSUSDT",
+   "onboard": "2026-10-12",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "RDWUSDT",
+   "onboard": "2026-10-12",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CEGUSDT",
+   "onboard": "2026-10-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "BACUSDT",
+   "onboard": "2026-10-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "IBKRUSDT",
+   "onboard": "2026-10-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MDTUSDT",
+   "onboard": "2026-10-21",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "EQTUSDT",
+   "onboard": "2026-10-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "STMUSDT",
+   "onboard": "2026-10-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ABBVUSDT",
+   "onboard": "2026-10-26",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "SMRUSDT",
+   "onboard": "2026-10-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "OXYUSDT",
+   "onboard": "2026-10-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "AMGNUSDT",
+   "onboard": "2026-10-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "PFEUSDT",
+   "onboard": "2026-10-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "MELIUSDT",
+   "onboard": "2026-10-29",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NUUSDT",
+   "onboard": "2026-11-12",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "FRHCUSDT",
+   "onboard": "2026-11-12",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "CCJUSDT",
+   "onboard": "2026-11-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "ETNUSDT",
+   "onboard": "2026-11-18",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "JNJUSDT",
+   "onboard": "2026-11-20",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  },
+  {
+   "sym": "NIOUSDT",
+   "onboard": "2026-11-20",
+   "type": "EQUITY",
+   "ct": "TRADIFI_PERPETUAL"
+  }
+ ],
+ "excluded": {
+  "etf": [
+   "EWY",
+   "EWJ",
+   "QQQ",
+   "SPY",
+   "SOXL",
+   "EWT",
+   "IWM",
+   "URNM",
+   "XLE",
+   "EWZ",
+   "UVXY",
+   "KORU",
+   "TQQQ",
+   "SQQQ",
+   "KSTR",
+   "XBI",
+   "MUU",
+   "SOXS",
+   "TZA",
+   "TMF",
+   "TBT",
+   "BITO",
+   "SMH",
+   "GDX",
+   "NVDL",
+   "TSLL",
+   "BWET",
+   "MSTU",
+   "EIDO",
+   "EWZS",
+   "SOXX",
+   "IGV",
+   "ARTY",
+   "IBIT",
+   "AMDL",
+   "SNXX"
+  ],
+  "crypto": [
+   "HOOD",
+   "MSTR",
+   "CRCL",
+   "COIN",
+   "IREN",
+   "BMNR",
+   "STRC",
+   "BNC",
+   "FWDI",
+   "MARA",
+   "HUT",
+   "DJT",
+   "ZCSH"
+  ],
+  "pre_ipo": [
+   "OPENAI",
+   "MOONSHOT",
+   "OURA",
+   "SPCX",
+   "SPCXUSD1"
+  ],
+  "non_us": [
+   "SKHY"
+  ],
+  "unidentified": [
+   "PAYP",
+   "DRAM",
+   "CBRS",
+   "QNTX",
+   "BBX",
+   "STXX",
+   "MVLL",
+   "BSP",
+   "BOT",
+   "WEN",
+   "INTW",
+   "SHAZ",
+   "LYTE",
+   "SKUU",
+   "SKDD",
+   "RAM",
+   "CYPH",
+   "AGPU",
+   "SECZ",
+   "USDEX",
+   "PREDICT",
+   "ANT"
+  ]
+ },
+ "weekends": [
+  {
+   "sunday": "2026-04-19",
+   "last": "2026-04-17",
+   "next": "2026-04-20",
+   "ref": 1776466800000,
+   "sig": 1776625200000,
+   "exe": 1776628800000,
+   "exit": 1776693600000
+  },
+  {
+   "sunday": "2026-04-26",
+   "last": "2026-04-24",
+   "next": "2026-04-27",
+   "ref": 1777071600000,
+   "sig": 1777230000000,
+   "exe": 1777233600000,
+   "exit": 1777298400000
+  },
+  {
+   "sunday": "2026-05-03",
+   "last": "2026-05-01",
+   "next": "2026-05-04",
+   "ref": 1777676400000,
+   "sig": 1777834800000,
+   "exe": 1777838400000,
+   "exit": 1777903200000
+  },
+  {
+   "sunday": "2026-05-10",
+   "last": "2026-05-08",
+   "next": "2026-05-11",
+   "ref": 1778281200000,
+   "sig": 1778439600000,
+   "exe": 1778443200000,
+   "exit": 1778508000000
+  },
+  {
+   "sunday": "2026-05-17",
+   "last": "2026-05-15",
+   "next": "2026-05-18",
+   "ref": 1778886000000,
+   "sig": 1779044400000,
+   "exe": 1779048000000,
+   "exit": 1779112800000
+  },
+  {
+   "sunday": "2026-05-24",
+   "last": "2026-05-22",
+   "next": "2026-05-26",
+   "ref": 1779490800000,
+   "sig": 1779649200000,
+   "exe": 1779652800000,
+   "exit": 1779804000000
+  },
+  {
+   "sunday": "2026-05-31",
+   "last": "2026-05-29",
+   "next": "2026-06-01",
+   "ref": 1780095600000,
+   "sig": 1780254000000,
+   "exe": 1780257600000,
+   "exit": 1780322400000
+  },
+  {
+   "sunday": "2026-06-07",
+   "last": "2026-06-05",
+   "next": "2026-06-08",
+   "ref": 1780700400000,
+   "sig": 1780858800000,
+   "exe": 1780862400000,
+   "exit": 1780927200000
+  },
+  {
+   "sunday": "2026-06-14",
+   "last": "2026-06-12",
+   "next": "2026-06-15",
+   "ref": 1781305200000,
+   "sig": 1781463600000,
+   "exe": 1781467200000,
+   "exit": 1781532000000
+  },
+  {
+   "sunday": "2026-06-21",
+   "last": "2026-06-18",
+   "next": "2026-06-22",
+   "ref": 1781823600000,
+   "sig": 1782068400000,
+   "exe": 1782072000000,
+   "exit": 1782136800000
+  },
+  {
+   "sunday": "2026-06-28",
+   "last": "2026-06-26",
+   "next": "2026-06-29",
+   "ref": 1782514800000,
+   "sig": 1782673200000,
+   "exe": 1782676800000,
+   "exit": 1782741600000
+  },
+  {
+   "sunday": "2026-07-05",
+   "last": "2026-07-02",
+   "next": "2026-07-06",
+   "ref": 1783033200000,
+   "sig": 1783278000000,
+   "exe": 1783281600000,
+   "exit": 1783346400000
+  },
+  {
+   "sunday": "2026-07-12",
+   "last": "2026-07-10",
+   "next": "2026-07-13",
+   "ref": 1783724400000,
+   "sig": 1783882800000,
+   "exe": 1783886400000,
+   "exit": 1783951200000
+  },
+  {
+   "sunday": "2026-07-19",
+   "last": "2026-07-17",
+   "next": "2026-07-20",
+   "ref": 1784329200000,
+   "sig": 1784487600000,
+   "exe": 1784491200000,
+   "exit": 1784556000000
+  },
+  {
+   "sunday": "2026-07-26",
+   "last": "2026-07-24",
+   "next": "2026-07-27",
+   "ref": 1784934000000,
+   "sig": 1785092400000,
+   "exe": 1785096000000,
+   "exit": 1785160800000
+  },
+  {
+   "sunday": "2026-08-02",
+   "last": "2026-07-31",
+   "next": "2026-08-03",
+   "ref": 1785538800000,
+   "sig": 1785697200000,
+   "exe": 1785700800000,
+   "exit": 1785765600000
+  },
+  {
+   "sunday": "2026-08-09",
+   "last": "2026-08-07",
+   "next": "2026-08-10",
+   "ref": 1786143600000,
+   "sig": 1786302000000,
+   "exe": 1786305600000,
+   "exit": 1786370400000
+  },
+  {
+   "sunday": "2026-08-16",
+   "last": "2026-08-14",
+   "next": "2026-08-17",
+   "ref": 1786748400000,
+   "sig": 1786906800000,
+   "exe": 1786910400000,
+   "exit": 1786975200000
+  },
+  {
+   "sunday": "2026-08-23",
+   "last": "2026-08-21",
+   "next": "2026-08-24",
+   "ref": 1787353200000,
+   "sig": 1787511600000,
+   "exe": 1787515200000,
+   "exit": 1787580000000
+  },
+  {
+   "sunday": "2026-08-30",
+   "last": "2026-08-28",
+   "next": "2026-08-31",
+   "ref": 1787958000000,
+   "sig": 1788116400000,
+   "exe": 1788120000000,
+   "exit": 1788184800000
+  },
+  {
+   "sunday": "2026-09-06",
+   "last": "2026-09-04",
+   "next": "2026-09-08",
+   "ref": 1788562800000,
+   "sig": 1788721200000,
+   "exe": 1788724800000,
+   "exit": 1788876000000
+  },
+  {
+   "sunday": "2026-09-13",
+   "last": "2026-09-11",
+   "next": "2026-09-14",
+   "ref": 1789167600000,
+   "sig": 1789326000000,
+   "exe": 1789329600000,
+   "exit": 1789394400000
+  },
+  {
+   "sunday": "2026-09-20",
+   "last": "2026-09-18",
+   "next": "2026-09-21",
+   "ref": 1789772400000,
+   "sig": 1789930800000,
+   "exe": 1789934400000,
+   "exit": 1789999200000
+  },
+  {
+   "sunday": "2026-09-27",
+   "last": "2026-09-25",
+   "next": "2026-09-28",
+   "ref": 1790377200000,
+   "sig": 1790535600000,
+   "exe": 1790539200000,
+   "exit": 1790604000000
+  },
+  {
+   "sunday": "2026-10-04",
+   "last": "2026-10-02",
+   "next": "2026-10-05",
+   "ref": 1790982000000,
+   "sig": 1791140400000,
+   "exe": 1791144000000,
+   "exit": 1791208800000
+  },
+  {
+   "sunday": "2026-10-11",
+   "last": "2026-10-09",
+   "next": "2026-10-12",
+   "ref": 1791586800000,
+   "sig": 1791745200000,
+   "exe": 1791748800000,
+   "exit": 1791813600000
+  },
+  {
+   "sunday": "2026-10-18",
+   "last": "2026-10-16",
+   "next": "2026-10-19",
+   "ref": 1792191600000,
+   "sig": 1792350000000,
+   "exe": 1792353600000,
+   "exit": 1792418400000
+  },
+  {
+   "sunday": "2026-10-25",
+   "last": "2026-10-23",
+   "next": "2026-10-26",
+   "ref": 1792796400000,
+   "sig": 1792954800000,
+   "exe": 1792958400000,
+   "exit": 1793023200000
+  },
+  {
+   "sunday": "2026-11-01",
+   "last": "2026-10-30",
+   "next": "2026-11-02",
+   "ref": 1793401200000,
+   "sig": 1793559600000,
+   "exe": 1793563200000,
+   "exit": 1793631600000
+  },
+  {
+   "sunday": "2026-11-08",
+   "last": "2026-11-06",
+   "next": "2026-11-09",
+   "ref": 1794009600000,
+   "sig": 1794164400000,
+   "exe": 1794168000000,
+   "exit": 1794236400000
+  },
+  {
+   "sunday": "2026-11-15",
+   "last": "2026-11-13",
+   "next": "2026-11-16",
+   "ref": 1794614400000,
+   "sig": 1794769200000,
+   "exe": 1794772800000,
+   "exit": 1794841200000
+  },
+  {
+   "sunday": "2026-11-22",
+   "last": "2026-11-20",
+   "next": "2026-11-23",
+   "ref": 1795219200000,
+   "sig": 1795374000000,
+   "exe": 1795377600000,
+   "exit": 1795446000000
+  }
+ ]
+}

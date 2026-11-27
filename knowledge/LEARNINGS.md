@@ -234,6 +234,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       the trade itself, which flatters the follower. The control's 1-minute line (+2.8%, against −2.9% at 2 minutes)
       looks like that artifact. Use 2 minutes or more, or the fill tape.
 
+- **Dev screen, family N, 2026-11-27 (strategy 35): fading weekend moves of Binance stock perpetuals. NO: perhaps a
+  reversal, but one unit a week cannot show it.**
+  - Director, screen S = 19 (bar t ≥ 2.43), a new mechanism: the weekly closure of the US stock market while the
+    perps trade on (`screens/2026-11-27-weekend-stock-perps/`).
+  - **The rule:** each Sunday at 20:00 UTC, before CME futures reopen, sell the fifth of 136 US single stocks whose
+    perps rose most since the last session's 20:00 ET (demeaned, divided by 20-day volatility, hourly VWAPs) and buy
+    the fifth that fell most; $1,500 a side on $1,000; exit at Monday 10:00-11:00 ET.
+  - **Result:** 24 weekends, 364 positions: +$11.17 a weekend (t 1.00), +4.86% a month on $1,000, stress +2.25%;
+    halves +16.4% and −6.6% a month.
+  - **Lessons:**
+    - **Count the units before choosing a weekly mechanism.** A rule that acts once a week has 6 units in a 42-day
+      stage and needs a per-weekend Sharpe of about 1.16 to be confirmed. This one showed 0.20; t ≥ 2 at that level
+      needs about 100 weekends.
+    - **Ranking on a move made during a market-wide event ranks by beta.** The dollar-neutral book's P&L moved
+      against the SPY perp from Sunday evening to Monday (corr −0.51). Net each name's move of its beta times the
+      index's move before ranking.
+    - **Weekend moves may partly reverse** (information only): the Monday move on the demeaned weekend move had a
+      slope of −0.48 (t −1.48 by weekend, 952 name-weekends).
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -360,6 +379,23 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - The S3 listing `s3-ap-northeast-1.amazonaws.com/data.binance.vision?delimiter=/&prefix=data/futures/um/monthly/fundingRate/`
     answers from a runner. On 2026-11-25 it listed 919 USDT-M symbols, 761 of them with October 2026 funding.
   - Some coins need a `1000` prefix (`1000PEPEUSDT`).
+- **Binance stock perpetuals (TradFi)** (director, 2026-11-27, `screens/2026-11-27-weekend-stock-perps/probe.py`):
+  - **List:** the 11-22 snapshot of exchangeInfo (`screens/2026-11-22-news-shorts/notes/binance_equity_perps_20261122.json`)
+    holds 209 EQUITY and 4 PREMARKET `TRADIFI_PERPETUAL` symbols with their onboard dates: TSLA on 2026-01-28, 98 by
+    the end of June, 213 by 11-22. By the director's reading of the names, 36 are ETFs (many leveraged or inverse)
+    and 13 are crypto-linked companies, trusts or preferreds.
+  - **Archives:** `data.binance.vision/data/futures/um/{monthly,daily}/` holds klines (1m, 5m, 1h), mark, index and
+    premium-index klines, and monthly `fundingRate` for them. Daily files appear about a day later; monthly funding
+    only for finished months. An hour's VWAP is quote volume ÷ volume (kline columns 8 and 6).
+  - **Mechanics:** the index changed every minute through the weekend of 10-24/25 (it follows Binance's own book while
+    the stock is shut; it is not frozen). Funding settles every 8 h (00, 08, 16 UTC), weekends included, with a 0%
+    interest part and a ±2% cap (Binance Square). Some monthly funding files hold more than three rows a day, so read
+    every row instead of assuming the 8 h grid. An overnight venue (Blue Ocean) feeds the index Sunday to Thursday
+    nights; the only closure is Friday 20:00 ET to Sunday 20:00 ET.
+  - **Liquidity:** NVDA and TSLA traded about 1,200-3,000 times an hour on a weekend, against 10,000-200,000 on a
+    Monday. From July on, about half of the listed US single stocks had under $1M of perp volume over a weekend.
+  - **Cost:** 137 symbols' hourly klines (up to 7 monthly and 24 daily files each) took about 13 minutes at the lab's
+    5/s with 8 threads, with no missing file; 81 symbols' funding and premium files about 1.5 minutes.
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.

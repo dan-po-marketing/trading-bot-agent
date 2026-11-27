@@ -31,7 +31,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | K. Liquidity provision and rewards | Maker spread and rewards on prediction markets | Three maker screens dev-dead, all from adverse selection. Kalshi sports favourite side (20): −3.2%/$ (t −1.64). Polymarket weather long shots (26): 7,140 trade-through fills, −0.17%/$ (t −0.47), while buckets that never filled carried the whole long-shot premium (+2.8%/$ at the midpoint). Polymarket heavy sports favourites before the game (32): 1,336 fills, +1.21%/$ (t 1.56), stress −0.42%; a taker on the same games +0.2%; games that never filled +3.7%/$ at the midpoint, filled ones +1.5%. Polymarket paper fills are now honest (Data API v2 maker rows); its liquidity rewards are paid on quotes sampled every minute, which a lab ticking every 2-10 h cannot simulate | 1% | 3 | 0 | parked: fills adversely selected three times; a slow maker keeps about 1% a dollar at most; rewards and fast cancels need minute-level quoting |
 | L. Following skilled wallets | Polymarket wallets with persistent profit; follow their new positions after a delay | Two screens dev-dead. L1 (25): copying the 50 most consistent Jul-Sep wallets 1 h later at the taker's price lost −14.5% a dollar (t −4.3), worse than 50 random wallets (−7.2%); their edge sits in the price they get. L2 (34): the 50 wallets whose buys a 2-minute follower would have profited from in Aug-Sep (+32.5% a dollar in-sample) lost −3.1% a dollar copied in Oct-Nov (t −3.76, 14,299 copies), the same as random wallets (−2.9%). Later copies paid more (1 minute −2.2%, 10 minutes −4.4%): buys lead the price for minutes, by less than a follower's costs. Data API v2 serves wallet trades keyless from US runners, 4-14 s behind live | 0.5% | 3 | 0 | parked: two screens dev-dead (25, 34); wallets picked on past copies did no better than random ones |
 | M. LLM reading of company news | Headline or filing tone predicts the next days' stock move | News screens dev-dead (22, 23). Blind predictions (23): Claude's 26 predicted drops fell ≥ 2% as often as random times (11.5% vs 12%), shorts −2.2%. Bursts (22): 454 headline stories on 161 names with Binance or Walt perpetuals; Claude's 21 shorts +0.3% net (t 0.2), forecast vs realized Spearman 0.05; shorting every story Claude called bad lost −0.8% (exploratory). Filings route: Walt names carry no bad items (log 11-22) | 1% | 4 | mid | exhausted for headlines on perp-listed names |
-| N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing | Known, small, mostly arbitraged | 2% | 8+ | 0 | parked |
+| N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing; weekend closures (Binance stock perps trade 24/7 while US stocks are shut) | Weekend fade dev-dead (35): 24 weekends of 136 US stock perps, +4.86% a month on $1,000 but t 1.00 (bar 2.43), halves +16.4% and −6.6% a month; slope of the Monday move on the weekend move −0.48 (t −1.48); ranking on weekend moves carried a beta bet (corr −0.51 with the SPY perp). At a per-weekend Sharpe of 0.20, t ≥ 2 needs about 100 weekends, and a 42-day stage holds 6. Turn of month and overnight drift: known, small, mostly arbitraged | 1% | 8+ | 0 | parked: weekly units cannot reach power in a stage; the rest is known and small |
 | O. Weather markets vs public forecasts | Polymarket daily-temperature buckets priced by retail traders; a public model forecast (ECMWF/GFS) prices them better 1-2 days ahead | Dev-dead (18): over 2,115 city-days the market's prices scored far better than a calibrated ECMWF forecast (log score −1.24 vs −1.75, t −27.5); the rule lost −15.9%/$. Midpoints calibrated within about 1¢ in every band (19) | 1% | 4 | 0 | parked |
 
 ## Log
@@ -317,3 +317,28 @@ The director keeps this file current. Every change to a probability gets one dat
   - **P 1% → 0.5%:** two selections, one on own profit (#25) and one on a follower's profit (#34), both copied no
     better than random wallets. What is left in L is speed in seconds, which the 1-minute midpoint history cannot
     replay, or a new way to select wallets.
+- 2026-11-27 (director, next screen S = 19): **N 2% → 1%.** Screen `2026-11-27-weekend-stock-perps` (strategies #35)
+  tested a mechanism no row had named: the weekly closure of the US stock market, while Binance's stock perps trade
+  on. It is dev-dead on its luck and money gates.
+  - **Why N:** G (1.0), C (0.67) and J (0.5) still had no design that passes the five rules and the power check
+    (reports 11-26). In the 0.33 group, A is excluded, H is closed, I died on costs, D needs a model, and K's revive
+    cannot be replayed honestly (report 11-26 15:17). In the 0.25 group, B needs about 1,000 events, M needs a model
+    and O is dead. N had never been tested and its data answer from runners, so it won the first tie-break.
+  - **Mechanics (probe, no result read):** the stock-perp index keeps moving through the weekend, following Binance's
+    own book; funding settles every 8 h, weekends included (interest part 0%, cap ±2%); an overnight venue feeds the
+    index on weeknights. So the only closure is Friday 20:00 ET to Sunday 20:00 ET, and CME futures reopen at
+    18:00 ET with market-wide news only.
+  - **The rule:** each Sunday at 20:00 UTC, among 136 US single stocks (ETFs, crypto-linked names, pre-IPO and
+    unidentified tickers excluded before the data), sell the fifth whose perps rose most since the last session's
+    20:00 ET (demeaned, divided by 20-day volatility, hourly VWAPs) and buy the fifth that fell most; $1,500 a side on
+    $1,000; exit at Monday 10:00-11:00 ET; 0.10% a side, stress 0.20%; funding as settled.
+  - **Result:** 24 weekends (06-14..11-22), 364 positions: +$11.17 a weekend (t 1.00), +4.86% a month (+2.90%
+    without the best weekend), stress +2.25%. Halves +16.4% and −6.6% a month; the last three weekends lost $229.
+  - **Information:** the Monday move fell back by about half of a name's relative weekend move (slope −0.48,
+    t −1.48), so a reversal may exist, but the book's P&L also moved against the SPY perp (corr −0.51): ranking on
+    weekend moves picks names by beta times the weekend's market move.
+  - **Why P falls:** a design with one unit a week cannot reach power. At the observed per-weekend Sharpe of 0.20,
+    t ≥ 2 needs about 100 weekends, and a 42-day stage holds 6 (it would need a Sharpe of 1.16). The rest of N
+    (turn of month, overnight drift, rebalancing) is known and small, and Binance's stock perps trade the stock on
+    weeknights, so there is no other closure to exploit.
+  - **Ranks now:** G 1.0, C 0.67, J 0.5; A, D, H, I, K at 0.33; B, M, O at 0.25; E 0.22; F and L 0.17; N 0.13.
