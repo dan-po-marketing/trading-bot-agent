@@ -1,0 +1,276 @@
+{
+ "window": "buys 2026-09-22..11-17, cutoff 11-27 18:00 UTC",
+ "bar_t": 2.5,
+ "tape": {
+  "pages": 529,
+  "oldest": 1790812892,
+  "done": true,
+  "kept": 330265,
+  "seen": 528144,
+  "why_end": "tape ended (no rows or no cursor)"
+ },
+ "days_covered": 48.0,
+ "window_start": "2026-10-01T00:01:32Z",
+ "bank_days": 57.7,
+ "wallets_without_history": 0,
+ "signals": {
+  "new": 700,
+  "established": 2619
+ },
+ "new": {
+  "primary": {
+   "n": 682,
+   "events": 67,
+   "mean": 0.02693,
+   "t": 0.125,
+   "wins": 277,
+   "mean_price": 0.4402,
+   "marked": 96,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 95.5,
+   "mean_without_best_event": -0.12791,
+   "t_without_best_event": -0.717
+  },
+  "stress": {
+   "n": 688,
+   "events": 68,
+   "mean": -0.01558,
+   "t": -0.076,
+   "wins": 276,
+   "mean_price": 0.4395,
+   "marked": 97,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 90.972,
+   "mean_without_best_event": -0.16753,
+   "t_without_best_event": -1.002
+  },
+  "d600": {
+   "n": 690,
+   "events": 68,
+   "mean": 0.01381,
+   "t": 0.067,
+   "wins": 277,
+   "mean_price": 0.4375,
+   "marked": 98,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 93.696,
+   "mean_without_best_event": -0.13844,
+   "t_without_best_event": -0.809
+  },
+  "counts": {
+   "primary": {
+    "ok": 682,
+    "no_price:entry": 17,
+    "skip:band": 1
+   },
+   "stress": {
+    "ok": 688,
+    "no_price:entry": 11,
+    "skip:band": 1
+   },
+   "d600": {
+    "ok": 690,
+    "no_price:entry": 8,
+    "skip:band": 2
+   }
+  }
+ },
+ "established": {
+  "primary": {
+   "n": 2576,
+   "events": 234,
+   "mean": -0.04858,
+   "t": -0.862,
+   "wins": 1480,
+   "mean_price": 0.5948,
+   "marked": 230,
+   "best_event": "israeli-legislative-election-winner",
+   "best_event_sum": 89.197,
+   "mean_without_best_event": -0.08536,
+   "t_without_best_event": -2.088
+  },
+  "stress": {
+   "n": 2562,
+   "events": 233,
+   "mean": -0.07742,
+   "t": -1.482,
+   "wins": 1468,
+   "mean_price": 0.5949,
+   "marked": 234,
+   "best_event": "israeli-legislative-election-winner",
+   "best_event_sum": 78.312,
+   "mean_without_best_event": -0.11075,
+   "t_without_best_event": -2.881
+  },
+  "d600": {
+   "n": 2563,
+   "events": 232,
+   "mean": -0.06079,
+   "t": -1.125,
+   "wins": 1474,
+   "mean_price": 0.5977,
+   "marked": 233,
+   "best_event": "israeli-legislative-election-winner",
+   "best_event_sum": 80.771,
+   "mean_without_best_event": -0.0946,
+   "t_without_best_event": -2.333
+  },
+  "counts": {
+   "primary": {
+    "ok": 2576,
+    "skip:band": 11,
+    "no_price:entry": 32
+   },
+   "stress": {
+    "ok": 2562,
+    "skip:band": 21,
+    "no_price:entry": 36
+   },
+   "d600": {
+    "ok": 2563,
+    "skip:band": 21,
+    "no_price:entry": 35
+   }
+  }
+ },
+ "new_minus_established": {
+  "diff": 0.07551,
+  "welch_t_event_means": -0.904
+ },
+ "bank": {
+  "taken": 139,
+  "skipped_no_cash": 543,
+  "pnl_usd": -614.73,
+  "days": 57.7,
+  "monthly_pct": -31.935,
+  "monthly_pct_66_days": -27.942
+ },
+ "bank_without_best_event": {
+  "taken": 132,
+  "skipped_no_cash": 471,
+  "pnl_usd": -612.83,
+  "days": 57.7,
+  "monthly_pct": -31.836,
+  "monthly_pct_66_days": -27.856
+ },
+ "info": {
+  "price<0.30": {
+   "n": 271,
+   "events": 25,
+   "mean": 0.18258,
+   "t": 0.454,
+   "wins": 71,
+   "mean_price": 0.2086,
+   "marked": 66,
+   "best_event": "brazil-presidential-election",
+   "best_event_sum": 68.977,
+   "mean_without_best_event": -0.09605,
+   "t_without_best_event": -0.233
+  },
+  "price0.30-0.60": {
+   "n": 180,
+   "events": 30,
+   "mean": 0.18786,
+   "t": 0.447,
+   "wins": 81,
+   "mean_price": 0.408,
+   "marked": 19,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 61.8,
+   "mean_without_best_event": -0.2221,
+   "t_without_best_event": -0.544
+  },
+  "price>0.60": {
+   "n": 231,
+   "events": 38,
+   "mean": -0.28106,
+   "t": -1.245,
+   "wins": 125,
+   "mean_price": 0.7372,
+   "marked": 11,
+   "best_event": "which-party-will-win-the-senate-in-2026",
+   "best_event_sum": 8.355,
+   "mean_without_best_event": -0.35746,
+   "t_without_best_event": -1.593
+  },
+  "cash1-5k": {
+   "n": 558,
+   "events": 64,
+   "mean": 0.05473,
+   "t": 0.24,
+   "wins": 228,
+   "mean_price": 0.4306,
+   "marked": 79,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 89.363,
+   "mean_without_best_event": -0.11957,
+   "t_without_best_event": -0.662
+  },
+  "cash5-20k": {
+   "n": 106,
+   "events": 21,
+   "mean": -0.08797,
+   "t": -0.408,
+   "wins": 42,
+   "mean_price": 0.4786,
+   "marked": 13,
+   "best_event": "israeli-legislative-election-winner",
+   "best_event_sum": 16.7,
+   "mean_without_best_event": -0.26288,
+   "t_without_best_event": -1.894
+  },
+  "cash20k+": {
+   "n": 18,
+   "events": 9,
+   "mean": -0.15792,
+   "t": -0.625,
+   "wins": 7,
+   "mean_price": 0.5133,
+   "marked": 4,
+   "best_event": "which-tossup-senate-states-will-republicans-win-ak-ia-ks-me-mi-oh-tx",
+   "best_event_sum": 2.224,
+   "mean_without_best_event": -0.31665,
+   "t_without_best_event": -1.481
+  },
+  "no_earlier_trade": {
+   "n": 434,
+   "events": 48,
+   "mean": -0.03604,
+   "t": -0.163,
+   "wins": 167,
+   "mean_price": 0.4337,
+   "marked": 72,
+   "best_event": "serbia-parliamentary-election-winner-2026",
+   "best_event_sum": 63.924,
+   "mean_without_best_event": -0.20829,
+   "t_without_best_event": -1.303
+  },
+  "established_all_bank": {
+   "taken": 322,
+   "skipped_no_cash": 2254,
+   "pnl_usd": -142.75,
+   "days": 57.7,
+   "monthly_pct": -7.416,
+   "monthly_pct_66_days": -6.489
+  }
+ },
+ "power": {
+  "event_sd_stress": 1.473,
+  "effect_stress": -0.20894,
+  "events_per_42d": 60,
+  "events_needed_80pct_t2": null,
+  "forward_testable": false
+ },
+ "gates": {
+  "1_luck": false,
+  "2_stress": false,
+  "3_control": false,
+  "4_money": false,
+  "5_not_one_bet": false
+ },
+ "void": [
+  "only 67 events with a scored new-wallet signal (< 150)"
+ ],
+ "no_price_share_new": 0.0243,
+ "verdict": "VOID"
+}

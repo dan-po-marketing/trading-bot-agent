@@ -1,0 +1,8 @@
+{"phase": "tape", "file": "PROTOCOL.md", "at": "2026-11-27T19:46:54Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "facts", "file": "PROTOCOL.md", "at": "2026-11-27T19:48:33Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "facts", "file": "PROTOCOL.md", "at": "2026-11-27T19:53:45Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "facts", "file": "PROTOCOL.md", "at": "2026-11-27T20:00:55Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "wallets", "file": "PROTOCOL.md", "at": "2026-11-27T20:02:53Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "prices", "file": "PROTOCOL.md", "at": "2026-11-27T20:09:03Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "score", "file": "PROTOCOL.md", "at": "2026-11-27T20:10:04Z", "sha256": "6f7806621a434e2ec41b423846c4cdd76195224047ef64ccca9a3f12703fe9d2"}
+{"phase": "results", "file": "results.json", "at": "2026-11-27T20:10:08Z", "sha256": "60d68d922de594ba886b7e41b5f07326cd46ef55997b612fbb62b99ff05fe7cb"}

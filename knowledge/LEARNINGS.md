@@ -296,6 +296,28 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Count real units before ruling a family out or in.** The rough power count of 11-26 guessed 10-30% of games
       would show a gap. Real counts took one run: 11% of matched games signalled, and 1.3% of bids filled.
 
+- **Dev screen, family L, 2026-11-27 (strategy 39): copying large first bets from brand-new wallets. VOID: the
+  insider signature falls in too few events.**
+  - Director, screen S = 23 (bar t ≥ 2.50), a new mechanism: a wallet a few days old placing a large bet
+    (`screens/2026-11-27-fresh-wallets/`).
+  - **The rule:** each wallet's first taker buy of ≥ $1,000 at 5-90¢ in a short-dated market outside sports, crypto
+    prices and weather (scheduled end within 7 days). If all its earlier trades (at most 20) fell in the week before,
+    copy it 2 minutes later at the midpoint + 1¢ plus the fee, held to the result. Control: established wallets' first
+    such buys.
+  - **Result:** buys 09-30..11-17 (the global tape reached back no further). Of 700 new-wallet signals, the 682 scored
+    copies fell in only 67 events (150 required), so void. Information: +2.7% a dollar (t 0.13), −12.8% without the best event, −1.6% at
+    stress; established wallets' copies −4.9% (t −0.86).
+  - **Lessons:**
+    - **New wallets bet large on elections.** 526 of the 682 copies (77%) sat in election events: Brazil's presidential
+      race (158), Israel's next prime minister (89) and legislature (42), Serbia's parliament (79) and the US midterms.
+      Established wallets' copies were 65% elections. Only about 1.4 separate events a day carry a new wallet's large
+      bet, so a 42-day stage would see only an edge of about 54% a dollar.
+    - **Gamma's `endDate` is not when a market pays.** Every copied market had an `endDate` within 7 days of the buy,
+      yet 96 of 682 copies were still open at the cutoff, 10 or more days later. A "short-dated" filter on `endDate`
+      does not free the cash: the bank ran dry after 139 signals.
+    - **Count events, not trades, before choosing a wallet signal.** The probe counted 52 new-wallet buys outside
+      sports in one day; they sat in a handful of events.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -347,6 +369,17 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - The global tape ran 4-14 seconds behind live, so a follower polling it sees a fill within about a minute.
       - Cost: 2,000 wallets' 55-day buy records took about 7 minutes at 18/s with no failures, and 100 wallets'
         46-day records under a minute.
+    - **The global tape** (director, 2026-11-27, `screens/2026-11-27-fresh-wallets/probe*.py`, `screen.py`):
+      - `/v2/trades?taker_only=true&side=BUY&filterType=CASH&filterAmount=1000&limit=1000` returns only trades of at
+        least that many dollars (price × size), newest first. `min_amount`, `min_size` and `min_cash` are ignored.
+      - `start` and `end` do not filter the global tape. The `next_cursor` is signed (it encodes time and sequence), so
+        it cannot be forged to jump back; walk it page by page.
+      - On 11-27 it ended after 529 pages (528,144 rows of ≥ $1,000), at 09-30 23:00 UTC. Whether that is a time or a
+        row limit is unknown; plan for about 58 days.
+      - Volume: about 7,400 taker buys ≥ $1,000 a day from about 1,600 wallets. The walk ran at about 28 pages a minute.
+      - `user=<wallet>&taker_only=false&end=<t>` returns the wallet's maker and taker trades before t, newest first:
+        one request tells a wallet's age at a trade. 3,319 such requests took about 2 minutes at 18/s.
+      - Gamma facts for 41,636 markets (50 condition ids a request) took about 4 minutes at 4/s, with no failures.
     - **CLOB windows at scale:** 104,801 `/prices-history` windows (12 minutes at `fidelity=1`) took about 30 minutes at
       60/s with 48 threads, with no failures.
     - **Gamma `condition_ids`:** repeated parameters, 100 a request. 48,939 markets took about 2 minutes at 4/s.
