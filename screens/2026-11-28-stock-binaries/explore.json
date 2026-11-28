@@ -1,0 +1,182 @@
+{
+ "hour=1": {
+  "decisions": 3206,
+  "dates": 165,
+  "brier_gain_x1000": 3.0,
+  "t_by_date": 2.17,
+  "evidenced_share": null
+ },
+ "hour=17": {
+  "decisions": 3191,
+  "dates": 164,
+  "brier_gain_x1000": 2.9,
+  "t_by_date": 1.69,
+  "evidenced_share": null
+ },
+ "hour=21": {
+  "decisions": 3195,
+  "dates": 164,
+  "brier_gain_x1000": 5.35,
+  "t_by_date": 3.62,
+  "evidenced_share": null
+ },
+ "hour=5": {
+  "decisions": 3191,
+  "dates": 164,
+  "brier_gain_x1000": 2.77,
+  "t_by_date": 2.11,
+  "evidenced_share": null
+ },
+ "hour=9": {
+  "decisions": 3206,
+  "dates": 165,
+  "brier_gain_x1000": 5.27,
+  "t_by_date": 3.34,
+  "evidenced_share": null
+ },
+ "kind=etf": {
+  "decisions": 2213,
+  "dates": 161,
+  "brier_gain_x1000": 12.26,
+  "t_by_date": 4.3,
+  "evidenced_share": null
+ },
+ "kind=stock": {
+  "decisions": 13776,
+  "dates": 165,
+  "brier_gain_x1000": 2.49,
+  "t_by_date": 2.13,
+  "evidenced_share": null
+ },
+ "month=2026-04": {
+  "decisions": 1086,
+  "dates": 21,
+  "brier_gain_x1000": 5.07,
+  "t_by_date": 1.6,
+  "evidenced_share": 0.358
+ },
+ "month=2026-05": {
+  "decisions": 1653,
+  "dates": 20,
+  "brier_gain_x1000": 1.87,
+  "t_by_date": 0.44,
+  "evidenced_share": 0.377
+ },
+ "month=2026-06": {
+  "decisions": 2180,
+  "dates": 21,
+  "brier_gain_x1000": 7.47,
+  "t_by_date": 2.48,
+  "evidenced_share": 0.257
+ },
+ "month=2026-07": {
+  "decisions": 2155,
+  "dates": 20,
+  "brier_gain_x1000": 0.9,
+  "t_by_date": 0.36,
+  "evidenced_share": 0.302
+ },
+ "month=2026-08": {
+  "decisions": 2320,
+  "dates": 21,
+  "brier_gain_x1000": 3.98,
+  "t_by_date": 2.53,
+  "evidenced_share": 0.28
+ },
+ "month=2026-09": {
+  "decisions": 2250,
+  "dates": 21,
+  "brier_gain_x1000": 1.92,
+  "t_by_date": 1.24,
+  "evidenced_share": 0.26
+ },
+ "month=2026-10": {
+  "decisions": 2250,
+  "dates": 22,
+  "brier_gain_x1000": 0.41,
+  "t_by_date": 0.16,
+  "evidenced_share": 0.241
+ },
+ "month=2026-11": {
+  "decisions": 2095,
+  "dates": 19,
+  "brier_gain_x1000": 9.8,
+  "t_by_date": 1.98,
+  "evidenced_share": 0.175
+ },
+ "main_by_month": {
+  "2026-04": {
+   "n": 25,
+   "per_usd": 0.433
+  },
+  "2026-05": {
+   "n": 24,
+   "per_usd": 0.023
+  },
+  "2026-06": {
+   "n": 32,
+   "per_usd": 0.41
+  },
+  "2026-07": {
+   "n": 16,
+   "per_usd": 0.348
+  },
+  "2026-08": {
+   "n": 39,
+   "per_usd": 0.502
+  },
+  "2026-09": {
+   "n": 19,
+   "per_usd": -0.079
+  },
+  "2026-10": {
+   "n": 16,
+   "per_usd": -0.173
+  },
+  "2026-11": {
+   "n": 15,
+   "per_usd": 0.095
+  }
+ },
+ "mid_plus_1c_by_month": {
+  "2026-04": {
+   "n": 68,
+   "per_usd": 0.445
+  },
+  "2026-05": {
+   "n": 79,
+   "per_usd": 0.349
+  },
+  "2026-06": {
+   "n": 157,
+   "per_usd": 0.404
+  },
+  "2026-07": {
+   "n": 133,
+   "per_usd": 0.101
+  },
+  "2026-08": {
+   "n": 120,
+   "per_usd": 0.341
+  },
+  "2026-09": {
+   "n": 84,
+   "per_usd": 0.58
+  },
+  "2026-10": {
+   "n": 95,
+   "per_usd": 0.118
+  },
+  "2026-11": {
+   "n": 100,
+   "per_usd": 0.333
+  }
+ },
+ "main_early_vs_late": {
+  "early_n": 136,
+  "early": 0.365,
+  "late_n": 50,
+  "late": -0.057,
+  "welch_z": 2.13
+ }
+}

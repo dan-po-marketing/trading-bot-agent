@@ -1,0 +1,312 @@
+{
+ "verdict": "FAIL",
+ "gates": {
+  "void": false,
+  "luck": false,
+  "stress": true,
+  "money": true,
+  "not_one_bet": true
+ },
+ "main": {
+  "positions": 186,
+  "dates": 100,
+  "wins": 108,
+  "mean_entry": 0.4811987636204301,
+  "mean_p": 0.5935811218584586,
+  "pnl": 1169.9095771772918,
+  "pnl_stress": 1013.4406020067689,
+  "per_usd": 0.25159345745748213,
+  "per_usd_stress": 0.21794421548532666,
+  "t_by_date": 2.37573400804823,
+  "t_by_position": 2.485862720499279,
+  "t_stress_by_date": 2.147624129023903,
+  "monthly": 0.1477678320716878,
+  "monthly_stress": 0.12800469678458942,
+  "best_date": "2026-08-05",
+  "monthly_wo_best_date": 0.12158952496135146,
+  "best_ticker": "SPY",
+  "monthly_wo_best_ticker": 0.11775853291064564
+ },
+ "info": {
+  "brier_model": 0.22700504631465518,
+  "brier_mid": 0.23199751358746637,
+  "log_model": -0.6447651759119486,
+  "log_mid": -0.6545116245412258,
+  "decisions_scored": 15989,
+  "t_brier_gain_by_date": 3.5433333252093178,
+  "thetas": {
+   "0.05": {
+    "positions": 407,
+    "dates": 148,
+    "wins": 219,
+    "mean_entry": 0.47459470803882065,
+    "mean_p": 0.5561217472422475,
+    "pnl": 1419.7009979567745,
+    "pnl_stress": 1115.4806269475457,
+    "per_usd": 0.1395283536075454,
+    "per_usd_stress": 0.10962954564595044,
+    "t_by_date": 2.067784551138339,
+    "t_by_position": 2.10567135228838,
+    "t_stress_by_date": 1.688385734712507,
+    "monthly": 0.17931825053030795,
+    "monthly_stress": 0.14089307171901783,
+    "best_date": "2026-08-27",
+    "monthly_wo_best_date": 0.15613791078414627,
+    "best_ticker": "GOOGL",
+    "monthly_wo_best_ticker": 0.1324680392664331
+   },
+   "0.12": {
+    "positions": 54,
+    "dates": 41,
+    "wins": 28,
+    "mean_entry": 0.4951388844462963,
+    "mean_p": 0.6498809788271619,
+    "pnl": 158.8147420017877,
+    "pnl_stress": 115.27742519896665,
+    "per_usd": 0.11764054963095384,
+    "per_usd_stress": 0.0853906853325679,
+    "t_by_date": 0.5499231754009001,
+    "t_by_position": 0.5927440821173804,
+    "t_stress_by_date": 0.4150630491656219,
+    "monthly": 0.020059422184790114,
+    "monthly_stress": 0.014560351962890229,
+    "best_date": "2026-04-29",
+    "monthly_wo_best_date": 0.004773575345639518,
+    "best_ticker": "AMZN",
+    "monthly_wo_best_ticker": -0.00021535842347659767
+   },
+   "0.2": {
+    "positions": 8,
+    "dates": 7,
+    "wins": 6,
+    "mean_entry": 0.5424999924875,
+    "mean_p": 0.7866153719595327,
+    "pnl": 159.38071803966784,
+    "pnl_stress": 148.45104580291874,
+    "per_usd": 0.7969035901983392,
+    "per_usd_stress": 0.7422552290145937,
+    "t_by_date": 1.414668496298871,
+    "t_by_position": 1.3644766201358305,
+    "t_stress_by_date": 1.3797385567085128,
+    "monthly": 0.020130908950736468,
+    "monthly_stress": 0.01875041424996202,
+    "best_date": "2026-04-13",
+    "monthly_wo_best_date": 0.008376757616784556,
+    "best_ticker": "TSLA",
+    "monthly_wo_best_ticker": 0.008376757616784556
+   }
+  },
+  "mid_plus_1c_no_evidence": {
+   "positions": 836,
+   "dates": 157,
+   "wins": 490,
+   "mean_entry": 0.4491638755980861,
+   "mean_p": 0.5843011926773369,
+   "pnl": 6724.414497325996,
+   "pnl_stress": 5986.4070148751925,
+   "per_usd": 0.3217423204462199,
+   "per_usd_stress": 0.28643095764953075,
+   "t_by_date": 5.4228773956533995,
+   "t_by_position": 6.77304986413022,
+   "t_stress_by_date": 5.0456960734383225,
+   "monthly": 0.8493409846415076,
+   "monthly_stress": 0.7561254337460617,
+   "best_date": "2026-11-05",
+   "monthly_wo_best_date": 0.7958771813329659,
+   "best_ticker": "HOOD",
+   "monthly_wo_best_ticker": 0.723192191108118
+  },
+  "by_hour_et": {
+   "1": {
+    "n": 32,
+    "pnl": 220.7,
+    "per_usd": 0.2759
+   },
+   "5": {
+    "n": 41,
+    "pnl": -13.49,
+    "per_usd": -0.0132
+   },
+   "9": {
+    "n": 53,
+    "pnl": 817.53,
+    "per_usd": 0.617
+   },
+   "17": {
+    "n": 19,
+    "pnl": 52.7,
+    "per_usd": 0.111
+   },
+   "21": {
+    "n": 41,
+    "pnl": 92.47,
+    "per_usd": 0.0902
+   }
+  },
+  "by_ticker": {
+   "AAPL": {
+    "n": 8,
+    "pnl": 136.94,
+    "per_usd": 0.6847
+   },
+   "AMZN": {
+    "n": 16,
+    "pnl": 168.89,
+    "per_usd": 0.4222
+   },
+   "COIN": {
+    "n": 7,
+    "pnl": -75.26,
+    "per_usd": -0.4301
+   },
+   "EWY": {
+    "n": 7,
+    "pnl": 156.04,
+    "per_usd": 0.8917
+   },
+   "GOOGL": {
+    "n": 11,
+    "pnl": 188.18,
+    "per_usd": 0.6843
+   },
+   "HOOD": {
+    "n": 10,
+    "pnl": 1.44,
+    "per_usd": 0.0058
+   },
+   "META": {
+    "n": 11,
+    "pnl": -3.82,
+    "per_usd": -0.0139
+   },
+   "MSFT": {
+    "n": 13,
+    "pnl": 236.16,
+    "per_usd": 0.7266
+   },
+   "MU": {
+    "n": 4,
+    "pnl": -103.68,
+    "per_usd": -1.0368
+   },
+   "NFLX": {
+    "n": 1,
+    "pnl": 6.38,
+    "per_usd": 0.2553
+   },
+   "NVDA": {
+    "n": 16,
+    "pnl": 25.03,
+    "per_usd": 0.0626
+   },
+   "PLTR": {
+    "n": 16,
+    "pnl": 171.35,
+    "per_usd": 0.4284
+   },
+   "RKLB": {
+    "n": 2,
+    "pnl": -17.38,
+    "per_usd": -0.3477
+   },
+   "SPY": {
+    "n": 47,
+    "pnl": 237.59,
+    "per_usd": 0.2022
+   },
+   "TSLA": {
+    "n": 17,
+    "pnl": 42.06,
+    "per_usd": 0.099
+   }
+  },
+  "by_month": {
+   "2026-04": {
+    "n": 25,
+    "pnl": 270.83,
+    "per_usd": 0.4333
+   },
+   "2026-05": {
+    "n": 24,
+    "pnl": 13.57,
+    "per_usd": 0.0226
+   },
+   "2026-06": {
+    "n": 32,
+    "pnl": 327.9,
+    "per_usd": 0.4099
+   },
+   "2026-07": {
+    "n": 16,
+    "pnl": 139.25,
+    "per_usd": 0.3481
+   },
+   "2026-08": {
+    "n": 39,
+    "pnl": 489.77,
+    "per_usd": 0.5023
+   },
+   "2026-09": {
+    "n": 19,
+    "pnl": -37.65,
+    "per_usd": -0.0793
+   },
+   "2026-10": {
+    "n": 16,
+    "pnl": -69.3,
+    "per_usd": -0.1733
+   },
+   "2026-11": {
+    "n": 15,
+    "pnl": 35.54,
+    "per_usd": 0.0948
+   }
+  },
+  "by_kind": {
+   "etf": {
+    "n": 54,
+    "pnl": 393.63,
+    "per_usd": 0.2916
+   },
+   "stock": {
+    "n": 132,
+    "pnl": 776.28,
+    "per_usd": 0.2352
+   }
+  },
+  "evidence_usd_median": 6.675000000000001
+ },
+ "params": {
+  "theta": 0.08,
+  "stake": 25.0,
+  "fee_rate": 0.05,
+  "ask_floor": 0.005,
+  "stress_add": 0.01,
+  "w_closed": 0.25,
+  "sigma_n": 20,
+  "sigma_min": 15,
+  "tape_window_s": 3600,
+  "mid_max_age_s": 600,
+  "bank": 1000.0,
+  "bar_t": 2.54,
+  "money": 0.05,
+  "wo_best": 0.025,
+  "min_positions": 100,
+  "min_dates": 40,
+  "info_thetas": [
+   0.05,
+   0.12,
+   0.2
+  ]
+ },
+ "counts": {
+  "universe_markets": 2466,
+  "eligible_markets": 2219,
+  "unresolved": 3,
+  "incomplete_tapes": 0,
+  "days": 165,
+  "first_day": "2026-04-01",
+  "last_day": "2026-11-27",
+  "months": 7.917214191852825
+ }
+}

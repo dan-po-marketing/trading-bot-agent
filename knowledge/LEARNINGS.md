@@ -348,6 +348,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     no spot leg to hedge, and two thin tokens.
   - So E1's verdict on OKX holds for Binance while funding stays at these levels.
 
+- **Dev screen, family Q, 2026-11-28 (strategy 41): Polymarket's daily stock "Up or Down" markets against Binance's
+  24/7 stock perps, outside exchange hours. FAIL on luck alone, with a real midpoint lag.**
+  - Director, screen S = 25 (bar t ≥ 2.54), `screens/2026-11-28-stock-binaries/`. The rule bought the side the perp's
+    move since the last close favoured, P(Up) = Φ(r ÷ σ√f), when its edge over the evidenced ask was ≥ 8¢, at five
+    times a night (17, 21, 01, 05, 09 ET).
+  - 186 positions on 100 dates (04-01..11-27, 17 tickers) made +25.2% a dollar (t 2.38 by date), +14.8% a month on
+    $1,000; the money, stress and not-one-bet gates held.
+  - **Lessons:**
+    - **Polymarket's stock binaries lag the stock's 24/7 perp while the exchange is shut.** A plain normal model on
+      the perp's move beat the quoted midpoint at 15,989 decision times (Brier t 3.54 by date), most clearly on ETFs
+      (t 4.3) and right before the open (09:00 ET).
+    - **The gap sits at the midpoint, again.** A taker paying the evidenced ask made +36.5% a dollar in April-August
+      and −5.7% in September-November, while the midpoint + 1¢ version stayed positive in every month. As in screens
+      28-29, 32 and 38, the edge shrinks or vanishes at the price a taker actually pays.
+    - **Thin evidence:** the taker buy that set an entry's ask had a median size of $6.68, and the share of decision
+      hours with any taker buy fell from 36% (April) to 17.5% (November). A forward test needs the live book.
+    - **Units:** about 1.1 positions a target day at θ 8¢. A forward stage needs designs that use all of the daily
+      stock and index markets, or entries near the midpoint, to reach power.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -611,6 +630,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Binance monthly archives at scale:** 195 symbols' 1d klines (2024-11..2026-10) and funding (2024-12..2026-10),
     9,165 files, took about 32 minutes at about 4.5 a second in two `--run` processes back to back (the 20-minute
     limit), with no errors; 1,568 were missing (404) because the symbol was not yet listed.
+- **Polymarket daily stock and index markets** (director, 2026-11-28, `screens/2026-11-28-stock-binaries/probe*.py`):
+  - Gamma tags `finance-updown` (same as `pyth-finance`), `daily-close`, `equities`, `equity-daily-pyth`, `earnings`,
+    `earnings-calls`. `/tags` pages hold 100 rows (6,000+ tags).
+  - "<Name> (<TICKER>) Up or Down on <Month D>?": one market, outcomes [Up, Down], resolved on the official close
+    against the most recent prior trading day's close. Listed at about 12:00 UTC the day before (32 h before the end;
+    80 h for Mondays). End = the close (20:00 or 21:00 UTC). 4,964 with ends 04-01..11-27 (about 30 a trading day):
+    AAPL, MSFT, AMZN, GOOGL, META, TSLA, NVDA, NFLX, PLTR, OPEN, ABNB, COIN, RKLB, HOOD, MU, SPCX, SPY, EWY, QQQ, the
+    indices SPX, NDX, DJIA, RUT, NYA, UKX, DAX, HSI, NIK, and gold, silver, WTI, natural gas and DXY. Median volume
+    $1,800 a market. Also "closes above ___" ladders, "SPY Opens Up or Down", and hourly gold and silver markets.
+  - Fee schedule on all of them since April: `{"rate": 0.05, "exponent": 1, "takerOnly": true, "rebateRate": 0.25}`:
+    takers pay 0.05 × p(1 − p) a share, and makers get 25% of it back.
+  - Earnings markets: about 136 "Will X beat quarterly earnings?" from 11-01 to 11-27 (median volume $1,971), segment
+    revenue ladders, and "What will X say during their next earnings call?" mention sets.
+  - 17 of the tickers have a same-instrument Binance perp (11-22 snapshot; TSLA from 01-28, the last of them TTWO from
+    07-02). Binance 1m monthly archives for 17 perps (Feb-Oct) plus November daily files took under 3 minutes at 5/s.
+    2,466 markets' 1-minute midpoints and whole taker tapes took 2.4 minutes.
 - **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
   E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
   funding to longs at up to −373% a year (HUMA), which no hedge can collect.

@@ -34,6 +34,7 @@ The director keeps this file current. Every change to a probability gets one dat
 | N. Equity calendar and structural anomalies | Turn of month, overnight drift, index rebalancing; weekend closures (Binance stock perps trade 24/7 while US stocks are shut) | Weekend fade dev-dead (35): 24 weekends of 136 US stock perps, +4.86% a month on $1,000 but t 1.00 (bar 2.43), halves +16.4% and −6.6% a month; slope of the Monday move on the weekend move −0.48 (t −1.48); ranking on weekend moves carried a beta bet (corr −0.51 with the SPY perp). At a per-weekend Sharpe of 0.20, t ≥ 2 needs about 100 weekends, and a 42-day stage holds 6. Weekend convergence across venues (37): void, because Polymarket Perps and Binance priced the same stock within 0.12% on average at Sunday 19:00 UTC (267 name-weekends); only 4 gaps reached 0.6%, all on thin names, and all 4 lost. Turn of month and overnight drift: known, small, mostly arbitraged | 0.5% | 8+ | 0 | parked: weekly units cannot reach power in a stage; venues stay aligned through the weekend; the rest is known and small |
 | O. Weather markets vs public forecasts | Polymarket daily-temperature buckets priced by retail traders; a public model forecast (ECMWF/GFS) prices them better 1-2 days ahead | Dev-dead (18): over 2,115 city-days the market's prices scored far better than a calibrated ECMWF forecast (log score −1.24 vs −1.75, t −27.5); the rule lost −15.9%/$. Midpoints calibrated within about 1¢ in every band (19) | 1% | 4 | 0 | parked |
 | P. Token unlocks (scheduled supply) | Insiders and private-sale investors receive vested tokens on contractual dates and sell or hedge before; short the token against its peers before the date | Dev-dead (40): 437 insider and private-sale cliffs of ≥ 1% of scheduled supply on 61 Binance-perp tokens (unlock dates 2025-01..2026-10). A 14-day short against an equal-weight basket of the other unlock-schedule tokens made +0.64% an event (t 0.65), +2.5% a month on $1,000. The tokens fell 4.0% in the run-up, but their peers fell 2.7% in the same weeks, and the two weeks after the unlock made the same +0.64%. About 20 events a month pass the rules, 27 in a 42-day stage | 0.3% | 6 | 0 | closed (no signal): no run-up pressure beyond the peers' drift, and a stage could see only about 11% an event |
+| Q. Stale stock binaries outside exchange hours | Polymarket's daily "Up or Down" markets on stocks and ETFs (resolved on the close against the previous close, listed about 32 h ahead) trade while the exchange is shut; 24/7 stock perps show the overnight move first, and the quotes lag it | Screen 25 (41), dev-dead on the luck gate alone: buying the side a Binance perp's move since the close favoured, when its probability beat the evidenced ask by ≥ 8¢, made +25.2% a dollar on 186 positions (t 2.38 by date, bar 2.54), stress +21.8%, +14.8% a month on $1,000. The model beat the midpoint at 15,989 decision times (Brier t 3.54 by date; ETFs t 4.3), and in every month. Exploratory: the taker rule made +36.5% a dollar in April-August and −5.7% in September-November, while a fill at the midpoint + 1¢ stayed positive every month; the median taker buy that set an ask was $6.68; about 1.1 positions a day | 2% | 6 | 0 | candidate: the gap sits at the midpoint. Next: entries near the midpoint (a bid at the midpoint filled by trade-through) over all of Polymarket's daily stock and index markets, for the units a stage needs |
 
 ## Log
 - 2026-11-18: map created from strategies 1-15. H chosen for E1: the highest P among compute-only families, a first verdict within 3 weeks, and a family the lab has never tested. Of the families above, D is the only one that tests Claude's own judgment where the literature says it can win.
@@ -474,3 +475,27 @@ The director keeps this file current. Every change to a probability gets one dat
     events a month pass the rules, so a 42-day stage could see only about 11% an event.
   - **Ranks now:** C 0.67, J 0.5; A, D, H, K at 0.33; B, M, O at 0.25; E 0.22; F, I at 0.17; L 0.10; G 0.08;
     N 0.06; P 0.05.
+- 2026-11-28 (director, next screen S = 25): **new family Q (stale stock binaries outside exchange hours), added at
+  2%; P stays 2% after its screen, dev-dead on the luck gate alone.** Report `director-20261128-2003.md`.
+  - **Why a new family:** C (0.67), J (0.5) and A, D, H, K (0.33) still fail the five rules (reports 11-28). A coverage
+    probe (`screens/2026-11-28-stock-binaries/probe*.py`, no prices) found Polymarket's daily stock and index "Up or
+    Down" markets: 4,964 from 04-01 to 11-27 (about 30 a trading day, median volume $1,800), each resolved on the
+    official close against the previous close and listed about 32 h ahead, so they trade while the exchange is shut;
+    takers traded before the open in 57 of 80 sampled markets. Binance's stock perps trade around the clock. No row
+    named this mechanism. At 2% ÷ 6 weeks Q tied A, D, H and K and was never tested, so it won the tie-break.
+  - **Screen 25 (strategies #41):** on 17 tickers with a same-instrument Binance perp, buy the side the perp's move
+    since the close favoured (P = Φ(r ÷ σ√f)) at the first of 17, 21, 01, 05 and 09 ET where its edge over the
+    evidenced ask was ≥ 8¢. 186 positions on 100 dates: +25.2% a dollar, t 2.38 by date (bar 2.54), stress +21.8%,
+    +14.8% a month on $1,000; the money, stress and not-one-bet gates held.
+  - **Information:** the model beat Polymarket's midpoint at 15,989 decision times (Brier 0.2270 vs 0.2320, t 3.54 by
+    date), most clearly on ETFs (t 4.3) and at 21:00 and 09:00 ET. At the midpoint + 1¢ without trade evidence the rule
+    made +32.2% a dollar on 836 positions (t 5.42).
+  - **Exploratory, after the verdict:** the taker rule made +36.5% a dollar in April-August (136) and −5.7% in
+    September-November (50), while the midpoint version stayed positive in every month. Evidenced asks thinned
+    (36% of decision times in April, 17.5% in November) and were small (median $6.68).
+  - **Why P stays 2%:** the lag is measured and persistent at the midpoint, which no other open family can show; the
+    taker version faded, and at about 1.1 positions a day a stage could not confirm it. What could pass is entries near
+    the midpoint with more units: a maker bid at the midpoint filled by trade-through (#32's fill rule, which Data API v2
+    makes honest) over all daily stock and index markets. That is the next screen.
+  - **Ranks now:** C 0.67, J 0.5; A, D, H, K, Q at 0.33; B, M, O at 0.25; E 0.22; F, I at 0.17; L 0.10; G 0.08;
+    N 0.06; P 0.05. Q is the only one of these with a design that passes the five rules.
