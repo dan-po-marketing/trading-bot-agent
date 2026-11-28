@@ -41,6 +41,7 @@ EXP_TIMEOUT_S = 20 * 60
 MODEL = "claude-opus-5-5"
 EFFORT = {"director": "max", "observer": "high"}   # building and choosing is where depth pays; verdicts are arithmetic
 DECISION_FLAGS = {"falsified", "early_pass", "futile", "end", "duplicate_rows"}
+MAC_LIST, MAC_STATUS, MAC_STALE_H = c.LAB / "macfetch.json", c.LAB / "macdata" / "status.json", 3
 GUARD_USD, ROLE_TIMEOUT_S = 25.0, 2 * 3600       # runaway guards per role run (v1: a full run cost $1-5 notional)
 ROLE_BACKOFF_H = 3                                # after a failed role run, wait before retrying that role
 REQUIRED_SECTIONS = ["Hypothesis", "Data", "Rules", "Costs", "Control", "Bar", "Falsifier", "Early stop", "Power", "Stop"]
@@ -272,6 +273,7 @@ COMMON_ALLOWED = ["Read(./**)", "Glob", "Grep", "WebSearch", "WebFetch",
                   "Bash(.venv/bin/python -I lab/tick.py --set-review:*)", "Bash(.venv/bin/python -I lab/tick.py --tracker)"]
 ROLE_ALLOWED = {
     "director": ["Write(./experiments/**)", "Edit(./experiments/**)", "Write(./screens/**)", "Edit(./screens/**)",
+                 "Write(./lab/macfetch.json)", "Edit(./lab/macfetch.json)",
                  "Bash(.venv/bin/python -I lab/tick.py --register:*)"],
     "observer": ["Write(./experiments/*/review-*.md)", "Bash(.venv/bin/python -I lab/tick.py --verdict:*)"],
 }
@@ -337,6 +339,23 @@ def ru_date(s: str) -> str:
     return f"{d.day} {RU_MONTHS[d.month - 1]}"
 
 
+def mac_state() -> dict | None:
+    """The Mac fetcher (lab/macfetch.py), from what it pushed: newest successful fetch and its age, entry errors,
+    refused entries, and the live experiments that depend on it. None when the list is empty."""
+    lst = [e for e in c.read_json(MAC_LIST, {}).get("entries", []) if isinstance(e, dict)]
+    if not lst:
+        return None
+    st = c.read_json(MAC_STATUS, {})
+    ents = st.get("entries", {})
+    oks = [v["last_ok"] for v in ents.values() if v.get("last_ok")]
+    newest = max(oks) if oks else None
+    return {"entries": len(lst), "newest": newest,
+            "age_h": round((c.now() - c.parse(newest)).total_seconds() / 3600, 1) if newest else None,
+            "errors": {k: v["last_error"] for k, v in ents.items() if v.get("last_error")},
+            "refused": st.get("refused", {}), "git_errors": st.get("errors", []),
+            "experiments": sorted({str(e["experiment"]) for e in lst if e.get("experiment")})}
+
+
 def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
     lv = live(reg)
     lines = [f"Лаборатория, {ru_date(c.iso(c.now()))}. Живых экспериментов: {len(lv)}."]
@@ -367,6 +386,13 @@ def digest(reg: dict, st: dict, rl: dict, gaps: list[str] = ()) -> str:
                      for k in wn["classes"]) + f". Вывод «моделей недостаточно»: условий {wn['end_test']['met']} из 3.")
     except Exception:  # noqa: BLE001  the digest must go out even if this line cannot be built
         pass
+    ms = mac_state()
+    if ms:
+        bad = len(ms["errors"]) + len(ms["refused"]) + len(ms["git_errors"])
+        lines.append(f"Сбор данных с Mac: запросов {ms['entries']}, "
+                     + (f"последний успешный {ms['age_h']:.0f} ч назад" if ms["age_h"] is not None
+                        else "успешных сборов ещё не было")
+                     + (f", ошибок {bad} (lab/macdata/status.json)" if bad else "") + ".")
     if gaps:
         lines.append(f"Страница Lab в DANO: {len(gaps)} пробел(ов) в простых словах (lab/tracker.json, gaps), "
                      "роли допишут при следующем запуске.")
@@ -738,6 +764,7 @@ def cmd_status() -> None:
                       "director_next_review": rl.get("director_next_review"),
                       "screens_so_far": screens_so_far(), "next_screen_bar_t": round(screen_bar(), 2),
                       "director_7d_pct": round(pct(spend_by_role()["директор"]), 1), "screen_cap_pct": SCREEN_CAP_PCT,
+                      "mac": mac_state(),
                       "metrics": {k: v.get("metrics", {}).get("headline") for k, v in st.get("experiments", {}).items()
                                   if k in {e["id"] for e in live(reg)}}},   # closed experiments: see "closed"
                      indent=1, ensure_ascii=False))
@@ -803,9 +830,14 @@ def tick(no_llm: bool, dry: bool) -> None:
         c.write_json(ROLES, rl)
     reg = registry()
     gaps = write_tracker(reg, st)
+    ms, today = mac_state(), c.now().strftime("%Y-%m-%d")
+    needs = sorted(set(ms["experiments"]) & {e["id"] for e in live(reg)}) if ms else []
+    if needs and (ms["age_h"] is None or ms["age_h"] > MAC_STALE_H) and rl.get("mac_warn_day") != today:
+        warn.append(f"сбор с Mac молчит {ms['age_h']} ч, а от него зависят {', '.join(needs)}: Mac спит или без сети? "
+                    "Пропущенные часы эксперимент засчитывает против себя.")
+        rl["mac_warn_day"] = today
     if warn:
         c.push("[WARN] Lab", "\n".join(warn), 4, dry_run=dry)
-    today = c.now().strftime("%Y-%m-%d")
     if rl.get("last_digest_day") != today and c.now().hour >= 5:
         c.push(f"Lab digest {today}", digest(reg, st, rl, gaps), 3, dry_run=dry)
         rl["last_digest_day"] = today

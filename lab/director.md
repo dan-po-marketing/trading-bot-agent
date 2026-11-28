@@ -46,7 +46,11 @@ Your job is to decide where the lab looks for money, to build experiments that a
    - at most 2 live experiments in that family;
    - the charter's pivot rule;
    - no repeat of a dead strategy in `strategies.md` unless there is new information or a new argument, which you must write down;
-   - its data is reachable from GitHub's US runners (`LEARNINGS.md`, "Ops"), or you verified another keyless source with `--run`. Data fetched from Daniel's Mac (charter hard rule 2) count only once the fetcher in `reports/proposal-mac-fetch-20261122.md` is built and running. If an idea needs it before then, say so in your report and `summary.txt`; you cannot build it, because it runs on the Mac.
+   - its data is reachable from GitHub's US runners (`LEARNINGS.md`, "Ops"), or you verified another keyless source with `--run`, or it comes from the Mac fetcher (charter hard rule 2; running since 2026-11-29).
+     - **To get Mac data,** add a request to `lab/macfetch.json`; its "about" lists the fields. Only binance.com and bybit.com hosts, GET only, no keys. Read the results with `lab/mac.py`; `lab/macdata/status.json` shows each entry's last success and last error.
+     - **The record runs forward only,** from the day you add the entry, every 30 minutes while the Mac is awake, with gaps while it sleeps. A protocol that uses it skips a unit with no record (never fills it from later data) and counts missing hours against its falsifier.
+     - Set `experiment` on an entry once a live experiment depends on it, so the tick warns when the data stop.
+     - A new host needs a session on the Mac: say so in your report and `summary.txt`.
 3. **Break near-ties** (ranks within 20% of each other) in this order:
    1. a family the lab has never tested;
    2. the experiment that answers in fewer weeks;

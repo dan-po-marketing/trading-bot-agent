@@ -1,6 +1,8 @@
-# Proposal: keyless data fetched from Daniel's Mac (not built, not allowed yet)
+# Proposal: keyless data fetched from Daniel's Mac
 
-**Status.** This is a plan only. The charter's hard rule 2 still says "reachable from GitHub's US runners". Only
+**Built and running since 2026-11-29** (Daniel: «Собирай данные с мака»): `lab/macfetch.py`, list `lab/macfetch.json`, reader `lab/mac.py`, installer `lab/macfetch_install.sh`. Differences from the plan below: the job runs a fixed copy of the fetcher installed outside the repo, so pushed code never runs on the Mac; it calls only binance.com and bybit.com; it stores one gzipped file per slot; and the tick warns only when a live experiment depends on a stale entry, because the Mac sleeps every night.
+
+**Original status (2026-11-22).** This is a plan only. The charter's hard rule 2 still says "reachable from GitHub's US runners". Only
 Daniel changes `lab/CHARTER.md`, so this waits for him. Item 4 of the outside review (Gemini Neon), relayed by his
 Orchestrator session on 2026-11-22, asked for the plan to be written down before anything is built.
 

@@ -1,0 +1,8 @@
+{
+ "about": "Requests the Mac fetcher (lab/macfetch.py) makes from Daniel's Mac, every 30 min while it is awake. The director edits this list. Each entry: id (a-z, 0-9, -), for (who needs it), url (https, no query), params (object), every_min (a divisor of 1440, 30 to 1440), and experiment (E<n>) once a live experiment depends on it, so the tick warns when the data stop. Only binance.com and bybit.com hosts, GET only, no keys. Data land in lab/macdata/<id>/<date>/<HHMM>.json.gz; read them with lab/mac.py.",
+ "entries": [
+  {"id": "binance-options-mark", "for": "family J (volatility premium): forward record of Binance option implied vols and greeks; runners get HTTP 451", "url": "https://eapi.binance.com/eapi/v1/mark", "params": {}, "every_min": 60},
+  {"id": "binance-options-ticker", "for": "family J: best bid and ask of every Binance option, with the underlying index (exercisePrice)", "url": "https://eapi.binance.com/eapi/v1/ticker", "params": {}, "every_min": 60},
+  {"id": "binance-options-info", "for": "family J: Binance option contracts (strike, expiry, size, margins)", "url": "https://eapi.binance.com/eapi/v1/exchangeInfo", "params": {}, "every_min": 1440}
+ ]
+}
