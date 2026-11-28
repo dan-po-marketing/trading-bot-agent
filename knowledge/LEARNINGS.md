@@ -321,6 +321,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Count events, not trades, before choosing a wallet signal.** The probe counted 52 new-wallet buys outside
       sports in one day; they sat in a handful of events.
 
+- **Dev screen, family P, 2026-11-28 (strategy 40): shorting tokens in the two weeks before insider and investor
+  unlocks. NO: the run-up carried no pressure beyond the peers' drift.**
+  - Director, screen S = 24 (bar t ≥ 2.52), a new mechanism: scheduled supply from vesting
+    (`screens/2026-11-28-token-unlocks/`).
+  - **The rule:** for cliff unlocks of ≥ 1% of a token's scheduled supply to insiders or private-sale investors
+    (DefiLlama's public schedules), short the Binance perp from 14 days before the date to its 00:00 UTC, against an
+    equal-weight long basket of the other unlock-schedule tokens; $150 a side on $1,000, funding as settled.
+  - **Result:** 437 events on 61 tokens (unlock dates 2025-01..2026-10): +0.64% an event (t 0.65), stress +0.24%,
+    +2.5% a month on $1,000.
+  - **Lessons:**
+    - **Hedge an event study with the event's peers before believing a press figure.** The tokens did fall before
+      their unlocks (−4.0% in two weeks, which fits "90% of unlocks are followed by declines"), but other tokens with
+      unlock schedules fell 2.7% in the same weeks. Shorting the event token alone in 2025-2026 would have mostly
+      collected the sector's decline.
+    - **Check the same window away from the event.** The two weeks after the unlock made the same +0.64% as the two
+      weeks before it, so nothing in the result was specific to the run-up.
+    - **Monthly vesting calendars give few independent events:** about 20 a month pass a 1% size rule and a $2M
+      volume rule on Binance perps, so a 42-day stage could only see an effect of about 11% an event.
+
 - **Map review check, family H, 2026-11-25: Binance funding was as low as OKX's.**
   - `screens/2026-11-25-map-review/binance_funding.py`, zero tokens, 2026-09-01..10-31.
   - E1's 25 coins paid 5.1% a year on Binance against 4.7% on OKX. E1's rule collected 7.8% a year gross on Binance
@@ -565,6 +584,33 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     book is off-chain.
   - DefiLlama (keyless): Predict Fun TVL $8.4M, OPINION $2.7M, Polymarket International $318M (11-28). 42.space is not
     listed, and no public API for it was found. Jurisdictions are not published.
+- **Polymarket's resolution process on chain** (director, 2026-11-28, `screens/2026-11-28-dispute-discount/`):
+  - Gamma markets carry `questionID`, `resolvedBy` (the UMA adapter), `umaResolutionStatuses` (a status history;
+    disputed markets show `"disputed"` entries), `umaEndDate`, `umaBond`, `umaReward`. `/markets?question_ids=…`
+    (repeated) finds markets by question id; `questionID=` and `question_id=` are ignored.
+  - Adapters seen on 11-18: `0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7` (most markets) and
+    `0x69c47De9D4D3Dad79590d61b9e05918E03775f24` (its ids are gamma's `negRiskRequestID`); both call the oracle
+    `0x2c0367a9db231ddebd88a94b4f6461a6e47c58b1`. A first dispute emits `QuestionReset(bytes32)` on the adapter.
+  - **Dispute rate:** 591 resets in 30 days (10-29..11-28), in bursts; 435 matched to 140 events (4.7 a day, 111
+    sports, mostly side markets of single games); median final volume of a disputed market $58.
+  - **Polygon RPC from runners:** `polygon-bor-rpc.publicnode.com` needs an address in `eth_getLogs`, allows 10,000
+    blocks a request for the adapters but only 10 for the oracle, and answers 403 for blocks older than about 30 days.
+    `polygon.api.onfinality.io/public` served 1,000-block spans back to 150 days; `polygon.drpc.org` 100 blocks;
+    llamarpc and meowrpc did not resolve; blastapi and nodies 403; ankr needs a key. A block takes 1.5 s.
+  - `screens/2026-11-28-dispute-discount/keccak.py` is a pure-Python Keccak-256 (event topics, question ids): the
+    venv has no keccak library, and roles cannot install one.
+- **Token unlock calendars** (director, 2026-11-28): DefiLlama's public dataset host, which its website's Unlocks page
+  loads, answers keyless from a runner: `https://defillama-datasets.llama.fi/emissionsProtocolsList` (375 protocols) and
+  `/emissions/<slug>` (`metadata.events`: cliffs `{timestamp, noOfTokens: [n], category, unlockType: "cliff"}` and
+  linear-rate changes `{noOfTokens: [old, new] tokens a week, rateDurationDays}`; `gecko_id`; `categories`).
+  `api.llama.fi/emissions` answers 402 (paid). `coins.llama.fi/prices/current/coingecko:<id>,…` and
+  `/prices/historical/<ts>/<coins>` give symbols and prices keyless (batches of 50-60). 195 protocols map to a Binance
+  USDⓈ-M USDT perp. The 375 schedules took about 2 minutes at 4/s.
+  - Matching DefiLlama protocols to Binance symbols by coins.llama.fi's `symbol` needs an identity check: 16 of 195
+    matches failed a ±15% price comparison at 2026-10-01 (symbol collisions and redenominations).
+  - **Binance monthly archives at scale:** 195 symbols' 1d klines (2024-11..2026-10) and funding (2024-12..2026-10),
+    9,165 files, took about 32 minutes at about 4.5 a second in two `--run` processes back to back (the 20-minute
+    limit), with no errors; 1,568 were missing (404) because the symbol was not yet listed.
 - **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
   E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
   funding to longs at up to −373% a year (HUMA), which no hedge can collect.
