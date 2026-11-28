@@ -539,9 +539,35 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Liquidity rewards:** $325 a day on 23 core markets, $100 on 45 others, $3,000 for ANT (Anthropic pre-IPO) until
     11-30; only for firms with ≥ 1% of their tier's maker volume, $1,000-5,000 a side within 0.10% of the midpoint,
     and 50-70% uptime. Open-interest rewards are not part of it.
+  - **Listings after launch** (director, 2026-11-28): 94 instruments on 11-28. New: GPU-rental perps H100 (11-26),
+    B200 and B300 (11-27, 3x), OPENAI (11-28); ANT since 10-29. Earlier listings came in batches (08-17/18 equities,
+    08-27 and 09-10 coins), so "the first days after a listing" has only a handful of independent units. Coins'
+    funding sat at the 11.0%-a-year floor on 11-28. `tickers` fields: `funding_rate`, `index_price`, `mark_price`,
+    `mid_price`, `last_price`, `open_interest`, `long_count`, `short_count`, `next_funding`.
 - **Lighter (Walt's venue)** answered `api/v1/orderBooks` keyless from a US runner (probe 2026-11-27). News reports
   (11-27 search) say its equity perps trade 24/5, closed at weekends; its funding formula, like Binance's, is a
   clamped premium plus 0.01% per 8 h.
+  - (director, 2026-11-28, `screens/2026-11-28-slot-probes/`) **More public routes**, all keyless from a runner:
+    - `orderBooks`: 246 markets (235 perps, 11 spot) on 11-28; Lighter's own maker and taker fees are 0 (Walt
+      charges 0.09% a side).
+    - `orderBookDetails`: per market `daily_quote_token_volume`, `open_interest_usd`, `index_price`, `mark_price` and
+      the funding clamps. 53 perps had ≥ $1M of daily volume.
+    - `funding-rates`: the current rate of every symbol on Lighter, Binance, Bybit and Hyperliquid in one request
+      (729 rows), per 8 h. A ready cross-venue snapshot.
+    - `fundings?market_id=&resolution=1h&start_timestamp=&end_timestamp=&count_back=` (times in seconds): hourly
+      rows `{timestamp, value, rate, direction}`, `rate` in percent. Lighter's coin funding sat at its floor,
+      0.0012% an hour (10.5% a year).
+- **Prediction markets inside Binance Wallet** (director, 2026-11-28, `screens/2026-11-28-slot-probes/`): Predict.fun
+  (BNB Chain) since 2026-04, funded from Binance balances, and Event Rush (42.space bonding curves) since 2026-05-25.
+  - Predict.fun's mainnet API (`api.predict.fun/v1/...`) answers **HTTP 401 without a key**, so hard rule 2 rules it
+    out. The testnet answers keyless and shows the schema: every market carries `polymarketConditionIds` and
+    `kalshiMarketTicker`, plus `feeRateBps`, `makerFeeBps` and `isYieldBearing`. Fills settle on chain; the order
+    book is off-chain.
+  - DefiLlama (keyless): Predict Fun TVL $8.4M, OPINION $2.7M, Polymarket International $318M (11-28). 42.space is not
+    listed, and no public API for it was found. Jurisdictions are not published.
+- **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
+  E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
+  funding to longs at up to −373% a year (HUMA), which no hedge can collect.
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.

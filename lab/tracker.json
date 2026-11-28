@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-28T02:58:57Z",
+ "updated": "2026-11-28T12:07:33Z",
  "chance": 0.0,
  "chance_next": null,
  "passed": [],
@@ -846,10 +846,10 @@
  "pace": {
   "screens_done": 23,
   "next_bar_t": 2.52,
-  "next_after": "2026-11-28T08:58:44Z",
-  "spend_7d_pct": 29.6,
+  "next_after": null,
+  "spend_7d_pct": 31.0,
   "spend_cap_pct": 50,
-  "screens_7d_pct": 24.2,
+  "screens_7d_pct": 25.6,
   "screens_cap_pct": 30,
   "director_next_review": "2026-12-02T23:12:13Z"
  },
