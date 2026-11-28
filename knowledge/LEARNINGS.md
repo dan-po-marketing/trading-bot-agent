@@ -491,6 +491,15 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - The S3 listing `s3-ap-northeast-1.amazonaws.com/data.binance.vision?delimiter=/&prefix=data/futures/um/monthly/fundingRate/`
     answers from a runner. On 2026-11-25 it listed 919 USDT-M symbols, 761 of them with October 2026 funding.
   - Some coins need a `1000` prefix (`1000PEPEUSDT`).
+- **Binance options** (director probe 2026-11-28, `screens/2026-11-28-director-probes/RESULT.md`):
+  - `eapi.binance.com` (the options API) answers HTTP 451 from a US runner, like `fapi`.
+  - data.binance.vision holds only two option archives under `data/option/daily/`:
+    - `BVOLIndex`: Binance's BTC and ETH implied-volatility index, one value a second, current (11-26 on 11-28). It is
+      an index, not a tradable price.
+    - `EOHSummary`: hourly best bid and ask, IVs and greeks for every BTC, ETH, BNB, XRP and DOGE option, but it ends
+      on 2023-10-23.
+  - So Binance option prices can be neither replayed after 2023 nor recorded forward from runners. Deribit
+    (`history.deribit.com`, reachable) is not a venue Daniel can use.
 - **Binance stock perpetuals (TradFi)** (director, 2026-11-27, `screens/2026-11-27-weekend-stock-perps/probe.py`):
   - **List:** the 11-22 snapshot of exchangeInfo (`screens/2026-11-22-news-shorts/notes/binance_equity_perps_20261122.json`)
     holds 209 EQUITY and 4 PREMARKET `TRADIFI_PERPETUAL` symbols with their onboard dates: TSLA on 2026-01-28, 98 by
