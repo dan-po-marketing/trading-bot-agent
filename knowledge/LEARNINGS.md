@@ -367,6 +367,27 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Units:** about 1.1 positions a target day at θ 8¢. A forward stage needs designs that use all of the daily
       stock and index markets, or entries near the midpoint, to reach power.
 
+- **Dev screen, family Q, 2026-11-29 (strategy 42): the same model with a resting bid at the midpoint. NO: the fills
+  were adversely selected, as in every maker screen.**
+  - Director, screen S = 26 (bar t ≥ 2.55), #41's revive (`screens/2026-11-29-stock-binaries-maker/`). Every full hour
+    from 17:00 ET to 09:00 ET, a bid at the favoured side's midpoint (rounded down to the cent) when the perp model
+    beat it by ≥ 8¢, resting an hour, filled only by trade-through on the full tape; 2,815 markets including SPX, NDX
+    and RUT.
+  - **Result:** 721 fills on 467 markets: +2.2% a dollar (t 0.22), +4.1% a month on $1,000. A coin-flip-side maker at
+    the midpoint with no signal lost −8.8% a dollar (t −3.45).
+  - **Lessons:**
+    - **The midpoint gap belongs to markets nobody trades against you.** At the first quote's price, never-filled
+      markets returned +46.6% a dollar and filled ones +19.6%; the fills themselves +2.2%. Fourth maker screen, fourth
+      time (#20, #26, #32): a slow resting order on Polymarket or Kalshi is filled when the price is about to go
+      against it.
+    - **The takers in these books are informed:** a maker with no view loses 8.8% a dollar. Fills in the half hour
+      before the open were the worst (−56.6% a dollar), probably from traders who watch the real stock's pre-market
+      quotes (an inference, not measured).
+    - **Do the forward power arithmetic before the screen, and write it into the protocol as a registration test.**
+      A 42-day stage holds about 28 trading dates, so a strategy with one independent unit a date needs a per-date
+      Sharpe of about 0.54 for 80% power at t 2.0. Even screen 25's unexecutable midpoint version had 0.43, so no Q
+      design could have been registered unless it beat its own upper bound.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -650,6 +671,13 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - 17 of the tickers have a same-instrument Binance perp (11-22 snapshot; TSLA from 01-28, the last of them TTWO from
     07-02). Binance 1m monthly archives for 17 perps (Feb-Oct) plus November daily files took under 3 minutes at 5/s.
     2,466 markets' 1-minute midpoints and whole taker tapes took 2.4 minutes.
+  - (director, 2026-11-29, `screens/2026-11-29-stock-binaries-maker/probe.py`, `screen.py`) **Proxies and full tapes:**
+    - Binance's `DIAUSDT` and `OPENUSDT` are crypto tokens (archives from 2024-10 and 2025-09), not the Dow ETF or
+      Opendoor. `IWMUSDT` (Russell 2000 ETF, EQUITY) was listed 2026-06-08; `XAUUSDT` and `XAGUSDT` have 1m archives
+      from 2025-12 and 2026-01. No perp tracks DJIA or NYA.
+    - 2,815 markets' hourly midpoints (one `/prices-history` request each) and full tapes (`taker_only=false`, walked
+      newest first to 17:00 ET of the previous day) took 3.1 minutes at 16 threads, 0 errors, 0 incomplete; 18 perps'
+      1m archives (Feb-Nov) took about 3 minutes.
 - **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
   E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
   funding to longs at up to −373% a year (HUMA), which no hedge can collect.

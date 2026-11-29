@@ -1,0 +1,567 @@
+{
+ "verdict": "FAIL",
+ "gates": {
+  "void": false,
+  "luck": false,
+  "stress": true,
+  "money": false,
+  "not_one_bet": false,
+  "beats_control": true
+ },
+ "registration_power": false,
+ "main": {
+  "fills": 721,
+  "filled_markets": 467,
+  "dates": 147,
+  "cost_usd": 14847.182658940003,
+  "pnl": 325.5521025317593,
+  "per_usd": 0.02192686046976954,
+  "t_by_date": 0.22375019839552485,
+  "t_by_market": 0.3164699462203499,
+  "monthly": 0.041119526975380724,
+  "best_date": "2026-08-05",
+  "monthly_wo_best_date": -0.047007408373438496,
+  "best_ticker": "AMZN",
+  "monthly_wo_best_ticker": -0.011334554035693886,
+  "mean_price": 0.3501874949143906,
+  "win_share_usd": 0.45767372693555447,
+  "median_fill_usd": 13.54015674,
+  "cut_by_bank": 0,
+  "per_date_sharpe": 0.018454605324984063,
+  "projected_units_42d": 24.945454545454545,
+  "projected_t_42d": 0.09217231017508616,
+  "pnl_stress": 178.2666367000991,
+  "per_usd_stress": 0.012146488658733212,
+  "monthly_stress": 0.02251633369772206
+ },
+ "info": {
+  "quoted_markets": 1461,
+  "fill_rate": 0.3196440793976728,
+  "fills_per_trading_day": 4.36969696969697,
+  "filled_markets_per_trading_day": 2.83030303030303,
+  "control": {
+   "fills": 4381,
+   "filled_markets": 2039,
+   "dates": 165,
+   "cost_usd": 81434.59692067,
+   "pnl": -7147.973971528867,
+   "per_usd": -0.08777564133450687,
+   "t_by_date": -3.4526416310352466,
+   "t_by_market": -3.7065965239734786,
+   "monthly": -0.902839533997256,
+   "best_date": "2026-10-15",
+   "monthly_wo_best_date": -0.9622291253600661,
+   "best_ticker": "SPX",
+   "monthly_wo_best_ticker": -0.988457587591377,
+   "mean_price": 0.48656639494650133,
+   "win_share_usd": 0.4887350386926001,
+   "median_fill_usd": 11.200000000000001,
+   "cut_by_bank": 0,
+   "per_date_sharpe": -0.2687877864329058,
+   "projected_units_42d": 28.0,
+   "projected_t_42d": -1.4222912767060194
+  },
+  "first_quote_return": {
+   "filled": {
+    "n": 467,
+    "per_usd": 0.19580775491027408,
+    "t": 3.1918252019414437
+   },
+   "never": {
+    "n": 992,
+    "per_usd": 0.4657804953721531,
+    "t": 10.005167348711717
+   }
+  },
+  "by_hour_et": {
+   "0": {
+    "fills": 30,
+    "cost": 782.31,
+    "pnl": 152.85,
+    "per_usd": 0.1954,
+    "t_by_date": 0.5855019876801112
+   },
+   "1": {
+    "fills": 34,
+    "cost": 984.0,
+    "pnl": -265.22,
+    "per_usd": -0.2695,
+    "t_by_date": -1.0200877331044107
+   },
+   "2": {
+    "fills": 33,
+    "cost": 715.21,
+    "pnl": 257.63,
+    "per_usd": 0.3602,
+    "t_by_date": 0.9442860196169072
+   },
+   "3": {
+    "fills": 31,
+    "cost": 487.63,
+    "pnl": -198.61,
+    "per_usd": -0.4073,
+    "t_by_date": -1.6102664003585023
+   },
+   "4": {
+    "fills": 53,
+    "cost": 1174.92,
+    "pnl": -14.27,
+    "per_usd": -0.0121,
+    "t_by_date": -0.053762550547437706
+   },
+   "5": {
+    "fills": 34,
+    "cost": 607.3,
+    "pnl": -168.44,
+    "per_usd": -0.2774,
+    "t_by_date": -0.9658271318421632
+   },
+   "6": {
+    "fills": 44,
+    "cost": 849.82,
+    "pnl": -168.61,
+    "per_usd": -0.1984,
+    "t_by_date": -0.750135353636409
+   },
+   "7": {
+    "fills": 37,
+    "cost": 823.76,
+    "pnl": 160.18,
+    "per_usd": 0.1944,
+    "t_by_date": 0.6249695541768422
+   },
+   "8": {
+    "fills": 87,
+    "cost": 1423.84,
+    "pnl": 520.19,
+    "per_usd": 0.3653,
+    "t_by_date": 1.0756064086167614
+   },
+   "9": {
+    "fills": 61,
+    "cost": 874.11,
+    "pnl": -494.91,
+    "per_usd": -0.5662,
+    "t_by_date": -2.302096235806936
+   },
+   "10": {
+    "fills": 7,
+    "cost": 79.6,
+    "pnl": 0.25,
+    "per_usd": 0.0032,
+    "t_by_date": 0.0029836869917312363
+   },
+   "11": {
+    "fills": 6,
+    "cost": 25.73,
+    "pnl": 59.66,
+    "per_usd": 2.3184,
+    "t_by_date": 1.1358592682136055
+   },
+   "12": {
+    "fills": 6,
+    "cost": 45.29,
+    "pnl": 28.47,
+    "per_usd": 0.6286,
+    "t_by_date": 1.689572947817895
+   },
+   "13": {
+    "fills": 6,
+    "cost": 46.83,
+    "pnl": -4.93,
+    "per_usd": -0.1052,
+    "t_by_date": -0.4107795298770201
+   },
+   "14": {
+    "fills": 4,
+    "cost": 41.05,
+    "pnl": 69.36,
+    "per_usd": 1.6896,
+    "t_by_date": 1.4666582550415999
+   },
+   "15": {
+    "fills": 6,
+    "cost": 111.3,
+    "pnl": 107.25,
+    "per_usd": 0.9636,
+    "t_by_date": 3.117153265478238
+   },
+   "16": {
+    "fills": 8,
+    "cost": 108.24,
+    "pnl": 6.57,
+    "per_usd": 0.0607,
+    "t_by_date": 0.10451331132452674
+   },
+   "17": {
+    "fills": 24,
+    "cost": 466.1,
+    "pnl": 64.85,
+    "per_usd": 0.1391,
+    "t_by_date": 0.5093711411731209
+   },
+   "18": {
+    "fills": 23,
+    "cost": 443.61,
+    "pnl": -207.82,
+    "per_usd": -0.4685,
+    "t_by_date": -1.9195216425777206
+   },
+   "19": {
+    "fills": 24,
+    "cost": 549.97,
+    "pnl": 122.23,
+    "per_usd": 0.2222,
+    "t_by_date": 0.6314619391997675
+   },
+   "20": {
+    "fills": 29,
+    "cost": 777.36,
+    "pnl": -117.59,
+    "per_usd": -0.1513,
+    "t_by_date": -0.5712233740224871
+   },
+   "21": {
+    "fills": 58,
+    "cost": 1543.57,
+    "pnl": -99.27,
+    "per_usd": -0.0643,
+    "t_by_date": -0.30216503780557596
+   },
+   "22": {
+    "fills": 48,
+    "cost": 1094.14,
+    "pnl": 323.18,
+    "per_usd": 0.2954,
+    "t_by_date": 1.3061125174104677
+   },
+   "23": {
+    "fills": 28,
+    "cost": 791.51,
+    "pnl": 192.56,
+    "per_usd": 0.2433,
+    "t_by_date": 0.7597804606113183
+   }
+  },
+  "by_month": {
+   "2026-04": {
+    "fills": 61,
+    "cost": 1358.15,
+    "pnl": 549.86,
+    "per_usd": 0.4049,
+    "t_by_date": 0.8309473124847061
+   },
+   "2026-05": {
+    "fills": 79,
+    "cost": 2210.25,
+    "pnl": -692.33,
+    "per_usd": -0.3132,
+    "t_by_date": -2.5236000793468896
+   },
+   "2026-06": {
+    "fills": 120,
+    "cost": 1999.26,
+    "pnl": 764.01,
+    "per_usd": 0.3821,
+    "t_by_date": 2.012716224083937
+   },
+   "2026-07": {
+    "fills": 82,
+    "cost": 1980.22,
+    "pnl": -408.4,
+    "per_usd": -0.2062,
+    "t_by_date": -0.9274520462890881
+   },
+   "2026-08": {
+    "fills": 163,
+    "cost": 2925.91,
+    "pnl": 1217.5,
+    "per_usd": 0.4161,
+    "t_by_date": 1.3054698000774447
+   },
+   "2026-09": {
+    "fills": 77,
+    "cost": 1552.7,
+    "pnl": -557.31,
+    "per_usd": -0.3589,
+    "t_by_date": -1.7898598025187513
+   },
+   "2026-10": {
+    "fills": 57,
+    "cost": 1162.6,
+    "pnl": -355.23,
+    "per_usd": -0.3056,
+    "t_by_date": -1.9859186147144903
+   },
+   "2026-11": {
+    "fills": 82,
+    "cost": 1658.09,
+    "pnl": -192.54,
+    "per_usd": -0.1161,
+    "t_by_date": -0.4543646845960466
+   }
+  },
+  "by_kind": {
+   "etf": {
+    "fills": 150,
+    "cost": 4248.74,
+    "pnl": 204.98,
+    "per_usd": 0.0482,
+    "t_by_date": 0.3599832336038602
+   },
+   "index": {
+    "fills": 170,
+    "cost": 4164.89,
+    "pnl": -0.33,
+    "per_usd": -0.0001,
+    "t_by_date": -0.0006282582088763834
+   },
+   "stock": {
+    "fills": 401,
+    "cost": 6433.55,
+    "pnl": 120.9,
+    "per_usd": 0.0188,
+    "t_by_date": 0.13395431265551366
+   }
+  },
+  "by_seen": {
+   "new (SPX, NDX, RUT)": {
+    "fills": 170,
+    "cost": 4164.89,
+    "pnl": -0.33,
+    "per_usd": -0.0001,
+    "t_by_date": -0.0006282582088763834
+   },
+   "seen (17 tickers)": {
+    "fills": 551,
+    "cost": 10682.29,
+    "pnl": 325.88,
+    "per_usd": 0.0305,
+    "t_by_date": 0.28211243545983644
+   }
+  },
+  "by_ticker": {
+   "AAPL": {
+    "fills": 42,
+    "cost": 627.51,
+    "pnl": 317.57,
+    "per_usd": 0.5061,
+    "t_by_date": 1.3081984408265825
+   },
+   "AMZN": {
+    "fills": 40,
+    "cost": 658.8,
+    "pnl": 415.29,
+    "per_usd": 0.6304,
+    "t_by_date": 1.5754533988460118
+   },
+   "COIN": {
+    "fills": 17,
+    "cost": 190.76,
+    "pnl": 97.82,
+    "per_usd": 0.5128,
+    "t_by_date": 0.6096806404971031
+   },
+   "EWY": {
+    "fills": 25,
+    "cost": 507.51,
+    "pnl": 122.8,
+    "per_usd": 0.242,
+    "t_by_date": 0.5668219206319507
+   },
+   "GOOGL": {
+    "fills": 52,
+    "cost": 704.14,
+    "pnl": 202.41,
+    "per_usd": 0.2875,
+    "t_by_date": 0.6603727040969035
+   },
+   "HOOD": {
+    "fills": 22,
+    "cost": 500.02,
+    "pnl": -221.42,
+    "per_usd": -0.4428,
+    "t_by_date": -1.5794568355038323
+   },
+   "META": {
+    "fills": 35,
+    "cost": 413.13,
+    "pnl": -158.75,
+    "per_usd": -0.3843,
+    "t_by_date": -1.3126597588597997
+   },
+   "MSFT": {
+    "fills": 31,
+    "cost": 640.81,
+    "pnl": 177.17,
+    "per_usd": 0.2765,
+    "t_by_date": 0.8117379656304461
+   },
+   "MU": {
+    "fills": 23,
+    "cost": 195.47,
+    "pnl": -181.06,
+    "per_usd": -0.9263,
+    "t_by_date": -2.6034138577858146
+   },
+   "NDX": {
+    "fills": 2,
+    "cost": 3.45,
+    "pnl": -3.45,
+    "per_usd": -1.0,
+    "t_by_date": -2.2258064516129035
+   },
+   "NFLX": {
+    "fills": 4,
+    "cost": 51.36,
+    "pnl": 13.15,
+    "per_usd": 0.2561,
+    "t_by_date": 0.9836693433792602
+   },
+   "NVDA": {
+    "fills": 59,
+    "cost": 1068.8,
+    "pnl": -323.95,
+    "per_usd": -0.3031,
+    "t_by_date": -1.8605066247491926
+   },
+   "PLTR": {
+    "fills": 31,
+    "cost": 611.72,
+    "pnl": 65.44,
+    "per_usd": 0.107,
+    "t_by_date": 0.2959026961704465
+   },
+   "RKLB": {
+    "fills": 7,
+    "cost": 89.3,
+    "pnl": -16.84,
+    "per_usd": -0.1885,
+    "t_by_date": -0.5012949801306117
+   },
+   "RUT": {
+    "fills": 4,
+    "cost": 75.7,
+    "pnl": 171.02,
+    "per_usd": 2.2592,
+    "t_by_date": 1.1860766539492593
+   },
+   "SPX": {
+    "fills": 164,
+    "cost": 4085.75,
+    "pnl": -167.9,
+    "per_usd": -0.0411,
+    "t_by_date": -0.32392944670570595
+   },
+   "SPY": {
+    "fills": 125,
+    "cost": 3741.23,
+    "pnl": 82.17,
+    "per_usd": 0.022,
+    "t_by_date": 0.1560953377196004
+   },
+   "TSLA": {
+    "fills": 37,
+    "cost": 631.73,
+    "pnl": -215.93,
+    "per_usd": -0.3418,
+    "t_by_date": -1.426332886455934
+   },
+   "TTWO": {
+    "fills": 1,
+    "cost": 50.0,
+    "pnl": -50.0,
+    "per_usd": -1.0,
+    "t_by_date": null
+   }
+  },
+  "thetas": {
+   "0.05": {
+    "fills": 1440,
+    "filled_markets": 880,
+    "dates": 160,
+    "cost_usd": 28974.94810357,
+    "pnl": 55.33155124394132,
+    "per_usd": 0.0019096341793662754,
+    "t_by_date": 0.0324513584121294,
+    "t_by_market": 0.039792479461007196,
+    "monthly": 0.006988765227657983,
+    "best_date": "2026-04-13",
+    "monthly_wo_best_date": -0.06719292697389609,
+    "best_ticker": "SPY",
+    "monthly_wo_best_ticker": -0.06991237923410575,
+    "mean_price": 0.3698004222449792,
+    "win_share_usd": 0.45152525670263616,
+    "median_fill_usd": 12.65590493,
+    "cut_by_bank": 0,
+    "per_date_sharpe": 0.00256550514371985,
+    "projected_units_42d": 27.151515151515152,
+    "projected_t_42d": 0.013368107356393329
+   },
+   "0.12": {
+    "fills": 247,
+    "filled_markets": 172,
+    "dates": 85,
+    "cost_usd": 4495.626634390001,
+    "pnl": 442.64678022590516,
+    "per_usd": 0.09846164199664831,
+    "t_by_date": 0.5510048907622731,
+    "t_by_market": 0.7887941584335005,
+    "monthly": 0.055909410747205616,
+    "best_date": "2026-04-13",
+    "monthly_wo_best_date": -0.019182969197344465,
+    "best_ticker": "EWY",
+    "monthly_wo_best_ticker": 0.027159009224061167,
+    "mean_price": 0.36533243101136037,
+    "win_share_usd": 0.5236367528882695,
+    "median_fill_usd": 8.680000000000001,
+    "cut_by_bank": 0,
+    "per_date_sharpe": 0.059764871606689265,
+    "projected_units_42d": 14.424242424242424,
+    "projected_t_42d": 0.22698256387488186
+   }
+  },
+  "new_tickers_brier": {
+   "decisions": 6904,
+   "model": 0.22512678417707543,
+   "mid": 0.23056178802143684,
+   "t_gain_by_date": 1.4280091709394847
+  }
+ },
+ "params": {
+  "theta": 0.08,
+  "cap": 50.0,
+  "bank": 1000.0,
+  "b_min": 0.01,
+  "b_max": 0.98,
+  "stress_beyond": 0.01,
+  "stress_cost": 0.005,
+  "w_closed": 0.25,
+  "sigma_n": 20,
+  "sigma_min": 15,
+  "mid_max_age_s": 600,
+  "bar_t": 2.55,
+  "money": 0.05,
+  "wo_best": 0.025,
+  "min_filled": 150,
+  "min_dates": 40,
+  "max_incomplete": 0.02,
+  "stage_dates": 28,
+  "power_t": 2.84,
+  "info_thetas": [
+   0.05,
+   0.12
+  ],
+  "max_pages": 60
+ },
+ "counts": {
+  "universe_markets": 2815,
+  "eligible_markets": 2470,
+  "incomplete_tapes": 0,
+  "unresolved": 3,
+  "days": 165,
+  "first_day": "2026-04-01",
+  "last_day": "2026-11-27",
+  "months": 7.917214191852825
+ }
+}
