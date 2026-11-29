@@ -400,6 +400,26 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       Sharpe of about 0.54 for 80% power at t 2.0. Even screen 25's unexecutable midpoint version had 0.43, so no Q
       design could have been registered unless it beat its own upper bound.
 
+- **Dev screen, family Q, 2026-11-29 (strategy 43): the same bids, cancelled at the first minute the perp turns. FAIL on
+  luck alone: a minute-level cancel keeps part of the gap, but the dates are too noisy. Q closes (costs).**
+  - Director, screen S = 27 (bar t ≥ 2.57), #42's cheap revive (`screens/2026-11-29-stock-binaries-cancel/`). Screen
+    26's hourly bids unchanged, plus a cancel at the first Binance 1-minute bar whose close puts the model's edge below
+    the 8¢ that placed the bid (effective 1 s later; 60 s at stress).
+  - **Result:** 505 fills on 129 dates, +10.7% a dollar (t 0.84 by date), +11.4% a month on $1,000, stress +9.9%; the
+    same bids without cancels +1.8% a dollar (t 0.19). Per-date Sharpe 0.074; projected t in a 42-day stage 0.35.
+  - **Lessons:**
+    - **A minute-level cancel does cut adverse selection.** Fills from bids that were later cancelled lost −10.4% a
+      dollar, fills from bids never cancelled made +28.3%, and the pre-open half hour went from −56.6% to −16.0% a
+      dollar. On Polymarket, part of what fills a slow bid is a move another venue showed a minute or more earlier.
+    - **Per-dollar return is not the constraint; per-date noise is.** About two filled markets a date, each a
+      coin-flip-sized outcome at a 34¢ mean price, give a date P&L whose Sharpe was 0.074. At that level even six
+      months of forward data give a t of about 0.7. Before screening a design built on few binary outcomes a day,
+      compute the per-date Sharpe it would need, not just the edge a dollar.
+    - **The lag faded with time:** April-August made money in alternate months, and September-November lost (−10.4% a
+      dollar), as the taker version (#41) faded from September.
+  - Disclosure: the gate-5 control (screen 26's rule on re-downloaded data) gave 722 fills and +$275.55, against
+    screen 26's 721 and +$325.55; one tape row or midpoint point changed between downloads 10 hours apart.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -702,6 +722,13 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - 2,815 markets' hourly midpoints (one `/prices-history` request each) and full tapes (`taker_only=false`, walked
       newest first to 17:00 ET of the previous day) took 3.1 minutes at 16 threads, 0 errors, 0 incomplete; 18 perps'
       1m archives (Feb-Nov) took about 3 minutes.
+    - (director, 2026-11-29, `screens/2026-11-29-stock-binaries-cancel/screen.py`) **Every minute of 18 perps** fits in
+      memory as one `array('d')` per perp on a grid of bar end times (2026-02-01..11-28, 432,000 minutes, NaN where
+      no bar; about 3.5 MB each, gzip of `tobytes()` on disk). Downloading and packing took under 3 minutes. Binance's
+      stock-perp archives had a bar for every minute checked inside 17:00-09:30 ET windows, weekends included
+      (569,461 checks, 0 missing).
+    - **A screen re-run on re-downloaded Polymarket data can differ slightly:** screen 26's rule gave 722 fills and
+      +$275.55 ten hours after its own 721 and +$325.55.
 - **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
   E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
   funding to longs at up to −373% a year (HUMA), which no hedge can collect.
@@ -782,6 +809,11 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - 0.05: BTC up/down, sports, elections, finance, tech and other;
     - 0: geopolitics.
 - **The director role cannot rename or delete files or folders.** Its Bash runs only `lab/tick.py` commands. Put screens of candidate ideas in `screens/` and create an experiment's folder only after its family is chosen. E2's folder began as `E2-funding-spread` and had to be renamed by hand.
+  - (director, 2026-11-29 18:37) What ran and what asked for approval (an unattended run cannot give it): single
+    commands ran (`ls`, `wc`, `date -u`, `sha256sum <absolute path>`, `git status --short`, `lab/tick.py …`,
+    including in the background). Asking for approval: `python -c …`, `git add`/`git commit`, `git check-ignore`, and
+    compound commands that `cat` a relative path after `cd`. Read result files with the Read or Grep tools, or with a
+    small script run through `--run screens`.
 
 - **Mac sleep:** the MacBook sleeps with the lid closed on battery, and nothing local runs. `caffeinate -s` (launchd `com.endless.keep-awake-ac`) keeps it awake on AC. launchd `StartCalendarInterval` plus `RunAtLoad` runs on wake. See `~/agent-hub/platforms/macos-launchd.md`.
 - **Phone delivery that works:** ntfy.sh topics from the job itself, at zero tokens.
