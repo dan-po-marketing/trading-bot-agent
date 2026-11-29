@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T12:05:53Z",
+ "updated": "2026-11-29T12:36:01Z",
  "entries": {
   "binance-options-mark": {
    "last_ok": "2026-11-29T11:05:40Z",
-   "last_error": "2026-11-29T12:05:53Z <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+   "last_error": "2026-11-29T12:36:01Z <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "last_bytes": 72955
   },
   "binance-options-ticker": {
