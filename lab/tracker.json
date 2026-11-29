@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-28T23:02:39Z",
+ "updated": "2026-11-29T01:16:08Z",
  "chance": 0.0,
  "chance_next": null,
  "passed": [],
@@ -892,7 +892,7 @@
     "cheap_revives_untried": [
      41
     ],
-    "quiet_days": 0,
+    "quiet_days": 1,
     "quiet_need": 28,
     "quiet_from": "2026-12-26",
     "cheap": [
