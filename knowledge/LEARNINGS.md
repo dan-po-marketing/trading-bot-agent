@@ -348,6 +348,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     no spot leg to hedge, and two thin tokens.
   - So E1's verdict on OKX holds for Binance while funding stays at these levels.
 
+- **Level check, family J, 2026-11-29: Binance's option bids carried no premium over realized volatility.**
+  - `screens/2026-11-29-binance-options-level/`, zero tokens, the Mac fetcher's first 15 hourly records (11-28 23:00
+    to 11-29 16:00 UTC). Levels only; no rule was replayed.
+  - At the money, the nearest expiry's bid sat below 30-day realized volatility on BTC (46.6% against 56.4%), ETH
+    (62.1 against 68.5), BNB (37.2 against 53.5), SOL (58.8 against 72.2) and DOGE's weekly (68.7 against 71.0), and
+    4 points above it on XRP's weekly.
+  - Binance's marks matched Deribit's trade IVs at the same hours (BTC +2.0 points, ETH −0.3), so market makers tie
+    the two venues together, as they tie Polymarket Perps to Binance (strategies 36-37).
+  - So #17's verdict (no premium on 1-day options) carries over to Daniel's venue at today's prices, and family J
+    closes. Altcoin options are thin (BNB's daily expiry traded 23-68 times in 24 h) and their bids sit furthest below
+    realized volatility.
+
 - **Dev screen, family Q, 2026-11-28 (strategy 41): Polymarket's daily stock "Up or Down" markets against Binance's
   24/7 stock perps, outside exchange hours. FAIL on luck alone, with a real midpoint lag.**
   - Director, screen S = 25 (bar t ≥ 2.54), `screens/2026-11-28-stock-binaries/`. The rule bought the side the perp's
@@ -563,6 +575,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       on 2023-10-23.
   - So Binance option prices can be neither replayed after 2023 nor recorded forward from runners. Deribit
     (`history.deribit.com`, reachable) is not a venue Daniel can use.
+  - (director, 2026-11-29, `screens/2026-11-29-binance-options-level/peek.py`, `probe.py`) **The Mac's option record:**
+    - `mac.records("binance-options-mark")` rows: `symbol`, `markPrice`, `bidIV`, `askIV`, `markIV` (fractions: 0.466
+      is 46.6%), `delta`, `theta`, `gamma`, `vega`, price limits. `binance-options-ticker` rows: `bidPrice`, `askPrice`,
+      `strikePrice`, `exercisePrice` (the underlying index), 24 h `volume`, `tradeCount`, `lastPrice`.
+      `binance-options-info` (daily): `optionSymbols` with `expiryDate`, `strikePrice`, `unit`, `minQty`, margins.
+    - Symbols read `BTC-261130-59000-C`; every expiry is at 08:00 UTC. On 11-29: 1,590 options on BTC, ETH, BNB, SOL,
+      XRP, DOGE, gold (XAU) and silver (XAG). BTC, ETH, BNB and SOL have daily expiries; the nearest for XRP, DOGE,
+      gold and silver was the Friday weekly. Gold and silver showed placeholder bids (IV 2.5% and 17%) and no asks.
+    - The first day had 15 of 18 hourly records (12:00, 13:00 and 15:00 UTC missing while the Mac slept). From 11-29
+      the two option entries run every 6 hours: hourly they added about 3.5 MB a day to git.
+    - `history.deribit.com` option trades carry `iv` in percent (46.4, not 0.464); filter the instrument name
+      (`BTC-30NOV26-59000-C`) for expiry and strike.
 - **Binance stock perpetuals (TradFi)** (director, 2026-11-27, `screens/2026-11-27-weekend-stock-perps/probe.py`):
   - **List:** the 11-22 snapshot of exchangeInfo (`screens/2026-11-22-news-shorts/notes/binance_equity_perps_20261122.json`)
     holds 209 EQUITY and 4 PREMARKET `TRADIFI_PERPETUAL` symbols with their onboard dates: TSLA on 2026-01-28, 98 by
