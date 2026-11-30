@@ -295,7 +295,7 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Polymarket's pro-league games track Kalshi:** NBA, NHL and NFL never showed a 2¢ midpoint gap in 57 days.
       College games on Polymarket are thin before the game.
     - **Kalshi prices thin college games better than Polymarket's quotes.** Its favourites were slightly cheap even
-      at its own bid there, but Kalshi is not open to Daniel.
+      at its own bid there. (Then believed closed to Daniel; Kalshi is a charter venue since 2026-11-30.)
     - **Count real units before ruling a family out or in.** The rough power count of 11-26 guessed 10-30% of games
       would show a gap. Real counts took one run: 11% of matched games signalled, and 1.3% of bids filled.
 
@@ -442,7 +442,7 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 
 - **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
 - **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403).
-- **Correction 2026-11-29: Kalshi is not US-only.** Since October 2025 it has accepted traders from more than 140 countries in one shared pool. Its member agreement restricts 38, among them Canada, France, Poland, Russia, Singapore, Taiwan, Thailand, the UK and Venezuela (cointelegraph.com, Kalshi $300M raise; news.kalshi.com, "$5 billion valuation amid international expansion"). Whether Daniel's country is open is not checked. E3 was stopped on the US-only belief (map, 11-22). The charter's venue list still names only Walt, Binance and Polymarket.
+- **Correction 2026-11-29: Kalshi is not US-only.** Since October 2025 it has accepted traders from more than 140 countries in one shared pool. Its member agreement restricts 38, among them Canada, France, Poland, Russia, Singapore, Taiwan, Thailand, the UK and Venezuela (cointelegraph.com, Kalshi $300M raise; news.kalshi.com, "$5 billion valuation amid international expansion"). Whether Daniel's country is open is not checked. E3 was stopped on the US-only belief (map, 11-22). On 2026-11-30 Daniel added Kalshi to the charter's venue list, so a Kalshi leg now passes the venue condition.
 - **Mac fetcher** (since 2026-11-29, `lab/macfetch.py`): Binance and Bybit public data from Daniel's Mac, which answer it with HTTP 200 (Ukrainian IP). The director adds requests to `lab/macfetch.json`; screens read `lab/macdata/` with `lab/mac.py`.
   - Forward only, every 30 minutes while the Mac is awake, with gaps while it sleeps.
   - Binance options (`eapi`): REQUEST_WEIGHT 400 a minute per IP. `/eapi/v1/mark` (implied vols and greeks) and `/eapi/v1/ticker` (bid, ask, index) each return about 1,600 options; one gzipped hourly snapshot of each was 74 KB on 2026-11-28, so about 3.5 MB a day in git.
@@ -524,7 +524,7 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - An NFL game had more than 20,000 in its last 15 minutes alone, mostly in-play.
     - This is a public trade tape, which Polymarket lacks from runners. It makes a Kalshi-vs-Polymarket replay possible, and possibly honest paper maker fills on Kalshi.
     - `/markets/{ticker}/orderbook` returned an empty book for the one open NBA market tried. That is unverified, not a block.
-    - Kalshi is US-only, so a pass there may not be deployable for Daniel.
+    - Then believed US-only; corrected 2026-11-29, and Kalshi is a charter venue since 2026-11-30.
     - (director probes 2026-11-22, `screens/2026-11-22-kalshi-maker/probe*.py`) **More of Kalshi's public API:**
       - **Bid/ask history:** `/series/{S}/markets/{T}/candlesticks?start_ts&end_ts&period_interval=1` returns 1-minute candles with `yes_bid` and `yes_ask` OHLC, `price` and volume, for settled markets too. Candles appear only for minutes with activity, so take the last candle at or before a time. Unlike Polymarket's midpoint history, this shows the spread.
       - **Live books:** `/markets/{T}/orderbook` answers with `orderbook_fp`, YES bids and NO bids in dollars, best last. A NO bid at q is a YES ask at 1 − q. Open-market rows also carry `yes_bid_dollars`, `yes_ask_dollars` and `no_bid_dollars`.

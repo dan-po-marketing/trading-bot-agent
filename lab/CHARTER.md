@@ -1,6 +1,6 @@
 # Lab charter
 
-Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2). On 2026-11-23 he added when the lab ends ("When the lab ends") and back-to-back screens ("Funnel").
+Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2). On 2026-11-23 he added when the lab ends ("When the lab ends") and back-to-back screens ("Funnel"). On 2026-11-30 he added Kalshi to the venues an experiment may trade ("Funnel", condition 1).
 
 > Start from a clean slate. Build the process, decide when the observer steps in, measure the results. Run at least 3-5 experiments in parallel, but add them one at a time. No limits on ideas: adapt, test different ideas, go outside the frame. Estimate the probabilities of where to go, and change the paradigm when needed, instead of only tuning one idea locally.
 
@@ -42,7 +42,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 - So history screens ideas before they get a slot:
   - **Development screen.** When an idea can be replayed honestly on point-in-time history (prices, funding, resolved markets; never LLM judgment on pre-cutoff data), the director replays it first, at zero tokens.
   - **Register an experiment only if all three hold,** and its replay (when one is possible) beats its control:
-    1. **Venue.** It trades on a venue Daniel can use: Walt, Binance or Polymarket.
+    1. **Venue.** It trades on a venue Daniel can use: Walt, Binance, Polymarket or Kalshi.
     2. **Screen.** The development replay is net positive at the stress costs stated in its protocol, not merely break-even. An idea that cannot be replayed honestly skips this condition.
     3. **Power.** Its power calculation shows the bar's effect is detectable within the stage.
   - **An empty slot is fine.** Neither the number of live experiments nor the chance that one passes is a reason to register.

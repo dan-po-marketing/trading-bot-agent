@@ -42,7 +42,7 @@ Your job is to decide where the lab looks for money, to build experiments that a
    - Tokens change the ranking only when the lab's 7-day spend is above 35% of the weekly limit (`--status`). Then rank families marked mid or high on tokens below every family marked 0 or low.
    - You may add a family when research shows a mechanism the map lacks. Give it a P and the reason.
 2. **Take the best-ranked family that passes all five rules:**
-   - it trades on a venue Daniel can use: Walt, Binance or Polymarket;
+   - it trades on a venue Daniel can use: Walt, Binance, Polymarket or Kalshi (Kalshi added by Daniel on 2026-11-30);
    - at most 2 live experiments in that family;
    - the charter's pivot rule;
    - no repeat of a dead strategy in `strategies.md` unless there is new information or a new argument, which you must write down;

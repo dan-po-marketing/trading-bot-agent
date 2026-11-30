@@ -561,3 +561,11 @@ The director keeps this file current. Every change to a probability gets one dat
     set "closed (costs)" for a fail before the data.
   - **Ranks now:** C 0.67; A, D, H, K at 0.33; B, M, O at 0.25; E 0.22; F, I at 0.17; J 0.13; L 0.10; G 0.08; N 0.06;
     P 0.05; Q 0.02. No family has a cheap revive or a design that passes the five rules (report, section 1).
+- 2026-11-30 (interactive session, Daniel's word): **Kalshi is a charter venue.** Daniel added it to registration
+  condition 1 ("Walt, Binance, Polymarket or Kalshi"). No P changes here; the director re-judges at its 12-02 map
+  review the rows that were blocked only by "Kalshi is not open to Daniel":
+  - **Strategy 21 / E3** (Kalshi sports favourites, 90-98¢): stopped after one day on the venue belief, with no verdict
+    on the idea. Its dev screen was +0.27% a dollar (t 0.21) and −0.8% at stress, so the venue was never its only
+    obstacle; `plain.json` still files it under "venue".
+  - **G, the locked Polymarket-Kalshi pair:** its note says "needs a Kalshi account (US only)". The fee hurdle (about
+    3¢, 11-18 log) and screen 38's evidence that the gap lives in books nobody trades still stand.
