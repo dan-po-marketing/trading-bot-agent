@@ -1,7 +1,7 @@
 {
- "ceiling_pct": 50,
- "target_pct": 40,
+ "ceiling_pct": 100,
+ "marks_pct": [50, 75, 90],
  "usd_per_weekly_pct": 4.54,
  "calibrated": "2026-10-20 (v1): one operator run cost $4.54 notional while the weekly all-models meter moved 57% -> 58%, so $4.54 is about 1% of the week. Recalibrate when the lab has its own runs.",
- "ceiling_note": "Daniel 2026-11-18: up to half the weekly limit, spent as an investor (charter, Budget)"
+ "ceiling_note": "Daniel 2026-12-01: «Лимиты отслеживай, но сними любые ограничения». No ceiling below the subscription's own weekly limit (100). The tick warns Daniel's phone when the lab's 7-day spend passes each mark in marks_pct; the marks stop nothing. Before: 50 (Daniel 2026-11-18), and 30 for screens."
 }
