@@ -420,6 +420,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - Disclosure: the gate-5 control (screen 26's rule on re-downloaded data) gave 722 fills and +$275.55, against
     screen 26's 721 and +$325.55; one tape row or midpoint point changed between downloads 10 hours apart.
 
+- **Dev screen, family E, 2026-11-30 (strategy 44): the YES premium on Kalshi, NO bought at the real ask on cheap YES
+  contracts. NO: Kalshi's midpoints were fair, and a taker pays about 2¢ a dollar to trade.**
+  - Director, slot-free run, screen S = 28 (bar t ≥ 2.58), the first screen on Kalshi since it became a charter venue
+    (`screens/2026-11-30-kalshi-yes-premium/`).
+  - **The rule:** at the first full hour from 24 h to 6 h before each market's expected expiration (all categories but
+    crypto, financials, commodities and parlays), buy 5 NO contracts at 1 − YES bid when that is 85-98¢ and the YES
+    spread ≤ 5¢; Kalshi's taker fee rounded up to the cent; held to settlement.
+  - **Result:** 54,438 positions in 16,644 events over 23 days: NO won 91.1% at a 92.5¢ mean ask, −2.09% a dollar
+    (t −10.5 by date), stress −3.1%; at the midpoint with no fee +0.12% (t 0.58).
+  - **Lessons:**
+    - **Published asymmetries are averages over past years and other prices.** Becker's 72.1M trades (NO beat YES at
+      69 of 99 levels) and Bürgi et al.'s favourite-longshot bias did not show at November 2026 midpoints, after
+      professional market makers arrived (Becker's own data: takers won before the 2024 election, makers after).
+    - **On Kalshi the cost of crossing is the whole story:** 1¢ spreads lost −0.8% a dollar, 2-3¢ −1.7%, 4-5¢ −3.1%,
+      and YES at its ask on the same markets lost −20.8%. Five real-price measurements of prediction-market biases
+      (#19, #21, #29, #41, #44) now say the same: the midpoint is about fair, and a taker pays the spread.
+    - **Kalshi's volume is sports derivatives:** of 551,936 candidate markets in 22 days, 96% were sports, mostly
+      player props, spreads and totals; every other category together gave 1,476 eligible positions.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -566,6 +585,40 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
         ("Brown Bears") and school names in college football.
       - `teams` entries carry `name`, `alias`, `abbreviation` and `ordering` (home or away).
       - Kalshi uses cities for pro teams ("Golden State"), so pro games often match on the code or on one team.
+    - (director, 2026-11-30, `screens/2026-11-30-kalshi-catalog/probe*.py`, `screens/2026-11-30-kalshi-yes-premium/`)
+      **The whole exchange:**
+      - **Catalogue:** `/series` lists 17,252 series with `category`, `fee_type` and `fee_multiplier` (nearly all
+        `quadratic`, multiplier 1; about 160 `quadratic_with_maker_fees`, a few 0.5 or 0). Categories: Sports 4,341,
+        Elections 2,680, Entertainment 2,662, Politics 2,651, Financials 1,608, Economics 933, Climate and Weather 550,
+        Mentions 502, Science and Technology 405, Crypto 306, and smaller ones. Market rows carry no series ticker; the
+        event ticker's first part is it.
+      - **Parlays flood every listing:** `KXMVECROSSCATEGORY` alone settled 366,177 markets in one week. `mve_filter=exclude`
+        removes them from `/markets` and `/events`. Without parlays about 100,000 markets a day still settle, mostly
+        15-minute crypto, commodity and currency markets; sports settled about 25,000 a day in late November, all
+        other categories together a few thousand.
+      - **The read budget binds, not latency:** the market listing sustained about 4 requests a second in all; more drew
+        HTTP 429 (it costs more than the default 10 of the basic tier's 200 tokens a second). Listing 15,000 series one
+        by one would take about an hour, mostly empty answers. The exchange-wide listing in 6-hour slices of close
+        time (`status=settled&mve_filter=exclude&min_close_ts&max_close_ts`, pages of 1,000) covered 25 days in about
+        25 minutes; `/events` gave 189 pages (37,659 events, one day) in 45 s, with `category` and `series_ticker` on
+        each event.
+      - **Batch candles:** `GET /markets/candlesticks?market_tickers=<up to 100>&start_ts&end_ts&period_interval=60`
+        (at most 10,000 periods a request, never truncated) also ran at about 4 a second. Hourly candles exist in
+        hours without trades (quote changes), so the last candle at or before T is the standing quote.
+      - **Timing:** `expected_expiration_time` is about the game's end for sports; `close_time` is the actual close.
+        Player props open about 20 h before expiration (NBA points ladders: about 53 markets a game), tennis about
+        15-22 h, e-soccer 5.6 h; daily highs open about 53 h before and close 14 h before expiration.
+      - **Spreads 24 h before expiration** (probe 3, 100 markets a series): NBA games 1¢, NFL props 1-2¢, first
+        touchdown 1¢, weather highs 3¢, CS2 6¢, college basketball spreads 7.5¢ and totals 17¢.
+      - **Historical cutoff** on 11-30: markets settled before 2026-10-01 are only under `/historical/...`.
+      - **Role limits seen again:** `git commit` and `pkill` ask for approval, so a background `--run` cannot be
+        stopped; it ends on its own or at the 20-minute limit. Breaking out of a `ThreadPoolExecutor.map` loop cancels
+        the queued tasks (only those running finish), which makes a time check inside the loop a clean stop; a phase
+        without one (the first listing shard) was killed at 20 minutes.
+      - **Cost of a full-exchange screen:** 551,936 candidate markets in 60,539 events and 1,498 series (22 days of
+        expirations, crypto, financials, commodities and parlays excluded) needed 100 listing slices and 5,520 batch
+        candle requests, about 45 minutes of downloads in two processes. Size such a screen to finish inside one role
+        run (2 hours), or keep its downloads under the screen folder so the next run can resume.
 - **Resumable screens** (director, 2026-11-25, `screens/2026-11-25-nothing-happens-v2/screen.py`). The git-ignored
   cache dies with the runner, so a run cut by the 5-hour limit lost screen 15's first attempt and its proof of order.
   - Write every download compressed under the screen's own folder (`work/`), in atomic batch files.
