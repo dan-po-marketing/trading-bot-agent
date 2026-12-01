@@ -439,6 +439,28 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Kalshi's volume is sports derivatives:** of 551,936 candidate markets in 22 days, 96% were sports, mostly
       player props, spreads and totals; every other category together gave 1,476 eligible positions.
 
+- **Lab review, 2026-12-01 (Claude Fable 5.2; Grok 4.7 and Gemini 4 Neon first as blind reviewers, then as critics of the merged proposals): no money idea survived both rounds; five changes to how the lab works did.** Full text: `knowledge/reviews/2026-12-01-review.md`. What to do next: `reports/lead-20261201.md`.
+  - **Why nothing passed, by weight:**
+    - **No gain survives at a price a taker pays.** Of the 12 rows labelled "costs", fees and spread ate 4 (19, 29, 31, 36), adverse selection against a maker ate 3 at zero fee (32, 42, 43), 2 were real and tiny (27, 33), 1 was a gain not told from luck (28), and 2 had no verdict or no pre-cost number (7, 37).
+    - **The funnel could not say yes.** A 42-day stage confirms only a yearly Sharpe ratio above 8.4, a 21-day stage 11.9 (rule 5 below). For the 20 screens with enough numbers, the median power to see a true +5% a month was 10%.
+    - **The rising screen bar is not the brake.** √(2 ln S) changed one verdict of 27 (strategy 41).
+  - **Changed on 2026-12-01:**
+    - a stage lasts 21 to 180 days, set by its power arithmetic (charter, "Scale");
+    - paper fills at recorded executable quotes, with the fill one snapshot after the decision (charter, "Funnel");
+    - a screen is frozen by the harness before its data run, and the harness computes its verdict (`screens/README.md`);
+    - a 24/7 record of Polymarket order books (`lab/books.py`);
+    - a dated answer on 2027-07-01, after which no rule may be loosened (charter, "When the lab ends");
+    - reason class `small` added; rows 27 and 33 moved to it, rows 28, 32, 37 and 43 to `no_answer`.
+  - **Considered and dropped after critique:**
+    - counting history toward the luck test;
+    - a real-money micro-probe;
+    - a sweep of many cells with one model forecast each;
+    - a quota of live slots, and a larger screen budget.
+    - Lowering the +5% bar stayed disputed (one critic for +2-2.5%, one against) and was not done: no row died of that bar alone, and 27 and 33 fail even +1% at stress costs.
+  - **One pattern borrowed from pi-autoresearch 2.0** (an experiment loop for coding agents; its 2.0 release moved "measure, choose keep or discard, log" from the model into one tool call with a fixed rule, and reported about 40% lower cost per experiment and zero run-to-log mismatches): the model proposes, the harness measures and decides.
+    - Its loop itself is the wrong tool for strategy search. Keep-if-better on a backtest number fits noise, and the lab's history has no executable prices to climb on.
+    - It fits targets with a fast, honest number: the speed of a screen's downloads, the size of the recorded data, the tokens of a role run.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -456,6 +478,9 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 10. **Survivorship.** Today's liquid coins, and delisted perps missing from the API, bias results. State the direction of the bias.
 11. **80/20.** The fastest honest answer came from cheap, cached, compute-only tests (minutes, zero tokens), not from live loops or agent swarms.
 12. **Filter only on what was known at entry.** Final volume, final liquidity and "resolved cleanly" all look ahead. Upsets attract volume, so a final-volume filter over-samples upsets and makes favourites look worse (item 11). A bias called "conservative" protects only one verdict, so say which one.
+13. **The harness freezes, the harness judges** (2026-12-01). The model writes the protocol, the gates and the code. A harness command commits them before any data run, refuses changed files, and turns the numbers into the verdict by the frozen gates. A model that reads its own numbers and names the verdict drifts: 14 of 43 labels did not match their primary records.
+14. **A quote, not a midpoint** (2026-12-01). On thin books, price every fill from a recorded ask or bid with its size, decided on one snapshot and filled on the next. Ten screens found a gain at the midpoint that was gone at the ask. History rarely holds quotes, so record them forward before an idea needs them.
+15. **Power sets the stage length, and a date ends rule changes** (2026-12-01). Units needed = ((bar + 0.84) × sd ÷ mean)² at stress costs; an idea that cannot reach that in 180 days is not registered. When rules change after results, write down the date on which the answer under the new rules is recorded, and loosen nothing after it.
 
 ## Ops and cost rules (GitHub Actions, Mac, Claude Code)
 

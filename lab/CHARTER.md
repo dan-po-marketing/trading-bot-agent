@@ -1,6 +1,6 @@
 # Lab charter
 
-Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2). On 2026-11-23 he added when the lab ends ("When the lab ends") and back-to-back screens ("Funnel"). On 2026-11-30 he added Kalshi to the venues an experiment may trade ("Funnel", condition 1).
+Daniel set the mission on 2026-11-18, in Russian; this is a translation. Only Daniel changes this file. The same evening he raised the budget and asked that it be spent as an investor would ("Budget" below). On 2026-11-22 he accepted an outside review (Gemini Neon): the "3-5 experiments" target in the quote below is dropped, registration needs the three conditions under "Funnel", and data fetched from his Mac are allowed (hard rule 2). On 2026-11-23 he added when the lab ends ("When the lab ends") and back-to-back screens ("Funnel"). On 2026-11-30 he added Kalshi to the venues an experiment may trade ("Funnel", condition 1). On 2026-12-01, after a review of the lab's first 43 ideas (`knowledge/reviews/2026-12-01-review.md`), he told the Claude session that wrote it: «реализуй то что считаешь нужным. Ты ведешь проект» (implement what you find necessary; you lead the project). Acting on that, the session changed the stage length ("Scale"), added frozen screens and the executable-price rule ("Funnel"), allowed the order-book recorder (hard rule 2), and added the dated answer ("When the lab ends"). No pass condition was loosened. The same day he removed the budget ceilings: «Лимиты отслеживай, но сними любые ограничения» ("Budget").
 
 > Start from a clean slate. Build the process, decide when the observer steps in, measure the results. Run at least 3-5 experiments in parallel, but add them one at a time. No limits on ideas: adapt, test different ideas, go outside the frame. Estimate the probabilities of where to go, and change the paradigm when needed, instead of only tuning one idea locally.
 
@@ -15,6 +15,7 @@ Can Claude, running this lab on its own, find a way to make money on markets tha
    - By default the data must be reachable from GitHub's US runners. The list of reachable sources is in `knowledge/LEARNINGS.md`, "Ops".
    - Where the runners are blocked (Binance `fapi` 451, Bybit 403), keyless public data fetched from Daniel's Mac are allowed: GET requests only, no keys, no accounts. Still paper only.
    - The Mac fetcher is planned in `reports/proposal-mac-fetch-20261122.md`. Until it is built and running, no experiment may depend on it.
+   - The lab's order-book recorder (added 2026-12-01; `cloud/bookrec/`, a Cloudflare Worker in Daniel's account) reads the same public keyless endpoints every 5 minutes and stores what it saw. Its record, read with `lab/books.py`, counts as public keyless data. It runs forward only, from the day a set of markets is added. Still paper only.
 3. **Pre-register before data.**
    - Each experiment's `protocol.md` and its other frozen files are hashed when it is registered (`lab/tick.py --register`).
    - Changing a frozen file voids the experiment.
@@ -37,7 +38,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 
 ## Funnel and early stops
 **Forward time is the scarce resource.**
-- A slot holds one experiment for up to 21 days.
+- A slot holds one experiment for one stage: 21 to 180 days ("Scale", Length).
 - Tokens are plentiful.
 - So history screens ideas before they get a slot:
   - **Development screen.** When an idea can be replayed honestly on point-in-time history (prices, funding, resolved markets; never LLM judgment on pre-cutoff data), the director replays it first, at zero tokens.
@@ -48,11 +49,19 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - **An empty slot is fine.** Neither the number of live experiments nor the chance that one passes is a reason to register.
   - Ideas that fail the screen get a "dev-dead" row in `knowledge/strategies.md` and never get a slot.
   - A development result never counts toward the bar.
-  - **Screens run back to back** (Daniel, 2026-11-23). Development screens do not hold a slot. The director runs them back to back: when a screen reaches its verdict, it starts the next-ranked candidate from the map, within the budget ceiling.
-    - Screens spend at most 30% of the weekly limit over any 7 days.
+  - **Screens run back to back** (Daniel, 2026-11-23). Development screens do not hold a slot. The director runs them back to back: when a screen reaches its verdict, it starts the next-ranked candidate from the map.
+    - Screens have no spend ceiling since 2026-12-01 (it was 30% of the weekly limit). Two screen runs start at least 6 hours apart.
     - A screen passes only at t ≥ max(2, √(2 ln S)), where S is the number of screens run so far (`lab/tick.py --status` shows S and the bar).
     - Each screen names a mechanism not yet in `knowledge/strategies.md`, or a revive condition that now holds.
     - The three registration conditions for live experiments do not change.
+    - **Frozen before the data run** (added 2026-12-01). `lab/tick.py --freeze-screen` commits the screen's `PROTOCOL.md`, its gates (`gates.json`) and its scripts before any of them reads a price, a trade or an outcome; `--run screens` refuses an unfrozen or changed file. Coverage probes (`probe*.py`: counts, rules text, listing times) may run before the freeze.
+    - **The harness gives the verdict** (added 2026-12-01). `lab/tick.py --screen-verdict` computes it from the frozen gates and the numbers the screen wrote. That `VERDICT.json` is the primary record: no report, row or page states another verdict or another cause.
+    - **Small samples** (added 2026-12-01). A screen with fewer than 30 independent units is void. A screen that passes on fewer than 50 registers nothing until the same frozen protocol passes again on data it has not used.
+- **Paper fills at executable prices** (added 2026-12-01). Ten screens found a gain at the midpoint that was gone at the price a taker pays. So in every experiment registered from 2026-12-01:
+  - each paper fill is priced from a quote that could be traded at the decision time: a recorded bid or ask, walked for the whole stake. A midpoint or a last price is allowed only when the protocol adds a cost at least as large as the spread measured at that stake size at decision times, and cites the measurement;
+  - on recorded order books the decision uses one snapshot and the fill uses the next one, at least one recording step later: the quote must survive until an order could arrive;
+  - a position's stake never exceeds the size recorded at its price;
+  - a resting order assumed filled (a paper maker) does not qualify.
 - **Early stop.** Every protocol states two rules that `metrics()` checks at each weekly checkpoint:
   - **Early pass (flag `early_pass`):** all four pass conditions hold, with the luck bar raised by 1.0. The experiment then moves to confirming at once.
   - **Futility (flag `futile`):** a mechanical test shows the money bar is out of reach by the end date. The experiment is then killed.
@@ -64,10 +73,18 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
 - Add **one at a time**: the director registers at most one new experiment per run, and at most one a day. The last one must have completed one tick without error before the next is added.
 - **Paradigm diversity.** At most 2 active experiments may come from the same family in `knowledge/map.md`.
 - **Pivot rule.** After two experiments in a row from one family die, that family's P must be revised down in the map, and the next experiment must come from another family.
-- **Length.** Each stage lasts 21 days of forward data by default. A protocol may set up to 42 days, but only when its power calculation, written at registration, needs that.
+- **Length** (changed 2026-12-01; it was 21 days, 42 at most). A stage lasts as long as its power calculation needs: at least 21 days of forward data, at most 180.
+  - The protocol's Power section shows the arithmetic before registration: the independent units the stage will hold, and the mean and standard deviation of one unit's result at stress costs. Both come from the screen, or from a recorded measurement when the idea cannot be replayed.
+  - The stage must hold at least ((luck bar + 0.84) × standard deviation ÷ mean)² units. That gives an 80% chance to reach the luck bar if the effect is real.
+  - An idea that needs more than 180 days fails registration condition 3.
+  - Why: a 42-day stage can confirm only a strategy with a yearly Sharpe ratio above 8 (`knowledge/reviews/2026-12-01-review.md`, section 4.1).
+  - Only forward data count, as before. A confirming stage has the same length as the first.
 
 ## Budget: spend it as an investor
-- **Ceiling:** at most **50% of the weekly all-models limit** over any rolling 7 days (Daniel, 2026-11-18). `lab/tick.py` enforces it from measured run costs (`lab/state/usage.jsonl`, `lab/state/budget.json`). LLM calls made inside experiments count too.
+- **No ceiling** (Daniel, 2026-12-01: «Лимиты отслеживай, но сними любые ограничения», "track the limits, but remove every restriction"). Until then the lab stopped at 50% of the weekly all-models limit over 7 days, and its screens at 30%. Now the only limits are the subscription's own: the weekly limit and the 5-hour limit.
+  - `lab/tick.py` still measures every run's cost (`lab/state/usage.jsonl`, `lab/state/budget.json`). LLM calls made inside experiments count too.
+  - It tells Daniel's phone when the lab's 7-day spend passes 50%, 75% and 90% of the weekly limit. These marks inform; they stop nothing.
+  - A role run that hits a subscription limit fails, and the lab retries that role 3 hours later.
 - **For information only,** the daily digest shows the chance that at least one live experiment passes: 1 − Π(1 − p) over the live experiments' prior probabilities `p` (recorded at registration with `--p`). It is not a goal and never a reason to register.
 - **Spend where tokens can produce an experiment that meets the three registration conditions, or bring a live one to its verdict sooner.**
   - **Yes:**
@@ -83,7 +100,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - computes its metrics;
   - checks integrity;
   - decides whether the observer or the director is due;
-  - enforces the budget;
+  - measures the spend and reports it (no ceiling since 2026-12-01);
   - sends the daily digest.
 - **Observer** (`lab/observer.md`, Opus): judges experiments against their own protocols, and the lab as a whole. It steps in when one of these fires (see `lab/tick.py`, `due_roles`):
   - an experiment's checkpoint date arrives;
@@ -93,7 +110,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +5%
   - the weekly lab review comes due.
 - **Director** (`lab/director.md`, Opus): keeps the research map, chooses and builds the next experiment, and repairs broken ones. It steps in when one of these fires:
   - no experiment is live, and the gaps under "Scale" have passed;
-  - the next screen is due ("Funnel": the last screen has its verdict and the screens' 30% cap allows);
+  - the next screen is due ("Funnel": the last screen has its verdict and 6 hours have passed since the last screen run);
   - an experiment has failed 3 ticks in a row;
   - the observer asks;
   - the weekly map review comes due.
@@ -106,11 +123,18 @@ Daniel, 2026-11-23: the lab runs until it is objectively clear that current mode
   3. **Search.** Four weekly map reviews in a row added no family with P ≥ 2%, and no revive condition that costs under 5% of the weekly limit is left untried.
 - The observer reports the end test at every weekly review. When all three hold, it writes the conclusion with the number of ideas in each reason class. The lab stops only after Daniel confirms.
 - A new model generation reopens the families where the model's judgment is the edge.
+- **Dated answer** (added 2026-12-01). Changing the rules is itself a way to fit the result, so the rules as changed on 2026-12-01 get one fixed date. At its first weekly review on or after **2027-07-01**, the observer writes the lab's answer to the charter's question as it stands that day, from `lab/registry.json` alone:
+  - **yes:** at least one experiment is a deployable candidate;
+  - **open:** none is, but at least one experiment has passed its first stage;
+  - **no so far:** anything else.
+  - The observer puts the answer first in its summary for Daniel's phone, with four counts: screens run (`lab/tick.py --status`), experiments registered, stages finished, passes.
+  - The lab keeps running unless Daniel stops it; the end test above still decides the end.
+  - From that day no pass condition, bar or stage rule may be loosened again. Only Daniel can reopen that.
 
 ## Reporting
 - Daniel reads on his phone, in Russian, through ntfy:
   - a daily digest at zero tokens;
   - a short summary after every observer or director run;
-  - `[WARN]` at priority 4 for failures, integrity breaks and budget ceilings;
+  - `[WARN]` at priority 4 for failures, integrity breaks and the spend marks (50%, 75% and 90% of the weekly limit);
   - priority 5 for a deployable candidate.
 - Never ask Daniel to click anything.
