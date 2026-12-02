@@ -13,5 +13,6 @@
  "slot_cooldown_until": "2026-12-02T00:08:03Z",
  "screen_next_after": "2026-11-30T00:41:35Z",
  "director_backoff_until": "2026-11-25T19:44:41Z",
- "observer_fails": 0
+ "observer_fails": 0,
+ "spend_marks": {}
 }
