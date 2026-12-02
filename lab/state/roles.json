@@ -6,7 +6,9 @@
  },
  "last_digest_day": "2026-12-01",
  "requests": {
-  "director": [],
+  "director": [
+   "Lead directive: read reports/lead-20261201.md and screens/README.md first. Do its 'Next' item 1 in this run: freeze the measurement of strategy 41 at the recorded ask before opening any file under lab/bookdata/. The charter and your role file changed on 2026-12-01."
+  ],
   "observer": []
  },
  "director_fails": 0,
