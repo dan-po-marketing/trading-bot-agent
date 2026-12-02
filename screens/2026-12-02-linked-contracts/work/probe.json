@@ -1,0 +1,1471 @@
+{
+ "window_close_ts": [
+  1795998487,
+  1796084887
+ ],
+ "settled_markets": 109066,
+ "strike_types": {
+  "structured": 5037,
+  "custom": 3729,
+  "greater": 64490,
+  "greater_or_equal": 6609,
+  "less": 295,
+  "between": 28812,
+  "null": 93,
+  "less_or_equal": 1
+ },
+ "ladder_series": {
+  "KXNHLGOAL": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 129
+  },
+  "KXNCAAWBSPREAD": {
+   "category": "Sports",
+   "events": 5,
+   "markets": 68
+  },
+  "KXNCAAWBTOTAL": {
+   "category": "Sports",
+   "events": 5,
+   "markets": 81
+  },
+  "KXXRPD": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 1765
+  },
+  "KXWTIMAX": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 30
+  },
+  "KXWTIH": {
+   "category": "Commodities",
+   "events": 24,
+   "markets": 1533
+  },
+  "KXTEMPNYCHS": {
+   "category": "Climate and Weather",
+   "events": 23,
+   "markets": 230
+  },
+  "KXTEMPMIAH": {
+   "category": "Climate and Weather",
+   "events": 24,
+   "markets": 240
+  },
+  "KXTEMPLAXHS": {
+   "category": "Climate and Weather",
+   "events": 24,
+   "markets": 240
+  },
+  "KXTEMPCHIHS": {
+   "category": "Climate and Weather",
+   "events": 24,
+   "markets": 240
+  },
+  "KXSOLD": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 6975
+  },
+  "KXSILVERH": {
+   "category": "Commodities",
+   "events": 22,
+   "markets": 944
+  },
+  "KXPLATINUMH": {
+   "category": "Commodities",
+   "events": 23,
+   "markets": 2464
+  },
+  "KXPALLADIUMH": {
+   "category": "Commodities",
+   "events": 23,
+   "markets": 1703
+  },
+  "KXHYPED": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 6940
+  },
+  "KXGOLDH": {
+   "category": "Commodities",
+   "events": 22,
+   "markets": 1198
+  },
+  "KXETHD": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 6940
+  },
+  "KXBTCD": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 4404
+  },
+  "KXBNBD": {
+   "category": "Crypto",
+   "events": 24,
+   "markets": 1765
+  },
+  "KXBIGGESTQUAKEMONTH": {
+   "category": "Climate and Weather",
+   "events": 1,
+   "markets": 9
+  },
+  "KXSKEXPYOY": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 9
+  },
+  "KXHUANGNW": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 5
+  },
+  "KXSPACEXCOUNT": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 2
+  },
+  "KXMIDTERMVOTETURN": {
+   "category": "Elections",
+   "events": 21,
+   "markets": 232
+  },
+  "KXMIDTERMMOV": {
+   "category": "Elections",
+   "events": 22,
+   "markets": 212
+  },
+  "KXVOTEGENERAL": {
+   "category": "Elections",
+   "events": 42,
+   "markets": 381
+  },
+  "KXVOTECOUNTY": {
+   "category": "Elections",
+   "events": 3,
+   "markets": 32
+  },
+  "KXECULPTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 8
+  },
+  "KXECULPSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXLIGAPORTUGALTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 14
+  },
+  "KXLIGAPORTUGALSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 11
+  },
+  "KXTRUMPNOMNUM": {
+   "category": "Politics",
+   "events": 1,
+   "markets": 3
+  },
+  "KXFIBASPREAD": {
+   "category": "Sports",
+   "events": 8,
+   "markets": 64
+  },
+  "KXFIBATOTAL": {
+   "category": "Sports",
+   "events": 8,
+   "markets": 72
+  },
+  "KXUSDNOKAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDMXNAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDJPYAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDINRAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDCHFAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDCADAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXUSDBRLAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXTTFMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXSILVERMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXSILVERD": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXNZDUSDAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXNATGASMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXGOLDMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXGOLDD": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KXGBPUSDAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXCOPPERMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 50
+  },
+  "KXCOPPERD": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 50
+  },
+  "KXBRENTMON": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 30
+  },
+  "KXBRENTD": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 20
+  },
+  "KXAUDUSDAD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KXTTFD": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 40
+  },
+  "KX7YRRATEH": {
+   "category": "Financials",
+   "events": 14,
+   "markets": 410
+  },
+  "KX5YRRATEH": {
+   "category": "Financials",
+   "events": 14,
+   "markets": 430
+  },
+  "KX30YRRATEH": {
+   "category": "Financials",
+   "events": 14,
+   "markets": 290
+  },
+  "KX2YRRATEH": {
+   "category": "Financials",
+   "events": 14,
+   "markets": 410
+  },
+  "KX10YRRATEH": {
+   "category": "Financials",
+   "events": 14,
+   "markets": 350
+  },
+  "KXLALIGASPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXLALIGATOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXLALIGAGOAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 35
+  },
+  "KXLALIGATEAMTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXLALIGATCORNERS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 2
+  },
+  "KXLALIGA2HTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 3
+  },
+  "KXLALIGACORNERS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXSERIEAGOAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 82
+  },
+  "KXSERIECSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXSERIECTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 14
+  },
+  "KXSERIEA2HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 6
+  },
+  "KXSERIEATOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 16
+  },
+  "KXSERIEASPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 11
+  },
+  "KXSERIEATEAMTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 17
+  },
+  "KXSERIEBSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXSERIEBTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXLALIGA2SPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXLALIGA2TOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXLIGAPORTUGAL1HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 6
+  },
+  "KXNASDAQ100U": {
+   "category": "Financials",
+   "events": 7,
+   "markets": 2800
+  },
+  "KXNASDAQ100MINMON": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNASDAQ100MAXMON": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 24
+  },
+  "KXINXU": {
+   "category": "Financials",
+   "events": 7,
+   "markets": 630
+  },
+  "KXINXMINMON": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 23
+  },
+  "KXINXMAXMON": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 31
+  },
+  "KXUSDMXNAH": {
+   "category": "Financials",
+   "events": 8,
+   "markets": 160
+  },
+  "KXDJI": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 37
+  },
+  "KXNHLTEAMTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 18
+  },
+  "KXNHL3PTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXLALIGA1HTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 3
+  },
+  "KXNHLSAVE": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 4
+  },
+  "KXNHLPTS": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 78
+  },
+  "KXNHLAST": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 58
+  },
+  "KXNHLTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 20
+  },
+  "KXNHLSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 16
+  },
+  "KXSERIEA1HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 6
+  },
+  "KXUST7AM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST7AD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST5AM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST5AD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 25
+  },
+  "KXUST30AM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST30AD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST2AM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KXUST2AD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 25
+  },
+  "KXUST10AM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 35
+  },
+  "KXUST10AD": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 25
+  },
+  "KX7YRDIRLM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 15
+  },
+  "KX7YRDIRHM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 20
+  },
+  "KX5YRDIRLM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 14
+  },
+  "KX5YRDIRHM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 17
+  },
+  "KX2YRDIRLM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 29
+  },
+  "KX2YRDIRHM": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 9
+  },
+  "KXTGAW": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 11
+  },
+  "KXSUPERLIGTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 13
+  },
+  "KXSUPERLIGSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 8
+  },
+  "KXDENSUPERLIGATOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXDENSUPERLIGASPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXROML1TOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXROML1SPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXELITESERIENTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXELITESERIENSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXLIGAPORTUGAL2TOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXLIGAPORTUGAL2SPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXEKSTRAKLASATOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXEKSTRAKLASASPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXISRPLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXISRPLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXNHL2PTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXNHL2PSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 3
+  },
+  "KXWTI": {
+   "category": "Commodities",
+   "events": 1,
+   "markets": 30
+  },
+  "KXCZEFNLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXCZEFNLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXNHL1PTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXNHL1PSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 3
+  },
+  "KXISRNLSPREAD": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 16
+  },
+  "KXISRNLTOTAL": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 23
+  },
+  "KXNCAAMBTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 107
+  },
+  "KXNCAAMBSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXUKRPLTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 12
+  },
+  "KXUKRPLSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXNCAAFSECWINS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXNCAAFBIGTENWINS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXNCAAFBIG12WINS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 2
+  },
+  "KXNCAAFACCWINS": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 2
+  },
+  "KXUSDMXNEVENT": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 21
+  },
+  "KXAZDATACENTERS": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 2
+  },
+  "KXINDSLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXINDSLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KX2YRRATEEVENT": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 51
+  },
+  "KX10YRRATEEVENT": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 51
+  },
+  "KXEERSTEDIVTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 7
+  },
+  "KXEERSTEDIVSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXCCDELINQ": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 13
+  },
+  "KXYTVIEWSD": {
+   "category": "Entertainment",
+   "events": 7,
+   "markets": 126
+  },
+  "KXRT": {
+   "category": "Entertainment",
+   "events": 3,
+   "markets": 49
+  },
+  "KXOPENSOURCESHARE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 9
+  },
+  "KXENGNLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXENGNLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXSRBSLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXSRBSLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXUSDCADEVENT": {
+   "category": "Financials",
+   "events": 1,
+   "markets": 21
+  },
+  "KXTWEEDEDIVTOTAL": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 24
+  },
+  "KXTWEEDEDIVSPREAD": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 16
+  },
+  "KXSAPSLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXSAPSLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXBULFLTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXBULFLSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXSATRADEBAL": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 10
+  },
+  "KXTSAD": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 15
+  },
+  "KXTXERCOTPEAKD": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 19
+  },
+  "KXNFLPASSYDSPRECISE": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 6568
+  },
+  "KXLIGAMXGOAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 87
+  },
+  "KXNBAREBPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 374
+  },
+  "KXNBAPRAPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 215
+  },
+  "KXTSAW": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 21
+  },
+  "KXTOKENUSEM": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 14
+  },
+  "KXTOKENUSE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 19
+  },
+  "KXRAINSNYC": {
+   "category": "Climate and Weather",
+   "events": 1,
+   "markets": 2
+  },
+  "KXOPENSOURCESHAREOR": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 13
+  },
+  "KXOPENSHARE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 9
+  },
+  "KXGOOGSHARE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 9
+  },
+  "KXDIESELW": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 31
+  },
+  "KXDIESELMONAK": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 16
+  },
+  "KXDIESELMON": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 21
+  },
+  "KXDIESELD": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 21
+  },
+  "KXDEEPSHARE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 9
+  },
+  "KXBWAYATTENDANCEW": {
+   "category": "Entertainment",
+   "events": 1,
+   "markets": 15
+  },
+  "KXANTHSHARE": {
+   "category": "Science and Technology",
+   "events": 1,
+   "markets": 9
+  },
+  "KXAAAGASWNJ": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 20
+  },
+  "KXAAAGASW": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 21
+  },
+  "KXAAAGASMTX": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 23
+  },
+  "KXAAAGASMINM": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 6
+  },
+  "KXAAAGASMAXM": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 12
+  },
+  "KXAAAGASM": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 29
+  },
+  "KXAAAGASD": {
+   "category": "Economics",
+   "events": 1,
+   "markets": 17
+  },
+  "KXNBASTOCKPROT": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 43
+  },
+  "KXNBABLKPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 47
+  },
+  "KXLIGAMX2HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 6
+  },
+  "KXLIGAMXTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 14
+  },
+  "KXLIGAMXSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 9
+  },
+  "KXLIGAMXTEAMTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 17
+  },
+  "KXNBA3PTPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 395
+  },
+  "KXNBASTLPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 188
+  },
+  "KXNBAPRA": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 215
+  },
+  "KXNBAASTPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 255
+  },
+  "KXNFLRECPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 183
+  },
+  "KXNFLRECYDSPROT": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 345
+  },
+  "KXNFLTDPROT": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 130
+  },
+  "KXNBAPTSPROT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 337
+  },
+  "KXNBASTOCK": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 43
+  },
+  "KXNBASTL": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 188
+  },
+  "KXNBAREB": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 389
+  },
+  "KXNBABLK": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 47
+  },
+  "KXNBA3PT": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 360
+  },
+  "KXNBAAST": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 233
+  },
+  "KXNBAPTS": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 344
+  },
+  "KXNFLRRYDSPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 36
+  },
+  "KXNFLRECYDS": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 254
+  },
+  "KXNBATOTALPRECISE": {
+   "category": "Sports",
+   "events": 7,
+   "markets": 1834
+  },
+  "KXNFLTOTALPRECISE": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 608
+  },
+  "KXNFLRRYDS": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 34
+  },
+  "KXNFLREC": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 137
+  },
+  "KXNFLPASSTDSPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 22
+  },
+  "KXNFLPASSTDS": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 22
+  },
+  "KXNBATOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 178
+  },
+  "KXNBATEAMTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 240
+  },
+  "KXNBASPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 202
+  },
+  "KXNBA4QTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNBA4QSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNBA2HTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 114
+  },
+  "KXNBA2HSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 114
+  },
+  "KXNFLRSHYDSPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 184
+  },
+  "KXNFLPASSINTPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 12
+  },
+  "KXNFLPASSYDSPROT": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 50
+  },
+  "KXNFLRSHYDS": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 130
+  },
+  "KXNFLTD": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 129
+  },
+  "KXNFLRSHATT": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 24
+  },
+  "KXNFLFFPTS": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 31
+  },
+  "KXNFLPASSINT": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXNFLPASSCOMP": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXNFLPASSATT": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXNFLLONGRSH": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 12
+  },
+  "KXNFLPASSYDS": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 51
+  },
+  "KXNFLLONGREC": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 21
+  },
+  "KXNFL4QTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 20
+  },
+  "KXNFL4QSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 24
+  },
+  "KXNFL2HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 27
+  },
+  "KXNFL2HSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 36
+  },
+  "KXNFLTEAMYDS": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 20
+  },
+  "KXNFLTEAMSACK": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 20
+  },
+  "KXNFLTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 36
+  },
+  "KXNFLBOTH": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 7
+  },
+  "KXNFLTEAMTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 45
+  },
+  "KXNFLSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 54
+  },
+  "KXNFLFG": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 13
+  },
+  "KXNBA3QTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNBA3QSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNFL3QTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNFL3QSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 13
+  },
+  "KXLIGAMX1HTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 6
+  },
+  "KXNFLRSHYDSPRECISE": {
+   "category": "Sports",
+   "events": 5,
+   "markets": 2520
+  },
+  "KXNBA2QTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNBA2QSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 78
+  },
+  "KXNBA1HTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 114
+  },
+  "KXNBA1HTEAMTOTAL": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 132
+  },
+  "KXNBA1HSPREAD": {
+   "category": "Sports",
+   "events": 6,
+   "markets": 114
+  },
+  "KXBIGGESTQUAKE": {
+   "category": "Climate and Weather",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNFL2QTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNFL2QSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNFL1HTEAMTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 24
+  },
+  "KXNFL1HTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 13
+  },
+  "KXNFL1HSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 15
+  },
+  "KXNBA1QTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 26
+  },
+  "KXNBA1QSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 26
+  },
+  "KXNFLRECYDSPRECISE": {
+   "category": "Sports",
+   "events": 3,
+   "markets": 1512
+  },
+  "KXNFL1QTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 10
+  },
+  "KXNFL1QSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 10
+  },
+  "KXCHLLDPSPREAD": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 19
+  },
+  "KXCHLLDPTOTAL": {
+   "category": "Sports",
+   "events": 4,
+   "markets": 25
+  },
+  "KXDIMAYORSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXDIMAYORTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXARGPREMDIVTOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 6
+  },
+  "KXARGPREMDIVSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 5
+  },
+  "KXAPFDDHSPREAD": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 10
+  },
+  "KXAPFDDHTOTAL": {
+   "category": "Sports",
+   "events": 2,
+   "markets": 11
+  },
+  "KXNHL3PSPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 3
+  },
+  "KXVENFUTVETOTAL": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  },
+  "KXVENFUTVESPREAD": {
+   "category": "Sports",
+   "events": 1,
+   "markets": 4
+  }
+ },
+ "by_category": {
+  "Sports": 490,
+  "Crypto": 144,
+  "Commodities": 127,
+  "Climate and Weather": 98,
+  "Economics": 18,
+  "Financials": 128,
+  "Science and Technology": 10,
+  "Elections": 88,
+  "Politics": 1,
+  "Entertainment": 11
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "source": "screens/2026-11-28-stock-binaries/units.json.gz (186 positions, stress P&L at $25) and results.json",
+ "positions": 186,
+ "dates_with_positions": 100,
+ "check_vs_results_json": {
+  "per_usd_stress_results": 0.21794421548532666,
+  "per_usd_stress_units": 0.21794344086021503,
+  "positions_results": 186,
+  "dates_results": 100
+ },
+ "mu_position_stress_usd": 5.448586021505377,
+ "sd_position_stress_usd": 33.20775287327585,
+ "cv_position": 6.094746920064402,
+ "positions_per_date_screen25": 1.86,
+ "date_pnl_stress_mean_usd": 10.13437,
+ "date_pnl_stress_sd_usd": 47.18886982014001,
+ "rho_anova": -0.008257152377269997,
+ "rho_pairwise": 0.041720033901223454,
+ "pairs_within_dates": 135,
+ "rho_used": 0.041720033901223454,
+ "luck_bar": 2.0,
+ "z_power": 0.84,
+ "stage": {
+  "start": "2026-12-18",
+  "days": 180,
+  "nyse_trading_days": 122
+ },
+ "independent_positions_needed": 299.6042938223642,
+ "k_min_model_A": 2.622,
+ "k_min_model_B": 2.797,
+ "gate_fills_per_trading_day": 2.8,
+ "table": [
+  {
+   "k": 0.5,
+   "A_units_needed": 586.7,
+   "A_units_available": 122,
+   "B_units_needed": 242.1,
+   "B_units_available": 48.0
+  },
+  {
+   "k": 1.0,
+   "A_units_needed": 299.6,
+   "A_units_available": 122,
+   "B_units_needed": 199.4,
+   "B_units_available": 77.1
+  },
+  {
+   "k": 1.1,
+   "A_units_needed": 273.5,
+   "A_units_available": 122,
+   "B_units_needed": 192.2,
+   "B_units_available": 81.4
+  },
+  {
+   "k": 1.5,
+   "A_units_needed": 203.9,
+   "A_units_available": 122,
+   "B_units_needed": 167.3,
+   "B_units_available": 94.8
+  },
+  {
+   "k": 2.0,
+   "A_units_needed": 156.1,
+   "A_units_available": 122,
+   "B_units_needed": 142.7,
+   "B_units_available": 105.5
+  },
+  {
+   "k": 2.5,
+   "A_units_needed": 127.3,
+   "A_units_available": 122,
+   "B_units_needed": 123.8,
+   "B_units_available": 112.0
+  },
+  {
+   "k": 3.0,
+   "A_units_needed": 108.2,
+   "A_units_available": 122,
+   "B_units_needed": 108.9,
+   "B_units_available": 115.9
+  },
+  {
+   "k": 4.0,
+   "A_units_needed": 84.3,
+   "A_units_available": 122,
+   "B_units_needed": 87.6,
+   "B_units_available": 119.8
+  },
+  {
+   "k": 5.0,
+   "A_units_needed": 69.9,
+   "A_units_available": 122,
+   "B_units_needed": 73.5,
+   "B_units_available": 121.2
+  },
+  {
+   "k": 8.0,
+   "A_units_needed": 48.4,
+   "A_units_available": 122,
+   "B_units_needed": 50.9,
+   "B_units_available": 122.0
+  }
+ ]
+}

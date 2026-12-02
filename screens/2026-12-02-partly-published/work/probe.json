@@ -1,0 +1,3010 @@
+[
+ {
+  "ticker": "KXALBUMSTREAMSU",
+  "category": "Entertainment",
+  "title": "Will this album have more streams this week?",
+  "settled_events": 1036,
+  "first_close": "2026-04-11T14:00:00Z",
+  "last_close": "2026-07-18T14:00:00Z"
+ },
+ {
+  "ticker": "KXARTISTSTREAMSU",
+  "category": "Entertainment",
+  "title": "Will artist have more streams this week?",
+  "settled_events": 429,
+  "first_close": "2026-04-11T14:00:00Z",
+  "last_close": "2026-07-18T14:00:00Z"
+ },
+ {
+  "ticker": "KXARTISTSTREAMS",
+  "category": "Entertainment",
+  "title": "How many streams will artist have this week?",
+  "settled_events": 429,
+  "first_close": "2026-04-11T00:00:00Z",
+  "last_close": "2026-07-18T14:00:00Z"
+ },
+ {
+  "ticker": "KXTSAW",
+  "category": "Economics",
+  "title": "TSA check-ins this week",
+  "settled_events": 281,
+  "first_close": "2021-07-18T23:00:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXBBCHARTPOSITIONALBUM",
+  "category": "Entertainment",
+  "title": "What position will song/album be on the Billboard chart?",
+  "settled_events": 274,
+  "first_close": "2026-04-13T03:59:00Z",
+  "last_close": "2026-09-21T03:59:00Z"
+ },
+ {
+  "ticker": "KXAPRPOTUS",
+  "category": "Politics",
+  "title": "President RCP approval rating this week",
+  "settled_events": 266,
+  "first_close": "2021-10-15T20:00:00Z",
+  "last_close": "2026-11-27T16:00:00Z"
+ },
+ {
+  "ticker": "KXYTVIEWSW",
+  "category": "Entertainment",
+  "title": "Highest daily view count this week",
+  "settled_events": 238,
+  "first_close": "2026-08-04T01:42:05Z",
+  "last_close": "2026-12-01T15:00:00Z"
+ },
+ {
+  "ticker": "KXBBCHARTPOSITIONSONG",
+  "category": "Entertainment",
+  "title": "What position will song/album be on the Billboard chart?",
+  "settled_events": 224,
+  "first_close": "2026-04-13T03:59:00Z",
+  "last_close": "2026-09-21T03:59:00Z"
+ },
+ {
+  "ticker": "KXTOPSONG",
+  "category": "Entertainment",
+  "title": "Billboard Hot 100 #1",
+  "settled_events": 181,
+  "first_close": "2023-06-05T03:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXTNOTEW",
+  "category": "Financials",
+  "title": "Treasury 10Y weekly yield",
+  "settled_events": 170,
+  "first_close": "2023-02-17T20:25:00Z",
+  "last_close": "2026-06-26T19:25:00Z"
+ },
+ {
+  "ticker": "KXWTIW",
+  "category": "Commodities",
+  "title": "WTI oil weekly range",
+  "settled_events": 170,
+  "first_close": "2022-09-30T18:30:00Z",
+  "last_close": "2026-11-27T19:30:00Z"
+ },
+ {
+  "ticker": "KXAAAGASW",
+  "category": "Economics",
+  "title": "US gas price up",
+  "settled_events": 147,
+  "first_close": "2023-10-09T13:55:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KX538APPROVE",
+  "category": "Politics",
+  "title": "President 538 approval rating this week",
+  "settled_events": 143,
+  "first_close": "2022-05-05T03:59:00Z",
+  "last_close": "2025-03-06T04:59:00Z"
+ },
+ {
+  "ticker": "KXFRM",
+  "category": "Economics",
+  "title": "Mortgage 30-yr rate this week",
+  "settled_events": 132,
+  "first_close": "2021-07-29T19:00:00Z",
+  "last_close": "2024-02-22T16:55:00Z"
+ },
+ {
+  "ticker": "KXGAS",
+  "category": "Economics",
+  "title": "Gas weekly",
+  "settled_events": 109,
+  "first_close": "2021-08-02T21:00:00Z",
+  "last_close": "2023-09-18T20:59:00Z"
+ },
+ {
+  "ticker": "KXALBUMEQUIV",
+  "category": "Entertainment",
+  "title": "How many album equivalent will album sell",
+  "settled_events": 106,
+  "first_close": "2026-05-03T14:00:00Z",
+  "last_close": "2026-11-29T15:00:00Z"
+ },
+ {
+  "ticker": "KXTOPALBUM",
+  "category": "Entertainment",
+  "title": "Billboard Top 200 #1",
+  "settled_events": 106,
+  "first_close": "2023-08-14T03:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKMOVIE",
+  "category": "Entertainment",
+  "title": "Netflix movie ranking",
+  "settled_events": 99,
+  "first_close": "2025-01-14T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKSHOW",
+  "category": "Entertainment",
+  "title": "Netflix TV ranking",
+  "settled_events": 99,
+  "first_close": "2025-01-14T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXARTISTVS",
+  "category": "Entertainment",
+  "title": "Artist Weekly Streams Versus",
+  "settled_events": 96,
+  "first_close": "2026-05-02T14:00:00Z",
+  "last_close": "2026-06-06T14:00:00Z"
+ },
+ {
+  "ticker": "KXPUREALBUMS",
+  "category": "Entertainment",
+  "title": "How many pure album sales will album have",
+  "settled_events": 90,
+  "first_close": "2026-05-03T14:00:00Z",
+  "last_close": "2026-11-29T15:00:00Z"
+ },
+ {
+  "ticker": "KXBILLBOARDRUNNERUPSONG",
+  "category": "Entertainment",
+  "title": "Will Song be number 2 on Billboard 100?",
+  "settled_events": 81,
+  "first_close": "2025-05-19T03:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXBILLBOARDRUNNERUPALBUM",
+  "category": "Entertainment",
+  "title": "Will Album be runner up this week?",
+  "settled_events": 81,
+  "first_close": "2025-05-18T23:08:44.252775Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYW",
+  "category": "Entertainment",
+  "title": "Weekly US Spotify chart",
+  "settled_events": 72,
+  "first_close": "2025-02-01T04:59:00Z",
+  "last_close": "2026-07-03T03:59:00Z"
+ },
+ {
+  "ticker": "KXJOBLESS",
+  "category": "Economics",
+  "title": "Initial jobless claims",
+  "settled_events": 69,
+  "first_close": "2021-07-21T23:00:00Z",
+  "last_close": "2022-12-01T00:00:00Z"
+ },
+ {
+  "ticker": "KXJOBLESSCLAIMS",
+  "category": "Economics",
+  "title": "Weekly initial jobless claims",
+  "settled_events": 66,
+  "first_close": "2025-06-12T12:30:00Z",
+  "last_close": "2026-11-25T13:29:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYARTISTW",
+  "category": "Entertainment",
+  "title": "Weekly US Spotify artist chart",
+  "settled_events": 64,
+  "first_close": "2025-02-01T04:59:00Z",
+  "last_close": "2026-07-03T03:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYALBUMW",
+  "category": "Entertainment",
+  "title": "Weekly US Spotify album chart",
+  "settled_events": 61,
+  "first_close": "2025-02-01T04:59:00Z",
+  "last_close": "2026-07-03T03:59:00Z"
+ },
+ {
+  "ticker": "KXEOWEEK",
+  "category": "Politics",
+  "title": "EO this week?",
+  "settled_events": 58,
+  "first_close": "2025-09-16T03:59:00Z",
+  "last_close": "2026-11-26T13:46:18Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKSHOWRUNNERUP",
+  "category": "Entertainment",
+  "title": "RUNNER UP NETFLIX SHOW",
+  "settled_events": 53,
+  "first_close": "2025-12-02T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXRANKLISTSONGTOP10",
+  "category": "Entertainment",
+  "title": "WHICH SONG WILL BE IN THE TOP 10 OF THE BILLBOARD HOT 100 HUNDERED FOR THE WEEK OF DATE ",
+  "settled_events": 53,
+  "first_close": "2025-12-02T15:06:07.94946Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKMOVIERUNNERUP",
+  "category": "Entertainment",
+  "title": "RUNNER UP NETFLIX MOVIE",
+  "settled_events": 53,
+  "first_close": "2025-12-02T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKSHOWGLOBAL",
+  "category": "Entertainment",
+  "title": "Netflix TV ranking",
+  "settled_events": 50,
+  "first_close": "2025-12-23T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKSHOWGLOBAL2",
+  "category": "Entertainment",
+  "title": "RUNNER UP SHOW NETFLIX SHOW GLOBAL",
+  "settled_events": 50,
+  "first_close": "2025-12-23T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKMOVIEGLOBAL2",
+  "category": "Entertainment",
+  "title": "RUNNER UP SHOW NETFLIX MOVIE GLOBAL",
+  "settled_events": 50,
+  "first_close": "2025-12-23T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXNETFLIXRANKMOVIEGLOBAL",
+  "category": "Entertainment",
+  "title": "Netflix movie ranking",
+  "settled_events": 50,
+  "first_close": "2025-12-23T04:59:00Z",
+  "last_close": "2026-12-01T04:59:00Z"
+ },
+ {
+  "ticker": "KXMTA",
+  "category": "Transportation",
+  "title": "NYC subway riders",
+  "settled_events": 47,
+  "first_close": "2021-07-18T23:00:00Z",
+  "last_close": "2025-08-18T03:59:00Z"
+ },
+ {
+  "ticker": "KXVAXX",
+  "category": "Health",
+  "title": "COVID vaccinations",
+  "settled_events": 46,
+  "first_close": "2021-07-10T23:00:00Z",
+  "last_close": "2022-05-18T15:59:00Z"
+ },
+ {
+  "ticker": "KXTRUTHSOCIAL",
+  "category": "Politics",
+  "title": "Number of Trump Truth Social posts this week?",
+  "settled_events": 42,
+  "first_close": "2026-02-15T14:59:00Z",
+  "last_close": "2026-11-29T14:59:00Z"
+ },
+ {
+  "ticker": "KXTRUMPACT",
+  "category": "Politics",
+  "title": "Will Trump do anything today?",
+  "settled_events": 42,
+  "first_close": "2026-02-05T14:59:00Z",
+  "last_close": "2026-11-30T22:18:58Z"
+ },
+ {
+  "ticker": "KXCASEW",
+  "category": "Health",
+  "title": "New COVID-19 cases this week",
+  "settled_events": 39,
+  "first_close": "2021-08-27T00:00:00Z",
+  "last_close": "2022-07-02T15:59:00Z"
+ },
+ {
+  "ticker": "KXVOTEHUBTRUMPUPDOWN",
+  "category": "Politics",
+  "title": "Trump approval up or down this week",
+  "settled_events": 38,
+  "first_close": "2025-09-20T03:59:00Z",
+  "last_close": "2026-06-05T03:59:00Z"
+ },
+ {
+  "ticker": "KXSILVERW",
+  "category": "Commodities",
+  "title": "Silver Weekly Price",
+  "settled_events": 38,
+  "first_close": "2026-03-13T21:00:00Z",
+  "last_close": "2026-11-27T19:45:00Z"
+ },
+ {
+  "ticker": "KXGOLDW",
+  "category": "Commodities",
+  "title": "Gold Weekly price ",
+  "settled_events": 38,
+  "first_close": "2026-03-13T21:00:00Z",
+  "last_close": "2026-11-27T19:45:00Z"
+ },
+ {
+  "ticker": "KXBRENTW",
+  "category": "Commodities",
+  "title": "Brent Oil",
+  "settled_events": 36,
+  "first_close": "2026-03-27T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXNATGASW",
+  "category": "Commodities",
+  "title": "Natural Gas Weekly",
+  "settled_events": 35,
+  "first_close": "2026-04-03T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXMAMDANIEO",
+  "category": "Politics",
+  "title": "Will Mamdani sign an executive order?",
+  "settled_events": 35,
+  "first_close": "2026-04-05T13:59:00Z",
+  "last_close": "2026-11-29T14:59:00Z"
+ },
+ {
+  "ticker": "KXTRUMPENDORSEMENTS",
+  "category": "Politics",
+  "title": "How many people will Trump endorse this week?",
+  "settled_events": 33,
+  "first_close": "2026-04-19T14:00:00Z",
+  "last_close": "2026-11-28T15:00:00Z"
+ },
+ {
+  "ticker": "KXALBUMDEBUT",
+  "category": "Entertainment",
+  "title": "WILL ALBUM DEBUT AT #1",
+  "settled_events": 33,
+  "first_close": "2026-02-09T04:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXCOPPERW",
+  "category": "Commodities",
+  "title": "Copper Weekly Price",
+  "settled_events": 32,
+  "first_close": "2026-04-24T21:00:00Z",
+  "last_close": "2026-11-27T19:45:00Z"
+ },
+ {
+  "ticker": "KXGENERICBALLOTVOTEHUB",
+  "category": "Politics",
+  "title": "Generic ballot VoteHub",
+  "settled_events": 31,
+  "first_close": "2026-04-10T13:59:00Z",
+  "last_close": "2026-11-06T14:59:00Z"
+ },
+ {
+  "ticker": "KXHORMUZWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Strait of Hormuz",
+  "settled_events": 31,
+  "first_close": "2026-04-28T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXBOOSTER",
+  "category": "Health",
+  "title": "COVID boosters",
+  "settled_events": 29,
+  "first_close": "2021-11-03T15:00:00Z",
+  "last_close": "2022-05-25T15:59:00Z"
+ },
+ {
+  "ticker": "KXTRUMPPHOTO",
+  "category": "Politics",
+  "title": "Trump photos",
+  "settled_events": 29,
+  "first_close": "2026-04-19T14:00:00Z",
+  "last_close": "2026-11-30T15:00:00Z"
+ },
+ {
+  "ticker": "KXTRUMPVH",
+  "category": "Politics",
+  "title": "Trump Votehub approval rating",
+  "settled_events": 25,
+  "first_close": "2026-06-12T13:59:00Z",
+  "last_close": "2026-11-27T14:59:00Z"
+ },
+ {
+  "ticker": "KXAMSAVO",
+  "category": "Economics",
+  "title": "Hass avocado prices this week",
+  "settled_events": 25,
+  "first_close": "2026-06-12T13:59:00Z",
+  "last_close": "2026-11-27T23:22:19Z"
+ },
+ {
+  "ticker": "KXA100W",
+  "category": "Science and Technology",
+  "title": "A100 Weekly Price",
+  "settled_events": 24,
+  "first_close": "2026-03-27T21:00:00Z",
+  "last_close": "2026-09-04T21:00:00Z"
+ },
+ {
+  "ticker": "KXB200W",
+  "category": "Science and Technology",
+  "title": "B200 Weekly Price",
+  "settled_events": 24,
+  "first_close": "2026-03-27T21:00:00Z",
+  "last_close": "2026-09-04T21:00:00Z"
+ },
+ {
+  "ticker": "KXRTX5090W",
+  "category": "Science and Technology",
+  "title": "RTX 5090 Weekly Price",
+  "settled_events": 24,
+  "first_close": "2026-03-27T21:00:00Z",
+  "last_close": "2026-09-04T21:00:00Z"
+ },
+ {
+  "ticker": "KXH100W",
+  "category": "Science and Technology",
+  "title": "H100 Weekly Price",
+  "settled_events": 24,
+  "first_close": "2026-03-27T21:00:00Z",
+  "last_close": "2026-09-04T21:00:00Z"
+ },
+ {
+  "ticker": "KXSURVIVORELIMINATION",
+  "category": "Entertainment",
+  "title": "WHO WILL BE ELIMINATED FROM SURVIVOR",
+  "settled_events": 23,
+  "first_close": "2025-10-02T14:53:59.869398Z",
+  "last_close": "2026-05-14T13:54:48Z"
+ },
+ {
+  "ticker": "KXSPRLVL",
+  "category": "Economics",
+  "title": "SPR level on date",
+  "settled_events": 23,
+  "first_close": "2026-04-01T14:29:00Z",
+  "last_close": "2026-11-25T15:29:00Z"
+ },
+ {
+  "ticker": "KXH200W",
+  "category": "Science and Technology",
+  "title": "H200 Weekly Price",
+  "settled_events": 23,
+  "first_close": "2026-04-03T21:00:00Z",
+  "last_close": "2026-09-04T21:00:00Z"
+ },
+ {
+  "ticker": "KXACTBLUETOP",
+  "category": "Politics",
+  "title": "Top ActBlue fundraiser?",
+  "settled_events": 22,
+  "first_close": "2026-07-17T13:59:00Z",
+  "last_close": "2026-11-27T14:59:00Z"
+ },
+ {
+  "ticker": "KXHORMUZMAX",
+  "category": "Politics",
+  "title": "Maximum traffic through the Strait of Hormuz?",
+  "settled_events": 21,
+  "first_close": "2026-07-14T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXEPSTEIN",
+  "category": "Politics",
+  "title": "Epstein documents",
+  "settled_events": 20,
+  "first_close": "2025-05-01T14:00:00Z",
+  "last_close": "2026-12-01T06:45:59Z"
+ },
+ {
+  "ticker": "KXHORMUZPEAK",
+  "category": "Politics",
+  "title": "Peak traffic through the Strait of Hormuz?",
+  "settled_events": 20,
+  "first_close": "2026-07-21T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXTRUMPNOMNUM",
+  "category": "Politics",
+  "title": "How many nominations will Trump send to the Senate?",
+  "settled_events": 19,
+  "first_close": "2026-07-26T14:00:00Z",
+  "last_close": "2026-11-30T22:15:04Z"
+ },
+ {
+  "ticker": "KXHOT100",
+  "category": "Entertainment",
+  "title": "#1 song this week ",
+  "settled_events": 18,
+  "first_close": "2022-02-07T04:59:00Z",
+  "last_close": "2022-06-06T03:59:00Z"
+ },
+ {
+  "ticker": "KXAUDUSDAW",
+  "category": "Financials",
+  "title": "AUDUSD Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXNZDUSD",
+  "category": "Financials",
+  "title": "NZDUSD Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXUSDNOKAW",
+  "category": "Financials",
+  "title": "USDNOK Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXBABELMANDEBWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Bab el-Mandeb Strait",
+  "settled_events": 18,
+  "first_close": "2026-08-04T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXUSDJPYAW",
+  "category": "Financials",
+  "title": "USDJPY Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXDDR5EWS",
+  "category": "Financials",
+  "title": "DDR5 16Gb (2Gx8) eTT",
+  "settled_events": 18,
+  "first_close": "2026-07-31T20:00:00Z",
+  "last_close": "2026-11-27T21:00:00Z"
+ },
+ {
+  "ticker": "KXUSDSEKAW",
+  "category": "Financials",
+  "title": "USDSEK Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXDDR5WS",
+  "category": "Financials",
+  "title": "Weekly DDR5 16Gb (2Gx8) 4800/5600",
+  "settled_events": 18,
+  "first_close": "2026-07-31T20:00:00Z",
+  "last_close": "2026-11-27T21:00:00Z"
+ },
+ {
+  "ticker": "KXUSDINRAW",
+  "category": "Financials",
+  "title": "USDINR Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXUSDCHFAW",
+  "category": "Financials",
+  "title": "USDCHF Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXGBPUSDAW",
+  "category": "Financials",
+  "title": "GBPUSD Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXUSDMXNAW",
+  "category": "Financials",
+  "title": "USDMXN Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXUSDBRLAW",
+  "category": "Financials",
+  "title": "USDBRL Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXSUEZWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Suez Canal",
+  "settled_events": 18,
+  "first_close": "2026-08-04T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXUSDCADAW",
+  "category": "Financials",
+  "title": "USDCAD Weekly",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXEURUSDAW",
+  "category": "Financials",
+  "title": "EURUSD weekly ",
+  "settled_events": 18,
+  "first_close": "2026-07-31T21:00:00Z",
+  "last_close": "2026-11-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXRTX5090WS",
+  "category": "Financials",
+  "title": "RTX 5090 Weekly",
+  "settled_events": 17,
+  "first_close": "2026-06-19T20:00:00Z",
+  "last_close": "2026-10-09T20:00:00Z"
+ },
+ {
+  "ticker": "KXDIESELW",
+  "category": "Economics",
+  "title": "diesel price week",
+  "settled_events": 17,
+  "first_close": "2026-08-09T05:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXH200WS",
+  "category": "Financials",
+  "title": "Weekly H200",
+  "settled_events": 17,
+  "first_close": "2026-06-19T20:00:00Z",
+  "last_close": "2026-10-09T20:00:00Z"
+ },
+ {
+  "ticker": "KXB200WS",
+  "category": "Financials",
+  "title": "B200 Weekly",
+  "settled_events": 17,
+  "first_close": "2026-06-19T20:00:00Z",
+  "last_close": "2026-10-09T20:00:00Z"
+ },
+ {
+  "ticker": "KXUSFLYCAN",
+  "category": "Economics",
+  "title": "US flight cancellations this week",
+  "settled_events": 16,
+  "first_close": "2026-04-20T15:59:00Z",
+  "last_close": "2026-08-14T20:59:00Z"
+ },
+ {
+  "ticker": "KXPANAMAWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Panama Canal",
+  "settled_events": 16,
+  "first_close": "2026-08-04T13:00:00Z",
+  "last_close": "2026-12-01T14:00:00Z"
+ },
+ {
+  "ticker": "KXRAINWKND",
+  "category": "Climate and Weather",
+  "title": "Where will it rain this weekend?",
+  "settled_events": 15,
+  "first_close": "2026-08-24T04:00:00Z",
+  "last_close": "2026-11-30T08:00:00Z"
+ },
+ {
+  "ticker": "KXCASEWCN",
+  "category": "Health",
+  "title": "COVID-19 case average in China",
+  "settled_events": 15,
+  "first_close": "2022-03-30T03:59:00Z",
+  "last_close": "2022-07-06T03:59:00Z"
+ },
+ {
+  "ticker": "KXPOTUSTWEETS",
+  "category": "Politics",
+  "title": "POTUS tweets",
+  "settled_events": 15,
+  "first_close": "2025-02-21T17:00:00Z",
+  "last_close": "2026-11-03T20:46:03Z"
+ },
+ {
+  "ticker": "KXOILW",
+  "category": "Economics",
+  "title": "Price of oil weekly",
+  "settled_events": 15,
+  "first_close": "2022-03-09T21:59:00Z",
+  "last_close": "2022-08-24T20:59:00Z"
+ },
+ {
+  "ticker": "KX30YMORTW",
+  "category": "Economics",
+  "title": "30-year mortgage rate this week",
+  "settled_events": 14,
+  "first_close": "2026-08-27T15:59:00Z",
+  "last_close": "2026-11-25T16:59:00Z"
+ },
+ {
+  "ticker": "KXFEDTWEETS",
+  "category": "Economics",
+  "title": "Fed tweets",
+  "settled_events": 14,
+  "first_close": "2026-06-04T16:00:00Z",
+  "last_close": "2026-09-17T16:00:00Z"
+ },
+ {
+  "ticker": "KXCONTCLAIMS",
+  "category": "Economics",
+  "title": "U.S. continuing jobless claims",
+  "settled_events": 14,
+  "first_close": "2026-08-27T12:29:00Z",
+  "last_close": "2026-11-25T13:29:00Z"
+ },
+ {
+  "ticker": "KXAAAGASWNJ",
+  "category": "Economics",
+  "title": "New Jersey gas price this week",
+  "settled_events": 14,
+  "first_close": "2026-08-31T03:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXEIACRUDEW",
+  "category": "Economics",
+  "title": "U.S. crude oil inventories",
+  "settled_events": 13,
+  "first_close": "2026-09-02T14:29:00Z",
+  "last_close": "2026-11-25T15:29:00Z"
+ },
+ {
+  "ticker": "KXJETFUEL",
+  "category": "Economics",
+  "title": "US Gulf Coast jet fuel price weekly",
+  "settled_events": 12,
+  "first_close": "2026-04-22T16:59:00Z",
+  "last_close": "2026-07-08T16:59:00Z"
+ },
+ {
+  "ticker": "KXIMFTWEETS",
+  "category": "Economics",
+  "title": "IMF tweets",
+  "settled_events": 12,
+  "first_close": "2026-07-02T16:00:00Z",
+  "last_close": "2026-09-17T16:00:00Z"
+ },
+ {
+  "ticker": "KXWEFTWEETS",
+  "category": "Economics",
+  "title": "WEF tweets",
+  "settled_events": 12,
+  "first_close": "2026-07-02T16:00:00Z",
+  "last_close": "2026-09-17T16:00:00Z"
+ },
+ {
+  "ticker": "KXEURO",
+  "category": "Financials",
+  "title": "EURO/USD exchange rate",
+  "settled_events": 12,
+  "first_close": "2022-03-28T20:10:00Z",
+  "last_close": "2022-07-05T20:10:00Z"
+ },
+ {
+  "ticker": "KXPORTLA",
+  "category": "Transportation",
+  "title": "Ships anchored in LA",
+  "settled_events": 11,
+  "first_close": "2021-10-12T22:00:00Z",
+  "last_close": "2021-12-21T23:00:00Z"
+ },
+ {
+  "ticker": "KXELONTWEETS",
+  "category": "Entertainment",
+  "title": "Elon Musk tweets",
+  "settled_events": 9,
+  "first_close": "2025-02-21T17:00:00Z",
+  "last_close": "2025-04-18T16:00:00Z"
+ },
+ {
+  "ticker": "KXAVGTKSAN",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in San Diego ",
+  "settled_events": 9,
+  "first_close": "2026-08-24T03:59:00Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKDEN",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Denver ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T05:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KX10YRDIRHW",
+  "category": "Financials",
+  "title": "10Y how high weekly",
+  "settled_events": 8,
+  "first_close": "2026-10-09T19:30:00Z",
+  "last_close": "2026-11-27T19:00:00Z"
+ },
+ {
+  "ticker": "KXAVGTKPHX",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Phoenix ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T06:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKAUS",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Austin ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKMSY",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in New Orleans ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKOKC",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Oklahoma City ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KX10YRDIRLW",
+  "category": "Financials",
+  "title": "10Y how low weekly",
+  "settled_events": 8,
+  "first_close": "2026-10-09T19:30:00Z",
+  "last_close": "2026-11-27T19:00:00Z"
+ },
+ {
+  "ticker": "KXAVGTKSAT",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in San Antonio ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKLAS",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Las Vegas ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T06:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKIAH",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Houston (Bush) ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXAVGTKDFW",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Dallas ",
+  "settled_events": 8,
+  "first_close": "2026-08-24T04:59:59Z",
+  "last_close": "2026-10-12T03:59:59Z"
+ },
+ {
+  "ticker": "KXTGAW",
+  "category": "Economics",
+  "title": "U.S. Treasury cash balance",
+  "settled_events": 8,
+  "first_close": "2026-10-13T18:59:00Z",
+  "last_close": "2026-11-30T19:59:00Z"
+ },
+ {
+  "ticker": "KXRANKLISTSONGBBH100",
+  "category": "Entertainment",
+  "title": "WHICH SONGS WILL ENTER THE BILLBOARD HOT 100",
+  "settled_events": 7,
+  "first_close": "2026-01-06T18:40:12.706664Z",
+  "last_close": "2026-02-18T17:18:23Z"
+ },
+ {
+  "ticker": "KXCASEWDE",
+  "category": "Health",
+  "title": "Germany COVID case average",
+  "settled_events": 7,
+  "first_close": "2021-12-22T15:07:18.168656Z",
+  "last_close": "2022-02-16T15:01:22.629152Z"
+ },
+ {
+  "ticker": "KXDIESEL",
+  "category": "Economics",
+  "title": "Diesel price this week",
+  "settled_events": 7,
+  "first_close": "2022-10-24T20:59:00Z",
+  "last_close": "2022-12-12T21:59:00Z"
+ },
+ {
+  "ticker": "KXCASEWIT",
+  "category": "Health",
+  "title": "Italy COVID case average",
+  "settled_events": 7,
+  "first_close": "2021-12-22T15:08:06.437935Z",
+  "last_close": "2022-02-16T15:02:02.970856Z"
+ },
+ {
+  "ticker": "KXCASEWFR",
+  "category": "Health",
+  "title": "France COVID case average",
+  "settled_events": 7,
+  "first_close": "2021-12-22T15:07:48.697278Z",
+  "last_close": "2022-02-16T15:01:38.014629Z"
+ },
+ {
+  "ticker": "KXMBAAPPS",
+  "category": "Economics",
+  "title": "U.S. mortgage applications",
+  "settled_events": 6,
+  "first_close": "2026-10-21T10:59:00Z",
+  "last_close": "2026-11-25T11:59:00Z"
+ },
+ {
+  "ticker": "KXPJMWESTW",
+  "category": "Commodities",
+  "title": "PJM Western Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXERCOTNORTHW",
+  "category": "Commodities",
+  "title": "ERCOT North Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXPJMDOMW",
+  "category": "Commodities",
+  "title": "PJM Dominion Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXERCOTHOUW",
+  "category": "Commodities",
+  "title": "ERCOT Houston Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXERCOTWESTW",
+  "category": "Commodities",
+  "title": "ERCOT West Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXPJMAEPDAYW",
+  "category": "Commodities",
+  "title": "PJM AEP-Dayton Hub weekly power price",
+  "settled_events": 6,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-27T21:59:00Z"
+ },
+ {
+  "ticker": "KXOPENSOURCESHAREOR",
+  "category": "Science and Technology",
+  "title": "Open-weight AI market share (OpenRouter)",
+  "settled_events": 6,
+  "first_close": "2026-10-26T03:59:00Z",
+  "last_close": "2026-11-30T04:59:00Z"
+ },
+ {
+  "ticker": "KXMISOINDW",
+  "category": "Commodities",
+  "title": "MISO Indiana Hub weekly power price",
+  "settled_events": 5,
+  "first_close": "2026-10-23T20:59:00Z",
+  "last_close": "2026-11-20T21:59:00Z"
+ },
+ {
+  "ticker": "KXNGASW",
+  "category": "Economics",
+  "title": "Natural gas price max and min weekly",
+  "settled_events": 5,
+  "first_close": "2022-07-20T17:59:00Z",
+  "last_close": "2022-08-24T17:59:00Z"
+ },
+ {
+  "ticker": "KXNFLVIEW",
+  "category": "Entertainment",
+  "title": "NFL ratings",
+  "settled_events": 4,
+  "first_close": "2021-10-06T21:00:00Z",
+  "last_close": "2021-10-27T22:00:00Z"
+ },
+ {
+  "ticker": "KXSUGARW",
+  "category": "Commodities",
+  "title": "Sugar Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T21:00:00Z"
+ },
+ {
+  "ticker": "KXLITHIUMW",
+  "category": "Commodities",
+  "title": "Lithium Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T21:00:00Z"
+ },
+ {
+  "ticker": "KXSOYBEANW",
+  "category": "Commodities",
+  "title": "Soybean Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T18:20:00Z"
+ },
+ {
+  "ticker": "KXNICKELW",
+  "category": "Commodities",
+  "title": "Nickel Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T21:00:00Z"
+ },
+ {
+  "ticker": "KXCOFFEEW",
+  "category": "Commodities",
+  "title": "Weekly Coffee Price",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T17:30:00Z"
+ },
+ {
+  "ticker": "KXHAPPIER",
+  "category": "World",
+  "title": "Eilish album sales",
+  "settled_events": 4,
+  "first_close": "2021-08-05T23:00:00Z",
+  "last_close": "2021-08-29T23:00:00Z"
+ },
+ {
+  "ticker": "KXCOCOAW",
+  "category": "Commodities",
+  "title": "Cocoa Directional Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T16:30:00Z"
+ },
+ {
+  "ticker": "KXCORNW",
+  "category": "Commodities",
+  "title": "Corn Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T18:20:00Z"
+ },
+ {
+  "ticker": "KXHOILW",
+  "category": "Commodities",
+  "title": "Heating Oil Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T21:00:00Z"
+ },
+ {
+  "ticker": "KXLCATTLEW",
+  "category": "Commodities",
+  "title": "Live Cattle Weekly",
+  "settled_events": 4,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T17:05:00Z"
+ },
+ {
+  "ticker": "KXSOTW",
+  "category": "Entertainment",
+  "title": "Song of the Week",
+  "settled_events": 3,
+  "first_close": "2021-10-18T19:00:00Z",
+  "last_close": "2021-11-01T19:00:00Z"
+ },
+ {
+  "ticker": "KXRANKLISTBB100ARTIST",
+  "category": "Entertainment",
+  "title": "WHICH ARTIST WILL BE #1 ON THE BILLBOARD HOT 100 FOR WEEK",
+  "settled_events": 3,
+  "first_close": "2026-02-18T15:13:20Z",
+  "last_close": "2026-03-03T19:17:32Z"
+ },
+ {
+  "ticker": "KXWHEATW",
+  "category": "Commodities",
+  "title": "Wheat Weekly",
+  "settled_events": 3,
+  "first_close": "2026-04-10T21:00:00Z",
+  "last_close": "2026-05-01T18:20:00Z"
+ },
+ {
+  "ticker": "KXEURUSDW",
+  "category": "Financials",
+  "title": "EUR/USD over/under",
+  "settled_events": 3,
+  "first_close": "2026-05-08T21:00:00Z",
+  "last_close": "2026-06-30T21:00:00Z"
+ },
+ {
+  "ticker": "KXZAISHARE",
+  "category": "Science and Technology",
+  "title": "Z.ai market share",
+  "settled_events": 3,
+  "first_close": "2026-09-21T03:59:00Z",
+  "last_close": "2026-10-12T14:00:00Z"
+ },
+ {
+  "ticker": "KXTRDDEFCN",
+  "category": "Economics",
+  "title": "US-China trade deficit",
+  "settled_events": 3,
+  "first_close": "2021-07-01T23:00:00Z",
+  "last_close": "2021-09-01T23:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYCHICAGOW",
+  "category": "Entertainment",
+  "title": "Top song Chicago",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXACTBLUESECOND",
+  "category": "Politics",
+  "title": "Second-highest ActBlue fundraiser?",
+  "settled_events": 2,
+  "first_close": "2026-10-23T13:59:00Z",
+  "last_close": "2026-10-30T13:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYNYCW",
+  "category": "Entertainment",
+  "title": "Top song NYC",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXGLOBAL200",
+  "category": "Entertainment",
+  "title": "Billboard Global 200 chart",
+  "settled_events": 2,
+  "first_close": "2025-03-24T03:59:00Z",
+  "last_close": "2025-03-31T03:59:00Z"
+ },
+ {
+  "ticker": "KXBTCMAXW",
+  "category": "Crypto",
+  "title": "How high will Bitcoin get this week?",
+  "settled_events": 2,
+  "first_close": "2024-11-13T19:24:51.110774Z",
+  "last_close": "2024-11-22T15:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYATLANTAW",
+  "category": "Entertainment",
+  "title": "Top song Atlanta",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXTOPSHOW",
+  "category": "Entertainment",
+  "title": "Top Show across platforms",
+  "settled_events": 2,
+  "first_close": "2026-05-09T14:00:00Z",
+  "last_close": "2026-08-08T14:00:00Z"
+ },
+ {
+  "ticker": "KXUSDJPYW",
+  "category": "Financials",
+  "title": "Where will USDJPY end the week?",
+  "settled_events": 2,
+  "first_close": "2026-05-15T21:00:00Z",
+  "last_close": "2026-06-30T21:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYLAW",
+  "category": "Entertainment",
+  "title": "Top song LA",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYNASHVILLEW",
+  "category": "Entertainment",
+  "title": "Top song Nashville",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXTRUMPFAV",
+  "category": "Politics",
+  "title": "Trump favorability approval rating this week",
+  "settled_events": 2,
+  "first_close": "2024-12-20T04:59:00Z",
+  "last_close": "2025-01-17T04:59:00Z"
+ },
+ {
+  "ticker": "KXINXVSNDQ100",
+  "category": "Financials",
+  "title": "S&P vs. NASDAQ",
+  "settled_events": 2,
+  "first_close": "2026-05-15T21:00:00Z",
+  "last_close": "2026-05-22T21:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGCITYSANJUANW",
+  "category": "Entertainment",
+  "title": "Top song San Juan",
+  "settled_events": 2,
+  "first_close": "2025-05-23T03:59:00Z",
+  "last_close": "2025-05-30T03:59:00Z"
+ },
+ {
+  "ticker": "KXTOPSERIESPEA",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 1,
+  "first_close": "2026-04-25T14:00:00Z",
+  "last_close": "2026-04-25T14:00:00Z"
+ },
+ {
+  "ticker": "KX30YUSTW",
+  "category": "Economics",
+  "title": "Where will the 30Y US Treasury Yield close this week?",
+  "settled_events": 1,
+  "first_close": "2026-05-15T19:29:00Z",
+  "last_close": "2026-05-15T19:29:00Z"
+ },
+ {
+  "ticker": "KXBILLSCOUNTWEEKLY",
+  "category": "Politics",
+  "title": "Will Trump a bill this week?",
+  "settled_events": 1,
+  "first_close": "2026-01-23T23:26:28.801111Z",
+  "last_close": "2026-01-23T23:26:28.801111Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSALLIWANTISYOU",
+  "category": "Entertainment",
+  "title": "How many streams will All I want is you have",
+  "settled_events": 1,
+  "first_close": "2025-06-13T14:00:00Z",
+  "last_close": "2025-06-13T14:00:00Z"
+ },
+ {
+  "ticker": "KXBOSPORUSWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Bosporus Strait",
+  "settled_events": 1,
+  "first_close": "2026-12-01T15:00:00Z",
+  "last_close": "2026-12-01T15:00:00Z"
+ },
+ {
+  "ticker": "KXBTCVSSOL",
+  "category": "Crypto",
+  "title": "BTC vs. SOL",
+  "settled_events": 1,
+  "first_close": "2026-05-18T03:59:00Z",
+  "last_close": "2026-05-18T03:59:00Z"
+ },
+ {
+  "ticker": "KXBTCVSETH",
+  "category": "Crypto",
+  "title": "BTC vs. ETH",
+  "settled_events": 1,
+  "first_close": "2026-05-18T03:59:00Z",
+  "last_close": "2026-05-18T03:59:00Z"
+ },
+ {
+  "ticker": "KXTOPMOVIEPAR",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 1,
+  "first_close": "2026-04-25T14:00:00Z",
+  "last_close": "2026-04-25T14:00:00Z"
+ },
+ {
+  "ticker": "KXPESO",
+  "category": "Economics",
+  "title": "USD/Peso exchange rate",
+  "settled_events": 1,
+  "first_close": "2022-02-07T21:10:00Z",
+  "last_close": "2022-02-07T21:10:00Z"
+ },
+ {
+  "ticker": "KXFXEURO",
+  "category": "Economics",
+  "title": "Euro/USD exchange rate",
+  "settled_events": 1,
+  "first_close": "2022-02-07T21:10:00Z",
+  "last_close": "2022-02-07T21:10:00Z"
+ },
+ {
+  "ticker": "KXMALACCAWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Malacca Strait",
+  "settled_events": 1,
+  "first_close": "2026-12-01T15:00:00Z",
+  "last_close": "2026-12-01T15:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSHALFTHEPLOT",
+  "category": "Entertainment",
+  "title": "HOw many streams wil lil teccas half the plot get in it first week streams on spotiy",
+  "settled_events": 1,
+  "first_close": "2025-06-20T14:00:00Z",
+  "last_close": "2025-06-20T14:00:00Z"
+ },
+ {
+  "ticker": "KXMISTRALSHARE",
+  "category": "Science and Technology",
+  "title": "Mistral market share",
+  "settled_events": 1,
+  "first_close": "2026-09-28T03:59:00Z",
+  "last_close": "2026-09-28T03:59:00Z"
+ },
+ {
+  "ticker": "KXACTBLUEFOURTH",
+  "category": "Politics",
+  "title": "Fourth-highest ActBlue fundraiser?",
+  "settled_events": 1,
+  "first_close": "2026-10-30T13:59:00Z",
+  "last_close": "2026-10-30T13:59:00Z"
+ },
+ {
+  "ticker": "KXFXPESO",
+  "category": "Economics",
+  "title": "USD/Mexican peso exchange rate",
+  "settled_events": 1,
+  "first_close": "2022-04-25T20:10:00Z",
+  "last_close": "2022-04-25T20:10:00Z"
+ },
+ {
+  "ticker": "KXFRPROTEST",
+  "category": "Politics",
+  "title": "France Protest Turnout",
+  "settled_events": 1,
+  "first_close": "2026-10-24T17:37:31Z",
+  "last_close": "2026-10-24T17:37:31Z"
+ },
+ {
+  "ticker": "KXBIDENNYT1",
+  "category": "Politics",
+  "title": "Biden memoir on the NYT best-seller list",
+  "settled_events": 1,
+  "first_close": "2026-11-26T00:23:32Z",
+  "last_close": "2026-11-26T00:23:32Z"
+ },
+ {
+  "ticker": "KXWINDSPEEDBOS",
+  "category": "Climate and Weather",
+  "title": "Windspeed in Boston",
+  "settled_events": 1,
+  "first_close": "2026-12-01T16:59:47Z",
+  "last_close": "2026-12-01T16:59:53Z"
+ },
+ {
+  "ticker": "KXGRAD",
+  "category": "Entertainment",
+  "title": "Graduation Kanye West total album streams",
+  "settled_events": 1,
+  "first_close": "2026-03-30T14:00:00Z",
+  "last_close": "2026-03-30T14:00:00Z"
+ },
+ {
+  "ticker": "KXALBUMCHART",
+  "category": "Entertainment",
+  "title": "Album song counts on Billboard charts",
+  "settled_events": 1,
+  "first_close": "2026-12-01T14:36:37Z",
+  "last_close": "2026-12-01T14:36:37Z"
+ },
+ {
+  "ticker": "KXNASDAQWUD",
+  "category": "Financials",
+  "title": "NASDAQWUD",
+  "settled_events": 1,
+  "first_close": "2026-06-05T20:00:00Z",
+  "last_close": "2026-06-05T20:00:00Z"
+ },
+ {
+  "ticker": "KXGOODHOPEWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Cape of Good Hope",
+  "settled_events": 1,
+  "first_close": "2026-12-01T15:00:00Z",
+  "last_close": "2026-12-01T15:00:00Z"
+ },
+ {
+  "ticker": "KXKEVCOUNT",
+  "category": "Politics",
+  "title": "CISA KEV additions",
+  "settled_events": 1,
+  "first_close": "2026-11-12T15:31:05Z",
+  "last_close": "2026-12-01T06:44:50Z"
+ },
+ {
+  "ticker": "KXACTBLUEFIFTH",
+  "category": "Politics",
+  "title": "Fifth-highest ActBlue fundraiser?",
+  "settled_events": 1,
+  "first_close": "2026-10-30T13:59:00Z",
+  "last_close": "2026-10-30T13:59:00Z"
+ },
+ {
+  "ticker": "KXDOGEMAXW",
+  "category": "Crypto",
+  "title": "Dogecoin max",
+  "settled_events": 1,
+  "first_close": "2024-11-23T15:35:49.880518Z",
+  "last_close": "2024-11-29T22:00:00Z"
+ },
+ {
+  "ticker": "KXINXWUD",
+  "category": "Financials",
+  "title": "INXWUD",
+  "settled_events": 1,
+  "first_close": "2026-06-05T20:00:00Z",
+  "last_close": "2026-06-05T20:00:00Z"
+ },
+ {
+  "ticker": "KXRAINNYCW",
+  "category": "Climate and Weather",
+  "title": "How much will it rain in NYC this week? ",
+  "settled_events": 1,
+  "first_close": "2026-10-05T03:59:00Z",
+  "last_close": "2026-10-05T03:59:00Z"
+ },
+ {
+  "ticker": "KXACTBLUETHIRD",
+  "category": "Politics",
+  "title": "Third-highest ActBlue fundraiser?",
+  "settled_events": 1,
+  "first_close": "2026-10-30T13:59:00Z",
+  "last_close": "2026-10-30T13:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSHOLYBLIDFOLD",
+  "category": "Entertainment",
+  "title": "HOW MANY STREAMS WILL BLIND FOLD BY CHRIS BROWN GET ON SPOTIFY",
+  "settled_events": 1,
+  "first_close": "2025-06-20T14:00:00Z",
+  "last_close": "2025-06-20T14:00:00Z"
+ },
+ {
+  "ticker": "KXAVGTATL",
+  "category": "Climate and Weather",
+  "title": "Average Weekly Temp in Atlanta ",
+  "settled_events": 1,
+  "first_close": "2026-08-24T03:59:00Z",
+  "last_close": "2026-08-24T03:59:00Z"
+ },
+ {
+  "ticker": "KXTOPMOVIEATV",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 1,
+  "first_close": "2026-04-25T14:00:00Z",
+  "last_close": "2026-04-25T14:00:00Z"
+ },
+ {
+  "ticker": "KXSPOTIYSONGS2MAZZA",
+  "category": "Entertainment",
+  "title": "How many streams will 2mazza get on friday",
+  "settled_events": 1,
+  "first_close": "2025-06-20T14:00:00Z",
+  "last_close": "2025-06-20T14:00:00Z"
+ },
+ {
+  "ticker": "KXTAIWANSTRAITWEEKLY",
+  "category": "Politics",
+  "title": "Traffic through the Taiwan Strait",
+  "settled_events": 1,
+  "first_close": "2026-12-01T15:00:00Z",
+  "last_close": "2026-12-01T15:00:00Z"
+ },
+ {
+  "ticker": "KXGPUSDW",
+  "category": "Financials",
+  "title": "Will GBPUSD end the week above 1.3625?",
+  "settled_events": 1,
+  "first_close": "2026-05-15T21:00:00Z",
+  "last_close": "2026-05-15T21:00:00Z"
+ },
+ {
+  "ticker": "KXTTFW",
+  "category": "Commodities",
+  "title": "Dutch TTF gas weekly",
+  "settled_events": 1,
+  "first_close": "2026-11-13T22:00:00Z",
+  "last_close": "2026-11-13T22:00:00Z"
+ },
+ {
+  "ticker": "KXTLOASG",
+  "category": "Entertainment",
+  "title": "The Life of a Showgirl by Taylor Swift",
+  "settled_events": 1,
+  "first_close": "2026-03-30T14:00:00Z",
+  "last_close": "2026-03-30T14:00:00Z"
+ },
+ {
+  "ticker": "KXHEATAPHX",
+  "category": "Climate and Weather",
+  "title": "Average weekly heat in Phoenix",
+  "settled_events": 1,
+  "first_close": "2026-08-18T03:59:00Z",
+  "last_close": "2026-08-18T03:59:00Z"
+ },
+ {
+  "ticker": "KXBTCVSHYPE",
+  "category": "Crypto",
+  "title": "BTC vs. HYPE",
+  "settled_events": 1,
+  "first_close": "2026-05-25T03:59:00Z",
+  "last_close": "2026-05-25T03:59:00Z"
+ },
+ {
+  "ticker": "KXMETASHARE",
+  "category": "Science and Technology",
+  "title": "Meta market share",
+  "settled_events": 1,
+  "first_close": "2026-10-26T03:59:00Z",
+  "last_close": "2026-10-26T03:59:00Z"
+ },
+ {
+  "ticker": "KXAIJOBLOSS",
+  "category": "Economics",
+  "title": "Total AI-linked job losses this week",
+  "settled_events": 1,
+  "first_close": "2026-03-20T20:59:00Z",
+  "last_close": "2026-03-20T20:59:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSKILLINGITGIRL",
+  "category": "Entertainment",
+  "title": "How many streams will Killin' It Girl (feat. GloRilla)get in its first week",
+  "settled_events": 1,
+  "first_close": "2025-06-20T14:00:00Z",
+  "last_close": "2025-06-20T14:00:00Z"
+ },
+ {
+  "ticker": "KXWINDSPEEDNYC",
+  "category": "Climate and Weather",
+  "title": "Windspeed in NYC",
+  "settled_events": 1,
+  "first_close": "2026-11-25T17:51:19Z",
+  "last_close": "2026-11-28T04:59:00Z"
+ },
+ {
+  "ticker": "KXCNY",
+  "category": "Economics",
+  "title": "USD/RMB exchange rate",
+  "settled_events": 1,
+  "first_close": "2022-12-19T21:10:00Z",
+  "last_close": "2022-12-19T21:10:00Z"
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSBANNEDFROMNO",
+  "category": "Entertainment",
+  "title": "How many streams will lil wayne and Nicki Minaj banned from no get",
+  "settled_events": 1,
+  "first_close": "2025-06-20T14:00:00Z",
+  "last_close": "2025-06-20T14:00:00Z"
+ },
+ {
+  "ticker": "KXODEAN",
+  "category": "Entertainment",
+  "title": "Olivia Dean total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDZARAW",
+  "category": "Financials",
+  "title": "USDZAR Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "GAS",
+  "category": "Economics",
+  "title": "Gas weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXN225W",
+  "category": "Financials",
+  "title": "Nikkei 225 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXSHCOMPW",
+  "category": "Financials",
+  "title": "Shanghai Composite weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDSGDAW",
+  "category": "Financials",
+  "title": "USDSGD Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXSPOTIFYSONGSSUCKERPUNCH",
+  "category": "Entertainment",
+  "title": "How many streams will sucker punch by all time low get",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXIAN",
+  "category": "Entertainment",
+  "title": "ian steams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXSCARPENTER",
+  "category": "Entertainment",
+  "title": "Sabrina Carpenter total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDTWDAW",
+  "category": "Financials",
+  "title": "USDTWD Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBILLBOARDRUNNERUP",
+  "category": "Entertainment",
+  "title": "Will song be runner up this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTMCRAE",
+  "category": "Entertainment",
+  "title": "Tate Mcrae total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWINDSPEEDCHI",
+  "category": "Climate and Weather",
+  "title": "Windspeed in Chicago",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBMARS",
+  "category": "Entertainment",
+  "title": "Bruno Mars total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEDSC",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "FRM",
+  "category": "Economics",
+  "title": "Mortgage 30-yr rate this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXARTISTSTREAMSUPDOWN",
+  "category": "Entertainment",
+  "title": "Will artist have more streams this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "MTA",
+  "category": "Transportation",
+  "title": "NYC subway riders",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "WTIW",
+  "category": "Financials",
+  "title": "WTI oil weekly range",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWEEKHTLAS",
+  "category": "Climate and Weather",
+  "title": "Weekly high temperature Las Vegas",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNIFTYW",
+  "category": "Financials",
+  "title": "Nifty 50 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWHBO",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "SOTW",
+  "category": "Entertainment",
+  "title": "Song of the Week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWATV",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "DIESEL",
+  "category": "Economics",
+  "title": "Diesel price this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBUNNY",
+  "category": "Entertainment",
+  "title": "Bad Bunny total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDHUFAW",
+  "category": "Financials",
+  "title": "USDHUF Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXSTEELW",
+  "category": "Commodities",
+  "title": "Steel Weekly Price",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESPV",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "EURO",
+  "category": "Financials",
+  "title": "EURO/USD exchange rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONPEA",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TNOTEW",
+  "category": "Financials",
+  "title": "Treasury 10Y weekly yield",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXKWEST",
+  "category": "Entertainment",
+  "title": "Kanye West total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWINDSPEEDSFO",
+  "category": "Climate and Weather",
+  "title": "Windspeed in San Francisco",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWTUB",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "OILW",
+  "category": "Economics",
+  "title": "Price of oil weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEHUL",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWEEKHTNYC",
+  "category": "Climate and Weather",
+  "title": "Weekly high temperature New York",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "VAXX",
+  "category": "Health",
+  "title": "COVID vaccinations",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONPAR",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTSWIFT",
+  "category": "Entertainment",
+  "title": "Taylor Swift total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXINXWD",
+  "category": "Financials",
+  "title": "S&P 500 weekly above/below",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXCOBALTW",
+  "category": "Commodities",
+  "title": "Cobalt Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIETUB",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESNFLX",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXIVYACCEPT",
+  "category": "Science and Technology",
+  "title": "Ivy League lowest acceptance rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "APRPOTUS",
+  "category": "Politics",
+  "title": "President RCP approval rating this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESHUL",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXRCPDEMLEAD",
+  "category": "Politics",
+  "title": "RCP 2028 Democratic primary average leader",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDMYRAW",
+  "category": "Financials",
+  "title": "USDMYR Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWHUL",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWPV",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEHBO",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUKPOLLFIRST",
+  "category": "Politics",
+  "title": "UK Poll of Polls first place",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNASDAQ100W",
+  "category": "Financials",
+  "title": "Nasdaq range",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXHSIW",
+  "category": "Financials",
+  "title": "Hang Seng Index weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "HAPPIER",
+  "category": "World",
+  "title": "Eilish album sales",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "NFLVIEW",
+  "category": "Entertainment",
+  "title": "NFL ratings",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXSX5EW",
+  "category": "Financials",
+  "title": "EURO STOXX 50 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESHBO",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWDSC",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXIBOVW",
+  "category": "Financials",
+  "title": "Ibovespa weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "FXEURO",
+  "category": "Economics",
+  "title": "Euro/USD exchange rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXKS200W",
+  "category": "Financials",
+  "title": "KOSPI 200 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "JOBLESS",
+  "category": "Economics",
+  "title": "Initial jobless claims",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "PESO",
+  "category": "Economics",
+  "title": "USD/Peso exchange rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESATV",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CNY",
+  "category": "Economics",
+  "title": "USD/RMB exchange rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONHBO",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEPEA",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNASDAQ100WD",
+  "category": "Financials",
+  "title": "Nasdaq-100 weekly above/below",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTESTB200",
+  "category": "Financials",
+  "title": "Weekly B200 Compute Price",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNEARW",
+  "category": "Crypto",
+  "title": "NEAR Directional",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TSAW",
+  "category": "Transportation",
+  "title": "TSA check-ins this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTRUMPVISITWEEK",
+  "category": "Politics",
+  "title": "Where will Trump visit this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "RUBLE",
+  "category": "Economics",
+  "title": "Price of Ruble",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXKLAMAR",
+  "category": "Entertainment",
+  "title": "Kendrick Lamar total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXZECHW",
+  "category": "Crypto",
+  "title": "Zcash Directional",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDKRWAW",
+  "category": "Financials",
+  "title": "USDKRW Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXMODELSPEND",
+  "category": "Science and Technology",
+  "title": "AI model with highest business token spend",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWDIS",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXVAXXDEP",
+  "category": "World",
+  "title": "Vaccine totals",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TOPSONG",
+  "category": "Entertainment",
+  "title": "Billboard Hot 100 #1",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "PORTLA",
+  "category": "Transportation",
+  "title": "Ships anchored in LA",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TBILL",
+  "category": "Economics",
+  "title": "Treasury bill rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "NGASW",
+  "category": "Economics",
+  "title": "Natural gas price max and min weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWNFLX",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDHKDAW",
+  "category": "Financials",
+  "title": "USDHKD Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWPEA",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXFTSEW",
+  "category": "Financials",
+  "title": "FTSE 100 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEPV",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "538APPROVE",
+  "category": "Politics",
+  "title": "President 538 approval rating this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXPMALONE",
+  "category": "Entertainment",
+  "title": "Post Malone total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXRUTW",
+  "category": "Financials",
+  "title": "Russell 2000 weekly close",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CASEWDE",
+  "category": "Health",
+  "title": "Germany COVID case average",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWEEKHTMIA",
+  "category": "Climate and Weather",
+  "title": "Weekly high temperature Miami",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDTHBAW",
+  "category": "Financials",
+  "title": "USDTHB Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXAUDUSDW",
+  "category": "Financials",
+  "title": "Where will AUDUSD end the week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONNFLX",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWHRLAST",
+  "category": "Politics",
+  "title": "World Happiness Report Last Place Country",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXRTXPRO6000W",
+  "category": "Science and Technology",
+  "title": "RTX PRO 6000 Weekly Price",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNOTE30W",
+  "category": "Financials",
+  "title": "Where will the 30Y US Treasury yield close this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWHR",
+  "category": "Politics",
+  "title": "World Happiness Report No. 1 Country",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXDTMF",
+  "category": "Entertainment",
+  "title": "DtMF by Bad Bunny album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "VAXXDEP",
+  "category": "World",
+  "title": "Vaccine totals",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNOTE10W",
+  "category": "Financials",
+  "title": "Where will the 10Y Treasury close this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTC",
+  "category": "Entertainment",
+  "title": "Take Care by Drake total album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONAMC",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWHRTOP5",
+  "category": "Politics",
+  "title": "World Happiness Report Top 5",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBTXMINW",
+  "category": "Crypto",
+  "title": "How low will Bitcoin get this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTLOP",
+  "category": "Entertainment",
+  "title": "The Life of Pablo by Kanye West total album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "FXPESO",
+  "category": "Economics",
+  "title": "USD/Mexican peso exchange rate",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXDRAKE",
+  "category": "Entertainment",
+  "title": "Drake total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXINXW",
+  "category": "Financials",
+  "title": "S&P 500 range",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KX2014FHD",
+  "category": "Entertainment",
+  "title": "2014 Forest Hills Drive by J Cole album Streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXYOUTUBEW",
+  "category": "Entertainment",
+  "title": "Weekly Top Songs",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXRUBLE",
+  "category": "Economics",
+  "title": "Price of Ruble",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONTUB",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXLABSPEND",
+  "category": "Science and Technology",
+  "title": "AI lab with highest business token spend",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTONW",
+  "category": "Crypto",
+  "title": "TON Directional",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TNOTE",
+  "category": "Financials",
+  "title": "Treasury yield 10Y",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "BOOSTER",
+  "category": "Health",
+  "title": "COVID boosters",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CASEWFR",
+  "category": "Health",
+  "title": "France COVID case average",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONDSC",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNETFLIXRANK",
+  "category": "Entertainment",
+  "title": "Netflix ranking",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWPAR",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESPAR",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDCNYAW",
+  "category": "Financials",
+  "title": "USDCNY Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDCADW",
+  "category": "Financials",
+  "title": "Will USDCAD end the week above 1.36?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXCOFFEEW2",
+  "category": "Commodities",
+  "title": "Coffee Weekly price",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDPHPAW",
+  "category": "Financials",
+  "title": "USDPHP Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDTRYAW",
+  "category": "Financials",
+  "title": "USDTRY Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEAMC",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "INXW",
+  "category": "Financials",
+  "title": "S&P 500 range",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWEEKHTPHX",
+  "category": "Climate and Weather",
+  "title": "Weekly high temperature Phoenix",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSHOWAMC",
+  "category": "Entertainment",
+  "title": "What will be the top show by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIENFLX",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONATV",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CASEWIT",
+  "category": "Health",
+  "title": "Italy COVID case average",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDSEK",
+  "category": "Financials",
+  "title": "USDSEK Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBLONDE",
+  "category": "Entertainment",
+  "title": "Blonde by Frank Ocean album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONDIS",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESAMC",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "AAAGASW",
+  "category": "Economics",
+  "title": "US gas price up",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNETFLIXRANKTVSHOWGLOBAL",
+  "category": "Entertainment",
+  "title": "Netflix TV ranking",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "TRDDEFCN",
+  "category": "Economics",
+  "title": "US-China trade deficit",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESDSC",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPMOVIEDIS",
+  "category": "Entertainment",
+  "title": "What will be the top movie by hours watched on platform this week?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXVIEWS",
+  "category": "Entertainment",
+  "title": "Views by Drake total album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CASEW",
+  "category": "Health",
+  "title": "New COVID-19 cases this week",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTAOL",
+  "category": "Entertainment",
+  "title": "The Art of loving by Olivia Dean album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXASTRO",
+  "category": "Entertainment",
+  "title": "Astroworld by Travis Scott album streams",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONPV",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXNZDUSDAW",
+  "category": "Financials",
+  "title": "NZDUSD Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KX20YRRATEW",
+  "category": "Financials",
+  "title": "US 20Y Treasury yield weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDJPYAH",
+  "category": "Financials",
+  "title": "USDJPY Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "NASDAQ100W",
+  "category": "Financials",
+  "title": "Nasdaq range",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDPLNAW",
+  "category": "Financials",
+  "title": "USDPLN Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDIDRAW",
+  "category": "Financials",
+  "title": "USDIDR Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "CASEWCN",
+  "category": "Health",
+  "title": "COVID-19 case average in China",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESDIS",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSEASONHUL",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXWEEKHTLAX",
+  "category": "Climate and Weather",
+  "title": "Weekly high temperature Los Angeles",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXBEYONCE",
+  "category": "Entertainment",
+  "title": "Beyonce total stream count",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "HOT100",
+  "category": "Entertainment",
+  "title": "#1 song this week ",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDCNHAW",
+  "category": "Financials",
+  "title": "USDCNH Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXUSDCZKAW",
+  "category": "Financials",
+  "title": "USDCZK Weekly",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ },
+ {
+  "ticker": "KXTOPSERIESTUB",
+  "category": "Entertainment",
+  "title": "Top media by platform?",
+  "settled_events": 0,
+  "first_close": null,
+  "last_close": null
+ }
+]

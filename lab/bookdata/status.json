@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02T00:09:33Z",
+ "updated": "2026-12-02T00:10:17Z",
  "step_s": 300,
  "sets": {
   "pm-updown": {
    "cursor": 1796169923,
    "cursor_iso": "2026-12-02T00:05:23Z",
-   "last_pull": "2026-12-02T00:09:33Z",
-   "snapshots_written": 94,
+   "last_pull": "2026-12-02T00:10:17Z",
+   "snapshots_written": 0,
    "snapshots_total": 100,
    "caught_up": true,
-   "coverage_24h": 0.9706,
+   "coverage_24h": 0.9709,
    "target_coverage": 0.95,
    "last_error": null
   }

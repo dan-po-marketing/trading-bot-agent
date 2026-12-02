@@ -640,6 +640,15 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
         stopped; it ends on its own or at the 20-minute limit. Breaking out of a `ThreadPoolExecutor.map` loop cancels
         the queued tasks (only those running finish), which makes a time check inside the loop a clean stop; a phase
         without one (the first listing shard) was killed at 20 minutes.
+      - (director, 2026-12-02, `screens/2026-12-02-linked-contracts/probe.py`, `screens/2026-12-02-partly-published/
+        probe.py`; counts only) **Strikes and frequencies:**
+        - `/series` pages of 1,000 (17,269 series on 12-02) carry `frequency`: one_off 7,115, custom 6,644, annual
+          1,727, monthly 552, daily 449, weekly 389, quarterly 242, hourly 97, fifteen_min 54.
+        - Market rows carry `strike_type` (`greater`, `greater_or_equal`, `between`, `structured`, `custom`, `less`),
+          `floor_strike` and `cap_strike`. One day of settled non-parlay markets (109,066) held 1,115 events with a
+          nested "above X" ladder in 288 series. The listing took 30 s at 3.5 requests a second.
+        - `/historical/markets?series_ticker=…` answers keyless and reaches back to 2021 for old series (TSA check-ins
+          `KXTSAW` from 2021-07, 281 settled weeks). 376 weekly series outside sports were counted in 3.7 minutes.
       - **Cost of a full-exchange screen:** 551,936 candidate markets in 60,539 events and 1,498 series (22 days of
         expirations, crypto, financials, commodities and parlays excluded) needed 100 listing slices and 5,520 batch
         candle requests, about 45 minutes of downloads in two processes. Size such a screen to finish inside one role
@@ -810,6 +819,19 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 - **Funding level, 2026-11-28** (OKX `public/funding-rate-history`, `realizedRate`, 100 rows a page, `after` cursor):
   E1's 25 coins paid a median 1.7% a year over 30 days; illiquid coins whose spot is hard to borrow paid shorts'
   funding to longs at up to −373% a year (HUMA), which no hedge can collect.
+- **The order-book record, first look** (director, 2026-12-02, `screens/2026-12-02-notes-bookdata-shape/shape.py`, read
+  after the freeze of the strategy-41 measurement; shapes and counts only):
+  - Set `pm-updown` from 2026-12-01 15:35 UTC: 100 snapshots to 12-02 00:05; 56-60 markets a snapshot while two days
+    are open, 30-34 after the US close.
+  - The market list holds 30 markets a target day: 26 end at 16:00 ET, 3 at 17:00 ET and 1 at 18:00 ET (commodities and
+    the dollar index). Tickers: AAPL, ABNB, AMZN, COIN, DAX, DJIA, DXY, EWY, GOOGL, HOOD, HSI, META, MSFT, MU, NFLX, NG,
+    NIK, NVDA, NYA, OPEN, PLTR, RKLB, RUT, SPCX, SPX, SPY, TSLA, UKX, XAGUSD, XAUUSD. **QQQ and TTWO are not listed**,
+    so screen 25's 17-ticker universe has 15 markets a day now.
+  - Levels come as `[price, size]` with the size sometimes an integer; a row's `last` can be null.
+- **A measurement that waits for its window** (2026-12-02, `screens/2026-12-02-stock-binaries-book/`): the frozen
+  script exits with code 3 and writes nothing until its forward window is complete; while waiting it prints only
+  coverage. Non-probe scripts cannot run before a freeze, so the rule's functions were checked by a `selftest` argument
+  listed first in `runs` (synthetic books only), run right after the freeze.
 - **Waiting inside a role run:** a role's Bash runs only `lab/tick.py` commands and cannot sleep. A small `--run screens …/wait.py` script that sleeps and prints counts of cache files blocks while background downloads run, at no token cost.
   - **Polymarket daily-temperature markets** resolve on the highest hourly METAR temperature remark (T-group, tenths of °C) at one named airport per city.
     - `resolutionSource` is `aviationweather.gov/api/data/metar?ids=<ICAO>`, which is keyless.
