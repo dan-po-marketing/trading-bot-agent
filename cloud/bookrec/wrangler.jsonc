@@ -1,0 +1,17 @@
+{
+  // lab-bookrec: 24/7 record of Polymarket order books for the paper-trading lab. See README.md.
+  // Ids here are not secrets. The only secret is EXPORT_KEY (`wrangler secret put EXPORT_KEY`).
+  "name": "lab-bookrec",
+  "main": "src/index.js",
+  "account_id": "8a97f45565ccc813f2b072a426525be8",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // Snapshot every 5 minutes; discovery (one page of 20 Gamma events) 2 minutes later, so the two never share a
+  // minute. Each cron is its own invocation with its own CPU budget. src/index.js matches these strings exactly.
+  "triggers": { "crons": ["*/5 * * * *", "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lab-bookrec", "database_id": "61e44f48-6d71-463d-811d-aed11c836438" }
+  ],
+  "observability": { "enabled": true }
+}

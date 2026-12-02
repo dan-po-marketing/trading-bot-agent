@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-01T16:02:18Z",
+ "step_s": 300,
+ "sets": {
+  "pm-updown": {
+   "cursor": 1796140823,
+   "cursor_iso": "2026-12-01T16:00:23Z",
+   "last_pull": "2026-12-01T16:02:18Z",
+   "snapshots_written": 0,
+   "snapshots_total": 6,
+   "caught_up": true,
+   "coverage_24h": 1.0,
+   "target_coverage": 0.95,
+   "last_error": null
+  }
+ }
+}
