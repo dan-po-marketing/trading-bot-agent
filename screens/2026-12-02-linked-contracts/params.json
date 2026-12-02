@@ -1,0 +1,22 @@
+{
+ "about": "Screen 29, linked contracts on Kalshi. Every number the rules in PROTOCOL.md use.",
+ "decision_from": "2026-11-24T00:00:00Z",
+ "decision_to": "2026-12-01T00:00:00Z",
+ "candles_from": "2026-11-23T00:00:00Z",
+ "days": 7,
+ "month_days": 30.4375,
+ "fee_rate": 0.07,
+ "default_fee_multiplier": 1,
+ "contracts_per_leg": 1,
+ "fill_delay_s": 3600,
+ "stress_per_leg_usd": 0.01,
+ "bank_usd": 1000,
+ "cash_return_fallback_s": 86400,
+ "max_ticker_periods_per_request": 10000,
+ "max_tickers_per_request": 100,
+ "persistence_cap_h": 48,
+ "tick_grid_h": 4,
+ "luck_bar_next_registration": 2.0,
+ "t_no_spread_positive": 1000000,
+ "rate_per_s": 4.0
+}
