@@ -1,0 +1,3251 @@
+{
+ "day_close": [
+  1795996800,
+  1796083200
+ ],
+ "settled": 116343,
+ "ladder_events": 1198,
+ "ladder_markets": 73462,
+ "events_life_ge_2h": 866,
+ "groups_per_event": {
+  "1": 828,
+  "2": 211,
+  "3": 20,
+  "10": 105,
+  "6": 4,
+  "4": 10,
+  "7": 11,
+  "5": 1,
+  "9": 4,
+  "8": 4
+ },
+ "life": {
+  "<2h": 332,
+  ">8d": 137,
+  "2-6h": 119,
+  "1-3d": 180,
+  "3-8d": 190,
+  "6-24h": 240
+ },
+ "by_category": {
+  "Crypto": {
+   "events": 150,
+   "markets": 30027
+  },
+  "Commodities": {
+   "events": 132,
+   "markets": 8670
+  },
+  "Climate and Weather": {
+   "events": 102,
+   "markets": 1011
+  },
+  "Economics": {
+   "events": 18,
+   "markets": 315
+  },
+  "Financials": {
+   "events": 128,
+   "markets": 6258
+  },
+  "Science and Technology": {
+   "events": 10,
+   "markets": 95
+  },
+  "Elections": {
+   "events": 88,
+   "markets": 856
+  },
+  "Sports": {
+   "events": 558,
+   "markets": 26037
+  },
+  "Politics": {
+   "events": 1,
+   "markets": 3
+  },
+  "Entertainment": {
+   "events": 11,
+   "markets": 190
+  }
+ },
+ "requests_est": 844,
+ "samples": {
+  "Crypto": {
+   "event": "KXXRPD-26NOV3019",
+   "series": "KXXRPD",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 75,
+     "first": {
+      "ticker": "KXXRPD-26NOV3019-T0.1599",
+      "title": "Ripple price at Nov 30, 2026 at 7pm EST?",
+      "yes_sub_title": "$0.15991 or above",
+      "floor_strike": 0.1599,
+      "cap_strike": null,
+      "custom_strike": {
+       "round_digits": "4"
+      },
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' Ripple-Dollar Real Time Index (XRPUSD_RTI) before 7 PM EST is above 0.1599 at 7 PM EST on Nov 30, 2026, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXXRPD-26NOV3019-T0.1799",
+      "title": "Ripple price at Nov 30, 2026 at 7pm EST?",
+      "yes_sub_title": "$0.17991 or above",
+      "floor_strike": 0.1799,
+      "cap_strike": null,
+      "custom_strike": {
+       "round_digits": "4"
+      },
+      "rules_primary": "If the simple average of the sixty seconds of CF Benchmarks' Ripple-Dollar Real Time Index (XRPUSD_RTI) before 7 PM EST is above 0.1799 at 7 PM EST on Nov 30, 2026, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Commodities": {
+   "event": "KXWTIMAX-26NOV30",
+   "series": "KXWTIMAX",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 30,
+     "first": {
+      "ticker": "KXWTIMAX-26NOV30-T109.00",
+      "title": "Will the maximum WTI front month settle price reach $109.00 by Nov 30, 2026?",
+      "yes_sub_title": "109.01 or above",
+      "floor_strike": 109,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If ICE reports that the maximum price of oil (as defined exclusively by the set of WTI front-month settle prices) is above $109.00 between Issuance and Nov 30, 2026, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXWTIMAX-26NOV30-T109.50",
+      "title": "Will the maximum WTI front month settle price reach $109.50 by Nov 30, 2026?",
+      "yes_sub_title": "109.51 or above",
+      "floor_strike": 109.5,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If ICE reports that the maximum price of oil (as defined exclusively by the set of WTI front-month settle prices) is above $109.50 between Issuance and Nov 30, 2026, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Climate and Weather": {
+   "event": "KXTEMPNYCHS-26NOV3019",
+   "series": "KXTEMPNYCHS",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 10,
+     "first": {
+      "ticker": "KXTEMPNYCHS-26NOV3019-T42.99",
+      "title": "Will the temp in New York City be above 42.99\u00b0 on Nov 30, 2026 at 7pm EST?",
+      "yes_sub_title": "43\u00b0 or above",
+      "floor_strike": 42.99,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the temperature recorded at New York City for Nov 30, 2026 at 7 PM EST as reported by Synoptic Data, is above 42.99\u00b0, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXTEMPNYCHS-26NOV3019-T43.99",
+      "title": "Will the temp in New York City be above 43.99\u00b0 on Nov 30, 2026 at 7pm EST?",
+      "yes_sub_title": "44\u00b0 or above",
+      "floor_strike": 43.99,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the temperature recorded at New York City for Nov 30, 2026 at 7 PM EST as reported by Synoptic Data, is above 43.99\u00b0, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Economics": {
+   "event": "KXSKEXPYOY-26NOV30",
+   "series": "KXSKEXPYOY",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 9,
+     "first": {
+      "ticker": "KXSKEXPYOY-26NOV30-T70.0",
+      "title": "Will South Korea exports YoY for November 2026 be above 70.0%?",
+      "yes_sub_title": "Above 70.0%",
+      "floor_strike": 70,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the South Korea exports YoY for November 2026 is above 70.0%, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXSKEXPYOY-26NOV30-T75.0",
+      "title": "Will South Korea exports YoY for November 2026 be above 75.0%?",
+      "yes_sub_title": "Above 75.0%",
+      "floor_strike": 75,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the South Korea exports YoY for November 2026 is above 75.0%, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Financials": {
+   "event": "KXHUANGNW-26NOV30",
+   "series": "KXHUANGNW",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 5,
+     "first": {
+      "ticker": "KXHUANGNW-26NOV30-T140",
+      "title": "Will Jensen Huang net worth for November 30, 2026 be above 140 billion?",
+      "yes_sub_title": "Above $140 billion",
+      "floor_strike": 140,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If Jensen Huang net worth is above $140 billion in the Bloomberg Billionaires Index update for Nov 30, 2026, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXHUANGNW-26NOV30-T150",
+      "title": "Will Jensen Huang net worth for November 30, 2026 be above 150 billion?",
+      "yes_sub_title": "Above $150 billion",
+      "floor_strike": 150,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If Jensen Huang net worth is above $150 billion in the Bloomberg Billionaires Index update for Nov 30, 2026, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Science and Technology": {
+   "event": "KXSPACEXCOUNT-26B",
+   "series": "KXSPACEXCOUNT",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 2,
+     "first": {
+      "ticker": "KXSPACEXCOUNT-26B-120",
+      "title": "How many launches will SpaceX have in 2026?",
+      "yes_sub_title": "Above 120",
+      "floor_strike": 120,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If SpaceX has more than 120 launches in 2026, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXSPACEXCOUNT-26B-130",
+      "title": "How many launches will SpaceX have in 2026?",
+      "yes_sub_title": "Above 130",
+      "floor_strike": 130,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If SpaceX has more than 130 launches in 2026, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Elections": {
+   "event": "KXMIDTERMVOTETURN-WI08",
+   "series": "KXMIDTERMVOTETURN",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 9,
+     "first": {
+      "ticker": "KXMIDTERMVOTETURN-WI08-250000",
+      "title": "Will the total vote count for all participants in Wisconsin 08 House General Election be above 250000?",
+      "yes_sub_title": "Above 250K",
+      "floor_strike": 250000,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the total vote count for all participants in Wisconsin 08 House General Election is above 250000, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXMIDTERMVOTETURN-WI08-270000",
+      "title": "Will the total vote count for all participants in Wisconsin 08 House General Election be above 270000?",
+      "yes_sub_title": "Above 270K",
+      "floor_strike": 270000,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If the total vote count for all participants in Wisconsin 08 House General Election is above 270000, then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Sports": {
+   "event": "KXECULPSPREAD-26NOV30MURTEC",
+   "series": "KXECULPSPREAD",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 3,
+     "first": {
+      "ticker": "KXECULPSPREAD-26NOV30MURTEC-TEC2",
+      "title": "Tecnico Uni wins by more than 1.5 goals?",
+      "yes_sub_title": "Tecnico Uni wins by more than 1.5 goals",
+      "floor_strike": 1.5,
+      "cap_strike": null,
+      "custom_strike": {
+       "soccer_team": "591a524a-2407-4971-af15-496582a5f844"
+      },
+      "rules_primary": "If Tecnico Uni wins by more than 1.5 goals in the Mushuc Runa vs Tecnico Uni professional Ecuador LigaPro soccer game originally scheduled for Nov 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXECULPSPREAD-26NOV30MURTEC-TEC3",
+      "title": "Tecnico Uni wins by more than 2.5 goals?",
+      "yes_sub_title": "Tecnico Uni wins by more than 2.5 goals",
+      "floor_strike": 2.5,
+      "cap_strike": null,
+      "custom_strike": {
+       "soccer_team": "591a524a-2407-4971-af15-496582a5f844"
+      },
+      "rules_primary": "If Tecnico Uni wins by more than 2.5 goals in the Mushuc Runa vs Tecnico Uni professional Ecuador LigaPro soccer game originally scheduled for Nov 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes."
+     }
+    },
+    {
+     "strike_type": "greater",
+     "n": 2,
+     "first": {
+      "ticker": "KXECULPSPREAD-26NOV30MURTEC-MUR2",
+      "title": "Mushuc Runa wins by more than 1.5 goals?",
+      "yes_sub_title": "Mushuc Runa wins by more than 1.5 goals",
+      "floor_strike": 1.5,
+      "cap_strike": null,
+      "custom_strike": {
+       "soccer_team": "274a79da-c310-487f-ae55-bb6357a62005"
+      },
+      "rules_primary": "If Mushuc Runa wins by more than 1.5 goals in the Mushuc Runa vs Tecnico Uni professional Ecuador LigaPro soccer game originally scheduled for Nov 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXECULPSPREAD-26NOV30MURTEC-MUR3",
+      "title": "Mushuc Runa wins by more than 2.5 goals?",
+      "yes_sub_title": "Mushuc Runa wins by more than 2.5 goals",
+      "floor_strike": 2.5,
+      "cap_strike": null,
+      "custom_strike": {
+       "soccer_team": "274a79da-c310-487f-ae55-bb6357a62005"
+      },
+      "rules_primary": "If Mushuc Runa wins by more than 2.5 goals in the Mushuc Runa vs Tecnico Uni professional Ecuador LigaPro soccer game originally scheduled for Nov 30, 2026 after 90 minutes plus stoppage time (does not include extra time or penalties), then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Politics": {
+   "event": "KXTRUMPNOMNUM-26NOV29",
+   "series": "KXTRUMPNOMNUM",
+   "groups": [
+    {
+     "strike_type": "greater_or_equal",
+     "n": 3,
+     "first": {
+      "ticker": "KXTRUMPNOMNUM-26NOV29-T1",
+      "title": "Will there be at least 1 presidential nomination sent to the Senate in the week of Nov 29, 2026?",
+      "yes_sub_title": "At least 1",
+      "floor_strike": 1,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If Donald Trump has sent at least 1 nominations to the U.S. Senate from Nov 29, 2026 through Dec 5, 2026 (as checked on the \u201cPresidential Actions\u201d page at whitehouse.gov before 10:00 AM ET on Dec 6, 2026), then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXTRUMPNOMNUM-26NOV29-T5",
+      "title": "Will there be at least 5 presidential nominations sent to the Senate in the week of Nov 29, 2026?",
+      "yes_sub_title": "At least 5",
+      "floor_strike": 5,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If Donald Trump has sent at least 5 nominations to the U.S. Senate from Nov 29, 2026 through Dec 5, 2026 (as checked on the \u201cPresidential Actions\u201d page at whitehouse.gov before 10:00 AM ET on Dec 6, 2026), then the market resolves to Yes."
+     }
+    }
+   ]
+  },
+  "Entertainment": {
+   "event": "KXYTVIEWSD-YOU26NOV28",
+   "series": "KXYTVIEWSD",
+   "groups": [
+    {
+     "strike_type": "greater",
+     "n": 8,
+     "first": {
+      "ticker": "KXYTVIEWSD-YOU26NOV28-5.0M",
+      "title": "Will YoungBoy Never Broke Again have above 5M daily views on Nov 28, 2026?",
+      "yes_sub_title": "Above 5M",
+      "floor_strike": 5000000,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If YoungBoy Never Broke Again has above 5M Global daily views on YouTube on Nov 28, 2026, then the market resolves to Yes."
+     },
+     "second": {
+      "ticker": "KXYTVIEWSD-YOU26NOV28-6.0M",
+      "title": "Will YoungBoy Never Broke Again have above 6M daily views on Nov 28, 2026?",
+      "yes_sub_title": "Above 6M",
+      "floor_strike": 6000000,
+      "cap_strike": null,
+      "custom_strike": null,
+      "rules_primary": "If YoungBoy Never Broke Again has above 6M Global daily views on YouTube on Nov 28, 2026, then the market resolves to Yes."
+     }
+    }
+   ]
+  }
+ },
+ "series": {
+  "KXXRPD": {
+   "events": 25,
+   "markets": 1840,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXWTIMAX": {
+   "events": 1,
+   "markets": 30,
+   "groups": 1,
+   "life_med_h": 716.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "annual"
+  },
+  "KXWTIH": {
+   "events": 25,
+   "markets": 1599,
+   "groups": 25,
+   "life_med_h": 2.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXTEMPNYCHS": {
+   "events": 24,
+   "markets": 240,
+   "groups": 24,
+   "life_med_h": 1.0,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXTEMPMIAH": {
+   "events": 25,
+   "markets": 250,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXTEMPLAXHS": {
+   "events": 25,
+   "markets": 250,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXTEMPCHIHS": {
+   "events": 25,
+   "markets": 250,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXSOLD": {
+   "events": 25,
+   "markets": 7275,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXSILVERH": {
+   "events": 23,
+   "markets": 984,
+   "groups": 23,
+   "life_med_h": 2.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXPLATINUMH": {
+   "events": 24,
+   "markets": 2569,
+   "groups": 24,
+   "life_med_h": 2.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXPALLADIUMH": {
+   "events": 24,
+   "markets": 1777,
+   "groups": 24,
+   "life_med_h": 2.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXHYPED": {
+   "events": 25,
+   "markets": 7240,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXGOLDH": {
+   "events": 23,
+   "markets": 1251,
+   "groups": 23,
+   "life_med_h": 2.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXETHD": {
+   "events": 25,
+   "markets": 7240,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXBTCD": {
+   "events": 25,
+   "markets": 4592,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXBNBD": {
+   "events": 25,
+   "markets": 1840,
+   "groups": 25,
+   "life_med_h": 1.0,
+   "cat": "Crypto",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXBIGGESTQUAKEMONTH": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 499.0,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXSKEXPYOY": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 702.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXHUANGNW": {
+   "events": 1,
+   "markets": 5,
+   "groups": 1,
+   "life_med_h": 512.7,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXSPACEXCOUNT": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 8564.8,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXMIDTERMVOTETURN": {
+   "events": 21,
+   "markets": 232,
+   "groups": 21,
+   "life_med_h": 4976.1,
+   "cat": "Elections",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXMIDTERMMOV": {
+   "events": 22,
+   "markets": 211,
+   "groups": 22,
+   "life_med_h": 5017.8,
+   "cat": "Elections",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXVOTEGENERAL": {
+   "events": 42,
+   "markets": 381,
+   "groups": 42,
+   "life_med_h": 1928.1,
+   "cat": "Elections",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXVOTECOUNTY": {
+   "events": 3,
+   "markets": 32,
+   "groups": 3,
+   "life_med_h": 1751.2,
+   "cat": "Elections",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXECULPTOTAL": {
+   "events": 1,
+   "markets": 8,
+   "groups": 1,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXECULPSPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAPORTUGALTOTAL": {
+   "events": 2,
+   "markets": 14,
+   "groups": 2,
+   "life_med_h": 73.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAPORTUGALSPREAD": {
+   "events": 2,
+   "markets": 11,
+   "groups": 4,
+   "life_med_h": 73.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXTRUMPNOMNUM": {
+   "events": 1,
+   "markets": 3,
+   "groups": 1,
+   "life_med_h": 77.8,
+   "cat": "Politics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXFIBASPREAD": {
+   "events": 8,
+   "markets": 64,
+   "groups": 16,
+   "life_med_h": 9.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXFIBATOTAL": {
+   "events": 8,
+   "markets": 72,
+   "groups": 8,
+   "life_med_h": 9.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXUSDNOKAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDMXNAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDJPYAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDINRAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDCHFAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDCADAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXUSDBRLAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXTTFMON": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 485.2,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXSILVERMON": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 707.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXSILVERD": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 83.9,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXNZDUSDAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXNATGASMON": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 707.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXGOLDMON": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 707.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXGOLDD": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 5.9,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXGBPUSDAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXCOPPERMON": {
+   "events": 1,
+   "markets": 50,
+   "groups": 1,
+   "life_med_h": 707.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXCOPPERD": {
+   "events": 1,
+   "markets": 50,
+   "groups": 1,
+   "life_med_h": 83.9,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXBRENTMON": {
+   "events": 1,
+   "markets": 30,
+   "groups": 1,
+   "life_med_h": 707.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXBRENTD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 83.9,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXAUDUSDAD": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 7.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXTTFD": {
+   "events": 1,
+   "markets": 40,
+   "groups": 1,
+   "life_med_h": 84.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KX7YRRATEH": {
+   "events": 14,
+   "markets": 410,
+   "groups": 14,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KX5YRRATEH": {
+   "events": 14,
+   "markets": 430,
+   "groups": 14,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KX30YRRATEH": {
+   "events": 14,
+   "markets": 290,
+   "groups": 14,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KX2YRRATEH": {
+   "events": 14,
+   "markets": 410,
+   "groups": 14,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KX10YRRATEH": {
+   "events": 14,
+   "markets": 350,
+   "groups": 14,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXLALIGASPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 169.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGATOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 169.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGAGOAL": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 2.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGATEAMTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 49.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGA2HTOTAL": {
+   "events": 1,
+   "markets": 3,
+   "groups": 1,
+   "life_med_h": 49.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGACORNERS": {
+   "events": 1,
+   "markets": 5,
+   "groups": 1,
+   "life_med_h": 212.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEAGOAL": {
+   "events": 2,
+   "markets": 8,
+   "groups": 4,
+   "life_med_h": 2.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIECSPREAD": {
+   "events": 2,
+   "markets": 10,
+   "groups": 4,
+   "life_med_h": 25.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXSERIECTOTAL": {
+   "events": 2,
+   "markets": 14,
+   "groups": 2,
+   "life_med_h": 25.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXSERIEA2HTOTAL": {
+   "events": 2,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 49.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEATOTAL": {
+   "events": 2,
+   "markets": 16,
+   "groups": 2,
+   "life_med_h": 169.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEASPREAD": {
+   "events": 2,
+   "markets": 11,
+   "groups": 4,
+   "life_med_h": 169.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEATEAMTOTAL": {
+   "events": 2,
+   "markets": 17,
+   "groups": 4,
+   "life_med_h": 49.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEBSPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEBTOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGA2SPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGA2TOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAPORTUGAL1HTOTAL": {
+   "events": 2,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 24.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNASDAQ100U": {
+   "events": 7,
+   "markets": 2800,
+   "groups": 7,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXNASDAQ100MINMON": {
+   "events": 1,
+   "markets": 10,
+   "groups": 1,
+   "life_med_h": 235.4,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXNASDAQ100MAXMON": {
+   "events": 1,
+   "markets": 24,
+   "groups": 1,
+   "life_med_h": 261.2,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXINXU": {
+   "events": 7,
+   "markets": 630,
+   "groups": 7,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXINXMINMON": {
+   "events": 1,
+   "markets": 23,
+   "groups": 1,
+   "life_med_h": 260.8,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXINXMAXMON": {
+   "events": 1,
+   "markets": 31,
+   "groups": 1,
+   "life_med_h": 260.8,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXUSDMXNAH": {
+   "events": 8,
+   "markets": 160,
+   "groups": 8,
+   "life_med_h": 1.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXDJI": {
+   "events": 1,
+   "markets": 37,
+   "groups": 1,
+   "life_med_h": 75.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "hourly"
+  },
+  "KXNHLTEAMTOTAL": {
+   "events": 2,
+   "markets": 18,
+   "groups": 4,
+   "life_med_h": 50.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNHL3PTOTAL": {
+   "events": 2,
+   "markets": 10,
+   "groups": 2,
+   "life_med_h": 49.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLALIGA1HTOTAL": {
+   "events": 1,
+   "markets": 3,
+   "groups": 1,
+   "life_med_h": 48.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHLPTS": {
+   "events": 2,
+   "markets": 78,
+   "groups": 30,
+   "life_med_h": 14.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNHLGOAL": {
+   "events": 2,
+   "markets": 98,
+   "groups": 44,
+   "life_med_h": 14.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHLAST": {
+   "events": 2,
+   "markets": 54,
+   "groups": 26,
+   "life_med_h": 14.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHLTOTAL": {
+   "events": 2,
+   "markets": 20,
+   "groups": 2,
+   "life_med_h": 73.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHLSPREAD": {
+   "events": 2,
+   "markets": 16,
+   "groups": 4,
+   "life_med_h": 73.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSERIEA1HTOTAL": {
+   "events": 2,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 48.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXUST7AM": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 672.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST7AD": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST5AM": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 672.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST5AD": {
+   "events": 1,
+   "markets": 25,
+   "groups": 1,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST30AM": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 672.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST30AD": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST2AM": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 672.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST2AD": {
+   "events": 1,
+   "markets": 25,
+   "groups": 1,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST10AM": {
+   "events": 1,
+   "markets": 35,
+   "groups": 1,
+   "life_med_h": 672.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUST10AD": {
+   "events": 1,
+   "markets": 25,
+   "groups": 1,
+   "life_med_h": 72.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KX7YRDIRLM": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KX7YRDIRHM": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KX5YRDIRLM": {
+   "events": 1,
+   "markets": 14,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KX5YRDIRHM": {
+   "events": 1,
+   "markets": 17,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KX2YRDIRLM": {
+   "events": 1,
+   "markets": 29,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KX2YRDIRHM": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 712.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXTGAW": {
+   "events": 1,
+   "markets": 11,
+   "groups": 1,
+   "life_med_h": 163.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXSUPERLIGTOTAL": {
+   "events": 2,
+   "markets": 13,
+   "groups": 2,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSUPERLIGSPREAD": {
+   "events": 2,
+   "markets": 8,
+   "groups": 4,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXDENSUPERLIGATOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXDENSUPERLIGASPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXROML1TOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXROML1SPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXELITESERIENTOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXELITESERIENSPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAPORTUGAL2TOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAPORTUGAL2SPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXEKSTRAKLASATOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXEKSTRAKLASASPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXISRPLSPREAD": {
+   "events": 1,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXISRPLTOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNHL2PTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 47.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHL2PSPREAD": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 47.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXWTI": {
+   "events": 1,
+   "markets": 30,
+   "groups": 1,
+   "life_med_h": 115.0,
+   "cat": "Commodities",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXCZEFNLSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 53.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXCZEFNLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 53.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNHL1PTOTAL": {
+   "events": 1,
+   "markets": 5,
+   "groups": 1,
+   "life_med_h": 46.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHL1PSPREAD": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 46.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXISRNLSPREAD": {
+   "events": 3,
+   "markets": 16,
+   "groups": 6,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXISRNLTOTAL": {
+   "events": 3,
+   "markets": 23,
+   "groups": 3,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNCAAMBTOTAL": {
+   "events": 8,
+   "markets": 144,
+   "groups": 8,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNCAAMBSPREAD": {
+   "events": 8,
+   "markets": 105,
+   "groups": 12,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXUKRPLTOTAL": {
+   "events": 2,
+   "markets": 12,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXUKRPLSPREAD": {
+   "events": 2,
+   "markets": 10,
+   "groups": 4,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNCAAFSECWINS": {
+   "events": 1,
+   "markets": 5,
+   "groups": 1,
+   "life_med_h": 2990.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "annual"
+  },
+  "KXNCAAFBIGTENWINS": {
+   "events": 1,
+   "markets": 4,
+   "groups": 1,
+   "life_med_h": 2975.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "annual"
+  },
+  "KXNCAAFBIG12WINS": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 2975.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "annual"
+  },
+  "KXNCAAFACCWINS": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 2975.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "annual"
+  },
+  "KXUSDMXNEVENT": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 238.5,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXAZDATACENTERS": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 264.6,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXINDSLSPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXINDSLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KX2YRRATEEVENT": {
+   "events": 1,
+   "markets": 51,
+   "groups": 1,
+   "life_med_h": 237.7,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KX10YRRATEEVENT": {
+   "events": 1,
+   "markets": 51,
+   "groups": 1,
+   "life_med_h": 237.7,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXEERSTEDIVTOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 1,
+   "life_med_h": 71.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXEERSTEDIVSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 71.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXCCDELINQ": {
+   "events": 1,
+   "markets": 13,
+   "groups": 1,
+   "life_med_h": 2278.5,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "quarterly"
+  },
+  "KXYTVIEWSD": {
+   "events": 7,
+   "markets": 126,
+   "groups": 7,
+   "life_med_h": 118.0,
+   "cat": "Entertainment",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXRT": {
+   "events": 3,
+   "markets": 49,
+   "groups": 3,
+   "life_med_h": 1003.6,
+   "cat": "Entertainment",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXOPENSOURCESHARE": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 118.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXENGNLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 71.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXENGNLSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 71.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXSRBSLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 73.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXSRBSLSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 73.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXUSDCADEVENT": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 495.0,
+   "cat": "Financials",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXTWEEDEDIVTOTAL": {
+   "events": 4,
+   "markets": 24,
+   "groups": 4,
+   "life_med_h": 71.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXTWEEDEDIVSPREAD": {
+   "events": 4,
+   "markets": 16,
+   "groups": 8,
+   "life_med_h": 71.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXSAPSLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 71.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSAPSLSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 71.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBULFLTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 71.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBULFLSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 71.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXSATRADEBAL": {
+   "events": 1,
+   "markets": 10,
+   "groups": 1,
+   "life_med_h": 742.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXTSAD": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 22.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXTXERCOTPEAKD": {
+   "events": 1,
+   "markets": 19,
+   "groups": 1,
+   "life_med_h": 24.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXNFLPASSYDSPRECISE": {
+   "events": 6,
+   "markets": 7224,
+   "groups": 12,
+   "life_med_h": 58.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAMXGOAL": {
+   "events": 2,
+   "markets": 20,
+   "groups": 10,
+   "life_med_h": 2.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAREBPROT": {
+   "events": 9,
+   "markets": 416,
+   "groups": 107,
+   "life_med_h": 17.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAPRAPROT": {
+   "events": 8,
+   "markets": 243,
+   "groups": 80,
+   "life_med_h": 17.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXTSAW": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 158.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXTOKENUSEM": {
+   "events": 1,
+   "markets": 14,
+   "groups": 1,
+   "life_med_h": 829.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXTOKENUSE": {
+   "events": 1,
+   "markets": 19,
+   "groups": 1,
+   "life_med_h": 156.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXRAINSNYC": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 148.2,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXOPENSOURCESHAREOR": {
+   "events": 1,
+   "markets": 13,
+   "groups": 1,
+   "life_med_h": 899.6,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXOPENSHARE": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 156.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXGOOGSHARE": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 156.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXDIESELW": {
+   "events": 1,
+   "markets": 31,
+   "groups": 1,
+   "life_med_h": 160.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXDIESELMONAK": {
+   "events": 1,
+   "markets": 16,
+   "groups": 1,
+   "life_med_h": 713.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXDIESELMON": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 713.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXDIESELD": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 16.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXDEEPSHARE": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 156.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXBWAYATTENDANCEW": {
+   "events": 1,
+   "markets": 15,
+   "groups": 1,
+   "life_med_h": 182.0,
+   "cat": "Entertainment",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXANTHSHARE": {
+   "events": 1,
+   "markets": 9,
+   "groups": 1,
+   "life_med_h": 156.0,
+   "cat": "Science and Technology",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXAAAGASWNJ": {
+   "events": 1,
+   "markets": 20,
+   "groups": 1,
+   "life_med_h": 157.5,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXAAAGASW": {
+   "events": 1,
+   "markets": 21,
+   "groups": 1,
+   "life_med_h": 158.2,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "weekly"
+  },
+  "KXAAAGASMTX": {
+   "events": 1,
+   "markets": 23,
+   "groups": 1,
+   "life_med_h": 713.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXAAAGASMINM": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 688.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXAAAGASMAXM": {
+   "events": 1,
+   "markets": 12,
+   "groups": 1,
+   "life_med_h": 697.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXAAAGASM": {
+   "events": 1,
+   "markets": 29,
+   "groups": 1,
+   "life_med_h": 711.0,
+   "cat": "Economics",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "monthly"
+  },
+  "KXAAAGASD": {
+   "events": 1,
+   "markets": 17,
+   "groups": 1,
+   "life_med_h": 16.0,
+   "cat": "Economics",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXNBASTOCKPROT": {
+   "events": 6,
+   "markets": 43,
+   "groups": 15,
+   "life_med_h": 16.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBABLKPROT": {
+   "events": 8,
+   "markets": 54,
+   "groups": 21,
+   "life_med_h": 15.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAMX2HTOTAL": {
+   "events": 2,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 49.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAMXTOTAL": {
+   "events": 2,
+   "markets": 14,
+   "groups": 2,
+   "life_med_h": 71.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAMXSPREAD": {
+   "events": 2,
+   "markets": 9,
+   "groups": 4,
+   "life_med_h": 71.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXLIGAMXTEAMTOTAL": {
+   "events": 2,
+   "markets": 17,
+   "groups": 4,
+   "life_med_h": 49.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA3PTPROT": {
+   "events": 8,
+   "markets": 423,
+   "groups": 90,
+   "life_med_h": 18.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBASTLPROT": {
+   "events": 8,
+   "markets": 194,
+   "groups": 71,
+   "life_med_h": 16.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAPRA": {
+   "events": 7,
+   "markets": 225,
+   "groups": 73,
+   "life_med_h": 16.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAASTPROT": {
+   "events": 8,
+   "markets": 293,
+   "groups": 86,
+   "life_med_h": 17.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRECPROT": {
+   "events": 4,
+   "markets": 241,
+   "groups": 46,
+   "life_med_h": 74.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRECYDSPROT": {
+   "events": 4,
+   "markets": 434,
+   "groups": 48,
+   "life_med_h": 101.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTDPROT": {
+   "events": 4,
+   "markets": 132,
+   "groups": 60,
+   "life_med_h": 102.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAPTSPROT": {
+   "events": 7,
+   "markets": 358,
+   "groups": 100,
+   "life_med_h": 18.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBASTOCK": {
+   "events": 6,
+   "markets": 43,
+   "groups": 15,
+   "life_med_h": 16.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBASTL": {
+   "events": 7,
+   "markets": 191,
+   "groups": 70,
+   "life_med_h": 16.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAREB": {
+   "events": 7,
+   "markets": 397,
+   "groups": 94,
+   "life_med_h": 17.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBABLK": {
+   "events": 7,
+   "markets": 47,
+   "groups": 18,
+   "life_med_h": 15.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA3PT": {
+   "events": 7,
+   "markets": 407,
+   "groups": 83,
+   "life_med_h": 17.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAAST": {
+   "events": 7,
+   "markets": 277,
+   "groups": 75,
+   "life_med_h": 16.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBAPTS": {
+   "events": 7,
+   "markets": 387,
+   "groups": 100,
+   "life_med_h": 18.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRRYDSPROT": {
+   "events": 4,
+   "markets": 45,
+   "groups": 15,
+   "life_med_h": 74.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRECYDS": {
+   "events": 4,
+   "markets": 479,
+   "groups": 48,
+   "life_med_h": 101.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBATOTALPRECISE": {
+   "events": 7,
+   "markets": 1834,
+   "groups": 7,
+   "life_med_h": 50.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTOTALPRECISE": {
+   "events": 6,
+   "markets": 912,
+   "groups": 6,
+   "life_med_h": 77.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRRYDS": {
+   "events": 4,
+   "markets": 62,
+   "groups": 15,
+   "life_med_h": 74.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLREC": {
+   "events": 4,
+   "markets": 261,
+   "groups": 46,
+   "life_med_h": 74.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSTDSPROT": {
+   "events": 4,
+   "markets": 26,
+   "groups": 8,
+   "life_med_h": 101.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSTDS": {
+   "events": 4,
+   "markets": 26,
+   "groups": 8,
+   "life_med_h": 101.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBATOTAL": {
+   "events": 7,
+   "markets": 207,
+   "groups": 7,
+   "life_med_h": 25.6,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBATEAMTOTAL": {
+   "events": 7,
+   "markets": 278,
+   "groups": 14,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBASPREAD": {
+   "events": 7,
+   "markets": 235,
+   "groups": 14,
+   "life_med_h": 25.6,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA4QTOTAL": {
+   "events": 7,
+   "markets": 91,
+   "groups": 7,
+   "life_med_h": 21.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA4QSPREAD": {
+   "events": 7,
+   "markets": 91,
+   "groups": 14,
+   "life_med_h": 21.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA2HTOTAL": {
+   "events": 7,
+   "markets": 133,
+   "groups": 7,
+   "life_med_h": 21.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA2HSPREAD": {
+   "events": 7,
+   "markets": 133,
+   "groups": 14,
+   "life_med_h": 21.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRSHYDSPROT": {
+   "events": 4,
+   "markets": 241,
+   "groups": 28,
+   "life_med_h": 101.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSINTPROT": {
+   "events": 4,
+   "markets": 17,
+   "groups": 7,
+   "life_med_h": 74.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSYDSPROT": {
+   "events": 4,
+   "markets": 65,
+   "groups": 8,
+   "life_med_h": 101.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRSHYDS": {
+   "events": 4,
+   "markets": 266,
+   "groups": 28,
+   "life_med_h": 101.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTD": {
+   "events": 4,
+   "markets": 140,
+   "groups": 63,
+   "life_med_h": 102.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRSHATT": {
+   "events": 4,
+   "markets": 32,
+   "groups": 12,
+   "life_med_h": 74.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSINT": {
+   "events": 4,
+   "markets": 17,
+   "groups": 7,
+   "life_med_h": 74.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSCOMP": {
+   "events": 4,
+   "markets": 18,
+   "groups": 7,
+   "life_med_h": 74.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSATT": {
+   "events": 4,
+   "markets": 18,
+   "groups": 6,
+   "life_med_h": 74.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLPASSYDS": {
+   "events": 4,
+   "markets": 81,
+   "groups": 9,
+   "life_med_h": 101.1,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL4QTOTAL": {
+   "events": 4,
+   "markets": 40,
+   "groups": 4,
+   "life_med_h": 122.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNFL4QSPREAD": {
+   "events": 4,
+   "markets": 50,
+   "groups": 8,
+   "life_med_h": 122.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNFL2HTOTAL": {
+   "events": 4,
+   "markets": 53,
+   "groups": 4,
+   "life_med_h": 122.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL2HSPREAD": {
+   "events": 4,
+   "markets": 72,
+   "groups": 8,
+   "life_med_h": 122.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTEAMYDS": {
+   "events": 4,
+   "markets": 40,
+   "groups": 8,
+   "life_med_h": 74.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTEAMSACK": {
+   "events": 4,
+   "markets": 40,
+   "groups": 8,
+   "life_med_h": 74.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTOTAL": {
+   "events": 4,
+   "markets": 62,
+   "groups": 4,
+   "life_med_h": 169.5,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLBOTH": {
+   "events": 4,
+   "markets": 16,
+   "groups": 4,
+   "life_med_h": 74.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLTEAMTOTAL": {
+   "events": 4,
+   "markets": 84,
+   "groups": 8,
+   "life_med_h": 151.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLSPREAD": {
+   "events": 4,
+   "markets": 114,
+   "groups": 8,
+   "life_med_h": 169.5,
+   "cat": "Sports",
+   "fee_type": "quadratic_with_maker_fees",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLFG": {
+   "events": 4,
+   "markets": 28,
+   "groups": 8,
+   "life_med_h": 74.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA3QTOTAL": {
+   "events": 6,
+   "markets": 78,
+   "groups": 6,
+   "life_med_h": 21.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA3QSPREAD": {
+   "events": 6,
+   "markets": 78,
+   "groups": 12,
+   "life_med_h": 21.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL3QTOTAL": {
+   "events": 2,
+   "markets": 20,
+   "groups": 2,
+   "life_med_h": 122.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNFL3QSPREAD": {
+   "events": 2,
+   "markets": 24,
+   "groups": 4,
+   "life_med_h": 122.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXLIGAMX1HTOTAL": {
+   "events": 2,
+   "markets": 6,
+   "groups": 2,
+   "life_med_h": 48.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRSHYDSPRECISE": {
+   "events": 6,
+   "markets": 2788,
+   "groups": 12,
+   "life_med_h": 7.2,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA2QTOTAL": {
+   "events": 6,
+   "markets": 78,
+   "groups": 6,
+   "life_med_h": 20.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA2QSPREAD": {
+   "events": 6,
+   "markets": 78,
+   "groups": 12,
+   "life_med_h": 20.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA1HTOTAL": {
+   "events": 6,
+   "markets": 114,
+   "groups": 6,
+   "life_med_h": 20.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA1HTEAMTOTAL": {
+   "events": 6,
+   "markets": 132,
+   "groups": 12,
+   "life_med_h": 20.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA1HSPREAD": {
+   "events": 6,
+   "markets": 114,
+   "groups": 12,
+   "life_med_h": 20.8,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBIGGESTQUAKE": {
+   "events": 1,
+   "markets": 10,
+   "groups": 1,
+   "life_med_h": 6.5,
+   "cat": "Climate and Weather",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "daily"
+  },
+  "KXNFL2QTOTAL": {
+   "events": 1,
+   "markets": 10,
+   "groups": 1,
+   "life_med_h": 121.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNFL2QSPREAD": {
+   "events": 1,
+   "markets": 10,
+   "groups": 2,
+   "life_med_h": 121.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "one_off"
+  },
+  "KXNFL1HTEAMTOTAL": {
+   "events": 1,
+   "markets": 24,
+   "groups": 2,
+   "life_med_h": 169.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL1HTOTAL": {
+   "events": 1,
+   "markets": 13,
+   "groups": 1,
+   "life_med_h": 120.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL1HSPREAD": {
+   "events": 1,
+   "markets": 15,
+   "groups": 2,
+   "life_med_h": 120.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA1QTOTAL": {
+   "events": 2,
+   "markets": 26,
+   "groups": 2,
+   "life_med_h": 22.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNBA1QSPREAD": {
+   "events": 2,
+   "markets": 26,
+   "groups": 4,
+   "life_med_h": 22.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFLRECYDSPRECISE": {
+   "events": 5,
+   "markets": 2520,
+   "groups": 10,
+   "life_med_h": 7.5,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL1QTOTAL": {
+   "events": 1,
+   "markets": 10,
+   "groups": 1,
+   "life_med_h": 120.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNFL1QSPREAD": {
+   "events": 1,
+   "markets": 10,
+   "groups": 2,
+   "life_med_h": 120.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNCAAWBTOTAL": {
+   "events": 7,
+   "markets": 104,
+   "groups": 7,
+   "life_med_h": 26.0,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNCAAWBSPREAD": {
+   "events": 7,
+   "markets": 83,
+   "groups": 13,
+   "life_med_h": 23.6,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXCHLLDPSPREAD": {
+   "events": 4,
+   "markets": 19,
+   "groups": 8,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXCHLLDPTOTAL": {
+   "events": 4,
+   "markets": 27,
+   "groups": 4,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXDIMAYORSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXDIMAYORTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXARGPREMDIVTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXARGPREMDIVSPREAD": {
+   "events": 1,
+   "markets": 5,
+   "groups": 2,
+   "life_med_h": 25.3,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXAPFDDHSPREAD": {
+   "events": 2,
+   "markets": 10,
+   "groups": 4,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXAPFDDHTOTAL": {
+   "events": 2,
+   "markets": 13,
+   "groups": 2,
+   "life_med_h": 25.9,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXNHL3PSPREAD": {
+   "events": 1,
+   "markets": 2,
+   "groups": 1,
+   "life_med_h": 49.7,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXVENFUTVETOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXVENFUTVESPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 25.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBRASILEIROTOTAL": {
+   "events": 1,
+   "markets": 6,
+   "groups": 1,
+   "life_med_h": 169.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBRASILEIROSPREAD": {
+   "events": 1,
+   "markets": 4,
+   "groups": 2,
+   "life_med_h": 169.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  },
+  "KXBRASILEIROTEAMTOTAL": {
+   "events": 1,
+   "markets": 7,
+   "groups": 2,
+   "life_med_h": 49.4,
+   "cat": "Sports",
+   "fee_type": "quadratic",
+   "mult": 1,
+   "freq": "custom"
+  }
+ }
+}

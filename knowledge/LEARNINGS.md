@@ -461,6 +461,29 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - Its loop itself is the wrong tool for strategy search. Keep-if-better on a backtest number fits noise, and the lab's history has no executable prices to climb on.
     - It fits targets with a fast, honest number: the speed of a screen's downloads, the size of the recorded data, the tokens of a role run.
 
+- **Dev screen, family F, 2026-12-02 (strategy 45): linked contracts on Kalshi, crossed nested strike ladders. VOID:
+  units 0 < 30. Kalshi's ladders almost never cross net of fees at hourly quotes.**
+  - Director, screen S = 29 (bar t ≥ 2.60), the first screen under the harness freeze and verdict
+    (`screens/2026-12-02-linked-contracts/`; frozen at 11:11 UTC, verdict 11:56 UTC, no `--fix`).
+  - **The rule:** in one event, "above X2" implies "above X1" when X2 > X1 and the rules text is otherwise the same.
+    When the higher strike's YES bid exceeded the lower strike's YES ask by more than both one-contract taker fees
+    (rounded up to the cent) at an hourly quote, buy the lower YES and the higher NO at the next hour's quotes if still
+    crossed. The pair pays $1, or $2 when the outcome falls between the strikes.
+  - **Result:** 8,237 settled ladder events (190,709 markets) with decision hours 11-24..11-30: 350,362 ladder
+    event-hours held 1 crossed pair, and it was gone an hour later, so 0 fills. With fees not rounded (as for a large
+    order): 7 signals, 2 fills, +0.44% a month.
+  - **Lessons:**
+    - **Count the mispricings before modelling the fills.** One crossed pair in 350,362 event-hours answers the
+      question without any fill model; a probe could have counted crossings on a day of quotes, except that probes may
+      not read prices, so the frozen screen was the honest way to count.
+    - **Kalshi's fee is rounded up to the cent per order.** One contract pays 1¢ a leg, or 2¢ at prices between about 18¢
+      and 82¢, so a one-contract locked pair needs a gap of 2-4¢. Only seven gaps cleared even the unrounded fee.
+    - **Thin strikes look inconsistent only where nobody sells.** In a sample football totals ladder the lower strikes'
+      bids sat below a higher strike's, but their asks were 99¢: an inconsistent bid is no gain when the other leg
+      has no seller.
+    - **Family F is closed (`small`):** settlement lag was real but too small (#27, #33), and locked gaps last under 10
+      minutes on Polymarket (#15) and almost never appear at Kalshi's hourly quotes (#45).
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -649,6 +672,22 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
           nested "above X" ladder in 288 series. The listing took 30 s at 3.5 requests a second.
         - `/historical/markets?series_ticker=…` answers keyless and reaches back to 2021 for old series (TSA check-ins
           `KXTSAW` from 2021-07, 281 settled weeks). 376 weekly series outside sports were counted in 3.7 minutes.
+      - (director, 2026-12-02, `screens/2026-12-02-linked-contracts/probe2.py`, `screen.py list`; listing fields only)
+        **Nested ladders:**
+        - One day of closes (11-30) held 1,198 events with a nested "above X" or "below X" ladder (73,462 markets).
+          The rules text of two strikes differs only in the number: replacing every number with `#` groups a ladder
+          and splits prop events by player or team (spreads carry a team UUID in `custom_strike`, crypto
+          `round_digits`). No group in 7 days had a repeated strike.
+        - Crypto price ladders (`KXBTCD`, `KXETHD`, `KXSOLD`, …: about 30,000 markets a day) open 1 hour before they
+          close, and the hourly commodity ladders (`KXWTIH`, `KXGOLDH`, …) 2 hours, so a rule that decides on one
+          hourly quote and fills on the next cannot trade them. NFL "precise" yardage props hold about 1,200 strikes an
+          event.
+        - 7 days of settled non-parlay markets (11-24..11-30 closes): 751,875, listed in 191 s (28 six-hour slices, 4
+          threads, 4 requests a second); 200,167 of them nested-type with a possible decision hour, in 22,800 ladder
+          groups of 8,237 events (7,311 of them sports props).
+        - **Batch candles count ticker-periods:** a request may cover at most 10,000 periods in total, that is tickers ×
+          (window minutes ÷ `period_interval`) (docs.kalshi.com, "Batch Get Market Candlesticks"). Hourly candles for
+          those 8,237 events took 8,807 requests, about 4 events a second at 4 requests a second.
       - **Cost of a full-exchange screen:** 551,936 candidate markets in 60,539 events and 1,498 series (22 days of
         expirations, crypto, financials, commodities and parlays excluded) needed 100 listing slices and 5,520 batch
         candle requests, about 45 minutes of downloads in two processes. Size such a screen to finish inside one role

@@ -1,0 +1,82 @@
+{
+ "metrics": {
+  "units": 0,
+  "t": 0.0,
+  "pct_month": 0.0,
+  "stress_pct_month": 0.0,
+  "pct_month_without_best": 0.0
+ },
+ "info": {
+  "markets_in_ladders": 190709,
+  "markets_with_candles": 190331,
+  "events": 8237,
+  "ladder_event_hours": 350362,
+  "signals": 1,
+  "selected": 1,
+  "fills": 0,
+  "nofill_quote_gone": 0,
+  "nofill_uncrossed": 1,
+  "cash_skips": 0,
+  "unknown_settlement": 0,
+  "signal_rate_per_1000_event_hours": 0.003,
+  "survival": 0.0,
+  "usd_primary": 0,
+  "usd_stress": 0,
+  "usd_unrounded_fee_same_fills": 0,
+  "locked_usd": 0,
+  "between_usd": 0.0,
+  "nest_breaks": 0,
+  "mean_gain_decision": null,
+  "mean_gain_fill": null,
+  "without_best": {
+   "unit": {
+    "pct_month": 0.0,
+    "removed": null
+   },
+   "series": {
+    "pct_month": 0.0,
+    "removed": null
+   },
+   "event": {
+    "pct_month": 0.0,
+    "removed": null
+   },
+   "date": {
+    "pct_month": 0.0,
+    "removed": null
+   }
+  },
+  "t_by_date": 0.0,
+  "dates": {},
+  "by_category": {},
+  "by_series_top20": {},
+  "persistence_hours": {},
+  "stress_unit_mean_usd": 0.0,
+  "stress_unit_sd_usd": null,
+  "units_needed_forward": null,
+  "units_per_day": 0.0,
+  "stage_days_needed": null,
+  "tick_grid": {
+   "step_h": 4,
+   "fills": 0,
+   "units": 0,
+   "usd": 0,
+   "pct_month": 0.0,
+   "t": 0.0,
+   "signals": 0,
+   "selected": 0
+  },
+  "unrounded_fee_rule": {
+   "fills": 2,
+   "units": 2,
+   "usd": 1.0037,
+   "pct_month": 0.4364,
+   "t": 1.004,
+   "signals": 7,
+   "selected": 7,
+   "stress_usd": 0.9636
+  }
+ },
+ "protocol_sha256": "7d80412863cd8c24f8c849b437e5b474f8385799be3bd054efa99252d291568f",
+ "at": "2026-12-02T11:54:48Z"
+}

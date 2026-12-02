@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-02T00:10:17Z",
+ "updated": "2026-12-02T10:54:31Z",
  "step_s": 300,
  "sets": {
   "pm-updown": {
-   "cursor": 1796169923,
-   "cursor_iso": "2026-12-02T00:05:23Z",
-   "last_pull": "2026-12-02T00:10:17Z",
-   "snapshots_written": 0,
-   "snapshots_total": 100,
+   "cursor": 1796208624,
+   "cursor_iso": "2026-12-02T10:50:24Z",
+   "last_pull": "2026-12-02T10:54:31Z",
+   "snapshots_written": 126,
+   "snapshots_total": 226,
    "caught_up": true,
-   "coverage_24h": 0.9709,
+   "coverage_24h": 0.974,
    "target_coverage": 0.95,
    "last_error": null
   }
