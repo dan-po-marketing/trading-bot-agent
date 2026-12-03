@@ -1,0 +1,7 @@
+{"kind": "measurement",
+ "unit": "decision time with a decision snapshot",
+ "runs": ["measure.py selftest", "measure.py"],
+ "void": [{"metric": "units", "op": "<", "value": 30},
+          {"metric": "qualifying_days", "op": "<", "value": 10}],
+ "pass": [{"name": "power", "metric": "power_ratio", "op": ">=", "value": 1.0},
+          {"name": "money", "metric": "money_ceiling_pct_month", "op": ">=", "value": 5.0}]}
