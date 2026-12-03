@@ -1,0 +1,850 @@
+{
+ "series": {
+  "ticker": "KXTSAW",
+  "title": "TSA check-ins this week",
+  "category": "Economics",
+  "frequency": "weekly",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1,
+  "settlement_sources": [
+   {
+    "name": "Transportation Security Administration",
+    "url": "https://www.tsa.gov/travel/passenger-volumes"
+   }
+  ],
+  "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/TSAW.pdf",
+  "contract_terms_url": "https://assets.kalshi.com/contract_terms/TSAW.pdf",
+  "tags": [
+   "Econ Weekly",
+   "Jobs & Economy"
+  ]
+ },
+ "markets": {
+  "n": 3178,
+  "events": 282,
+  "markets_per_event": {
+   "1": 76,
+   "2": 4,
+   "3": 3,
+   "4": 9,
+   "5": 9,
+   "6": 20,
+   "7": 8,
+   "8": 3,
+   "9": 5,
+   "11": 1,
+   "15": 43,
+   "16": 3,
+   "17": 1,
+   "21": 96,
+   "22": 1
+  },
+  "strike_types": {
+   "greater": 3090,
+   "null": 88
+  },
+  "open_now": 21,
+  "open_et": {
+   "Mon 10:00": 3070,
+   "Thu 03:05": 15,
+   "Tue 10:00": 12,
+   "Wed 10:00": 9,
+   "Thu 10:00": 8,
+   "Mon 12:00": 6,
+   "Mon 13:00": 5,
+   "Mon 10:30": 5
+  },
+  "close_et": {
+   "Sun 23:59": 3140,
+   "Sun 19:00": 28,
+   "Sun 22:59": 6,
+   "Mon 00:59": 4
+  },
+  "exp_et": {
+   "Sun 10:00": 2476,
+   "Mon 10:00": 588,
+   "Mon 23:59": 91,
+   "Sun 09:00": 6,
+   "Tue 00:59": 4,
+   "Mon 13:00": 2,
+   "Tue 10:00": 2,
+   "Mon 15:45": 2
+  },
+  "life_h": {
+   "p10": 157.98333333333332,
+   "p50": 157.98333333333332,
+   "p90": 157.98333333333332
+  },
+  "events_by_close_year": {
+   "2021": 24,
+   "2022": 53,
+   "2023": 52,
+   "2024": 53,
+   "2025": 51,
+   "2026": 49
+  }
+ },
+ "examples": [
+  {
+   "ticker": "TSAW-21JUL17-A2.041",
+   "event_ticker": "TSAW-21JUL17",
+   "strike_type": null,
+   "floor_strike": null,
+   "cap_strike": null,
+   "open_time": "2021-07-13T14:00:00Z",
+   "close_time": "2021-07-18T23:00:00Z",
+   "expected_expiration_time": "2021-07-13T14:00:00Z",
+   "latest_expiration_time": "2021-07-19T22:00:00Z",
+   "title": "Will more people be screened by the TSA on average this week than last week?",
+   "subtitle": ">2,041,682",
+   "yes_sub_title": "Above 2,041,682",
+   "no_sub_title": "2,041,682 or below",
+   "rules_primary": "If weekly average TSA airport screenings are above 2,041,682 for the week ending July 18, 2021, then the market resolves to Yes.",
+   "rules_secondary": "Please see rule 100.15 in the Rulebook for details.\n\nWeekly average TSA airport screenings were 2,041,682 for the week ending July 11, 2021.",
+   "can_close_early": false,
+   "market_type": "binary",
+   "functional_strike": null
+  },
+  {
+   "ticker": "TSAW-24MAR24-A2.80",
+   "event_ticker": "TSAW-24MAR24",
+   "strike_type": "greater",
+   "floor_strike": 2800000,
+   "cap_strike": null,
+   "open_time": "2024-03-18T14:00:00Z",
+   "close_time": "2024-03-25T03:59:00Z",
+   "expected_expiration_time": "2024-03-24T14:00:00Z",
+   "latest_expiration_time": "2024-03-31T14:00:00Z",
+   "title": "Will more than 2800000 people be **screened by the TSA** on average this week?",
+   "subtitle": "2.8 million",
+   "yes_sub_title": "Above 2.8 million",
+   "no_sub_title": "2.8 million or below",
+   "rules_primary": "If weekly average TSA airport screenings are above 2.8 million for the week ending March 24, 2024, according to the TSA, then the market resolves to Yes.",
+   "rules_secondary": "The Contract will expire at the sooner of the first 10:00 AM following the release of the data for March 24, 2024, or one week after March 24, 2024. The Last Trading Date and Time will always be 11:59 PM on March 24, 2024.",
+   "can_close_early": true,
+   "market_type": "binary",
+   "functional_strike": null
+  },
+  {
+   "ticker": "KXTSAW-26DEC06-A2.80",
+   "event_ticker": "KXTSAW-26DEC06",
+   "strike_type": "greater",
+   "floor_strike": 2800000,
+   "cap_strike": null,
+   "open_time": "2026-11-30T15:00:00Z",
+   "close_time": "2026-12-07T04:59:00Z",
+   "expected_expiration_time": "2026-12-07T15:00:00Z",
+   "latest_expiration_time": "2026-12-13T15:00:00Z",
+   "title": "Will more than 2800000 people be **screened by the TSA** on average this week?",
+   "subtitle": "2.8 million",
+   "yes_sub_title": "Above 2.8 million",
+   "no_sub_title": "Above 2.8 million",
+   "rules_primary": "If weekly average TSA airport screenings are above 2.8 million for the week ending December 06, 2026, according to the TSA, then the market resolves to Yes.",
+   "rules_secondary": "The Contract will expire at the sooner of the first 9:00 AM following the release of the data for December 06, 2026, or one week after December 06, 2026. The Last Trading Date and Time will always be 11:59 PM on December 06, 2026.",
+   "can_close_early": true,
+   "market_type": "binary",
+   "functional_strike": null
+  }
+ ],
+ "strikes_by_year": {
+  "2021": {
+   "events": 24,
+   "median_markets": 1.0
+  },
+  "2022": {
+   "events": 53,
+   "median_markets": 1
+  },
+  "2023": {
+   "events": 52,
+   "median_markets": 6.0
+  },
+  "2024": {
+   "events": 53,
+   "median_markets": 15
+  },
+  "2025": {
+   "events": 51,
+   "median_markets": 21
+  },
+  "2026": {
+   "events": 49,
+   "median_markets": 21
+  }
+ },
+ "coverage_sample": [
+  {
+   "ticker": "TSAW-21OCT10-A1.75",
+   "life_h": 153,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 29,
+     "with_bid_and_ask": 29,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 39
+    }
+   }
+  },
+  {
+   "ticker": "TSAW-22JUN26-A2.3",
+   "life_h": 158,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 61,
+     "with_bid_and_ask": 61,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 122
+    }
+   }
+  },
+  {
+   "ticker": "TSAW-23JUL02-A2.30",
+   "life_h": 158,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 8,
+     "with_bid_and_ask": 8,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 5
+    }
+   }
+  },
+  {
+   "ticker": "TSAW-24JUN30-A2.50",
+   "life_h": 158,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 18,
+     "with_bid_and_ask": 18,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 0
+    }
+   }
+  },
+  {
+   "ticker": "KXTSAW-25JUN29-A2.30",
+   "life_h": 158,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 103,
+     "with_bid_and_ask": 103,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 0
+    }
+   }
+  },
+  {
+   "ticker": "KXTSAW-26JUN21-A2.30",
+   "life_h": 158,
+   "candles": {
+    "live": {
+     "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "historical": {
+     "candles": 13,
+     "with_bid_and_ask": 13,
+     "keys": [
+      "end_period_ts",
+      "open_interest",
+      "price",
+      "volume",
+      "yes_ask",
+      "yes_bid"
+     ]
+    }
+   },
+   "trades": {
+    "live": {
+     "trades": 0
+    },
+    "historical": {
+     "trades": 1
+    }
+   }
+  }
+ ],
+ "open_book_sizes": {
+  "KXTSAW-26DEC06-A2.80": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 500.0,
+   "no_levels": 6
+  },
+  "KXTSAW-26DEC06-A2.75": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 1103.0,
+   "no_levels": 2
+  },
+  "KXTSAW-26DEC06-A2.70": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 1109.0,
+   "no_levels": 2
+  },
+  "KXTSAW-26DEC06-A2.65": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 16.0,
+   "no_levels": 3
+  },
+  "KXTSAW-26DEC06-A2.60": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 1105.0,
+   "no_levels": 2
+  },
+  "KXTSAW-26DEC06-A2.55": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 200.0,
+   "no_levels": 7
+  },
+  "KXTSAW-26DEC06-A2.50": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 100.0,
+   "no_levels": 8
+  },
+  "KXTSAW-26DEC06-A2.45": {
+   "yes_best_size": null,
+   "yes_levels": 0,
+   "no_best_size": 4.0,
+   "no_levels": 17
+  },
+  "KXTSAW-26DEC06-A2.40": {
+   "yes_best_size": 20.0,
+   "yes_levels": 2,
+   "no_best_size": 25.72,
+   "no_levels": 23
+  },
+  "KXTSAW-26DEC06-A2.35": {
+   "yes_best_size": 25.0,
+   "yes_levels": 19,
+   "no_best_size": 238.0,
+   "no_levels": 35
+  },
+  "KXTSAW-26DEC06-A2.30": {
+   "yes_best_size": 18.0,
+   "yes_levels": 15,
+   "no_best_size": 17.0,
+   "no_levels": 5
+  },
+  "KXTSAW-26DEC06-A2.25": {
+   "yes_best_size": 80.0,
+   "yes_levels": 11,
+   "no_best_size": 10.0,
+   "no_levels": 1
+  },
+  "KXTSAW-26DEC06-A2.20": {
+   "yes_best_size": 478.0,
+   "yes_levels": 10,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A2.15": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A2.10": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A2.05": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A2.00": {
+   "yes_best_size": 1.0,
+   "yes_levels": 8,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A1.95": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A1.90": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  },
+  "KXTSAW-26DEC06-A1.85": {
+   "yes_best_size": 1.0,
+   "yes_levels": 5,
+   "no_best_size": null,
+   "no_levels": 0
+  }
+ },
+ "tsa": {
+  "current": {
+   "status": 200,
+   "bytes": 201126,
+   "rows": 337,
+   "dates": 336,
+   "first": "2026-01-01",
+   "last": "2026-12-02"
+  },
+  "schedule_text": [
+   "ortation Resources TWIC\u00ae FAQs Streamlining Act Contact Customer Service Contact Email Lost and Found TSA checkpoint travel numbers Passenger travel numbers are updated Monday through Friday by # a.m. Travel numbers during holiday weeks though may be slightly delayed. Date Numbers ##/#/#### #,###,### ##/#/#### #,###,### ##/#"
+  ],
+  "/2026": {
+   "error": "<HTTPError 404: 'Not Found'>"
+  },
+  "/2025": {
+   "status": 200,
+   "bytes": 191068,
+   "rows": 366,
+   "dates": 365,
+   "first": "2025-01-01",
+   "last": "2025-12-31"
+  },
+  "/2024": {
+   "status": 200,
+   "bytes": 191151,
+   "rows": 367,
+   "dates": 366,
+   "first": "2024-01-01",
+   "last": "2024-12-31"
+  },
+  "/2023": {
+   "status": 200,
+   "bytes": 191052,
+   "rows": 366,
+   "dates": 365,
+   "first": "2023-01-01",
+   "last": "2023-12-31"
+  },
+  "/2022": {
+   "status": 200,
+   "bytes": 191052,
+   "rows": 366,
+   "dates": 365,
+   "first": "2022-01-01",
+   "last": "2022-12-31"
+  },
+  "/2021": {
+   "status": 200,
+   "bytes": 190944,
+   "rows": 366,
+   "dates": 365,
+   "first": "2021-01-01",
+   "last": "2021-12-31"
+  },
+  "/2020": {
+   "status": 200,
+   "bytes": 190621,
+   "rows": 367,
+   "dates": 366,
+   "first": "2020-01-01",
+   "last": "2020-12-31"
+  },
+  "/2019": {
+   "status": 200,
+   "bytes": 191052,
+   "rows": 366,
+   "dates": 365,
+   "first": "2019-01-01",
+   "last": "2019-12-31"
+  }
+ },
+ "wayback": {
+  "years": {
+   "passenger-volumes 2021": {
+    "snapshots": 0,
+    "distinct_contents": 0,
+    "days_with_snapshot": 0,
+    "median_a_day": 0
+   },
+   "passenger-volumes 2022": {
+    "snapshots": 32,
+    "distinct_contents": 19,
+    "days_with_snapshot": 8,
+    "median_a_day": 3.5
+   },
+   "passenger-volumes 2023": {
+    "snapshots": 865,
+    "distinct_contents": 388,
+    "days_with_snapshot": 252,
+    "median_a_day": 2.0
+   },
+   "passenger-volumes 2024": {
+    "snapshots": 503,
+    "distinct_contents": 294,
+    "days_with_snapshot": 209,
+    "median_a_day": 1
+   },
+   "passenger-volumes 2025": {
+    "snapshots": 166,
+    "distinct_contents": 128,
+    "days_with_snapshot": 125,
+    "median_a_day": 1
+   },
+   "passenger-volumes 2026": {
+    "snapshots": 731,
+    "distinct_contents": 704,
+    "days_with_snapshot": 188,
+    "median_a_day": 5.0
+   },
+   "passenger-throughput 2021": {
+    "snapshots": 3010,
+    "distinct_contents": 1202,
+    "days_with_snapshot": 357,
+    "median_a_day": 7
+   },
+   "passenger-throughput 2022": {
+    "snapshots": 1732,
+    "distinct_contents": 816,
+    "days_with_snapshot": 337,
+    "median_a_day": 4
+   },
+   "passenger-throughput 2023": {
+    "snapshots": 0,
+    "distinct_contents": 0,
+    "days_with_snapshot": 0,
+    "median_a_day": 0
+   },
+   "passenger-throughput 2024": {
+    "snapshots": 0,
+    "distinct_contents": 0,
+    "days_with_snapshot": 0,
+    "median_a_day": 0
+   },
+   "passenger-throughput 2025": {
+    "snapshots": 0,
+    "distinct_contents": 0,
+    "days_with_snapshot": 0,
+    "median_a_day": 0
+   },
+   "passenger-throughput 2026": {
+    "snapshots": 0,
+    "distinct_contents": 0,
+    "days_with_snapshot": 0,
+    "median_a_day": 0
+   }
+  },
+  "recent_by_hour_utc": {
+   "0": 173,
+   "1": 140,
+   "2": 175,
+   "3": 152,
+   "4": 190,
+   "5": 151,
+   "6": 173,
+   "7": 153,
+   "8": 152,
+   "9": 132,
+   "10": 159,
+   "11": 139,
+   "12": 168,
+   "13": 161,
+   "14": 171,
+   "15": 171,
+   "16": 200,
+   "17": 160,
+   "18": 209,
+   "19": 220,
+   "20": 195,
+   "21": 171,
+   "22": 167,
+   "23": 147
+  },
+  "recent_by_weekday": {
+   "Thu": 769,
+   "Fri": 524,
+   "Sat": 495,
+   "Mon": 581,
+   "Tue": 557,
+   "Sun": 418,
+   "Wed": 685
+  },
+  "sample_pool": {
+   "weekday_08_14_et": 850,
+   "weekend": 901
+  },
+  "publication_sample": [
+   {
+    "snapshot_utc": "2023-08-31T17:05:55+00:00",
+    "snapshot_et": "2023-08-31 Thu 13:05",
+    "latest_date": "2023-08-30",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2023-08-30",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.1
+   },
+   {
+    "snapshot_utc": "2023-02-20T15:29:07+00:00",
+    "snapshot_et": "2023-02-20 Mon 10:29",
+    "latest_date": "2023-02-19",
+    "latest_weekday": "Sun",
+    "expected_by_schedule": "2023-02-19",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 10.5
+   },
+   {
+    "snapshot": "20240205165617",
+    "error": "Transient(\"URLError(TimeoutError('_ssl.c:1001: The handshake operation timed out')) from https://web"
+   },
+   {
+    "snapshot_utc": "2025-01-14T18:46:55+00:00",
+    "snapshot_et": "2025-01-14 Tue 13:46",
+    "latest_date": "2025-01-13",
+    "latest_weekday": "Mon",
+    "expected_by_schedule": "2025-01-13",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.8
+   },
+   {
+    "snapshot_utc": "2024-09-05T13:03:07+00:00",
+    "snapshot_et": "2024-09-05 Thu 09:03",
+    "latest_date": "2024-09-04",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2024-09-04",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 9.1
+   },
+   {
+    "snapshot_utc": "2025-01-10T16:29:10+00:00",
+    "snapshot_et": "2025-01-10 Fri 11:29",
+    "latest_date": "2025-01-09",
+    "latest_weekday": "Thu",
+    "expected_by_schedule": "2025-01-09",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 11.5
+   },
+   {
+    "snapshot_utc": "2023-06-23T17:35:48+00:00",
+    "snapshot_et": "2023-06-23 Fri 13:35",
+    "latest_date": "2023-06-22",
+    "latest_weekday": "Thu",
+    "expected_by_schedule": "2023-06-22",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.6
+   },
+   {
+    "snapshot_utc": "2022-05-13T16:33:31+00:00",
+    "snapshot_et": "2022-05-13 Fri 12:33",
+    "latest_date": "2022-05-12",
+    "latest_weekday": "Thu",
+    "expected_by_schedule": "2022-05-12",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 12.6
+   },
+   {
+    "snapshot": "20260820121509",
+    "error": "Transient(\"URLError(TimeoutError('_ssl.c:1001: The handshake operation timed out')) from https://web"
+   },
+   {
+    "snapshot_utc": "2023-09-01T13:09:36+00:00",
+    "snapshot_et": "2023-09-01 Fri 09:09",
+    "latest_date": "2023-08-31",
+    "latest_weekday": "Thu",
+    "expected_by_schedule": "2023-08-31",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 9.2
+   },
+   {
+    "snapshot_utc": "2023-06-29T17:20:25+00:00",
+    "snapshot_et": "2023-06-29 Thu 13:20",
+    "latest_date": "2023-06-28",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2023-06-28",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.3
+   },
+   {
+    "snapshot_utc": "2022-06-23T14:24:13+00:00",
+    "snapshot_et": "2022-06-23 Thu 10:24",
+    "latest_date": "2022-06-22",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2022-06-22",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 10.4
+   },
+   {
+    "snapshot_utc": "2022-05-05T15:07:19+00:00",
+    "snapshot_et": "2022-05-05 Thu 11:07",
+    "latest_date": "2022-05-04",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2022-05-04",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 11.1
+   },
+   {
+    "snapshot_utc": "2022-01-05T16:03:01+00:00",
+    "snapshot_et": "2022-01-05 Wed 11:03",
+    "latest_date": "2022-01-04",
+    "latest_weekday": "Tue",
+    "expected_by_schedule": "2022-01-04",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 11.1
+   },
+   {
+    "snapshot_utc": "2022-01-26T18:56:19+00:00",
+    "snapshot_et": "2022-01-26 Wed 13:56",
+    "latest_date": "2022-01-25",
+    "latest_weekday": "Tue",
+    "expected_by_schedule": "2022-01-25",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.9
+   },
+   {
+    "snapshot_utc": "2022-08-01T15:55:01+00:00",
+    "snapshot_et": "2022-08-01 Mon 11:55",
+    "latest_date": "2022-07-31",
+    "latest_weekday": "Sun",
+    "expected_by_schedule": "2022-07-31",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 11.9
+   },
+   {
+    "snapshot_utc": "2022-10-04T17:32:59+00:00",
+    "snapshot_et": "2022-10-04 Tue 13:32",
+    "latest_date": "2022-10-03",
+    "latest_weekday": "Mon",
+    "expected_by_schedule": "2022-10-03",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.5
+   },
+   {
+    "snapshot_utc": "2022-07-21T17:56:21+00:00",
+    "snapshot_et": "2022-07-21 Thu 13:56",
+    "latest_date": "2022-07-20",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2022-07-20",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.9
+   },
+   {
+    "snapshot_utc": "2023-11-14T16:10:26+00:00",
+    "snapshot_et": "2023-11-14 Tue 11:10",
+    "latest_date": "2023-11-13",
+    "latest_weekday": "Mon",
+    "expected_by_schedule": "2023-11-13",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 11.2
+   },
+   {
+    "snapshot_utc": "2022-10-14T13:34:54+00:00",
+    "snapshot_et": "2022-10-14 Fri 09:34",
+    "latest_date": "2022-10-13",
+    "latest_weekday": "Thu",
+    "expected_by_schedule": "2022-10-13",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 9.6
+   },
+   {
+    "snapshot_utc": "2022-01-04T18:20:46+00:00",
+    "snapshot_et": "2022-01-04 Tue 13:20",
+    "latest_date": "2022-01-03",
+    "latest_weekday": "Mon",
+    "expected_by_schedule": "2022-01-03",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 13.3
+   },
+   {
+    "snapshot_utc": "2024-12-26T18:58:29+00:00",
+    "snapshot_et": "2024-12-26 Thu 13:58",
+    "latest_date": "2024-12-25",
+    "latest_weekday": "Wed",
+    "expected_by_schedule": "2024-12-25",
+    "days_behind_schedule": 0,
+    "hours_after_day_end": 14.0
+   }
+  ]
+ }
+}

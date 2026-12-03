@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-03T14:20:40Z",
- "budget_pct_7d": 30.0,
+ "updated": "2026-12-03T15:05:29Z",
+ "budget_pct_7d": 32.6,
  "experiments": [
   {
    "id": "E4",
    "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418 \u043f\u043e \u043d\u043e\u0432\u044b\u043c \u0432\u043e\u043f\u0440\u043e\u0441\u0430\u043c Polymarket",
    "status": "active",
    "family": "D",
-   "headline": null,
-   "day": null,
-   "days": null,
-   "net_pct": null,
-   "control_net_pct": null
+   "headline": "-0.12% \u0437\u0430 0/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 3, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 4",
+   "day": 0,
+   "days": 180,
+   "net_pct": -0.0011702909829999994,
+   "control_net_pct": 0.0
   }
  ]
 }

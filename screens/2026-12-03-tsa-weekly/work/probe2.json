@@ -1,0 +1,163 @@
+{
+ "listing": {
+  "markets": 3157,
+  "by_route": {
+   "markets": 210,
+   "historical/markets": 2947
+  },
+  "week_ending_in_rules": 3152,
+  "with_result": 3157
+ },
+ "candles": [
+  {
+   "route": "historical",
+   "ticker": "TSAW-21AUG22-A1.99",
+   "n": 43,
+   "top_types": {
+    "end_period_ts": "int",
+    "open_interest": "str",
+    "price": "dict",
+    "volume": "str",
+    "yes_ask": "dict",
+    "yes_bid": "dict"
+   },
+   "yes_bid": {
+    "close": "str",
+    "high": "str",
+    "low": "str",
+    "open": "str"
+   },
+   "yes_ask": {
+    "close": "str",
+    "high": "str",
+    "low": "str",
+    "open": "str"
+   },
+   "price": {
+    "close": "NoneType",
+    "high": "NoneType",
+    "low": "NoneType",
+    "mean": "NoneType",
+    "open": "NoneType",
+    "previous": "NoneType"
+   },
+   "yes_bid_close_missing": 0,
+   "yes_ask_close_missing": 0
+  },
+  {
+   "route": "historical",
+   "ticker": "KXTSAW-26MAR08-A1.80",
+   "n": 35,
+   "top_types": {
+    "end_period_ts": "int",
+    "open_interest": "str",
+    "price": "dict",
+    "volume": "str",
+    "yes_ask": "dict",
+    "yes_bid": "dict"
+   },
+   "yes_bid": {
+    "close": "str",
+    "high": "str",
+    "low": "str",
+    "open": "str"
+   },
+   "yes_ask": {
+    "close": "str",
+    "high": "str",
+    "low": "str",
+    "open": "str"
+   },
+   "price": {
+    "close": "NoneType",
+    "high": "NoneType",
+    "low": "NoneType",
+    "mean": "NoneType",
+    "open": "NoneType",
+    "previous": "NoneType"
+   },
+   "yes_bid_close_missing": 0,
+   "yes_ask_close_missing": 0
+  },
+  {
+   "route": "live",
+   "ticker": "KXTSAW-26NOV01-A2.80",
+   "n": 25,
+   "top_types": {
+    "end_period_ts": "int",
+    "open_interest_fp": "str",
+    "price": "dict",
+    "volume_fp": "str",
+    "yes_ask": "dict",
+    "yes_bid": "dict"
+   },
+   "yes_bid": {
+    "close_dollars": "str",
+    "high_dollars": "str",
+    "low_dollars": "str",
+    "open_dollars": "str"
+   },
+   "yes_ask": {
+    "close_dollars": "str",
+    "high_dollars": "str",
+    "low_dollars": "str",
+    "open_dollars": "str"
+   },
+   "price": {},
+   "yes_bid_close_missing": 0,
+   "yes_ask_close_missing": 0
+  }
+ ],
+ "tsa": {
+  "2019": {
+   "headers": [
+    "Date",
+    "Numbers"
+   ],
+   "cells_per_row": {
+    "0": 1,
+    "2": 365
+   }
+  },
+  "2020": {
+   "headers": [
+    "Date",
+    "Numbers"
+   ],
+   "cells_per_row": {
+    "0": 1,
+    "2": 366
+   }
+  },
+  "2021": {
+   "headers": [
+    "Date",
+    "Numbers"
+   ],
+   "cells_per_row": {
+    "0": 1,
+    "2": 365
+   }
+  },
+  "2022": {
+   "headers": [
+    "Date",
+    "Numbers"
+   ],
+   "cells_per_row": {
+    "0": 1,
+    "2": 365
+   }
+  },
+  "2025": {
+   "headers": [
+    "Date",
+    "Numbers"
+   ],
+   "cells_per_row": {
+    "0": 1,
+    "2": 365
+   }
+  }
+ }
+}

@@ -484,6 +484,29 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Family F is closed (`small`):** settlement lag was real but too small (#27, #33), and locked gaps last under 10
       minutes on Polymarket (#15) and almost never appear at Kalshi's hourly quotes (#45).
 
+- **Dev screen, family R, 2026-12-03 (strategy 46): partly published outcomes, Kalshi's weekly TSA series. FAIL on all
+  four gates (luck t 0.28, stress −1.31% a month, money +0.47%, one_bet +0.12%). Kalshi's quotes already carry the
+  published days.**
+  - Director, screen S = 30 (bar t ≥ 2.61; `screens/2026-12-03-tsa-weekly/`; frozen 14:47 UTC, one `--fix` for a URL
+    bug before the data were complete, verdict 15:00 UTC).
+  - **The rule:** at 12:00 ET each weekday, predict the week's average TSA count from the days already published plus
+    the same weekdays 364 days earlier scaled by this week's year-over-year ratio; P from the rule's own errors over
+    the previous 52 weeks; buy the side it beats by ≥ 8¢ after the fee at the next hour's ask, 25 contracts, at most 8
+    a week, $200 bank; holiday weeks excluded.
+  - **Result:** 211 weeks (2021-07..2026-11), 448 positions in 199 weeks, +1.8% a dollar, +$61 in 64.6 months. The rule
+    had priced the sides it bought at 56.6%; they won 30.6% at a 29.0¢ mean fill.
+  - **Lessons:**
+    - **A naive model that is calibrated can still lose to the price.** Within its own probability bands the rule was
+      about calibrated (0.967 against 0.958 in the top band), but Kalshi's midpoint sorted outcomes better at every
+      weekday (Brier t 2.59 by week). Where the two disagree by 8¢, the price is the one to trust. Compare against the
+      price's Brier, not only against outcomes.
+    - **"Published by 9 a.m." held in the record.** 20 of 20 Wayback snapshots of tsa.gov taken on weekdays from 09:03
+      to 13:58 ET (2022-2025) already listed the previous day, two of them in holiday weeks.
+    - **Kalshi's thin weekly quotes still move hourly:** the standing quote at decisions was a median 1 hour old
+      (14.6% over a day), so "stale quotes on a sleepy series" was not the case here.
+    - **A probe's text snippet can carry an outcome.** The first probe's schedule snippet ran into tsa.gov's table and
+      printed two current-week numbers (outside the window). Mask digits in any text a probe prints from a data page.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -705,6 +728,24 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
         expirations, crypto, financials, commodities and parlays excluded) needed 100 listing slices and 5,520 batch
         candle requests, about 45 minutes of downloads in two processes. Size such a screen to finish inside one role
         run (2 hours), or keep its downloads under the screen folder so the next run can resume.
+      - (director, 2026-12-03, `screens/2026-12-03-tsa-weekly/probe*.py`, `screen.py`) **Old quotes and weekly series:**
+        - `GET /historical/markets/{ticker}/candlesticks?start_ts&end_ts&period_interval=60` answers keyless for markets
+          settled before the cutoff (the live `/series/{S}/markets/{T}/candlesticks` answers 404 for them). Historical
+          candles carry `yes_bid`/`yes_ask` with `close` strings; live ones `close_dollars`. Candles exist only for hours
+          in which something changed.
+        - Some 2022 tickers hold spaces (`TSAW-22OCT02-A2.15 MILLION…`): percent-encode tickers in URL paths.
+        - `KXTSAW` (TSA check-ins, weekly): 282 events since 2021-07; open Monday 10:00 ET, close Sunday 23:59 ET,
+          expire at the first 9-10 a.m. after TSA publishes Sunday's number. 2,376 markets' hourly candles for 211
+          weeks took about 10 minutes at 4 a second.
+  - **TSA checkpoint numbers** (director, 2026-12-03): `www.tsa.gov/travel/passenger-volumes` (current year) and
+    `/travel/passenger-volumes/<YYYY>` (2019-2025) answer keyless from a runner, one `<tr>` per day with two cells
+    (date, number). The page says it is "updated Monday through Friday by 9 a.m."; until 2022 it lived at
+    `/coronavirus/passenger-throughput`.
+  - **Wayback Machine** (director, 2026-12-03): `web.archive.org/cdx/search/cdx?url=…&output=json&fl=timestamp,digest&
+    filter=statuscode:200&from=YYYY&to=YYYY` answers keyless from a runner and lists snapshot times; fetching snapshots
+    (`/web/<timestamp>id_/<url>`) is slow: about 20 in 9 minutes at 0.8 a second, with TLS handshake timeouts.
+  - **`c.get_text(url, **params)` cannot take a query parameter named `url`** (it clashes with the first argument):
+    build the query string with `urllib.parse.urlencode` and pass the whole URL.
 - **Resumable screens** (director, 2026-11-25, `screens/2026-11-25-nothing-happens-v2/screen.py`). The git-ignored
   cache dies with the runner, so a run cut by the 5-hour limit lost screen 15's first attempt and its proof of order.
   - Write every download compressed under the screen's own folder (`work/`), in atomic batch files.
