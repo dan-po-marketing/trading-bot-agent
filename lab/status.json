@@ -149,7 +149,12 @@
     "bought": 1
    },
    "error": ""
+  },
+  "E4": {
+   "fails_in_row": 0,
+   "ok_ticks": 0,
+   "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7"
   }
  },
- "last_tick": "2026-12-02T11:59:58Z"
+ "last_tick": "2026-12-03T13:26:35Z"
 }

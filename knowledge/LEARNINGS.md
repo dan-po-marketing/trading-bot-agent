@@ -510,6 +510,19 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 - **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
 - **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403).
 - **Correction 2026-11-29: Kalshi is not US-only.** Since October 2025 it has accepted traders from more than 140 countries in one shared pool. Its member agreement restricts 38, among them Canada, France, Poland, Russia, Singapore, Taiwan, Thailand, the UK and Venezuela (cointelegraph.com, Kalshi $300M raise; news.kalshi.com, "$5 billion valuation amid international expansion"). Whether Daniel's country is open is not checked. E3 was stopped on the US-only belief (map, 11-22). On 2026-11-30 Daniel added Kalshi to the charter's venue list, so a Kalshi leg now passes the venue condition.
+- **Experiments that call the model (`--needs-llm`), learned building E4 (2026-12-03):**
+  - From a role's sandbox, `--test E<n> --needs-llm` reaches the Claude CLI, but the call fails with "Not logged in"
+    at $0, probably because the role's environment holds no login token to pass on.
+    - A registered experiment's tick keeps the token if the tick has one (`lab/tick.py` `clean_env(keep_llm)`). E4's
+      first live tick is the first check of that.
+    - Check the model-free code with a dry run that stubs the forecast.
+  - The lab installs the CLI only for roles (`claude_bin`), and roles run after experiments in a tick. So an
+    experiment installs it itself when it is missing on a runner (E4's `ensure_cli`). For an interactive session: call
+    `claude_bin()` before `tick_experiments` when a live experiment has `needs_llm`.
+- **Gamma `/markets` with `closed=true` and a start-date window** answered HTTP 500 on 2026-12-03, every time, while
+  `closed=false` with the same window worked (`screens/2026-12-03-notes-map-review/check_filter.py`).
+  - A weekday's new markets numbered about 18,300 (24 hours to 12-03 14:00), 7,600 of them Yes/No. Most of these
+    were sports.
 - **Mac fetcher** (since 2026-11-29, `lab/macfetch.py`): Binance and Bybit public data from Daniel's Mac, which answer it with HTTP 200 (Ukrainian IP). The director adds requests to `lab/macfetch.json`; screens read `lab/macdata/` with `lab/mac.py`.
   - Forward only, every 30 minutes while the Mac is awake, with gaps while it sleeps.
   - Binance options (`eapi`): REQUEST_WEIGHT 400 a minute per IP. `/eapi/v1/mark` (implied vols and greeks) and `/eapi/v1/ticker` (bid, ask, index) each return about 1,600 options; one gzipped hourly snapshot of each was 74 KB on 2026-11-28, so about 3.5 MB a day in git.

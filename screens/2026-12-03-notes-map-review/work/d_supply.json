@@ -1,0 +1,212 @@
+{
+ "window": [
+  "2026-11-26T13:00:00Z",
+  "2026-12-03T13:00:00Z"
+ ],
+ "markets": 71424,
+ "per_day": {
+  "2026-11-26": {
+   "markets": {
+    "question": 32,
+    "sports": 954,
+    "crypto_price": 88
+   },
+   "events": {
+    "question": 11,
+    "sports": 63,
+    "crypto_price": 8
+   }
+  },
+  "2026-11-27": {
+   "markets": {
+    "sports": 3751,
+    "question": 1187,
+    "updown": 1,
+    "crypto_price": 92
+   },
+   "events": {
+    "sports": 261,
+    "question": 163,
+    "updown": 1,
+    "crypto_price": 9
+   }
+  },
+  "2026-11-28": {
+   "markets": {
+    "sports": 9240,
+    "question": 117,
+    "crypto_price": 88,
+    "mention": 31
+   },
+   "events": {
+    "sports": 698,
+    "question": 17,
+    "crypto_price": 8,
+    "mention": 3
+   }
+  },
+  "2026-11-29": {
+   "markets": {
+    "sports": 11137,
+    "question": 21,
+    "crypto_price": 88
+   },
+   "events": {
+    "sports": 707,
+    "question": 2,
+    "crypto_price": 8
+   }
+  },
+  "2026-11-30": {
+   "markets": {
+    "sports": 8355,
+    "question": 425,
+    "crypto_price": 142,
+    "weather": 6
+   },
+   "events": {
+    "sports": 662,
+    "question": 74,
+    "crypto_price": 13,
+    "weather": 1
+   }
+  },
+  "2026-12-01": {
+   "markets": {
+    "sports": 10481,
+    "question": 1854,
+    "weather": 847,
+    "crypto_price": 195,
+    "mention": 12,
+    "updown": 7
+   },
+   "events": {
+    "sports": 601,
+    "question": 160,
+    "weather": 77,
+    "crypto_price": 20,
+    "mention": 1,
+    "updown": 7
+   }
+  },
+  "2026-12-02": {
+   "markets": {
+    "sports": 11078,
+    "question": 900,
+    "weather": 869,
+    "updown": 1635,
+    "crypto_price": 92,
+    "mention": 10
+   },
+   "events": {
+    "sports": 1181,
+    "question": 164,
+    "weather": 79,
+    "updown": 1635,
+    "crypto_price": 11,
+    "mention": 1
+   }
+  },
+  "2026-12-03": {
+   "markets": {
+    "updown": 2039,
+    "sports": 4595,
+    "question": 111,
+    "mention": 3,
+    "crypto_price": 72,
+    "weather": 869
+   },
+   "events": {
+    "updown": 2039,
+    "sports": 469,
+    "question": 25,
+    "mention": 1,
+    "crypto_price": 6,
+    "weather": 79
+   }
+  }
+ },
+ "question_events_per_day": [
+  11,
+  163,
+  17,
+  2,
+  74,
+  160,
+  164,
+  25
+ ],
+ "question_binary_events_per_day": [
+  4,
+  13,
+  1,
+  0,
+  10,
+  21,
+  11,
+  6
+ ],
+ "question_life_days": {
+  "p10": 6.5821,
+  "p25": 6.9544,
+  "p50": 8.4159,
+  "p75": 43.3907,
+  "p90": 172.5728,
+  "n": 4647
+ },
+ "question_binary_life_days": {
+  "p10": 6.4623,
+  "p25": 19.4908,
+  "p50": 34.5876,
+  "p75": 211.4067,
+  "p90": 395.3566,
+  "n": 66
+ },
+ "question_life_share_2_to_60_days": 0.749,
+ "question_fee_rates": {
+  "None": 316,
+  "0.01": 1545,
+  "0.05": 2784,
+  "0": 2
+ },
+ "books": {
+  "recent_open_question_markets": 1560,
+  "books_read": 1560,
+  "two_sided": 1434,
+  "spread": {
+   "p10": 0.02,
+   "p25": 0.045,
+   "p50": 0.118,
+   "p75": 0.63,
+   "p90": 0.87,
+   "n": 1434
+  },
+  "best_ask_dollars": {
+   "p10": 1.232,
+   "p25": 3.705,
+   "p50": 11.22,
+   "p75": 45.0,
+   "p90": 131.3429,
+   "n": 1434
+  },
+  "walk_10usd_cents_over_best_ask": {
+   "p10": -0.0,
+   "p25": 0.0,
+   "p50": 0.0,
+   "p75": 0.88,
+   "p90": 6.3,
+   "n": 1409
+  },
+  "mid": {
+   "p10": 0.031,
+   "p25": 0.08,
+   "p50": 0.295,
+   "p75": 0.5,
+   "p90": 0.725,
+   "n": 1434
+  },
+  "sides": 2868,
+  "sides_ask_035_092": 978,
+  "sd_per_dollar_in_band_mean": 0.612
+ }
+}
