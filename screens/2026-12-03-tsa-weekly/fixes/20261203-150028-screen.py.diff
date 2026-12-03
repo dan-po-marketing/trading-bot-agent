@@ -1,0 +1,25 @@
+# reason: candles: percent-encode the market ticker in the candle URL path; one 2022 week's tickers contain spaces ('TSAW-22OCT02-A2.15 MILLION...'), so its download failed with InvalidURL and rule 1's universe could not be completed. No rule, parameter or threshold changed.
+# old sha256: a9469dd216ddc97198d947dcdddcf730913aece4faa8173317dd4eb8211d1a8f
+# new sha256: e2a54a5c30bcb298810fbe18c233157cd7a60a3859b24344b420a0729fe856a6
+--- a/screen.py
++++ b/screen.py
+@@ -17,6 +17,7 @@
+ import sys
+ import time
+ import urllib.error
++import urllib.parse
+ from collections import Counter, defaultdict
+ from concurrent.futures import ThreadPoolExecutor
+ from datetime import date, datetime, timedelta, timezone
+@@ -217,8 +218,9 @@
+     for m in mk:
+         a = int(c.parse(m["open"]).timestamp()) - 3600
+         b = min(int(c.parse(m["close"]).timestamp()), fri_end)
+-        hist = f"{K}/historical/markets/{m['ticker']}/candlesticks"
+-        live = f"{K}/series/{SER}/markets/{m['ticker']}/candlesticks"
++        tq = urllib.parse.quote(m["ticker"], safe="")   # some 2022 tickers hold spaces ("A2.15 MILLION…")
++        hist = f"{K}/historical/markets/{tq}/candlesticks"
++        live = f"{K}/series/{SER}/markets/{tq}/candlesticks"
+         urls = [hist, live] if m["route"] == "historical/markets" else [live, hist]
+         try:
+             j = c.get(urls[0], start_ts=a, end_ts=b, period_interval=60)

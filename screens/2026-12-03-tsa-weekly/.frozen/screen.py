@@ -17,6 +17,7 @@ import statistics as st
 import sys
 import time
 import urllib.error
+import urllib.parse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -217,8 +218,9 @@ def candles_event(mon: date, mk: list[dict]) -> str:
     for m in mk:
         a = int(c.parse(m["open"]).timestamp()) - 3600
         b = min(int(c.parse(m["close"]).timestamp()), fri_end)
-        hist = f"{K}/historical/markets/{m['ticker']}/candlesticks"
-        live = f"{K}/series/{SER}/markets/{m['ticker']}/candlesticks"
+        tq = urllib.parse.quote(m["ticker"], safe="")   # some 2022 tickers hold spaces ("A2.15 MILLION…")
+        hist = f"{K}/historical/markets/{tq}/candlesticks"
+        live = f"{K}/series/{SER}/markets/{tq}/candlesticks"
         urls = [hist, live] if m["route"] == "historical/markets" else [live, hist]
         try:
             j = c.get(urls[0], start_ts=a, end_ts=b, period_interval=60)
