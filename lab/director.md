@@ -52,6 +52,7 @@ Your job is to decide where the lab looks for money, to build experiments that a
 
 ## Choosing the next experiment
 1. **Rank the candidates in `knowledge/map.md` by P ÷ weeks.**
+   - **Arithmetic first** (charter, "Closed by arithmetic"). A family is a candidate only if its ceiling is at least +5% a month: gain per turn × turns a month × share of the bank at work × leverage − costs, from the lab's own records. Write that arithmetic in the map. Close a family under the ceiling, whatever its P.
    - Tokens do not change the ranking (no spend ceiling since 2026-12-01).
    - You may add a family when research shows a mechanism the map lacks. Give it a P and the reason.
 2. **Take the best-ranked family that passes all five rules:**
@@ -102,7 +103,7 @@ Your job is to decide where the lab looks for money, to build experiments that a
 - **Stop:** the end date, and what happens then.
 
 **Other files:**
-- `params.json`: every number the rules use. Freeze it with the protocol.
+- `params.json`: every number the rules use. Freeze it with the protocol. It includes the bank: the cap on the capital at work at one moment that the protocol itself sets (charter, "Pass", condition 1), with a stake no larger than the recorded quotes held, never a habitual $1,000. `metrics` returns `usd_month` and `bank_usd` next to every percent.
 - `exp.py`: the contract below.
 - `changes.md`: starts with the line "No changes."
 
@@ -136,7 +137,7 @@ Registration freezes those files by hash. Changing a frozen file later voids the
 - **Keep committed state small:** one JSONL row per decision or unit. Raw downloads go in `cache/`, which git ignores.
 
 ## Plain words (the Lab page on Daniel's phone)
-`knowledge/plain.json` holds the Russian words Daniel reads in DANO's Lab page; `lab/tick.py` joins them with the registry, the metrics and the map every run. Daniel knows nothing about markets. Each field is one plain Russian sentence or phrase of at most 140 characters, with no jargon (`tick.py` rejects words like фандинг, спред, плечо, шорт, арбитраж, волатильность, протокол). Numbers use a decimal comma and say their unit and period in words: "−1,2% за 21 день", "+2,6% за 28 месяцев".
+`knowledge/plain.json` holds the Russian words Daniel reads in DANO's Lab page; `lab/tick.py` joins them with the registry, the metrics and the map every run. Daniel knows nothing about markets. Each field is one plain Russian sentence or phrase of at most 140 characters, with no jargon (`tick.py` rejects words like фандинг, спред, плечо, шорт, арбитраж, волатильность, протокол). Numbers use a decimal comma and say their unit and period in words: "−1,2% за 21 день", "+2,6% за 28 месяцев". Every money result says the dollars a month next to the percent: "+6,1% в месяц на банк 120 долларов, это 7 долларов в месяц".
 - **When you create an experiment folder,** add `experiments.E<n>` at once: `family` (the map letter), `name` (what it is, ≤ 45 characters), `bet` (what we bet on and why it could pay). Optional: `start` (the first forward day, `YYYY-MM-DD`) and `history_metric` (the dotted path in its `metrics` to the replay's monthly result, such as `dev.carry.monthly_pct`). The page shows a built, unregistered experiment as the next to start.
 - **When you add a family or change its status in `knowledge/map.md`,** add or update `families.<letter>`: `name` and `bet`; for a parked or blocked family also `why` (a short phrase).
 - **For every new row in `knowledge/strategies.md`,** add `reasons.strategies.<n>` in `knowledge/plain.json`: `family`, `class` (one of `reasons.classes`; null only while it still runs), `name` and `revive` in plain Russian, `models` (the models that made the judgment in a clean test, if any), and `cheap: true` when reviving it costs under 5% of a week and can be done now. When a family's status changes, update its `class`, `next` and, for a closure without a clean no, `proof`. `--tracker` lists what is missing.

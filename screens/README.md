@@ -59,7 +59,7 @@ A screen replays one candidate idea on point-in-time history before the idea may
 ## 4. Standard metric names
 - `units`: independent units with a position, counted in the `unit` of `gates.json`.
 - `t`: the t-statistic of the strategy against its control, over those units.
-- `pct_month`: net return on the bank per month at primary costs, **in percent** (5.0 means +5% a month; 0.05 would fail the money gate).
+- `pct_month`: net return on the bank per month at primary costs, **in percent** (5.0 means +5% a month; 0.05 would fail the money gate). The bank is the cap on the capital at work at one moment that `PROTOCOL.md` sets (charter, "Pass", condition 1), never a habitual $1,000. Also write `usd_month` (profit in dollars a month) and `bank_usd` as extras.
 - `stress_pct_month`: the same at stress costs, in percent.
 - `pct_month_without_best`: the lowest `pct_month` after removing the single best unit, coin or event cluster (each exclusion the protocol names), in percent.
 - Any other name matching the pattern is allowed as an extra. The verdict ignores metrics that no gate uses.
