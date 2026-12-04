@@ -57,7 +57,8 @@ decision records do not depend on one laptop.
 - **GitHub from the cloud, tested 2026-12-04:**
   - work: `git push` to `main`, `gh workflow list`, `gh workflow view`, `gh run list`, `gh run view <id> --log`;
   - refused: `gh secret list` (HTTP 403, "Access to this GitHub Actions path is not permitted through this proxy");
-  - `gh workflow run agent.yml`: GH_WORKFLOW_RUN_RESULT;
+  - `gh workflow run agent.yml -R dan-po-marketing/trading-bot-agent --ref main` works (run 47355523745). Without
+    `--ref` it fails: `gh` asks GraphQL for the default branch, and GraphQL is refused;
   - the GraphQL commands (`gh pr`, `gh issue`) are documented as refused; not tested.
 
 ## Keeping it current
