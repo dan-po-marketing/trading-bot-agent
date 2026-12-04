@@ -152,9 +152,9 @@
   },
   "E4": {
    "fails_in_row": 0,
-   "ok_ticks": 4,
+   "ok_ticks": 5,
    "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7",
-   "last_tick": "2026-12-04T08:44:08Z",
+   "last_tick": "2026-12-04T08:45:26Z",
    "metrics": {
     "headline": "+0.06% \u0437\u0430 0/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 8, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 14",
     "day": 0,
@@ -211,17 +211,13 @@
     "excluded_life": 170,
     "excluded_asset_price": 357,
     "excluded_mention": 10,
-    "events_eligible": 12,
-    "s1_books": 37,
+    "events_eligible": 10,
+    "s1_books": 32,
     "events_no_book": 10,
-    "forecast_bought": 1,
-    "forecast_no_edge": 1,
-    "forecasts": 2,
-    "bought": 1,
-    "llm_cost_usd": 0.572
+    "forecasts": 0
    },
    "error": ""
   }
  },
- "last_tick": "2026-12-04T08:44:08Z"
+ "last_tick": "2026-12-04T08:45:26Z"
 }
