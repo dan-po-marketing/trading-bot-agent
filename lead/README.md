@@ -53,7 +53,13 @@ decision records do not depend on one laptop.
     refused, say which domain was refused; do not route around it.
 - **The lab's secrets.** `BOOKREC_KEY`, `NTFY_TOPIC`, `CLAUDE_CODE_OAUTH_TOKEN` and `CF_KV_TOKEN` exist only as
   GitHub Actions secrets. A cloud session cannot read the recorder directly (`lab/bookpull.py --reconcile`), cannot
-  push to Daniel's phone through the lab's ntfy topic, and cannot deploy the recorder (no Cloudflare login).
+  push to Daniel's phone through the lab's ntfy topic, and has no `wrangler login`.
+- **Cloudflare from the cloud, since 2026-12-04.** Daniel saved a Cloudflare API token as a network secret of the
+  "Default" cloud environment (host `api.cloudflare.com`; template "Edit Cloudflare Workers" plus D1). The proxy adds
+  it to requests; no variable holds it. Checked that day: the token is active and lists the Worker `lab-bookrec` and
+  its D1 database. For `wrangler`, set `CLOUDFLARE_API_TOKEN=proxy-injected` and
+  `CLOUDFLARE_ACCOUNT_ID=8a97f45565ccc813f2b072a426525be8` for that command. The same token reaches Daniel's other
+  Worker, `dano`: never touch it.
 - **GitHub from the cloud, tested 2026-12-04:**
   - work: `git push` to `main`, `gh workflow list`, `gh workflow view`, `gh run list`, `gh run view <id> --log`;
   - refused: `gh secret list` (HTTP 403, "Access to this GitHub Actions path is not permitted through this proxy");
