@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T15:13:49Z",
- "budget_pct_7d": 30.6,
+ "updated": "2026-12-04T17:41:43Z",
+ "budget_pct_7d": 31.4,
  "experiments": [
   {
    "id": "E4",
    "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418 \u043f\u043e \u043d\u043e\u0432\u044b\u043c \u0432\u043e\u043f\u0440\u043e\u0441\u0430\u043c Polymarket",
    "status": "active",
    "family": "D",
-   "headline": "-0.42% \u0437\u0430 1/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 8, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 17",
+   "headline": "-0.62% \u0437\u0430 1/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 8, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 20",
    "day": 1,
    "days": 180,
-   "net_pct": -0.004199183485,
+   "net_pct": -0.006159866418000001,
    "control_net_pct": 0.0
   },
   {
@@ -18,11 +18,11 @@
    "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418: \u043a\u043e\u0440\u043e\u0442\u043a\u0438\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b Polymarket",
    "status": "active",
    "family": "D",
-   "headline": null,
-   "day": null,
-   "days": null,
-   "net_pct": null,
-   "control_net_pct": null
+   "headline": "-0.05% (-0 $) \u0437\u0430 0/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 1, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 4",
+   "day": 0,
+   "days": 30,
+   "net_pct": -0.0005407687500000002,
+   "control_net_pct": 0.0
   }
  ]
 }

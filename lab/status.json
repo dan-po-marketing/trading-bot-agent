@@ -152,26 +152,26 @@
   },
   "E4": {
    "fails_in_row": 0,
-   "ok_ticks": 6,
+   "ok_ticks": 7,
    "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7",
-   "last_tick": "2026-12-04T14:37:57Z",
+   "last_tick": "2026-12-04T17:30:11Z",
    "metrics": {
-    "headline": "-0.42% \u0437\u0430 1/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 8, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 17",
+    "headline": "-0.62% \u0437\u0430 1/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 8, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 20",
     "day": 1,
     "days": 180,
     "units": 0,
-    "net_pct": -0.004199183485,
-    "monthly_pct": -0.1245433820178756,
+    "net_pct": -0.006159866418000001,
+    "monthly_pct": -0.16333574658346137,
     "control_net_pct": 0.0,
     "t": null,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.004883405075,
-    "net_wo_best_pct": -0.00500955158,
+    "net_stress_pct": -0.006844088008000002,
+    "net_wo_best_pct": -0.006976813460000001,
     "best_event": "1500033",
     "mean_per_usd": null,
     "pnl_by_side": {
-     "no": -4.4,
-     "yes": 0.2
+     "no": -4.02,
+     "yes": -2.14
     },
     "positions": 8,
     "resolved": 0,
@@ -179,13 +179,13 @@
     "mean_fill": null,
     "open_usd": 40.46,
     "staked_usd": 40.46,
-    "forecasts": 17,
+    "forecasts": 20,
     "forecast_status": {
      "bought": 8,
      "missed_price_moved": 1,
-     "no_edge": 8
+     "no_edge": 11
     },
-    "llm_cost_usd": 3.4,
+    "llm_cost_usd": 3.81,
     "brier_vs_mid": {
      "events": 0,
      "markets": 0,
@@ -204,28 +204,96 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 14354,
-    "yes_no_new": 4896,
-    "excluded_life": 189,
-    "excluded_sports": 3392,
-    "excluded_asset_price": 337,
-    "excluded_mention": 10,
+    "listed": 16344,
+    "yes_no_new": 5706,
+    "excluded_sports": 4234,
+    "excluded_asset_price": 309,
+    "excluded_life": 196,
     "excluded_weather": 880,
-    "events_eligible": 14,
-    "s1_books": 67,
-    "events_no_book": 11,
+    "events_eligible": 16,
+    "s1_books": 14,
     "forecast_no_edge": 3,
     "forecasts": 3,
     "bought": 0,
-    "llm_cost_usd": 0.7124
+    "llm_cost_usd": 0.4077
    },
    "error": ""
   },
   "E5": {
    "fails_in_row": 0,
-   "ok_ticks": 0,
-   "exp_sha": "7a55feafbca7068043f332f1dba4d8462f28ef4f1b406d641e1e5201f1c23023"
+   "ok_ticks": 1,
+   "exp_sha": "7a55feafbca7068043f332f1dba4d8462f28ef4f1b406d641e1e5201f1c23023",
+   "last_tick": "2026-12-04T17:36:24Z",
+   "metrics": {
+    "headline": "-0.05% (-0 $) \u0437\u0430 0/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 1, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 4",
+    "day": 0,
+    "days": 30,
+    "units": 0,
+    "net_pct": -0.0005407687500000002,
+    "monthly_pct": null,
+    "bank_usd": 400,
+    "stake_usd": 5,
+    "net_usd": -0.22,
+    "usd_month": null,
+    "net_stress_usd": -0.31,
+    "money_bar_usd": 80.0,
+    "control_net_pct": 0.0,
+    "t": null,
+    "luck_bar_now": 2.0,
+    "net_stress_pct": -0.0007811533750000002,
+    "net_wo_best_pct": 0.0,
+    "best_event": "1505384",
+    "mean_per_usd": null,
+    "pnl_by_side": {
+     "yes": -0.22
+    },
+    "positions": 1,
+    "resolved": 0,
+    "win_rate": null,
+    "mean_fill": null,
+    "open_usd": 5.02,
+    "staked_usd": 5.02,
+    "forecasts": 4,
+    "forecast_status": {
+     "no_edge": 3,
+     "bought": 1
+    },
+    "llm_cost_usd": 0.41,
+    "brier_vs_mid": {
+     "events": 0,
+     "markets": 0,
+     "mean_diff": null,
+     "t": null
+    },
+    "placebo": {
+     "resolved": 0,
+     "mean_per_usd": null
+    },
+    "checkpoint": null,
+    "stage_start": "2026-12-04T14:51:24Z",
+    "stage_end": "2027-01-03T14:51:24Z",
+    "closed_at": null,
+    "flags": []
+   },
+   "step": {
+    "resolved_new": 0,
+    "listed": 16278,
+    "yes_no_new": 5706,
+    "excluded_life": 188,
+    "excluded_sports": 4234,
+    "excluded_asset_price": 309,
+    "excluded_weather": 880,
+    "events_eligible": 16,
+    "s1_books": 83,
+    "events_no_book": 10,
+    "forecast_no_edge": 3,
+    "forecast_bought": 1,
+    "forecasts": 4,
+    "bought": 1,
+    "llm_cost_usd": 0.4072
+   },
+   "error": ""
   }
  },
- "last_tick": "2026-12-04T14:37:57Z"
+ "last_tick": "2026-12-04T17:36:24Z"
 }
