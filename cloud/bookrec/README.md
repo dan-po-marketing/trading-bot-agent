@@ -1,15 +1,21 @@
 # lab-bookrec: a 24/7 record of Polymarket order books
 
-A Cloudflare Worker that snapshots real Polymarket order books (asks and bids with size) every 5 minutes, around the
-clock, and keeps them 30 days in D1. The lab's `lab/bookpull.py` copies them into the repo (`lab/bookdata/`) on every
+A Cloudflare Worker that snapshots real Polymarket order books (asks and bids with size) around the clock and keeps
+them 30 days in D1. Two sets: `pm-updown` (daily stock "Up or Down", every market every 5 minutes, since 2026-12-01)
+and `pm-stock-hit` (weekly stock "hit" ladders, a rotating batch of 100 markets every 5 minutes, since 2026-12-03). The lab's `lab/bookpull.py` copies them into the repo (`lab/bookdata/`) on every
 GitHub run, and experiments read them with `lab/books.py`. It exists because Polymarket's price history has only
 midpoints, not executable prices, and ten history screens died on that. Public, keyless market data only.
 
 - URL: `https://lab-bookrec.daniel-polozhy.workers.dev` (account `8a97f45565ccc813f2b072a426525be8`)
 - D1 database `lab-bookrec` (`61e44f48-6d71-463d-811d-aed11c836438`, region EEUR), schema in `schema.sql`
-- Recording started 2026-12-01 15:35 UTC (first snapshot, 18 markets; all 60 open markets from 15:50 UTC, once
-  discovery had passed every page). There is no data before that. Four empty warm-up rows (15:15-15:30,
+- `pm-updown` recording started 2026-12-01 15:35 UTC (first snapshot, 18 markets; all 60 open markets from 15:50 UTC,
+  once discovery had passed every page). There is no data before that. Four empty warm-up rows (15:15-15:30,
   taken before the first discovery) were deleted by hand.
+- `pm-stock-hit` recording started 2026-12-03 23:36:42 UTC (first batch, 16 markets). Redeployed 2026-12-03 23:25 UTC
+  as version 5cb7730b; the new crons first fired ~8 minutes later; discovery reaches all ~24 ladders about an hour
+  after that, so the first batches hold only the ladders found so far.
+- Crons (one job per minute, each its own invocation): `*/5` pm-updown snapshot (:00/:05), `2,7,...` pm-updown
+  discovery, `1,6,...` pm-stock-hit batch, `3,4,8,9,...` pm-stock-hit discovery. 4 of the account's 5 cron triggers.
 
 ## What it records (set `pm-updown`)
 - **Universe:** Polymarket's daily stock/ETF/index/commodity "Up or Down" markets (screen
@@ -42,14 +48,38 @@ moved between the two reads; no pair with equal timestamps differed. So a reader
 `last_trade_price` is per market, not per token: both books carry the same value, the price of whichever outcome traded
 last (60 of 60 equal; checked against Data API v2 trades). Its side is unknown.
 
+## What it records (set `pm-stock-hit`, from 2026-12-03)
+- **Universe:** Polymarket's weekly stock/ETF/commodity "hit" ladders, events titled
+  `What will <Name> (<TICKER>) hit Week of <Month> <day> <year>?`, one Yes/No market per price bar. Query: tag
+  `hit-price` without tag 21 (crypto), end date in [today 00:00 UTC, + 8 days), no `closed` filter, id ascending. On
+  2026-12-03 that returned exactly the 24 open weekly ladders, 574 markets, 366 of them not yet closed (bars that are
+  hit close early). New ladders appear Friday ~23:00 UTC for the next week; bars are added during the week.
+- **Discovery** (cron `3,4,8,9,...`, two runs every 5 minutes): one event per run (an event is 76-208 KB of JSON, ~24
+  markets), offset in `meta` (`hit_discover_offset`). ~24 events: every ladder re-read about every 60 minutes, so a new
+  bar is found within about an hour. Per market, besides what pm-updown stores: `question`, `label` (groupItemTitle,
+  e.g. "↑ $384", "↓ 103.80"), `direction` ('up' = YES if the price reaches `level` from below, 'down' = falls to it),
+  `level`, `outcomes` (["Yes","No"]: `up_token` is YES, `down_token` is NO), `event_id`, `week_of` (the Monday of the
+  title's week), `event_start`, `event_end`.
+- **Snapshot** (cron `1,6,...,56`): one batch per run, at most 100 open markets (end not passed, not `closed`) with id
+  above the cursor `hit_snap_after_id` in `meta`, id ascending; after a short batch the cursor wraps to 0. Keyed on id,
+  so markets closing between runs never push others out of a cycle. One `POST /books` with the YES tokens. One row per
+  run in `snaps`, with `batch` = `{"after_id", "count", "ids", "next_after_id"}`: `ids` are the markets asked for, so a
+  reader can tell "not in this batch" from "no book" (in `ids`, absent from `rows`). With ~370-600 open markets a market
+  is recorded every 20-30 minutes. Missing books are visible in the row and are not logged as errors (they are many:
+  bars close as soon as they are hit).
+- **NO is the mirror of YES:** on 2026-12-03, 3 calls of 60 random open markets each, 180 of 180 YES/NO pairs were
+  exact mirrors at full depth with equal book timestamps. Only YES is stored.
+
 ## HTTP API
 | Route | Auth | Answer |
 |---|---|---|
-| `GET /health` | none | `{ok, last_ts, age_s, markets_open}`; HTTP 503 when the newest snapshot is over 15 min old |
-| `GET /export?set=pm-updown&after=<ts>&limit=<1..500>` | key | snapshots with `ts > after`, ascending, and `next_after` (null when caught up) |
-| `GET /markets?set=pm-updown&since_id=<id>` | key | market rows with `id > since_id` (500 a page) and `next_since_id` |
-| `GET /stats?set=pm-updown&days=<1..31>` | key | per UTC day: `snaps`, `min_ts`, `max_ts`, `errors` (used by reconciliation) |
-| `GET /snap?dry=1[&offset=n]` | key | dry run: what the next discovery page and a snapshot of the known open markets would store now; writes nothing |
+| `GET /health` | none | `{ok, last_ts, age_s, markets_open}` of pm-updown (HTTP 503 when its newest snapshot is over 15 min old), plus `sets: {<set>: {last_ts, age_s, markets}}` |
+| `GET /export?set=<set>&after=<ts>&limit=<1..500>` | key | snapshots with `ts > after`, ascending (`batch` included for pm-stock-hit), and `next_after` (null when caught up) |
+| `GET /markets?set=<set>&since_id=<id>` | key | market rows with `id > since_id` (500 a page) and `next_since_id` |
+| `GET /stats?set=<set>&days=<1..31>` | key | per UTC day: `snaps`, `min_ts`, `max_ts`, `errors` (used by reconciliation) |
+| `GET /snap?dry=1&set=<set>[&offset=n]` | key | dry run: what the next discovery page and the next snapshot (pm-stock-hit: the next batch) would store now; writes nothing |
+
+`set` is `pm-updown` (the default) or `pm-stock-hit`.
 
 Auth is `Authorization: Bearer <key>`, compared in constant time (SHA-256 digests, `crypto.subtle.timingSafeEqual`)
 with the Worker secret `EXPORT_KEY`. If `EXPORT_KEY` or the D1 binding is missing, every route answers HTTP 500 and
@@ -113,14 +143,34 @@ Up to 2026-12-02 00:00 UTC, from the live D1 database (`wrangler d1 execute --re
   2,465 rows written, 803 kB stored. Free plan: 5 million read and 100,000 written a day, 500 MB.
 - **Up/Down mirror and `last_trade_price`:** see "Only the Up book is stored" above.
 
+## Measured for `pm-stock-hit` (2026-12-03 23:25 to 2026-12-04 00:02 UTC, first half hour; preliminary)
+- **Batches landing:** 5 consecutive rows at 23:36, 23:41, 23:46, 23:51, 23:56 (D1 `snaps`), asking 16, 47, 79, 100
+  and 9 markets: the first three while discovery was still adding ladders, then a full batch of 100 (cursor 0 ->
+  7562009) and the rest of the open markets (cursor 7562009 -> 0, wrap); a sixth at 00:01 started the next cycle
+  (100, cursor 0 -> 7405477). No book missing in any of them.
+- **Open markets:** 366 of the 574 markets on the 24 ladders were not closed on 2026-12-03 (Gamma probe); with 100 per
+  batch every 5 minutes a full cycle takes 4 batches, about 20 minutes (up to ~60 when next week's ladders overlap on
+  Friday evening).
+- **`pm-updown` unchanged:** 41 of 41 slots from 20:35 to 23:55 UTC present across the deploy (D1), no error rows.
+- **Row size:** 11,689 bytes of `rows` plus 858 of `batch` for 100 markets (~117 bytes per market).
+- **Repo chunk format:** the 5 real batches (251 market books) encode to 5,976 bytes of gz, ~24 bytes per market
+  book, so about 30 KB per hour and 0.7 MB a day in git at most (less with longer chunks, whose deltas skip unchanged
+  books). To be re-measured on a full day.
+- **CPU** (`wrangler tail --format json` through `jq`, 23:27-00:02 UTC): batch runs (6) 3-9 ms, median 6; discovery
+  runs (10, one event of 12-26 markets each) 4-10 ms, median 6.5; pm-updown snapshots (6) 2-7 ms and discovery (7)
+  2-5 ms in the same window. All outcome ok.
+- **D1 writes added:** about 25 market upserts per discovery run x 288 runs a day (~7,000 rows a day) plus 288 snapshot
+  rows; within the free 100,000.
+
 ## Limits (Workers free plan, checked 2026-12-01 on developers.cloudflare.com)
 - CPU: 10 ms per invocation (HTTP and cron). Subrequests: 50 per invocation (D1 calls count). Cron triggers: 5 per
-  account (this Worker uses 2). Requests: 100,000 a day per account. Cron wall time: 15 min.
+  account (this Worker uses 4 since 2026-12-03). Requests: 100,000 a day per account. Cron wall time: 15 min.
 - D1 free: 5 million rows read and 100,000 rows written a day, 500 MB per database, 5 GB per account, 50 queries per
   invocation, 100 bound parameters per query.
 - Polymarket (docs.polymarket.com rate limits, read 2026-12-01): CLOB `POST /books` 500 req/10 s, Gamma `/events`
-  500 req/10 s (429s seen at ~16 req/s). The Worker sends one `/books` and one Gamma request every 5 minutes (plus at
-  most 2 retries each, 2 s then 4 s apart, for 429/5xx/network errors; other 4xx fail at once).
+  500 req/10 s (429s seen at ~16 req/s). The Worker sends at most one request a minute to each host (two `/books` and
+  three Gamma requests every 5 minutes), plus at most 2 retries each, 2 s then 4 s apart, for 429/5xx/network errors;
+  other 4xx fail at once.
 
 ## Deviations from the original brief
 - **Discovery reads tag `daily-close` only, one 20-event page every 5 minutes** instead of three tags every 30
@@ -130,6 +180,11 @@ Up to 2026-12-02 00:00 UTC, from the live D1 database (`wrangler d1 execute --re
 - **Discovery window [today 00:00 UTC, + 5 days) without `closed=false`** instead of [now − 1 day, now + 4 days] open
   only: it keeps the paged list stable (see Discovery). A table `meta` holds the discovery offset; `markets` has a
   `closed` column.
+- **`pm-stock-hit` batches are keyed on a market-id cursor, not an offset,** and each row stores the asked ids
+  (`batch.ids`), not just offset and count: an offset would shift when bars close mid-cycle and skip markets, and the
+  ids answer "not in this batch" versus "no book" directly. Missing books of this set are not logged in `errors`.
+- **`pm-stock-hit` discovery reads one event per run, twice every 5 minutes** (a fourth cron trigger), because one
+  event is 76-208 KB of JSON and cost 4-10 ms of CPU.
 - **`snaps` has a `slot` column with a UNIQUE index** besides `PRIMARY KEY (set_id, ts)`. `ts` is the response time,
   so a retried invocation of the same slot would get a new ts; the slot index makes that retry a no-op.
 
@@ -139,8 +194,9 @@ Up to 2026-12-02 00:00 UTC, from the live D1 database (`wrangler d1 execute --re
   A code change needs Daniel to run `npx wrangler login` first.
 - `/health` is public, so anyone who knows the URL could spend the account's 100,000 free requests a day; the routes
   that touch data need the key.
-- A market is recorded only from its first discovery (within ~25 minutes of listing, longer when Gamma holds more open
-  events) until its end date.
+- A market is recorded only from its first discovery (pm-updown within ~25 minutes of listing; pm-stock-hit within
+  ~60 minutes, and bars added to a live ladder also wait up to ~60 minutes) until its end date.
+- A pm-stock-hit market is seen once per cycle (~20 minutes, ~60 on Friday evenings), not every 5 minutes.
 - **CPU sits close to the free plan's 10 ms:** snapshots of 56-60 markets took 4-10 ms and discovery pages up to 10 ms.
   The plan did not kill an 18 ms request, so the limit is not enforced per request, but if `wrangler tail` ever shows
   `exceededCpu`, cut `PAGE`, and for snapshots `LEVELS` or the market count per call, or move to Workers Paid.

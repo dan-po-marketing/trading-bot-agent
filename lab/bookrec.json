@@ -1,10 +1,10 @@
 {
-  "_doc": "Config of lab/bookpull.py, which pulls the order-book Worker lab-bookrec (cloud/bookrec/) into lab/bookdata/. The key is the env var BOOKREC_KEY (GitHub secret), never in this file.",
+  "_doc": "Config of lab/bookpull.py, which pulls the order-book Worker lab-bookrec (cloud/bookrec/) into lab/bookdata/. The key is the env var BOOKREC_KEY (GitHub secret), never in this file. Per set: kind full = every snapshot holds every open market; kind rotating = every snapshot is one batch of markets. step_s = the slot coverage is measured on; page_limit = snapshots per /export page (a pm-stock-hit row is about twice a pm-updown row).",
   "base_url": "https://lab-bookrec.daniel-polozhy.workers.dev",
-  "sets": ["pm-updown"],
-  "target_coverage": 0.95,
-  "step_s": 300,
-  "page_limit": 100,
+  "sets": {
+    "pm-updown": {"kind": "full", "step_s": 300, "target_coverage": 0.95, "page_limit": 100},
+    "pm-stock-hit": {"kind": "rotating", "step_s": 1800, "target_coverage": 0.95, "page_limit": 50}
+  },
   "max_pages_per_run": 40,
-  "max_seconds_per_run": 60
+  "max_seconds_per_run": 90
 }

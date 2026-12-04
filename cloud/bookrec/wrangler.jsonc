@@ -7,9 +7,15 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
-  // Snapshot every 5 minutes; discovery (one page of 20 Gamma events) 2 minutes later, so the two never share a
-  // minute. Each cron is its own invocation with its own CPU budget. src/index.js matches these strings exactly.
-  "triggers": { "crons": ["*/5 * * * *", "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"] },
+  // Four jobs, each in its own minute and invocation (own CPU budget); src/index.js (CRONS) matches these strings
+  // exactly. pm-updown: snapshot :00/:05, discovery :02/:07. pm-stock-hit: batch :01/:06, discovery :03,:04/:08,:09.
+  // The free plan allows 5 cron triggers per account; this Worker uses 4.
+  "triggers": { "crons": [
+    "*/5 * * * *",
+    "2,7,12,17,22,27,32,37,42,47,52,57 * * * *",
+    "1,6,11,16,21,26,31,36,41,46,51,56 * * * *",
+    "3,4,8,9,13,14,18,19,23,24,28,29,33,34,38,39,43,44,48,49,53,54,58,59 * * * *"
+  ] },
   "d1_databases": [
     { "binding": "DB", "database_name": "lab-bookrec", "database_id": "61e44f48-6d71-463d-811d-aed11c836438" }
   ],

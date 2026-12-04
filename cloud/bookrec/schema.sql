@@ -17,8 +17,19 @@ CREATE TABLE IF NOT EXISTS markets (
   fee_schedule TEXT,                 -- JSON {"feesEnabled": ..., "feeSchedule": {...}}
   first_seen INTEGER NOT NULL,       -- unix seconds of the discovery run that first saw it
   last_seen INTEGER NOT NULL,        -- unix seconds of the latest discovery run that saw it
-  closed INTEGER NOT NULL DEFAULT 0  -- Gamma's closed flag at the last discovery (1 = resolved; snapshots skip it).
-                                     -- Added 2026-12-01 to the live DB with ALTER TABLE markets ADD COLUMN, hence last.
+  closed INTEGER NOT NULL DEFAULT 0, -- Gamma's closed flag at the last discovery (1 = resolved; snapshots skip it).
+                                     -- Added 2026-12-01 to the live DB with ALTER TABLE markets ADD COLUMN, hence late.
+  -- Added 2026-12-03 with ALTER TABLE for set pm-stock-hit (filled for pm-updown too where Gamma has it):
+  outcomes TEXT,                     -- JSON [first, second]: up_token is the first outcome's token, down_token the
+                                     -- second's: ["Up","Down"] for pm-updown, ["Yes","No"] for pm-stock-hit
+  question TEXT,                     -- the market's question, e.g. "Will Apple (AAPL) hit (HIGH) $384 Week of ..."
+  label TEXT,                        -- pm-stock-hit: groupItemTitle, the bar, e.g. "↑ $384" or "↓ 103.80"
+  direction TEXT,                    -- pm-stock-hit: 'up' (YES if the price reaches level from below) or 'down'
+  level REAL,                        -- pm-stock-hit: the price level of the bar
+  event_id INTEGER,                  -- Gamma event id
+  week_of TEXT,                      -- pm-stock-hit: the week in the title, YYYY-MM-DD (its Monday)
+  event_start TEXT,                  -- the event's startDate as Gamma wrote it (the listing time)
+  event_end TEXT                     -- the event's endDate as Gamma wrote it
 );
 CREATE INDEX IF NOT EXISTS markets_set_end ON markets (set_id, end_ts);
 
@@ -33,6 +44,8 @@ CREATE TABLE IF NOT EXISTS snaps (
   slot INTEGER NOT NULL,
   n INTEGER NOT NULL,                -- number of markets in rows
   rows TEXT NOT NULL,
+  batch TEXT,                        -- rotating sets: JSON {after_id, count, ids, next_after_id}, the markets asked for
+                                     -- (added 2026-12-03 with ALTER TABLE); NULL for pm-updown, which asks for all
   PRIMARY KEY (set_id, ts)
 ) WITHOUT ROWID;
 CREATE UNIQUE INDEX IF NOT EXISTS snaps_slot ON snaps (set_id, slot);
@@ -47,7 +60,8 @@ CREATE TABLE IF NOT EXISTS errors (
 );
 CREATE INDEX IF NOT EXISTS errors_set_ts ON errors (set_id, ts);
 
--- Small state of the crons: 'discover_offset' = Gamma offset the next discovery run reads.
+-- Small state of the crons: 'discover_offset' / 'hit_discover_offset' = Gamma offset the next discovery run of
+-- pm-updown / pm-stock-hit reads; 'hit_snap_after_id' = the market id after which the next pm-stock-hit batch starts.
 CREATE TABLE IF NOT EXISTS meta (
   k TEXT PRIMARY KEY,
   v INTEGER NOT NULL

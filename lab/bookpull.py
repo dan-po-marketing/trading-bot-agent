@@ -1,7 +1,9 @@
 """Pull the order-book record of the Cloudflare Worker lab-bookrec (cloud/bookrec/) into lab/bookdata/.
 
 The Worker snapshots Polymarket order books every 5 minutes, 24/7, and keeps 30 days. This module copies them into
-the repo, so experiments read them with lab/books.py long after the Worker deleted them.
+the repo, so experiments read them with lab/books.py long after the Worker deleted them. Sets (lab/bookrec.json):
+pm-updown ("full": every snapshot holds every open market; coverage on 5-minute slots) and pm-stock-hit ("rotating":
+every snapshot is one batch of at most 100 markets and carries `batch`; coverage on 30-minute slots).
 
     lab/tick.py:   bookpull.pull() -> {"ok", "skipped", "new_snapshots", "last_ts", "age_min", "coverage_24h", "error"}
                    bookpull.status() -> lab/bookdata/status.json
@@ -16,8 +18,10 @@ fetches only what is newer and never writes a snapshot twice. Chunks are immutab
 rewrites one (a .tmp left by a crash is deleted and its snapshots fetched again). Files written:
     lab/bookdata/<set>/<YYYY-MM-DD>/<first_ts>-<last_ts>.jsonl.gz   snapshots of one UTC day (format: lab/books.py)
     lab/bookdata/<set>/markets.json                                 market metadata, one market per line
-    lab/bookdata/status.json                                        cursor, last pull, counts, coverage of 24 h
-                                                                    (from the first snapshot when the record is younger)
+    lab/bookdata/status.json                                        per set: cursor, last pull, counts, coverage of
+                                                                    24 h on the set's slots (from the first snapshot
+                                                                    when the record is younger), median markets seen
+                                                                    per slot
 
 Reconcile compares the Worker's per-day counts (/stats) with the snapshots in the repo. A day where the Worker has more
 is fetched again (only the missing snapshots, as a new chunk); a day where the repo has more is reported as an
@@ -53,7 +57,9 @@ DAY = 86400
 # pages; 4-5 runs a day use well under 1% of the daily allowance.
 TIMEOUT_S = 30
 HEADERS = {"User-Agent": "paper-lab-bookpull/1", "Accept": "application/json", "Accept-Encoding": "gzip"}
-DEFAULTS = {"page_limit": 100, "max_pages_per_run": 40, "max_seconds_per_run": 60}
+DEFAULTS = {"max_pages_per_run": 40, "max_seconds_per_run": 60}
+SET_DEFAULTS = {"page_limit": 100}
+KINDS = ("full", "rotating")
 CTX = ssl.create_default_context(cafile=certifi.where())   # python.org Python ships without CA certs
 
 
@@ -92,24 +98,41 @@ def load_config(path: Path | None = None) -> dict:
         raise ConfigError(f"{p.name} must be a JSON object")
     cfg = {**DEFAULTS, **raw}
     errs = []
+
+    def int_in(v, lo, hi) -> bool:
+        return not isinstance(v, bool) and isinstance(v, int) and lo <= v <= hi
+
     if not isinstance(cfg.get("base_url"), str) or not re.fullmatch(r"https://[a-z0-9.-]+", cfg["base_url"]):
         errs.append("base_url: https://<host>, no path, query or trailing slash")
-    sets = cfg.get("sets")
-    if (not isinstance(sets, list) or not sets or len(set(map(str, sets))) != len(sets)
-            or not all(isinstance(s, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]{1,40}", s) for s in sets)):
-        errs.append("sets: a non-empty list of distinct ids such as \"pm-updown\"")
-    tc = cfg.get("target_coverage")
-    if isinstance(tc, bool) or not isinstance(tc, (int, float)) or not 0 < tc <= 1:
-        errs.append("target_coverage: a number above 0 and at most 1")
-    for k, lo, hi in (("step_s", 60, 3600), ("page_limit", 1, 500), ("max_pages_per_run", 1, 500),
-                      ("max_seconds_per_run", 5, 600)):
-        v = cfg.get(k)
-        if isinstance(v, bool) or not isinstance(v, int) or not lo <= v <= hi:
+    for k, lo, hi in (("max_pages_per_run", 1, 500), ("max_seconds_per_run", 5, 600)):
+        if not int_in(cfg.get(k), lo, hi):
             errs.append(f"{k}: an integer from {lo} to {hi}")
-    if isinstance(cfg.get("step_s"), int) and cfg["step_s"] > 0 and DAY % cfg["step_s"]:
-        errs.append("step_s must divide 86400")
+    sets = cfg.get("sets")
+    if not isinstance(sets, dict) or not sets:
+        errs.append('sets: an object of set id -> {"kind", "step_s", "target_coverage"}, e.g. "pm-updown"')
+        sets = {}
+    norm = {}
+    for sid, sc in sets.items():
+        where = f"sets.{sid}"
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,40}", sid):
+            errs.append(f"{where}: id of 2-41 characters a-z, 0-9 and -")
+        if not isinstance(sc, dict):
+            errs.append(f"{where}: an object")
+            continue
+        sc = {**SET_DEFAULTS, **sc}
+        if sc.get("kind") not in KINDS:
+            errs.append(f"{where}.kind: one of {', '.join(KINDS)}")
+        if not int_in(sc.get("step_s"), 60, 86400) or DAY % sc["step_s"]:
+            errs.append(f"{where}.step_s: whole seconds from 60 to 86400 that divide 86400")
+        tc = sc.get("target_coverage")
+        if isinstance(tc, bool) or not isinstance(tc, (int, float)) or not 0 < tc <= 1:
+            errs.append(f"{where}.target_coverage: a number above 0 and at most 1")
+        if not int_in(sc.get("page_limit"), 1, 500):
+            errs.append(f"{where}.page_limit: an integer from 1 to 500")
+        norm[sid] = sc
     if errs:
         raise ConfigError(f"{p.name}: " + "; ".join(errs))
+    cfg["sets"] = norm
     return cfg
 
 
@@ -146,10 +169,12 @@ def _snaps(j: dict) -> list[dict]:
     out = []
     for s in j["snaps"]:
         rows = s.get("rows") if isinstance(s, dict) else None
+        batch = s.get("batch") if isinstance(s, dict) else None
         if (not isinstance(s.get("ts"), int) or not isinstance(rows, list)
-                or not all(isinstance(r, list) and len(r) == 5 and isinstance(r[0], int) for r in rows)):
+                or not all(isinstance(r, list) and len(r) == 5 and isinstance(r[0], int) for r in rows)
+                or (batch is not None and (not isinstance(batch, dict) or not isinstance(batch.get("ids"), list)))):
             raise Permanent(f"/export returned a malformed snapshot near ts {s.get('ts') if isinstance(s, dict) else '?'}")
-        out.append({"ts": s["ts"], "rows": rows})
+        out.append({"ts": s["ts"], "rows": rows, **({"batch": batch} if batch is not None else {})})
     return out
 
 
@@ -203,17 +228,35 @@ def status() -> dict:
         return {}
 
 
-def _coverage_24h(set_id: str, step_s: int, now: float) -> float:
-    """Share of the completed step_s slots of the last 24 h that hold a snapshot in the repo. A record younger than
-    24 h is measured from its first snapshot's slot, so a new set is not shown as mostly missing. 0.0 when the set has
-    no snapshot; 1.0 when its first snapshot is in the current, still open slot."""
+def _window_24h(set_id: str, step_s: int, now: float) -> tuple[int, int] | None:
+    """The completed step_s slots of the last 24 h, from the set's first snapshot's slot when the record is younger:
+    (start, end), or None when the set has no snapshot."""
     first = books.first_ts(set_id)
     if first is None:
-        return 0.0
+        return None
     end = int(now) // step_s * step_s
-    start = max(end - DAY, first // step_s * step_s)
-    present, expected = books.slots_present(set_id, start, end, step_s)
+    return max(end - DAY, first // step_s * step_s), end
+
+
+def _coverage_24h(set_id: str, step_s: int, now: float) -> float:
+    """Share of the completed step_s slots of the last 24 h that hold a snapshot in the repo (for a rotating set: a
+    batch). A record younger than 24 h is measured from its first snapshot's slot, so a new set is not shown as mostly
+    missing. 0.0 when the set has no snapshot; 1.0 when its first snapshot is in the current, still open slot."""
+    w = _window_24h(set_id, step_s, now)
+    if w is None:
+        return 0.0
+    present, expected = books.slots_present(set_id, w[0], w[1], step_s)
     return round(present / expected, 4) if expected else 1.0
+
+
+def _markets_median_24h(set_id: str, step_s: int, now: float) -> float | None:
+    """Median number of distinct markets with a book per step_s slot over the same window (0 for an empty slot)."""
+    w = _window_24h(set_id, step_s, now)
+    counts = books.markets_per_slot(set_id, w[0], w[1], step_s) if w else []
+    if not counts:
+        return None
+    s, n = sorted(counts), len(counts)
+    return float(s[n // 2]) if n % 2 else (s[n // 2 - 1] + s[n // 2]) / 2
 
 
 # ---------- pull ----------
@@ -263,7 +306,8 @@ def _pull_set(cfg: dict, set_id: str, key: str, dry: bool, deadline: float, plan
     errors = []
     try:
         while pages < cfg["max_pages_per_run"] and time.monotonic() < deadline:
-            j = _get(cfg["base_url"], "/export", {"set": set_id, "after": after, "limit": cfg["page_limit"]}, key)
+            j = _get(cfg["base_url"], "/export",
+                     {"set": set_id, "after": after, "limit": cfg["sets"][set_id]["page_limit"]}, key)
             pages += 1
             page = _snaps(j)
             for s in page:
@@ -293,7 +337,7 @@ def _pull_set(cfg: dict, set_id: str, key: str, dry: bool, deadline: float, plan
 def _local(cfg: dict, now: float) -> dict:
     """last_ts, age_min and coverage_24h from the repo files alone (oldest set wins when there are several)."""
     lasts = [books.last_ts(s) for s in cfg["sets"]]
-    covs = [_coverage_24h(s, cfg["step_s"], now) for s in cfg["sets"]]
+    covs = [_coverage_24h(s, sc["step_s"], now) for s, sc in cfg["sets"].items()]
     known = [x for x in lasts if x is not None]
     if not known or len(known) < len(lasts):
         last = None
@@ -323,7 +367,7 @@ def pull(dry: bool = False) -> dict:
         old = status()
         sets_st = dict(old.get("sets", {}))
         errors, plan = [], []
-        for set_id in cfg["sets"]:
+        for set_id, sc in cfg["sets"].items():
             prev = sets_st.get(set_id, {})
             try:
                 r = _pull_set(cfg, set_id, key, dry, deadline, plan)
@@ -338,8 +382,9 @@ def pull(dry: bool = False) -> dict:
             sets_st[set_id] = {
                 "cursor": cur, "cursor_iso": books.iso(cur) if cur else None, "last_pull": books.iso(int(now)),
                 "snapshots_written": r["written"], "snapshots_total": int(prev.get("snapshots_total", 0)) + r["written"],
-                "caught_up": r["caught_up"], "coverage_24h": _coverage_24h(set_id, cfg["step_s"], now),
-                "target_coverage": cfg["target_coverage"], "last_error": err}
+                "caught_up": r["caught_up"], "kind": sc["kind"], "step_s": sc["step_s"],
+                "coverage_24h": _coverage_24h(set_id, sc["step_s"], now), "target_coverage": sc["target_coverage"],
+                "markets_per_slot_median_24h": _markets_median_24h(set_id, sc["step_s"], now), "last_error": err}
         out.update(_local(cfg, now))
         if errors:
             out.update(ok=False, error="; ".join(errors)[:500])
@@ -348,7 +393,7 @@ def pull(dry: bool = False) -> dict:
                 print(line)
         else:
             _atomic(books.DATA / "status.json", (json.dumps(
-                {"updated": books.iso(int(now)), "step_s": cfg["step_s"], "sets": sets_st}, indent=1) + "\n").encode())
+                {"updated": books.iso(int(now)), "sets": sets_st}, indent=1, ensure_ascii=False) + "\n").encode())
     except Exception as e:  # noqa: BLE001  (tick.py must never see an exception from here)
         out.update(ok=False, error=f"{type(e).__name__}: {e}"[:500])
     return out
@@ -360,7 +405,8 @@ def _refetch_day(cfg: dict, set_id: str, key: str, d0: int, have: set, cursor: i
     """Fetch the snapshots of UTC day [d0, d0 + 1 day) that the repo lacks, up to the cursor. Returns (written, newer)."""
     gap, newer, after = [], 0, d0 - 1
     for _ in range(cfg["max_pages_per_run"]):
-        j = _get(cfg["base_url"], "/export", {"set": set_id, "after": after, "limit": cfg["page_limit"]}, key)
+        j = _get(cfg["base_url"], "/export",
+                 {"set": set_id, "after": after, "limit": cfg["sets"][set_id]["page_limit"]}, key)
         page = _snaps(j)
         for s in page:
             if s["ts"] >= d0 + DAY:
