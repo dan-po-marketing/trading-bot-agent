@@ -41,7 +41,7 @@ USAGE, BUDGET = c.STATE / "usage.jsonl", c.STATE / "budget.json"
 PY = sys.executable
 IN_CI = bool(os.environ.get("GITHUB_ACTIONS"))
 LIVE = ("active", "confirming")
-MAX_ACTIVE, ADD_GAP_DAYS, MAX_PER_FAMILY = 5, 1, 2
+MAX_ACTIVE, ADD_GAP_DAYS, MAX_PER_FAMILY = 8, 0.25, 3   # 5, 1, 2 until 2026-12-04 (charter, "Scale")
 EXP_TIMEOUT_S = 20 * 60
 MODEL = "claude-opus-5-5"
 EFFORT = {"director": "max", "observer": "high"}   # building and choosing is where depth pays; verdicts are arithmetic
@@ -98,7 +98,7 @@ def spend_by_role() -> dict:
 
 SCREEN_CAP_PCT = 100         # charter "Budget": no ceiling since 2026-12-01 (it was 30). 100 is the weekly limit itself,
                              # kept as a number because the Lab page draws its scale from it
-SCREEN_SPACING_H = 6         # at least this long between two "next screen" director runs
+SCREEN_SPACING_H = 4         # (6 until 2026-12-04) at least this long between two "next screen" director runs
 
 
 def screens_so_far() -> int:

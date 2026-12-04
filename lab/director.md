@@ -47,7 +47,7 @@ Your job is to decide where the lab looks for money, to build experiments that a
       - **A measurement** (`"kind": "measurement"` in `gates.json`) tests no profit. It measures whether an idea can be traded: quotes, sizes, counts. Its gates are frozen before its data like any screen's. Its row's "How it was tested" starts with "Measurement", so it does not count in S. Its verdict is `GO`, `NO-GO` or `VOID`.
       - **Research that is not a screen** (a map review, a venue survey, a look at how a source's data are shaped) goes in `screens/<YYYY-MM-DD>-notes-<slug>/`. Scripts there run without a freeze, and every run is logged. A notes folder gets no verdict and no row in `knowledge/strategies.md`. Never replay a candidate trading rule on prices in a notes folder: a rule you replayed there cannot be screened on the same data afterwards.
       - **Older folders are replay-only.** In a folder dated before 2026-12-01, `--run screens` starts only a script that is already committed and unchanged. New work goes in a new folder dated today.
-      - If no candidate qualifies, say so in your report; the lab asks again after 6 hours.
+      - If no candidate qualifies, say so in your report; the lab asks again after 4 hours.
 3. **Write the report** (below).
 
 ## Choosing the next experiment
@@ -56,8 +56,8 @@ Your job is to decide where the lab looks for money, to build experiments that a
    - Tokens do not change the ranking (no spend ceiling since 2026-12-01).
    - You may add a family when research shows a mechanism the map lacks. Give it a P and the reason.
 2. **Take the best-ranked family that passes all five rules:**
-   - it trades on a venue Daniel can use: Walt, Binance, Polymarket or Kalshi (Kalshi added by Daniel on 2026-11-30);
-   - at most 2 live experiments in that family;
+   - it trades on a venue Daniel can use: Walt, Binance, Polymarket or Kalshi (Kalshi added by Daniel on 2026-11-30; on 2026-12-04 he confirmed that he can open an account there);
+   - at most 3 live experiments in that family (2 until 2026-12-04);
    - the charter's pivot rule;
    - no repeat of a dead strategy in `strategies.md` unless there is new information or a new argument, which you must write down;
    - its data is reachable from GitHub's US runners (`LEARNINGS.md`, "Ops"), or you verified another keyless source with `--run`, or it comes from the Mac fetcher (charter hard rule 2; running since 2026-11-29).
