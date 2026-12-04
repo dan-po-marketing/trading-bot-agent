@@ -60,6 +60,11 @@ decision records do not depend on one laptop.
   its D1 database. For `wrangler`, set `CLOUDFLARE_API_TOKEN=proxy-injected` and
   `CLOUDFLARE_ACCOUNT_ID=8a97f45565ccc813f2b072a426525be8` for that command. The same token reaches Daniel's other
   Worker, `dano`: never touch it.
+- **Second recorder `lab-gamerec`, since 2026-12-04** (`cloud/gamerec/README.md`): every minute, the score, period,
+  clock and moneyline book of live NBA, NHL, NFL and college games on Polymarket, for the candidate "late-game
+  leader". The lead deployed it from the cloud with the token above. Its read key is a Worker secret only; it is not
+  a GitHub secret (a cloud session cannot write those), so the lab's runs cannot read it yet. A new lead session
+  reads the data through the Cloudflare API (`npx wrangler d1 execute lab-gamerec --remote --command "..."`).
 - **GitHub from the cloud, tested 2026-12-04:**
   - work: `git push` to `main`, `gh workflow list`, `gh workflow view`, `gh run list`, `gh run view <id> --log`;
   - refused: `gh secret list` (HTTP 403, "Access to this GitHub Actions path is not permitted through this proxy");

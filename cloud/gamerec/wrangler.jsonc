@@ -1,0 +1,16 @@
+{
+  // lab-gamerec: minute record of live US-league games on Polymarket (score, period, clock, moneyline book).
+  // See README.md. Ids here are not secrets. The only secret is EXPORT_KEY (`wrangler secret put EXPORT_KEY`).
+  "name": "lab-gamerec",
+  "main": "src/index.js",
+  "account_id": "8a97f45565ccc813f2b072a426525be8",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // One cron, every minute. The free plan allows 5 cron triggers per account; lab-bookrec uses 4, this is the fifth.
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "lab-gamerec", "database_id": "adfab993-06d6-461d-958e-614296e4fa40" }
+  ],
+  "observability": { "enabled": true }
+}
