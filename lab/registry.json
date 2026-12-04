@@ -119,6 +119,35 @@
      "reason": "registered"
     }
    ]
+  },
+  {
+   "id": "E5",
+   "slug": "E5-llm-short",
+   "family": "D",
+   "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418: \u043a\u043e\u0440\u043e\u0442\u043a\u0438\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b Polymarket",
+   "status": "active",
+   "registered_at": "2026-12-04T14:51:24Z",
+   "frozen": {
+    "protocol.md": "336f457687dbab417f60fd7560a4be950b74f5491aa2590bb14bdf5348221156",
+    "params.json": "8d7adbab6f762c15013caca9d5ca080752ee79f25fcaf36c5f281185bbd19311"
+   },
+   "needs_llm": true,
+   "p_prior": 0.02,
+   "checkpoints": [
+    "2026-12-12T00:00:00Z",
+    "2026-12-19T00:00:00Z",
+    "2026-12-26T00:00:00Z",
+    "2027-01-02T00:00:00Z"
+   ],
+   "end_at": "2027-01-03T15:00:00Z",
+   "stage": "first",
+   "history": [
+    {
+     "at": "2026-12-04T14:51:24Z",
+     "status": "active",
+     "reason": "registered"
+    }
+   ]
   }
  ]
 }

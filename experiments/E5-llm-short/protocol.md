@@ -1,33 +1,41 @@
 # E5: Claude forecasts new short-dated Polymarket questions in their first day (the short-hold twin of E4, family D)
 
 Written 2026-12-04 by the director, before any forward data, at the request of lead directive 2
-(`reports/lead-20261204.md`, "Next" item 3).
+(`reports/lead-20261204.md`, "Next" item 3). **Re-cut the same day, before registration and before any forward data,
+to lead directive 3** (`reports/lead-20261204-3.md`, item 1):
+- the money bar is +20% a month and "not one bet" +10% a month (charter, "Pass", as changed 2026-12-04);
+- the stage lasts 30 days and ends on 2027-01-03, a deadline stage (charter, "Scale", Length);
+- Power is recomputed for the new bar.
+
+The rule, the prompt, the 6¢ threshold and the exclusions are unchanged by the re-cut.
 
 Every number below is in `params.json`, frozen with this file. There is no development replay, because a model asked
 today about past questions knows how they ended; the experiment runs forward only.
 
-`exp.py` is E4's code, unchanged except for its docstrings (`diff` against `experiments/E4-llm-early/exp.py` shows
-only those). Every difference is in `params.json`:
+`exp.py` is E4's code. `diff` against `experiments/E4-llm-early/exp.py` shows only two kinds of change: the
+docstrings, and dollar fields added to `metrics` (`bank_usd`, `net_usd`, `usd_month`, `net_stress_usd`,
+`money_bar_usd`, and the dollars in the headline), which `lab/director.md` asks for. Neither touches a decision.
+Every difference in the rule is in `params.json`:
 
 | Parameter | E4 | E5 |
 |---|---|---|
 | Life after the tick (`life_min_days`, `life_max_days`) | 14-150 days | **1-13 days** |
 | Buffer before the stage end (`end_buffer_days`) | 14 days | 3 days |
-| Stage (`forward_days`) | 180 days | 120 days |
+| Stage (`forward_days`) | 180 days | **30 days** |
 | Bank and cap on open positions (`bank_usd`, `max_open_usd`) | $1,000 | $400 |
-| Checkpoints | days 7-175 | days 7-119 |
+| Checkpoints | days 7-175 | days 7, 14, 21, 28 |
+| Money bar, "not one bet" (`money_bar_monthly`, `one_bet_bar_monthly`) | +5%, +2.5% a month (frozen before 12-04) | **+20%, +10% a month** |
 
 The prompt, model, 6¢ threshold, exclusions, $5 stake, books and fill rule are E4's.
 
 **Why a twin.**
-- E4's questions live 14-150 days, so its positions take about 45 days to resolve, and its 300th unit resolves near
-  day 135.
-- The same rule on questions that end within 13 days resolves in about a week. It reaches the same unit count in
-  about 3-4 months, and it tests the rule where most new questions live: the median life of new question markets in
-  the 12-03 survey was 8.4 days.
-- **One arm, not two.** The directive allowed two arms split by id parity, one forecast against the median of three,
-  if the flow allowed. Two arms need about 600 resolved bets within 90 days, and the survey (Power) supports about
-  300, so E5 has one arm: E4's single forecast.
+- E4's questions live 14-150 days, so its positions take about 45 days to resolve. Its 300th unit resolves near
+  day 135, long after the lab's deadline answer on 2027-01-04 (charter, "When the lab ends").
+- The same rule on questions that end within 13 days resolves in about a week, so its units resolve inside a 30-day
+  stage. It also tests the rule where most new questions live: the median life of new question markets in the 12-03
+  survey was 8.4 days.
+- **One arm, not two.** Lead directive 2 allowed two arms split by id parity if the flow allowed. It does not (Power),
+  so E5 has one arm: E4's single forecast.
 
 ## Hypothesis
 **A new question's first price is rough, and a frontier model with web search can beat it, also for questions that
@@ -42,6 +50,9 @@ end within two weeks.**
 - **Early makers and takers** who price a new question before researching it. New short-dated questions arrive every
   weekday (Power), so the supply renews itself.
 - **Liquidity is thin early,** so mispricings are not arbitraged away at once.
+- **The number that would show they stopped paying:** `brier_vs_mid`, the model's Brier score minus the S1
+  midpoint's on the same resolved markets. If the first prices are already as good as the model's, its mean is at or
+  above zero; the falsifier fires at t ≥ +2.0.
 
 **Evidence for:** TimeSeek (arXiv 2604.04220, ICLR 2026) studied 150 Kalshi binary markets with 10 frontier models.
 Claude Opus 4.5 with web search had a Brier skill score against the market price of +0.167 at 1% of a market's life
@@ -55,6 +66,7 @@ and +0.059 at 25%.
 - The lab's own blind LLM tests found nothing: strategy 12 and strategies 22-24. All were far too small to see a real
   edge.
 - The price we pay is an ask, often several cents above the midpoint the papers compare against.
+- The +20% bar on this bank needs about +21% a dollar over the stage (Power), a large edge for any forecaster.
 
 ## Data
 All are keyless public APIs, read at the tick, as in E4. The decision uses only what is read before it.
@@ -143,8 +155,10 @@ E4's rules 1-13, with E5's numbers.
       best YES ask).
 12. **Resolution checks.** At each tick, check every open position's market, and every forecast market whose
     scheduled end has passed, oldest first, up to 400 a tick in total.
-13. **The stage** runs **120 days** (`forward_days`) from registration.
-    - New positions stop by themselves about 4 days before the end, because no market then meets rule 2.
+13. **The stage** runs **30 days** (`forward_days`) from registration. Registered on 2026-12-04, it ends on
+    2027-01-03 at the hour of registration.
+    - From about day 14 the 3-day end buffer (rule 2) shortens the longest life a market may have; new positions stop
+      by themselves about 4 days before the end, because no market then meets rule 2.
     - The stage closes at the first tick at or after its end, and open positions are marked at their bid then.
     - Resolutions recorded after the close never change the stage's result.
     - A confirming stage repeats these rules over its own window, from `confirm_start` in `lab/registry.json`, with
@@ -175,13 +189,14 @@ As in E4:
 
 ## Bar
 **The luck bar** uses N = the number of experiments ever registered: 4 with this one (E1, E3, E4, E5), so
-max(2.0, √(2 ln 4)) = 2.0. It is recomputed if more experiments are registered before the verdict.
+max(2.0, √(2 ln 4)) = 2.0. It is recomputed if more experiments are registered before the verdict; it stays 2.0 up to
+N = 7.
 
-Over the 120-day stage, at primary costs, every condition must hold:
-1. **Money:** net on the $400 bank ≥ +20% (+5% a month, pro-rated), i.e. $80, or $20 a month, with open positions
-   at their bid.
+Over the 30-day stage (one month), at primary costs, every condition must hold:
+1. **Money:** net on the $400 bank ≥ **+20%** (+20% a month, pro-rated over 30 days), i.e. **$80**, with open
+   positions at their bid. `metrics` reports `net_usd`, `usd_month` and `money_bar_usd` beside `net_pct`.
 2. **Not luck:** the t (Control) ≥ max(2.0, √(2 ln N)).
-3. **Not one bet:** net without the single best event ≥ +10% (+2.5% a month, pro-rated), i.e. $40.
+3. **Not one bet:** net without the single best event ≥ **+10%** (+10% a month, pro-rated), i.e. **$40**.
 4. **Not just exposure:** positions hold event outcomes, not an asset. Each event's exposure is that question alone,
    and P&L is reported by side (`pnl_by_side`).
 
@@ -195,66 +210,89 @@ As in E4. `metrics` sets `falsified` if either holds:
   worse (`falsifier_mean_per_usd`) and t ≤ −2.0 (`falsifier_money_t`).
 
 ## Early stop
-As in E4, with E5's days. `step` records both tests once per checkpoint, in `state/checkpoints.jsonl`:
-- **When:** at the first tick at or after each stage day 7, 14, …, 119 (`checkpoint_days`).
+As in E4, with E5's days and bars. `step` records both tests once per checkpoint, in `state/checkpoints.jsonl`:
+- **When:** at the first tick at or after each stage day 7, 14, 21 and 28 (`checkpoint_days`).
 - **On what:** the book as it stands, at primary costs, with open positions at their bid.
 - **Minimum:** both tests need at least 30 resolved positions (`min_units_for_flags`).
 
 **Early pass (`early_pass`):** at a checkpoint with e days elapsed, all of these hold:
-- net on the bank ≥ +5% × e ÷ 30;
-- net without the best event ≥ +2.5% × e ÷ 30;
-- t ≥ max(2.0, √(2 ln N)) + 1.0 (`early_pass_t_add`).
+- net on the bank ≥ +20% × e ÷ 30;
+- net without the best event ≥ +10% × e ÷ 30;
+- t ≥ max(2.0, √(2 ln N)) + 1.0 (`early_pass_t_add`), which is 3.0 while N ≤ 7.
 
 **Futility (`futile`):**
 - The optimistic edge is e⁺ = m + 1.3 × se (`futility_se_mult`), where m is the resolved positions' mean per-dollar
   net and se its standard error.
 - New stakes continue at the pace so far until 4 days before the end (`life_min_days` + `end_buffer_days`).
 - The projected end net is (realized P&L + e⁺ × (open stakes + pace × days of new stakes left)) ÷ $400.
-- The flag is raised if that projection is below +20%, the stage's money bar.
+- The flag is raised if that projection is below +20% ($80), the stage's money bar.
 
 ## Power
+This is a deadline stage (charter, "Scale", Length, added 2026-12-04): registered by 2026-12-13 and ending by
+2027-01-03, it may hold less than an 80% chance to reach the luck bar if this section states the number. It does:
+**about 50-75%, centrally about 60%, if the true effect sits exactly at the money bar.** The arithmetic follows.
+
 - **Units:** resolved positions, one per event. Every position's market ends 1-13 days after its fill and at least
   3 days before the stage ends, so nearly all of them resolve inside the stage.
-- **Supply:** from the notes survey `screens/2026-12-03-notes-short-hold-survey/` (2026-12-03 23:49 UTC). It counts
-  only: no forecast, no outcome and no profit.
-  - **The last 24 hours** (Wednesday to Thursday): 6,243 new Yes/No markets; 277 passed E4's exclusions.
-    - **15 events** had a market ending 1-13 days after the survey (71 markets).
-    - 10 had a market that rule 5 keeps.
-    - **6** had a kept market with a side whose $5 walked ask is 0.35-0.92.
-  - **The 7 days before, by day back** (open markets only, so lower bounds): events with a market ending 1-13 days
-    after listing numbered 10, 16, 17, 14, 0, 4 and 42, which is 103 in 7 days. The 0 and 4 are the weekend; the 42
-    is Friday 11-27.
-  - **Life from listing** of these markets: median 7.1 days (p25 6.3, p75 9.1, p90 11.1; 642 markets).
-  - **Forecastable events:** with about 40% of events forecastable at a single read, that is about 41 a week, or 5.9 a
-    day on average. That is about 6-8 on a weekday and 0-2 on a weekend day. An event without a kept market can be
-    retried at later ticks within its first 24 hours, so this is near a floor.
-- **Positions:** E4's first 8 forecasts made 6 buys, 1 `missed_price_moved` and 1 `no_edge`.
-  - If 50-75% of forecasts buy, that is 2.9-4.4 positions a day, centrally 3.7.
-  - Buys are possible on 116 days, giving 340-510 positions, centrally 430.
-- **Noise:** sd per dollar 0.61, as E4 measured for sides priced 35-92¢. Rule 7 buys only in that band.
-- **Units needed** = ((luck bar + 0.84) × sd ÷ mean)² at stress costs:
-  - at +10% a dollar: ((2.0 + 0.84) × 0.61 ÷ 0.10)² ≈ **300**;
-  - at +8% a dollar: ≈ 469, beyond the central 430.
+- **Supply of events** (notes survey `screens/2026-12-03-notes-short-hold-survey/`, 2026-12-03 23:49 UTC; counts
+  only, no forecast, outcome or profit):
+  - **the last 24 hours** (Wednesday to Thursday): 15 events after E4's exclusions had a market ending 1-13 days
+    later; 10 had a market that rule 5 keeps; 6 had a kept market with a side whose $5 walked ask is 0.35-0.92;
+  - **the 7 days before**, by day back (open markets only, so lower bounds): 10, 16, 17, 14, 0, 4 and 42 events, 103
+    in 7 days (the 0 and 4 are the weekend; the 42 is Friday 11-27);
+  - **life from listing** of these markets: median 7.1 days (p25 6.3, p75 9.1, p90 11.1; 642 markets).
+- **Bets a day.** E4's live record, the only measurement of the rule's buy rate (its first 17 forecasts,
+  12-03 14:20 to 12-04 14:35 UTC): 8 bought (47%), 1 `missed_price_moved`, 8 `no_edge`.
+  - About 10 of every 15 such events get a forecast (rule 5), which is about 69 forecasts a week at the 7-day count.
+    At E4's 47% that is about 4.6 bets a day; at the earlier plan's 40% forecastable × 50-75% it is 2.9-4.4.
+  - This section uses **3.0-4.5 bets a day, centrally 3.7**, averaged over weekdays and weekends.
+- **Days that can buy.** The stage lasts 30 days, and rule 2's 3-day buffer bars any market ending after day 27.
+  - Days 0-14 buy from the whole 1-13-day flow.
+  - From day 15 only markets with a life of at most 27 − d days remain. Most lives from the tick are 6-9 days, so
+    about half the flow fits on day 20 and little after day 22. The last buys fall near day 26.
+  - That is about **20-21 full days of flow.** The stage also spans Christmas and New Year, when listings may slow;
+    most of that falls in days 20-27, where the buffer already cuts the flow.
+- **Positions:** about 3.7 × 20.5 ≈ **76** (range about 60-95), of which about **72 resolve** inside the stage
+  (range about 57-90).
+- **The bar's effect.** The money bar is +20% of $400 over the stage, **$80**.
+  - At the central 76 positions about $380 is staked (fees on top), so the bar needs about **+21% a dollar** at
+    primary costs: 60 positions would need about +27%, and 95 about +17%.
+  - At stress costs (1¢ a share more, about 1.6% of a dollar at a mean fill near 62¢), the bar's effect is about
+    **+19.5% a dollar**.
+- **Noise (sd of one unit per dollar):** a $1 bet bought at price a has sd √((1 − a) ÷ a).
+  - **0.61:** the mean over sides priced 35-92¢ on 1,434 new books (E4's survey, as E4's Power used).
+  - **0.84:** the root mean square over E4's first 8 fills (0.76, 0.41, 0.51, 0.80, 0.45, 0.63, 0.89 and 0.56).
+    These are the rule's own picks, which lean toward the middle of the band.
+- **Units needed** = ((luck bar + 0.84) × sd ÷ mean)², at stress costs (mean +19.5% a dollar):
+  - sd 0.61: ((2.0 + 0.84) × 0.61 ÷ 0.195)² ≈ **79**;
+  - sd 0.84: ((2.0 + 0.84) × 0.84 ÷ 0.195)² ≈ **150**.
 
-  The stage can see an edge of about +9-10% a dollar or more.
-- **When the stage holds them:**
-  - Central case: the 300th position fills near day 81 and resolves by about day 90, with holds of about 7-9 days.
-    This is the directive's "about 300 resolved bets within 90 days".
-  - At 2.9 a day: day 103, resolving by about day 112.
-  - The stage runs 120 days so that the low end of the flow still holds 300.
-- **Bank:** $400.
-  - About 3.7 positions a day, each held about 9 days, keep about 33 open on average, which is about $170.
-  - High weeks peak near $250-330. A skip at the cap is recorded as `capacity`.
-- **Money:** the bar is +20% of $400 = $80 over the stage.
-  - With about 430 positions × $5 ≈ $2,150 staked, that needs about +3.7% a dollar at primary costs, far below what
-    the luck bar needs. The luck bar binds.
-  - At +10% a dollar the stage would make about $215, about $54 a month: +13% a month on the $400 bank.
-- **Spend:** E4's first 8 calls cost $1.81 (about $0.23 each).
-  - About 6 forecasts a day at that cost is about $10 a week.
-  - The cap of 12 a day at the $1.50 call budget bounds it at $126 a week. It is counted in the lab's spend.
+  The stage holds about 72. So it reaches the 80% that the Length rule asks only if the sd is near 0.61.
+- **The chance to reach t ≥ 2.0 if the effect is exactly at the bar** is Φ(mean ÷ sd × √72 − 2.0):
+  - at stress costs, about 76% (sd 0.61) and 49% (sd 0.84);
+  - at primary costs, where `metrics` computes t, about 82% and 55%.
+  - With fewer positions the bar's per-dollar effect grows, so the chance barely moves: 57 resolved at sd 0.84 give
+    about 60%.
+- **The smallest effect seen with 80% power** on 72 units: 2.84 × sd ÷ √72, about **+20% a dollar** (sd 0.61) to
+  **+28% a dollar** (sd 0.84).
+- **Why 30 days and not more:** the lab's deadline answer is on 2027-01-04 (charter, "When the lab ends"). A longer
+  stage would hold more units, but its verdict would come after the deadline.
+- **Bank:** $400, the cap rule 9 sets.
+  - **It is larger than the capital the rule holds at once.** About 3.7 positions a day held about 7 days keep about
+    $130 at work once the flow is steady (days 7-20), with peaks near $200-250 in busy weeks. The cap binds only in a
+    burst like Friday 11-27's 42 events.
+  - **It stays $400**, as lead directive 3 asks. A smaller bank lowers the bar's dollars, so it lowers the per-dollar
+    effect too, and the stage holds too few bets to see a smaller effect at t ≥ 2. A $200 bank, for example, makes
+    the bar about +10% a dollar, which needs about 300-700 resolved bets (sd 0.61-0.84). A larger bank makes the money condition
+    stricter, never looser.
+- **Money at the bar:** $80 in the month on $400, which is about $80 a month.
+- **Spend:** E4's first 17 calls cost $3.40, about $0.20 each.
+  - About 10 forecasts a day at that cost is about $2 a day, or $14 a week.
+  - The cap of 12 a day at the $1.50 call budget bounds it at $18 a day. It is counted in the lab's spend.
 
 ## Stop
-- The stage ends 120 days after registration, with checkpoints every 7 days.
-- The observer judges at the flags and at the end, against the Bar.
-- A pass starts a confirming stage with the same files.
+- The stage ends 30 days after registration, on 2027-01-03, with checkpoints on days 7, 14, 21 and 28.
+- The observer judges at the flags and at the end, against the Bar. The lab's deadline answer on 2027-01-04
+  (charter, "When the lab ends") reads E5's `metrics` from that close.
+- A pass starts a confirming stage of the same length with the same files.
 - Otherwise the experiment closes. Positions still open at the close stay marked at their bid as of then.

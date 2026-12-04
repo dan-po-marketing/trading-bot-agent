@@ -1,9 +1,10 @@
-"""E5: the short-hold twin of E4 (family D). E4's code, unchanged except for these docstrings; only params.json
-differs. Each tick lists the Yes/No markets that started in the last 24 hours, keeps real-world questions that end
-1-13 days later, and asks the model, with web search but no prediction-market sites, for a YES probability for each
-market of an event. The experiment buys $5 of the single side whose forecast beats its recorded ask by at least 6¢
-after the fee, filled at a second book read at least 5 minutes after the first, and holds it to the result. Rules:
-protocol.md.
+"""E5: the short-hold twin of E4 (family D). E4's code, unchanged except for these docstrings and the dollar fields
+of `metrics` (bank_usd, net_usd, usd_month, net_stress_usd, money_bar_usd, and the dollars in the headline; added
+2026-12-04 before registration, lab/director.md); the rule differs from E4's only through params.json. Each tick
+lists the Yes/No markets that started in the last 24 hours, keeps real-world questions that end 1-13 days later, and
+asks the model, with web search but no prediction-market sites, for a YES probability for each market of an event.
+The experiment buys $5 of the single side whose forecast beats its recorded ask by at least 6¢ after the fee, filled
+at a second book read at least 5 minutes after the first, and holds it to the result. Rules: protocol.md.
 
 No replay exists for this rule (a model's judgment on past questions knows their outcomes), so it runs forward only.
 `c.llm` needs the Claude CLI; the lab installs it only for roles (lab/tick.py claude_bin, run after experiments), so
@@ -659,14 +660,20 @@ def metrics(ctx) -> dict:
         flags.append("duplicate_rows")
     win = sum(T["wins"]) / len(T["wins"]) if T["wins"] else None
     fill = sum(T["fills"]) / len(T["fills"]) if T["fills"] else None
+    usd_month = (total * 30 / el) if (mine and el >= 1) else None
     if mine:
-        head = f"{net:+.2%} за {day}/{p['forward_days']} дн; ставок {len(mine)}, решено {T['n_res']}; прогнозов {len(fcs)}"
+        head = (f"{net:+.2%} ({total:+.0f} $) за {day}/{p['forward_days']} дн; ставок {len(mine)}, "
+                f"решено {T['n_res']}; прогнозов {len(fcs)}")
     else:
         head = f"старт {c.iso(start)[:10]}; прогнозов {len(fcs)}, ставок пока нет"
     n_reg = len(c.read_json(c.LAB / "registry.json", {"experiments": []}).get("experiments", []))
     st = Counter(f.get("status") for f in fcs)
     return {"headline": head[:70], "day": day, "days": p["forward_days"], "units": T["n_res"],
             "net_pct": net, "monthly_pct": (net * 30 / el) if (net is not None and el >= 1) else None,
+            "bank_usd": bank, "stake_usd": p["stake_usd"], "net_usd": round(total, 2) if mine else None,
+            "usd_month": round(usd_month, 2) if usd_month is not None else None,
+            "net_stress_usd": round(T["stress"], 2) if mine else None,
+            "money_bar_usd": round(bank * p["money_bar_monthly"] * p["forward_days"] / 30, 2),
             "control_net_pct": 0.0, "t": t, "luck_bar_now": c.luck_bar(n_reg),
             "net_stress_pct": T["stress"] / bank if mine else None,
             "net_wo_best_pct": (total - pnl[best]) / bank if best else None, "best_event": best,

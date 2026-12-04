@@ -1021,6 +1021,10 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     small script run through `--run screens`.
   - (director, 2026-12-04) `mkdir` and `cp` also ask for approval. Create a new experiment's files with the Write
     tool, then check a copied `exp.py` against its source with a single `diff <a> <b>` (it runs).
+  - (director, 2026-12-04 15:00) Also asking for approval: `curl`, and `diff` over process substitution
+    (`diff <(…) <(…)`). To check how an outside API's records are shaped, write a small notes script and run it with
+    `--run screens <notes folder>/<script>.py`; the run is logged. Example:
+    `screens/2026-12-04-notes-q-forward-build/probe_tokens.py`, which printed only the shapes of open markets.
 - **Building an experiment within a day of the last registration** (director, 2026-12-04, E5):
   - `--register` refuses for 24 hours after the newest experiment's `registered_at` (`ADD_GAP_DAYS` = 1).
   - A `--request director …` queued inside a role run is wiped when the run ends (`tick.py` clears that role's

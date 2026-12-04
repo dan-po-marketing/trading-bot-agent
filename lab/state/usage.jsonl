@@ -1667,3 +1667,10 @@
 {"at": "2026-12-04T00:15:15Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 34, "cost_usd_notional": 0.12083420000000002, "input": 10, "output": 2002, "turns": 5}
 {"at": "2026-12-04T08:39:08Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 68, "cost_usd_notional": 0.26901430000000004, "input": 16, "output": 3041, "turns": 9}
 {"at": "2026-12-04T08:39:08Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 81, "cost_usd_notional": 0.3029612, "input": 14, "output": 3930, "turns": 11}
+{"at": "2026-12-04T14:36:37Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 37, "cost_usd_notional": 0.14464359999999998, "input": 8, "output": 1622, "turns": 5}
+{"at": "2026-12-04T14:36:37Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 63, "cost_usd_notional": 0.2936043, "input": 14, "output": 3232, "turns": 11}
+{"at": "2026-12-04T14:36:37Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 80, "cost_usd_notional": 0.27412630000000004, "input": 16, "output": 3358, "turns": 10}
+{"at": "2026-12-04T14:47:03Z", "role": "exp:E5", "ok": false, "error": "Not logged in \u00b7 Please run /login", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-04T14:48:04Z", "role": "exp:E5", "ok": false, "error": "Not logged in \u00b7 Please run /login", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-04T14:51:24Z", "role": "exp:E5", "ok": false, "error": "Not logged in \u00b7 Please run /login", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-04T14:37:57Z", "role": "director", "ok": true, "error": "", "reasons": ["request: Lead directive 3 (reports/lead-20261204-3.md): the money bar is +20% a month and the deadline is 2027-01-04. Read it first. Re-cut E5 to the new bar and register it in this run; the Q forward experiment and the screens follow as it says."], "seconds": 2152, "cost_usd_notional": 11.094373599999999, "input": 204, "output": 197085, "cache_read": 15966004, "cache_write": 434573, "turns": 151}
