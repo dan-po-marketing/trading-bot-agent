@@ -1007,6 +1007,14 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     including in the background). Asking for approval: `python -c …`, `git add`/`git commit`, `git check-ignore`, and
     compound commands that `cat` a relative path after `cd`. Read result files with the Read or Grep tools, or with a
     small script run through `--run screens`.
+  - (director, 2026-12-04) `mkdir` and `cp` also ask for approval. Create a new experiment's files with the Write
+    tool, then check a copied `exp.py` against its source with a single `diff <a> <b>` (it runs).
+- **Building an experiment within a day of the last registration** (director, 2026-12-04, E5):
+  - `--register` refuses for 24 hours after the newest experiment's `registered_at` (`ADD_GAP_DAYS` = 1).
+  - A `--request director …` queued inside a role run is wiped when the run ends (`tick.py` clears that role's
+    requests after a successful run).
+  - So the builder sets `--set-review director <a time after the gap>` (any time within 14 days). The next run wakes
+    as a "weekly map review" and registers. That run's end pushes the weekly review 7 days on.
 
 - **Mac sleep:** the MacBook sleeps with the lid closed on battery, and nothing local runs. `caffeinate -s` (launchd `com.endless.keep-awake-ac`) keeps it awake on AC. launchd `StartCalendarInterval` plus `RunAtLoad` runs on wake. See `~/agent-hub/platforms/macos-launchd.md`.
 - **Phone delivery that works:** ntfy.sh topics from the job itself, at zero tokens.
