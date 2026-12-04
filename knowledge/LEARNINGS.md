@@ -507,6 +507,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **A probe's text snippet can carry an outcome.** The first probe's schedule snippet ran into tsa.gov's table and
       printed two current-week numbers (outside the window). Mask digits in any text a probe prints from a data page.
 
+- **Outside study, 2026-12-04 (the lead's session, outside the lab): which small Polymarket wallets keep earning. Past profit promises little: of 294 wallets that made +5% a month or more on $100-20,000 at work over 60 days, 45% did so again in the next 60, 45% lost, and the median made $6 a month.** Full text: `knowledge/reviews/2026-12-04-earners.md`. It is a prior for the map, not a screen: it had no gate, gives no verdict, opens no family and changes nothing in `reports/lead-20261204.md`.
+  - **Method:** Polymarket's own daily profit per wallet (Data API v2, `/v2/user-pnl`) over capital at work rebuilt from `/v2/activity` (the mean daily peak of open cost basis). Idle cash is not counted, so the returns are upper bounds. Halves 08-05..10-04 and 10-04..12-03; 2,022 wallets with 40 or more fills, 754 of them with $100-20,000 at work.
+  - **Base rates:** in that band 32% of wallets cleared +5% a month in the second half and 58% lost. Of the wallets not picked, 23% cleared it. Luck alone puts about 94 of the 754 above the bar in both halves; 132 were, so at most about 5% of small active wallets show more than luck.
+  - **Where it held:** resting orders (47 of 81 picked makers), weather (14 of 26), politics held about 15 days (12 of 24), buying at 90¢ or more and holding (11 of 24, against 9% of such wallets not picked). Sports takers 31 of 93, crypto price markets 6 of 24.
+  - **For the map:**
+    - **L stays closed:** #25 and #34 lost on the copy, and the picked wallets themselves mostly stop earning.
+    - **K holds most of the persistence and cannot be tested here:** the charter counts no resting order as filled. Of all 189 makers in the band 49% cleared the bar in the second half, at a median of $9 a month.
+    - **D is the one persistent behaviour the lab can test on paper,** and E4 and E5 already do. Twelve wallets say nothing about Claude's forecasts.
+    - **E, F and O are unchanged.**
+  - **Limits:** the 578 most active of the 2,600 sampled wallets exceeded the request cap and are not in the return tables (in dollars they kept earning more often: 69% against 53%); one 120-day window; wallets treated as independent, with at least one family of five lookalikes among the 132.
+  - **Lesson: a wallet study needs the luck arithmetic.** 45% against 23% reads like skill. Set against the 94 wallets that luck alone puts above the bar twice, the excess is 38 wallets of 754.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
