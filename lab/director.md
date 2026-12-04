@@ -52,7 +52,7 @@ Your job is to decide where the lab looks for money, to build experiments that a
 
 ## Choosing the next experiment
 1. **Rank the candidates in `knowledge/map.md` by P ÷ weeks.**
-   - **Arithmetic first** (charter, "Closed by arithmetic"). A family is a candidate only if its ceiling is at least +5% a month: gain per turn × turns a month × share of the bank at work × leverage − costs, from the lab's own records. Write that arithmetic in the map. Close a family under the ceiling, whatever its P.
+   - **Arithmetic first** (charter, "Closed by arithmetic"). A family is a candidate only if its ceiling is at least +20% a month (the money bar since 2026-12-04; charter, "Pass"): gain per turn × turns a month × share of the bank at work × leverage − costs, from the lab's own records. Write that arithmetic in the map. Close a family under the ceiling, whatever its P.
    - Tokens do not change the ranking (no spend ceiling since 2026-12-01).
    - You may add a family when research shows a mechanism the map lacks. Give it a P and the reason.
 2. **Take the best-ranked family that passes all five rules:**

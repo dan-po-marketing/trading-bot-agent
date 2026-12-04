@@ -29,6 +29,10 @@ Can Claude make money on markets autonomously? Everything is PAPER only: no real
      - the bank of a protocol is the cap it sets on capital at work, never a habitual $1,000, and every result states dollars a month beside the percent;
      - a family whose arithmetic ceiling is under +5% a month is closed without another screen (only families Q and D are open with a ceiling above it);
      - unrelated history screens are paused until 2026-12-17.
+   - **Rules since 2026-12-04, second change** (Daniel to a cloud lead session: «мы поднимаем планку до 20%/mo», «наш hard дедлайн - 1 месяц от сегодняшнего дня»; `agent/reports/lead-20261204-3.md`). This file was copied before it; the charter is current:
+     - the money bar is +20% a month for everything registered from 2026-12-04 (E4 keeps its frozen +5%);
+     - the lab records an answer against that bar on 2027-01-04; only an experiment registered by 2026-12-13 can finish a stage by then;
+     - the pause on unrelated screens is lifted.
    - **Spend.** No ceiling since 2026-12-01 (Daniel: «Лимиты отслеживай, но сними любые ограничения»). The tick measures the lab's spend and warns Daniel's phone when it passes 50%, 75% and 90% of the weekly limit; the warnings stop nothing. Until then the ceiling was 50%, and 30% for screens.
    - **Phone.** A daily ntfy digest, plus a summary after each role run.
    - **Experiments.** In `agent/experiments/E<n>-*/`, listed in `lab/registry.json`. E1 (funding carry on OKX) was killed by its falsifier on 2026-11-26 and E3 stopped on 11-22. Live since 2026-12-03: E4 (Claude forecasts new Polymarket questions that end 14-150 days later; stage to 2027-06-02). Built on 2026-12-04 and registered by the director's next run: E5, its twin for questions that end within 1-13 days. Two frozen measurements of strategy 41 (Polymarket stock binaries at recorded asks) report about 2026-12-17 and 2026-12-18 (`agent/screens/2026-12-02-stock-binaries-book/`, `agent/screens/2026-12-03-stock-binaries-wide/`); a GO lets the director register a forward experiment.

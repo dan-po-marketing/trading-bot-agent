@@ -6,12 +6,14 @@
  },
  "last_digest_day": "2026-12-04",
  "requests": {
-  "director": [],
+  "director": [
+   "Lead directive 3 (reports/lead-20261204-3.md): the money bar is +20% a month and the deadline is 2027-01-04. Read it first. Re-cut E5 to the new bar and register it in this run; the Q forward experiment and the screens follow as it says."
+  ],
   "observer": []
  },
  "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-17T00:00:00Z",
+ "screen_next_after": "2026-12-04T14:00:00Z",
  "director_backoff_until": "2026-11-25T19:44:41Z",
  "observer_fails": 0,
  "spend_marks": {}

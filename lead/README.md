@@ -32,6 +32,8 @@ decision records do not depend on one laptop.
    `.venv/bin/python -I -m unittest discover -s lab/tests` and `.venv/bin/python -I lab/tick.py --status`.
 3. Keep the rules of `lead/WORKSPACE.md`: paper only, no exchange keys, no purchases, replies to Daniel in Russian,
    plain and short.
+4. The bar and the deadline changed on 2026-12-04 after `lead/WORKSPACE.md` was copied: +20% a month, and an
+   answer on 2027-01-04 (`lab/CHARTER.md`, first paragraph; `reports/lead-20261204-3.md`).
 
 ## What a cloud session does not have (it runs without the Mac)
 - **Other models through the Cursor app.** That route is click-only on the Mac (`lead/memory/cursor-other-models.md`).
@@ -41,14 +43,22 @@ decision records do not depend on one laptop.
   absent, say so instead of reporting numbers.
 - **Daniel's user-level setup:** his `~/.claude/CLAUDE.md`, skills, subagents and auto memory stay on the Mac
   (code.claude.com/docs/en/cloud-environments, "What carries over from your setup"; read 2026-12-04).
-- **Open network by default.** A cloud environment starts at the "Limited" level: package registries and GitHub.
-  Calls to Polymarket, OKX or ntfy need the environment set to "Full", or those domains added to its list
-  (code.claude.com/docs/en/cloud-environments, "Access levels"). Daniel sets this in the environment dialog.
-  If a call is refused, say which domain was refused; do not route around it.
-- **GitHub from the cloud, as documented on 2026-12-04:** `gh` is installed and its REST commands work for the
-  attached repository; the GraphQL ones (`gh pr`, `gh issue`) are refused; the proxy does not limit which branch a
-  push goes to. Not documented by name: `gh workflow run`, run logs, `gh secret list`. Test each before relying on
-  it, and record the answer here.
+- **The repository itself, unless it is attached.** The session of 2026-12-04 started with an empty folder: it added
+  `dan-po-marketing/trading-bot-agent` with the `add_repo` tool and cloned it. Start the session with the
+  repository selected to skip that.
+- **Network: tested 2026-12-04 from the "Default" environment, which is set to unrestricted.**
+  - Answered: Polymarket gamma, CLOB and Data API v2, OKX, Kalshi, Deribit, Hyperliquid, `data.binance.vision`, ntfy.
+  - Refused by the site, as on GitHub's runners: Binance `api` and `fapi` (451), Bybit (403), Lighter (403).
+  - If the environment is ever set back to "Limited", those calls need the domains added to its list. If a call is
+    refused, say which domain was refused; do not route around it.
+- **The lab's secrets.** `BOOKREC_KEY`, `NTFY_TOPIC`, `CLAUDE_CODE_OAUTH_TOKEN` and `CF_KV_TOKEN` exist only as
+  GitHub Actions secrets. A cloud session cannot read the recorder directly (`lab/bookpull.py --reconcile`), cannot
+  push to Daniel's phone through the lab's ntfy topic, and cannot deploy the recorder (no Cloudflare login).
+- **GitHub from the cloud, tested 2026-12-04:**
+  - work: `git push` to `main`, `gh workflow list`, `gh workflow view`, `gh run list`, `gh run view <id> --log`;
+  - refused: `gh secret list` (HTTP 403, "Access to this GitHub Actions path is not permitted through this proxy");
+  - `gh workflow run agent.yml`: GH_WORKFLOW_RUN_RESULT;
+  - the GraphQL commands (`gh pr`, `gh issue`) are documented as refused; not tested.
 
 ## Keeping it current
 The Mac copies are the originals while sessions still run there. A session that changes the workspace `AGENTS.md`,

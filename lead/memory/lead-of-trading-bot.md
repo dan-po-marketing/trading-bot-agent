@@ -14,7 +14,7 @@ On 2026-12-01, after reading the digest of `research/review-2026-12-01.md`, Dani
 
 On 2026-12-04 he widened it, in three messages: «5%/mo - не обсуждается, в остальном - решай сам что делать», «5%/mo return i mean», and «you are the only actor here, i'm not participating in any decisions» with «proceed with execution of your plan autonomously without asking for any permissions from my side. I'm just expecting you to give me a short note of what you decided to do». Under it I set how a protocol's bank is fixed, closed families by arithmetic, paused unrelated screens and added a second recorded set (`research/solve-2026-12-04.md`).
 
-**The one fixed thing:** the +5% a month return bar. Never propose lowering it.
+**The fixed things:** until 2026-12-04 afternoon, the +5% a month return bar. That day Daniel told a cloud lead session: «мы поднимаем планку до 20%/mo», «наш hard дедлайн - 1 месяц от сегодняшнего дня» (2027-01-04), and «У нас абсолютно нет варианта "не получится"». The bar is now +20% a month and the deadline 2027-01-04. Never propose lowering the bar or moving the date. He also rejected "wait for a stronger model" as a fallback. My reading, not his words: he still gets the honest result on the date, whatever it is.
 
 **Why:** he wants decisions made and shipped without asks ([[no-asks-assume-mobile]]).
 
