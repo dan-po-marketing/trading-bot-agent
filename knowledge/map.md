@@ -795,3 +795,27 @@ Open families after this: **D** and **Q**, as before.
   - **Ceilings at +20%:** a new table under "Ceilings by arithmetic". No family changes class: every closed family
     was already under +5%, and only D and Q can reach +20%.
   - **Ranks now (families with weeks):** Q 1.0 (4% ÷ 4), D 0.5 (2% ÷ 4). Pivot rule: not triggered.
+- 2026-12-04 (director, next screen S = 31, bar t ≥ 2.63): **no screen, no P changes, no new family.** No candidate
+  qualifies; report `director-20261204-2217.md`. The two open families have no screen to run: Q waits for its two
+  frozen measurements, and E6 registers on 12-05; D's edge is LLM judgment, which a screen cannot replay. Every other
+  family is closed, and none offers a screen that can run today. H's and I's revive levels were set for the +5% bar.
+  J's revive was not re-checked: the Mac's option record starts 11-28, too short to replay. Mechanisms the map lacks, checked
+  with web research and not added:
+  - **Late-game prices of Kalshi game markets** (Moshrefi, arXiv 2607.14430; 23M Kalshi moneyline trades, NBA, MLB and
+    NHL, March-May 2026). Calibration is on the diagonal from 30 to 240 minutes before the close. In the last 10
+    minutes it is step-like: in the NHL, contracts under 40¢ almost never won. But the paper measures time to the
+    actual end of the game. A trailing team that ties sends the game to overtime, so its trades leave the 10-minute
+    bucket. The bucket therefore keeps only games the leader closed out in regulation, and this selection alone makes
+    the step. A rule cannot know the end time when it decides. The paper reports trade prices without the side or the
+    spread, and has no trading test.
+  - **Polymarket's "beat quarterly earnings" markets.** Published studies (Rabetti, Shao and Zhang: 469 contracts,
+    09-2025..02-2026; Gómez-Cram et al.) find that the markets expected 81% of the contracts to beat, against a base rate
+    of about 70-77% for S&P 500 firms. So YES is not cheap; if anything it is dear. The markets also carried
+    company-specific information beyond the base rate. December holds few reports, so a stage could not finish by
+    2027-01-03.
+  - **Kalshi's parlays** (the same paper: a parlay priced at 30¢ won about 24%). Only the quoter who answers a
+    parlay request earns that markup, which is a maker's edge. A taker buying NO trades against the quoter's YES bid,
+    not the inflated YES price.
+  - Already covered elsewhere: Q's sister markets and other hours of Q's markets wait for a measurement that says GO
+    (lead directive 2, item 4). The lead's surveys cover Kalshi series that settle daily on a public number, one event on
+    two venues, new listings, and the earners' behaviour (lead directive 4).

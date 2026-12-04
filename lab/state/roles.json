@@ -9,9 +9,9 @@
   "director": [],
   "observer": []
  },
- "director_fails": 1,
+ "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-04T14:00:00Z",
+ "screen_next_after": "2026-12-05T02:18:24Z",
  "director_backoff_until": "2026-12-04T20:41:43Z",
  "observer_fails": 0,
  "spend_marks": {}
