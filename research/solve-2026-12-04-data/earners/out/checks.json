@@ -1,0 +1,122 @@
+{
+ "a": {
+  "wallet": "01019e",
+  "market": "f1-mexican-grand-prix-driver-podium-verstappen-2026-11-01",
+  "fills": 22,
+  "payout": [
+   1.0,
+   0.0
+  ],
+  "raw_fills_pnl": 218.8430639890268,
+  "activity_rebuild_pnl": 202.6270340000001,
+  "api_positions": [
+   {
+    "status": "CLOSED",
+    "outcome": "Yes",
+    "realized_pnl": 167.4727,
+    "unrealized_pnl": 0.0,
+    "total_pnl": 167.4727,
+    "entry_fees_usdc": 0.000225,
+    "current_value": 0.0,
+    "total_cost_usdc": 0.000225
+   },
+   {
+    "status": "CLOSED",
+    "outcome": "No",
+    "realized_pnl": 35.1552,
+    "unrealized_pnl": 0.0,
+    "total_pnl": 35.1552,
+    "entry_fees_usdc": 3.07726,
+    "current_value": 0.0,
+    "total_cost_usdc": 3.07726
+   }
+  ],
+  "api_total_pnl_sum": 202.6279,
+  "api_fees": 3.077485
+ },
+ "c": {
+  "pairs": [
+   {
+    "a": "351f51",
+    "b": "9d8e0e",
+    "hour_cos": 0.959,
+    "near_share_a": 0.768,
+    "near_share_b": 0.574,
+    "shared_markets": 82
+   }
+  ],
+  "groups": [
+   [
+    "351f51",
+    "9d8e0e"
+   ]
+  ],
+  "wallets_in_groups": 2
+ },
+ "d": [
+  {
+   "wallet": "f95b71",
+   "snapshot_unsettled_cost_basis": 0,
+   "snapshot_settled_unredeemed_cost": 0,
+   "positions": 0,
+   "complete": true,
+   "our_estimate": 2.2021140466677025e-10
+  },
+  {
+   "wallet": "059cf3",
+   "snapshot_unsettled_cost_basis": 0,
+   "snapshot_settled_unredeemed_cost": 1415.250798,
+   "positions": 24,
+   "complete": true,
+   "our_estimate": 1.1723955140041653e-12
+  },
+  {
+   "wallet": "b22ae2",
+   "snapshot_unsettled_cost_basis": 1448.8296679999999,
+   "snapshot_settled_unredeemed_cost": 7892.068650999997,
+   "positions": 93,
+   "complete": true,
+   "our_estimate": 1438.0018900000011
+  },
+  {
+   "wallet": "2d6e71",
+   "snapshot_unsettled_cost_basis": 341.365999,
+   "snapshot_settled_unredeemed_cost": 15.099337999999998,
+   "positions": 15,
+   "complete": true,
+   "our_estimate": 340.3659999999999
+  },
+  {
+   "wallet": "6ab434",
+   "snapshot_unsettled_cost_basis": 0,
+   "snapshot_settled_unredeemed_cost": 4453.788485,
+   "positions": 9,
+   "complete": true,
+   "our_estimate": 1.3642420526593924e-12
+  },
+  {
+   "wallet": "58194e",
+   "snapshot_unsettled_cost_basis": 5.70173,
+   "snapshot_settled_unredeemed_cost": 0,
+   "positions": 3,
+   "complete": true,
+   "our_estimate": 5.701729999998339
+  },
+  {
+   "wallet": "3636c4",
+   "snapshot_unsettled_cost_basis": 507.62763499999994,
+   "snapshot_settled_unredeemed_cost": 4201.971057999999,
+   "positions": 102,
+   "complete": true,
+   "our_estimate": 507.6276350000007
+  },
+  {
+   "wallet": "bb78a6",
+   "snapshot_unsettled_cost_basis": 0,
+   "snapshot_settled_unredeemed_cost": 0,
+   "positions": 0,
+   "complete": true,
+   "our_estimate": 0.0
+  }
+ ]
+}

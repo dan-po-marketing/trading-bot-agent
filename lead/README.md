@@ -1,0 +1,55 @@
+# lead/: context for the session that leads the lab
+
+**Who this is for.** A Claude session that Daniel opens to lead the project (review the lab, decide, change its rules).
+**Who must ignore it.** The lab's own roles (director, observer, the tick). Their instructions are `lab/director.md`,
+`lab/observer.md` and `lab/CHARTER.md` only. Nothing in `lead/` gives a role any permission.
+
+## Why it exists
+Until 2026-12-04 the lead's context lived only on Daniel's Mac, outside this repository. It was copied here on
+2026-12-04 (Daniel: «переноси все что тебе нужно») so that a cloud session can continue the work and so that the
+decision records do not depend on one laptop.
+
+## What is here
+- `lead/WORKSPACE.md`: the Mac workspace's `AGENTS.md` as of 2026-12-04. It says what is running, the rules for any
+  session, and what stays Daniel's alone. Its paths start at the Mac workspace folder: `agent/…` there is this
+  repository's root here, and `research/…` there is `research/…` here.
+- `lead/memory/`: the lead's memory files from the Mac (how Daniel wants the work done). `MEMORY.md` is the index.
+- `research/` (at the repository root): the checks and reviews done outside the lab, with their scripts and small
+  result files: the review of 2026-12-01, the decision of 2026-12-04 (`research/solve-2026-12-04.md`), the free
+  checks of 2026-11-18.
+
+## What was not copied
+- `research/data/` on the Mac (705 MB: `favourites.sqlite3`, `arbscan.sqlite3`, fetch logs). It is the raw download
+  behind checks A and B of 2026-11-18, both finished with NO. `research/favourites.py` and `research/arbscan.py`
+  rebuild it from public APIs.
+- Daniel's global rules (`~/agent-hub/instructions/AGENTS.md`) and the platform gotcha files
+  (`~/agent-hub/platforms/*.md`). They live in his `agent-hub` repository.
+
+## Starting as the lead in a cloud session
+1. Read `lead/WORKSPACE.md`, then every file in `lead/memory/`, then `knowledge/LEARNINGS.md`, `knowledge/map.md`
+   and `reports/lead-20261204.md`.
+2. Install and check: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, then
+   `.venv/bin/python -I -m unittest discover -s lab/tests` and `.venv/bin/python -I lab/tick.py --status`.
+3. Keep the rules of `lead/WORKSPACE.md`: paper only, no exchange keys, no purchases, replies to Daniel in Russian,
+   plain and short.
+
+## What a cloud session does not have (it runs without the Mac)
+- **Other models through the Cursor app.** That route is click-only on the Mac (`lead/memory/cursor-other-models.md`).
+- **The Mac fetcher** (`lab/macfetch.py`, launchd on the Mac). It stops while the Mac is closed. No live experiment
+  depends on it; `lab/macfetch.json` says what each entry is for.
+- **The plan-usage tool** (`mcp__ccd_session_mgmt__get_usage`) and the desktop app's other tools. If the tool is
+  absent, say so instead of reporting numbers.
+- **Daniel's user-level setup:** his `~/.claude/CLAUDE.md`, skills, subagents and auto memory stay on the Mac
+  (code.claude.com/docs/en/cloud-environments, "What carries over from your setup"; read 2026-12-04).
+- **Open network by default.** A cloud environment starts at the "Limited" level: package registries and GitHub.
+  Calls to Polymarket, OKX or ntfy need the environment set to "Full", or those domains added to its list
+  (code.claude.com/docs/en/cloud-environments, "Access levels"). Daniel sets this in the environment dialog.
+  If a call is refused, say which domain was refused; do not route around it.
+- **GitHub from the cloud, as documented on 2026-12-04:** `gh` is installed and its REST commands work for the
+  attached repository; the GraphQL ones (`gh pr`, `gh issue`) are refused; the proxy does not limit which branch a
+  push goes to. Not documented by name: `gh workflow run`, run logs, `gh secret list`. Test each before relying on
+  it, and record the answer here.
+
+## Keeping it current
+The Mac copies are the originals while sessions still run there. A session that changes the workspace `AGENTS.md`,
+a memory file or `research/` on the Mac copies the change here in the same piece of work.

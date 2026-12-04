@@ -1,0 +1,23 @@
+{
+ "results": {
+  "politics:3": {
+   "dev_pass": false,
+   "bank": {
+    "taken": 550,
+    "days": 111.68896294704741,
+    "final": 411.4627710584785,
+    "monthly": -0.2122144779819657
+   },
+   "n": 1726,
+   "hold_pass": false,
+   "money_pass": false,
+   "mean1": -0.0345491273338697,
+   "t": -1.7266071186199898,
+   "events": 853,
+   "mean2": -0.04606866072126983
+  }
+ },
+ "verdict": false,
+ "primary": "politics:3",
+ "written": 1794964118.264034
+}

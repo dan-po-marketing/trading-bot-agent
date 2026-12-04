@@ -1,0 +1,10 @@
+{
+ "n": 294,
+ "same_sign_share": 0.8571428571428571,
+ "median_rel_gap": 0.11612871094875954,
+ "share_within_25pct": 0.6122448979591837,
+ "held_n": 132,
+ "held_same_sign": 0.8712121212121212,
+ "held_sum_api": 981555.623044,
+ "held_sum_rebuild": 936913.7496339999
+}

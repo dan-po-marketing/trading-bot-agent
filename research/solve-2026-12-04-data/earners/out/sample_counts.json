@@ -1,0 +1,107 @@
+{
+ "boards": {
+  "day-PNL": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "day-VOLUME": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "week-PNL": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "week-VOLUME": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "month-PNL": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "month-VOLUME": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "all-PNL": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  },
+  "all-VOLUME": {
+   "rows": 20000,
+   "unique": 20000,
+   "complete": false
+  }
+ },
+ "board_union": 80399,
+ "board_sub": 6000,
+ "population": 235591,
+ "gamma_rows": 298979,
+ "tape_markets": 300,
+ "tape_complete": 300,
+ "tape_rows": 192010,
+ "tape_wallets": 16040,
+ "tape_wallets_used": 10000,
+ "tape_takers": 12659,
+ "tape_makers": 6308,
+ "overlap": 390,
+ "pnl_fetched": 15610,
+ "funnel": [
+  [
+   "profit curves fetched (GET /v2/user-pnl)",
+   15610
+  ],
+  [
+   "curve returned (no error, non-empty)",
+   15610
+  ],
+  [
+   ">= 60 days of history (first point on or before 2026-10-04)",
+   11548
+  ],
+  [
+   ">= 40 fills in H1 (user-pnl trade_count difference) = eligible",
+   7267
+  ],
+  [
+   "activity fetched for a random sample of the eligible (seed 20261206; time budget)",
+   2600
+  ],
+  [
+   "activity not cut by the 15-page cap before the window start (drops high-frequency wallets)",
+   2022
+  ],
+  [
+   "no null profit point at the half boundaries",
+   2022
+  ],
+  [
+   "profit series is this wallet's own (trade count within 10% of its fills)",
+   2022
+  ],
+  [
+   "H1 capital at work >= $1, so a return exists = baseline (all)",
+   1894
+  ],
+  [
+   "H1 capital $100-$20,000 = baseline (capital band)",
+   754
+  ],
+  [
+   "H1 return >= +5%/month = selected",
+   294
+  ],
+  [
+   "H2 return >= +5%/month = held up",
+   132
+  ]
+ ]
+}

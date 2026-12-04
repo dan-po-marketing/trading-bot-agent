@@ -1,0 +1,48 @@
+# Every parameter of the 2026-11-18 free checks. The reasons are in PROTOCOL-2026-11-18.md.
+# Fixed before any data was fetched; never change a value after seeing results (LEARNINGS method rule 1).
+
+[favourites]
+min_volume_usd = 10000
+dev_from = "2025-01-01T00:00:00Z"
+holdout_from = "2026-08-01T00:00:00Z"
+holdout_to = "2026-11-11T00:00:00Z"   # endDate strictly before this
+horizons_days = [1, 3, 7]
+primary_horizon_days = 3
+primary_category = "politics"
+fav_min = 0.60
+fav_max = 0.95
+stale_hours = 6
+cost_primary = 0.01
+cost_stress = 0.02
+min_dev_mean = 0.01
+min_dev_t = 2.0
+min_holdout_t = 1.0
+placebo_max_t = 2.0
+secondary_cells = 15                  # 3 horizons x 5 categories; luck bar sqrt(2 ln 15) = 2.33
+bank_usd = 1000
+stake_usd = 25
+target_monthly = 0.05
+workers = 16
+
+[favourites.categories]               # first match wins, in this order; the rest is "other"
+sports = ["sports"]
+crypto = ["crypto"]
+politics = ["politics", "elections", "geopolitics", "world", "global-elections", "world-elections"]
+
+[arb]
+label = "com.endless.tradingbot.arbscan"
+scan_interval_s = 600
+window_days = 7
+max_gap_minutes = 20
+min_stake_usd = 50
+max_stake_usd = 250
+report_stake_usd = 100
+min_profit_usd = 1.0
+settle_days = 2
+min_monthly_return = 0.05
+bank_usd = 1000
+screen_tolerance = 0.01
+retake_hours = 24
+
+[ntfy]
+topic_file = "../agent/local.json"    # gitignored; key "ntfy_topic". NTFY_TOPIC in the environment wins.

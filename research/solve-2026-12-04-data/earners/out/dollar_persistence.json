@@ -1,0 +1,13 @@
+{
+ "n": 7267,
+ "with_cashflow_data": 193,
+ "h1_pos_share": 0.3656254300261456,
+ "h2_pos_given_h1_pos": 0.5336846066992849,
+ "h2_pos_given_h1_nonpos": 0.24446854663774403,
+ "spearman": 0.3572348443203715,
+ "top_decile_h1_median": 12466.758821,
+ "top_decile_h2_median": 3340.734527999999,
+ "top_decile_h2_pos": 0.6464924346629987,
+ "median_h1": -50.536656,
+ "median_h2": -69.91350999999997
+}

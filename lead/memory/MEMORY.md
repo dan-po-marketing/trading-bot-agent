@@ -1,0 +1,6 @@
+- [No asks, assume mobile](no-asks-assume-mobile.md) — do clicks/approvals/runs yourself; ask only when physically impossible
+- [Current experiments](paper-autopilot-running.md) — autonomous paper lab (since 2026-11-18) in agent/ on GitHub Actions; live state is in the workspace AGENTS.md; what changed on 2026-12-01
+- [Other models through Cursor](cursor-other-models.md) — the click-only desktop recipe that worked on 2026-12-01 for Gemini/Grok, the broken CLI and bridge routes, the Fable-only hourly cap
+- [Cursor sessions local only](cursor-sessions-local-only.md) — Daniel requires Cursor sessions on his Mac, never Cursor cloud agents
+- [Lead of Trading Bot](lead-of-trading-bot.md) — since 2026-12-01 decide and ship lab changes without asking; what stays Daniel's alone
+- [No spend restrictions, track limits](no-spend-restrictions-track-limits.md) — no token caps for this project since 2026-12-01; report plan limits past 80%
