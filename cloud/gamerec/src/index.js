@@ -21,7 +21,7 @@ const RETENTION_DAYS = 45;
 const DAY = 86400;
 const PAGE = 20;
 const PRE_S = 300, POST_END_S = 900, MAX_GAME_S = 8 * 3600;
-const MAX_ACTIVE = 60;      // games recorded in one minute; more than this are logged as an error, oldest start first
+const MAX_ACTIVE = 100;     // games recorded in one minute; more than this are logged as an error, oldest start first
 const SLUG_CHUNK = 20;
 
 // Gamma tag ids read on 2026-12-04 (/tags/slug/<slug>): nba 745, nhl 899, nfl 450, cfb 100351, ncaa-basketball 102114.
