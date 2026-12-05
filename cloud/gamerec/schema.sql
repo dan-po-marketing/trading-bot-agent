@@ -24,7 +24,8 @@ CREATE TABLE IF NOT EXISTS games (
 CREATE INDEX IF NOT EXISTS games_start ON games (done, start_ts);
 
 -- One row per minute in which at least one game was being recorded. slot = scheduled time floored to 60 s.
--- rows = JSON [[game_id, score, period, elapsed, live, ended, book_ts_ms, bids, asks, last_trade_price], ...];
+-- rows = JSON [[game_id, score, period, elapsed, live, ended, book_ts_ms, bids, asks, last_trade_price, state_upd], ...]
+-- (state_upd = the event's updatedAt in unix seconds, added 2026-12-05 03:10 UTC; earlier rows have 10 fields);
 -- bids/asks = best 10 levels of token t0, best first, as [price, size]. A game whose book was not returned has
 -- book_ts_ms null and empty bids/asks. state_ts = Worker clock when the Gamma state answer arrived; ts = when the
 -- CLOB books answer arrived.

@@ -24,6 +24,13 @@ npx wrangler d1 execute lab-gamerec --remote --file schema.sql --config wrangler
 npx wrangler deploy --config wrangler.jsonc
 ```
 
-## Not known yet (2026-12-04)
-- What `period` and `elapsed` look like for each league during play and at the end (first seen on the games of the evening of 2026-12-04), and how far Gamma's score lags the game.
-- CPU per invocation against the free plan's 10 ms on a full Saturday (college basketball).
+## First night (2026-12-04 21:00 to 2026-12-05 03:00 UTC)
+- 366 of 366 minutes written, up to 24 games in one minute, no errors.
+- **Formats.** `period`: NBA and college football `Q1`..`Q4`, `End Q1`.., `HT`; college basketball `H1`, `HT`, `H2`, `OT`; NHL `P1`..`P3`; then `FT` (about 6 minutes) and `VFT`; `NS` or null before the start. `elapsed` is the clock left in the period, `MM:SS`, empty at a break. `score` is two numbers, `A-B`; whether A is the first of `outcomes` is not checked yet (see below).
+- **Stale state, fixed 03:10 UTC.** Gamma served `/markets` from a cache up to 300 s old, so in 8-16% of rows the score was lower than in an earlier row. The state query now carries a changing parameter, and each row ends with the event's `updatedAt`. Rows before 2026-12-05 03:10 UTC have the stale states and no `updatedAt`: do not use them for timing.
+- A game stops being recorded 15 minutes after the end; the book then already stands at 0.999.
+
+## Not known yet
+- Whether `score` is always in the order of `outcomes` (home/away differs by league).
+- How far Gamma's fresh state lags the real game.
+- CPU per invocation against the free plan's 10 ms on a full Saturday (about 100 college basketball games).

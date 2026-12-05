@@ -116,16 +116,19 @@ async function activeGames(env, nowS) {
   return res.results;
 }
 
+// Gamma answers /markets from a cache for up to 300 s (cache-control max-age=300; seen 2026-12-05: in the first night
+// 8-16% of rows showed a score lower than an earlier one). A query parameter that changes every call gets a fresh
+// answer. upd = the event's updatedAt, i.e. when Gamma last changed the state it returned.
 async function readStates(games) {
   const by = new Map();
   for (let i = 0; i < games.length; i += SLUG_CHUNK) {
     const q = games.slice(i, i + SLUG_CHUNK).map((g) => "slug=" + encodeURIComponent(g.slug)).join("&");
-    const r = await fetchRetry(`${GAMMA}/markets?${q}&limit=${SLUG_CHUNK}`, { headers: HEADERS }, "gamma state");
+    const r = await fetchRetry(`${GAMMA}/markets?${q}&limit=${SLUG_CHUNK}&_=${Date.now()}`, { headers: HEADERS }, "gamma state");
     for (const m of await r.json()) {
       const ev = (m.events && m.events[0]) || {};
       by.set(Number(m.id), {
         score: ev.score ?? null, period: ev.period ?? null, elapsed: ev.elapsed ?? null, live: ev.live ?? null,
-        ended: ev.ended ?? null, closed: m.closed ? 1 : 0, prices: parseJsonish(m.outcomePrices) ?? null,
+        ended: ev.ended ?? null, closed: m.closed ? 1 : 0, upd: toTs(ev.updatedAt), prices: parseJsonish(m.outcomePrices) ?? null,
       });
     }
   }
@@ -198,7 +201,7 @@ async function tick(env, scheduledMs, dry) {
       const st = states ? states.by.get(g.id) : null;
       const bk = books ? books.by.get(g.t0) : null;
       rows.push([g.id, st ? st.score : null, st ? st.period : null, st ? st.elapsed : null, st ? st.live : null,
-        st ? st.ended : null, bk ? bk[0] : null, bk ? bk[1] : [], bk ? bk[2] : [], bk ? bk[3] : null]);
+        st ? st.ended : null, bk ? bk[0] : null, bk ? bk[1] : [], bk ? bk[2] : [], bk ? bk[3] : null, st ? st.upd : null]);
       const endedSeen = g.ended_seen || (st && st.ended ? nowS : null);
       const over = (st && st.closed) || (endedSeen && nowS - endedSeen >= POST_END_S) || nowS - g.start_ts >= MAX_GAME_S;
       if (over) stmts.push(doneSt.bind(g.id, JSON.stringify(st || null), endedSeen));
