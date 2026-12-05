@@ -368,6 +368,9 @@ def cmd_candles() -> int:
         if time.monotonic() - t0 > T_LIMIT_S:
             break
         a, b = candle_window(g)
+        if a >= b:   # the markets closed before the game's window began: no quote exists to read (rules 8 and 11)
+            buf[g["event"]] = {tk: [] for tk in g["markets"]}
+            continue
         try:
             r = get_retry(f"{K}/markets/candlesticks", tries=4, market_tickers=",".join(sorted(g["markets"])),
                           start_ts=a, end_ts=b, period_interval=1)

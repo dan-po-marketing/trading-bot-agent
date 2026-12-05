@@ -1,0 +1,15 @@
+# reason: candles: a game whose Kalshi markets closed before the game's candle window began (25 college football markets for 10-17 games show close 10-06 01:27 UTC) produced a request with end_ts before start_ts; Kalshi answered 400 and the script counted it as a failed download. The protocol counts only downloads that failed after retries; such a market has no quote during the game (rules 8 and 11), so the script now records empty candle lists for it without a request. No rule, number or gate changed.
+# old sha256: d281df8863bddecd966727ff38564b6c2c42020dfca7af014040c988b8dec663
+# new sha256: 70d6026d6c7040b4240e3893e90f1080ed39bdbddfd6576a690dff92ea78b018
+--- a/screen.py
++++ b/screen.py
+@@ -368,6 +368,9 @@
+         if time.monotonic() - t0 > T_LIMIT_S:
+             break
+         a, b = candle_window(g)
++        if a >= b:   # the markets closed before the game's window began: no quote exists to read (rules 8 and 11)
++            buf[g["event"]] = {tk: [] for tk in g["markets"]}
++            continue
+         try:
+             r = get_retry(f"{K}/markets/candlesticks", tries=4, market_tickers=",".join(sorted(g["markets"])),
+                           start_ts=a, end_ts=b, period_interval=1)
