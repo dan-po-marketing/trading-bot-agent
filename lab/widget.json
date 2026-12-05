@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-05T13:38:46Z",
- "budget_pct_7d": 32.5,
+ "updated": "2026-12-05T16:06:49Z",
+ "budget_pct_7d": 33.6,
  "experiments": [
   {
    "id": "E4",
    "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418 \u043f\u043e \u043d\u043e\u0432\u044b\u043c \u0432\u043e\u043f\u0440\u043e\u0441\u0430\u043c Polymarket",
    "status": "active",
    "family": "D",
-   "headline": "-1.21% \u0437\u0430 1/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 11, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 32",
-   "day": 1,
+   "headline": "-1.28% \u0437\u0430 2/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 11, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 32",
+   "day": 2,
    "days": 180,
-   "net_pct": -0.012070492204999998,
+   "net_pct": -0.012776251175,
    "control_net_pct": 0.0
   },
   {
@@ -18,11 +18,22 @@
    "title": "\u041f\u0440\u043e\u0433\u043d\u043e\u0437 \u0418\u0418: \u043a\u043e\u0440\u043e\u0442\u043a\u0438\u0435 \u0432\u043e\u043f\u0440\u043e\u0441\u044b Polymarket",
    "status": "active",
    "family": "D",
-   "headline": "-0.29% (-1 $) \u0437\u0430 0/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 2, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 18",
-   "day": 0,
+   "headline": "-1.15% (-5 $) \u0437\u0430 1/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 2, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 18",
+   "day": 1,
    "days": 30,
-   "net_pct": -0.0028816343249999984,
+   "net_pct": -0.011535480825,
    "control_net_pct": 0.0
+  },
+  {
+   "id": "E6",
+   "title": "\u041d\u043e\u0447\u043d\u044b\u0435 \u0441\u0442\u0430\u0432\u043a\u0438 \u043d\u0430 \u0430\u043a\u0446\u0438\u0438 \u043f\u043e \u0436\u0438\u0432\u044b\u043c \u0437\u0430\u044f\u0432\u043a\u0430\u043c",
+   "status": "active",
+   "family": "Q",
+   "headline": null,
+   "day": null,
+   "days": null,
+   "net_pct": null,
+   "control_net_pct": null
   }
  ]
 }

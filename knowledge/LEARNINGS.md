@@ -595,6 +595,16 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - after the fix, a live state was 22-36 s old at the median and 96-97 s at the 90th percentile;
   - college football clocks still jump back at times.
   - It reaches the repository only through the lead's pushes until `GAMEREC_KEY` is a GitHub secret.
+- **ESPN's public site API gives past games' clocks** (director, 2026-12-05,
+  `screens/2026-12-05-notes-map-review/probe_espn.py`, shape only): `site.api.espn.com/apis/site/v2/sports/<sport>/
+  <league>/scoreboard?dates=YYYYMMDD` and `.../summary?event=<id>` answer keyless from a runner.
+  - Every play carries `wallclock` (UTC), `period`, `clock` and `homeScore`/`awayScore`: all plays of 2 games each in the
+    NBA, men's college basketball, the NFL and college football. Football keeps its plays under `drives.previous[].plays`.
+  - Last-period plays were a median 3-5 s apart in basketball (at most about 200-230 s) and 41-45 s in football.
+  - The default scoreboard lists only featured college games (6 men's basketball games and 1 football game on the
+    dates tried); a full slate needs a `groups` filter. The NHL scoreboard returned no events for 2026-11-20 (not
+    checked further).
+  - With Kalshi's 1-minute bid/ask candles of settled games, this makes an in-game rule replayable at the recorded ask.
 - **Mac fetcher** (since 2026-11-29, `lab/macfetch.py`): Binance and Bybit public data from Daniel's Mac, which answer it with HTTP 200 (Ukrainian IP). The director adds requests to `lab/macfetch.json`; screens read `lab/macdata/` with `lab/mac.py`.
   - Forward only, every 30 minutes while the Mac is awake, with gaps while it sleeps.
   - Binance options (`eapi`): REQUEST_WEIGHT 400 a minute per IP. `/eapi/v1/mark` (implied vols and greeks) and `/eapi/v1/ticker` (bid, ask, index) each return about 1,600 options; one gzipped hourly snapshot of each was 74 KB on 2026-11-28, so about 3.5 MB a day in git.

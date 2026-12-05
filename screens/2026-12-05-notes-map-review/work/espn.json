@@ -1,0 +1,438 @@
+{
+ "nba": {
+  "date": "20261120",
+  "events": 9,
+  "completed": 9,
+  "event_keys": [
+   "competitions",
+   "date",
+   "id",
+   "links",
+   "name",
+   "season",
+   "shortName",
+   "status",
+   "uid"
+  ],
+  "games": [
+   {
+    "id": "401909305",
+    "date": "2026-11-21T00:00Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "format",
+     "gameInfo",
+     "header",
+     "injuries",
+     "leaders",
+     "meta",
+     "news",
+     "plays",
+     "seasonseries",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays": 468,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "coordinate",
+     "homeScore",
+     "id",
+     "participants",
+     "period",
+     "pointsAttempted",
+     "scoreValue",
+     "scoringPlay",
+     "sequenceNumber",
+     "shootingPlay",
+     "shortDescription",
+     "team",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 468,
+    "with_clock": 468,
+    "with_score_fields": 468,
+    "last_period": {
+     "period_number": 4,
+     "plays": 120,
+     "with_wallclock": 120,
+     "gap_median_s": 4,
+     "gap_max_s": 198,
+     "span_min": 28.3,
+     "last_clock_values": [
+      "1.2",
+      "0.8",
+      "0.8",
+      "0.0",
+      "0.0"
+     ]
+    }
+   },
+   {
+    "id": "401909306",
+    "date": "2026-11-21T00:30Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "format",
+     "gameInfo",
+     "header",
+     "injuries",
+     "leaders",
+     "meta",
+     "news",
+     "plays",
+     "seasonseries",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays": 495,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "coordinate",
+     "homeScore",
+     "id",
+     "participants",
+     "period",
+     "pointsAttempted",
+     "scoreValue",
+     "scoringPlay",
+     "sequenceNumber",
+     "shootingPlay",
+     "shortDescription",
+     "team",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 495,
+    "with_clock": 495,
+    "with_score_fields": 495,
+    "last_period": {
+     "period_number": 4,
+     "plays": 128,
+     "with_wallclock": 128,
+     "gap_median_s": 3,
+     "gap_max_s": 199,
+     "span_min": 31.2,
+     "last_clock_values": [
+      "2.4",
+      "0.0",
+      "0.0",
+      "0.0",
+      "0.0"
+     ]
+    }
+   }
+  ]
+ },
+ "cbb": {
+  "date": "20261120",
+  "events": 6,
+  "completed": 6,
+  "event_keys": [
+   "competitions",
+   "date",
+   "id",
+   "links",
+   "name",
+   "season",
+   "shortName",
+   "status",
+   "uid"
+  ],
+  "games": [
+   {
+    "id": "401920427",
+    "date": "2026-11-21T00:00Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "format",
+     "gameInfo",
+     "header",
+     "leaders",
+     "meta",
+     "news",
+     "plays",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays": 451,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "coordinate",
+     "homeScore",
+     "id",
+     "period",
+     "pointsAttempted",
+     "scoreValue",
+     "scoringPlay",
+     "sequenceNumber",
+     "shootingPlay",
+     "shortDescription",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 451,
+    "with_clock": 451,
+    "with_score_fields": 451,
+    "last_period": {
+     "period_number": 2,
+     "plays": 234,
+     "with_wallclock": 234,
+     "gap_median_s": 4,
+     "gap_max_s": 232,
+     "span_min": 51.0,
+     "last_clock_values": [
+      "0:26",
+      "0:25",
+      "0:05",
+      "0:00",
+      "0:00"
+     ]
+    }
+   },
+   {
+    "id": "401913529",
+    "date": "2026-11-21T02:00Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "format",
+     "gameInfo",
+     "header",
+     "leaders",
+     "meta",
+     "news",
+     "plays",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays": 433,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "coordinate",
+     "homeScore",
+     "id",
+     "period",
+     "pointsAttempted",
+     "scoreValue",
+     "scoringPlay",
+     "sequenceNumber",
+     "shootingPlay",
+     "shortDescription",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 433,
+    "with_clock": 433,
+    "with_score_fields": 433,
+    "last_period": {
+     "period_number": 2,
+     "plays": 208,
+     "with_wallclock": 208,
+     "gap_median_s": 5,
+     "gap_max_s": 198,
+     "span_min": 43.9,
+     "last_clock_values": [
+      "0:38",
+      "0:15",
+      "0:11",
+      "0:00",
+      "0:00"
+     ]
+    }
+   }
+  ]
+ },
+ "nhl": {
+  "date": "20261120",
+  "events": 0,
+  "completed": 0,
+  "event_keys": [],
+  "games": []
+ },
+ "nfl": {
+  "date": "20261116",
+  "events": 1,
+  "completed": 1,
+  "event_keys": [
+   "competitions",
+   "date",
+   "id",
+   "links",
+   "name",
+   "season",
+   "shortName",
+   "status",
+   "uid",
+   "week"
+  ],
+  "games": [
+   {
+    "id": "401873065",
+    "date": "2026-11-17T01:15Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "drives",
+     "format",
+     "gameInfo",
+     "header",
+     "injuries",
+     "leaders",
+     "meta",
+     "news",
+     "scoringPlays",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays_from": "drives",
+    "plays": 184,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "end",
+     "homeScore",
+     "id",
+     "isPenalty",
+     "isTurnover",
+     "modified",
+     "period",
+     "priority",
+     "scoringPlay",
+     "sequenceNumber",
+     "start",
+     "statYardage",
+     "teamParticipants",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 184,
+    "with_clock": 184,
+    "with_score_fields": 184,
+    "last_period": {
+     "period_number": 4,
+     "plays": 50,
+     "with_wallclock": 50,
+     "gap_median_s": 45,
+     "gap_max_s": 175,
+     "span_min": 45.9,
+     "last_clock_values": [
+      "0:18",
+      "0:11",
+      "0:06",
+      "0:06",
+      "0:00"
+     ]
+    }
+   }
+  ]
+ },
+ "cfb": {
+  "date": "20261115",
+  "events": 1,
+  "completed": 1,
+  "event_keys": [
+   "competitions",
+   "date",
+   "id",
+   "links",
+   "name",
+   "season",
+   "shortName",
+   "status",
+   "uid",
+   "week"
+  ],
+  "games": [
+   {
+    "id": "401856887",
+    "date": "2026-11-15T18:00Z",
+    "summary_keys": [
+     "article",
+     "boxscore",
+     "broadcasts",
+     "drives",
+     "format",
+     "gameInfo",
+     "header",
+     "leaders",
+     "meta",
+     "news",
+     "scoringPlays",
+     "standings",
+     "videos",
+     "wallclockAvailable",
+     "winprobability"
+    ],
+    "plays_from": "drives",
+    "plays": 173,
+    "play_keys": [
+     "awayScore",
+     "clock",
+     "end",
+     "homeScore",
+     "id",
+     "isPenalty",
+     "isTurnover",
+     "modified",
+     "period",
+     "priority",
+     "scoringPlay",
+     "sequenceNumber",
+     "start",
+     "statYardage",
+     "teamParticipants",
+     "text",
+     "type",
+     "wallclock"
+    ],
+    "with_wallclock": 173,
+    "with_clock": 173,
+    "with_score_fields": 173,
+    "last_period": {
+     "period_number": 4,
+     "plays": 61,
+     "with_wallclock": 61,
+     "gap_median_s": 41,
+     "gap_max_s": 272,
+     "span_min": 60.4,
+     "last_clock_values": [
+      "0:13",
+      "0:07",
+      "0:07",
+      "0:05",
+      "0:00"
+     ]
+    }
+   }
+  ]
+ }
+}
