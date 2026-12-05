@@ -1,0 +1,942 @@
+{
+ "KXNBAGAME": {
+  "kalshi_events": 0,
+  "espn_events": 0,
+  "matched": 0,
+  "score_hist": {},
+  "unmatched": []
+ },
+ "KXNHLGAME": {
+  "kalshi_events": 0,
+  "espn_events": 0,
+  "matched": 0,
+  "score_hist": {},
+  "unmatched": []
+ },
+ "KXNFLGAME": {
+  "kalshi_events": 11,
+  "espn_events": 11,
+  "matched": 11,
+  "score_hist": {
+   "0.9": 2,
+   "1.0": 9
+  },
+  "unmatched": []
+ },
+ "KXNCAAFGAME": {
+  "kalshi_events": 185,
+  "espn_events": 214,
+  "matched": 182,
+  "score_hist": {
+   "0.5": 3,
+   "0.9": 14,
+   "1.0": 168
+  },
+  "unmatched": [
+   [
+    [
+     "Oklahoma",
+     "Ole Miss"
+    ],
+    [
+     "West Georgia Wolves",
+     "North Alabama Lions"
+    ],
+    0.48,
+    0.47
+   ],
+   [
+    [
+     "Maine",
+     "University at Albany"
+    ],
+    [
+     "UAlbany Great Danes",
+     "Maine Black Bears"
+    ],
+    0.52,
+    0.47
+   ],
+   [
+    [
+     "Rhode Island",
+     "University at Albany"
+    ],
+    [
+     "Rhode Island Rams",
+     "UAlbany Great Danes"
+    ],
+    0.52,
+    0.42
+   ]
+  ]
+ },
+ "KXNCAAMBGAME": {
+  "kalshi_events": 63,
+  "espn_events": 76,
+  "matched": 63,
+  "score_hist": {
+   "0.9": 2,
+   "1.0": 61
+  },
+  "unmatched": []
+ },
+ "shape": {
+  "KXNFLGAME": [
+   {
+    "event": "KXNFLGAME-26NOV22MINSF",
+    "wallclock_available": true,
+    "plays": 167,
+    "with_wallclock": 167,
+    "periods": {
+     "1": 42,
+     "2": 49,
+     "3": 35,
+     "4": 41
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 29,
+    "start_to_last_wallclock_min": 185,
+    "last_clock_fields": [
+     [
+      null,
+      "1:05"
+     ],
+     [
+      null,
+      "0:27"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22JACNYG",
+    "wallclock_available": true,
+    "plays": 197,
+    "with_wallclock": 197,
+    "periods": {
+     "1": 50,
+     "2": 43,
+     "3": 42,
+     "4": 62
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 121,
+    "start_to_last_wallclock_min": 208,
+    "last_clock_fields": [
+     [
+      null,
+      "1:21"
+     ],
+     [
+      null,
+      "0:40"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22LVDEN",
+    "wallclock_available": true,
+    "plays": 199,
+    "with_wallclock": 199,
+    "periods": {
+     "1": 39,
+     "2": 64,
+     "3": 36,
+     "4": 60
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 30,
+    "start_to_last_wallclock_min": 200,
+    "last_clock_fields": [
+     [
+      null,
+      "0:57"
+     ],
+     [
+      null,
+      "0:36"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22NYJLAC",
+    "wallclock_available": true,
+    "plays": 165,
+    "with_wallclock": 165,
+    "periods": {
+     "1": 37,
+     "2": 48,
+     "3": 35,
+     "4": 45
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 152,
+    "start_to_last_wallclock_min": 160,
+    "last_clock_fields": [
+     [
+      null,
+      "1:37"
+     ],
+     [
+      null,
+      "0:47"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22BALCAR",
+    "wallclock_available": true,
+    "plays": 193,
+    "with_wallclock": 193,
+    "periods": {
+     "1": 49,
+     "2": 56,
+     "3": 42,
+     "4": 46
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 69,
+    "start_to_last_wallclock_min": 196,
+    "last_clock_fields": [
+     [
+      null,
+      "0:22"
+     ],
+     [
+      null,
+      "0:22"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22PITPHI",
+    "wallclock_available": true,
+    "plays": 181,
+    "with_wallclock": 181,
+    "periods": {
+     "1": 40,
+     "2": 42,
+     "3": 46,
+     "4": 53
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 16,
+    "start_to_last_wallclock_min": 189,
+    "last_clock_fields": [
+     [
+      null,
+      "1:01"
+     ],
+     [
+      null,
+      "0:27"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22TBDET",
+    "wallclock_available": true,
+    "plays": 176,
+    "with_wallclock": 176,
+    "periods": {
+     "1": 34,
+     "2": 49,
+     "3": 42,
+     "4": 51
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": -3,
+    "start_to_last_wallclock_min": 188,
+    "last_clock_fields": [
+     [
+      null,
+      "0:08"
+     ],
+     [
+      null,
+      "0:07"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22MIABUF",
+    "wallclock_available": true,
+    "plays": 187,
+    "with_wallclock": 187,
+    "periods": {
+     "1": 42,
+     "2": 58,
+     "3": 37,
+     "4": 50
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 171,
+    "start_to_last_wallclock_min": 185,
+    "last_clock_fields": [
+     [
+      null,
+      "0:25"
+     ],
+     [
+      null,
+      "0:20"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22TENDAL",
+    "wallclock_available": true,
+    "plays": 181,
+    "with_wallclock": 181,
+    "periods": {
+     "1": 42,
+     "2": 49,
+     "3": 42,
+     "4": 48
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 106,
+    "start_to_last_wallclock_min": 184,
+    "last_clock_fields": [
+     [
+      null,
+      "0:31"
+     ],
+     [
+      null,
+      "0:31"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV22NOCHI",
+    "wallclock_available": true,
+    "plays": 178,
+    "with_wallclock": 178,
+    "periods": {
+     "1": 39,
+     "2": 55,
+     "3": 38,
+     "4": 46
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 57,
+    "start_to_last_wallclock_min": 185,
+    "last_clock_fields": [
+     [
+      null,
+      "1:09"
+     ],
+     [
+      null,
+      "0:35"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   }
+  ],
+  "KXNCAAFGAME": [
+   {
+    "event": "KXNCAAFGAME-26NOV14NDSUHAW",
+    "wallclock_available": true,
+    "plays": 182,
+    "with_wallclock": 182,
+    "periods": {
+     "1": 45,
+     "2": 42,
+     "3": 45,
+     "4": 50
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": 768,
+    "start_to_last_wallclock_min": 207,
+    "last_clock_fields": [
+     [
+      null,
+      "0:32"
+     ],
+     [
+      null,
+      "0:30"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14UTAHARIZ",
+    "wallclock_available": true,
+    "plays": 183,
+    "with_wallclock": 183,
+    "periods": {
+     "1": 41,
+     "2": 50,
+     "3": 41,
+     "4": 51
+    },
+    "wallclock_backsteps": 1,
+    "close_minus_last_wallclock_s": 127,
+    "start_to_last_wallclock_min": 228,
+    "last_clock_fields": [
+     [
+      null,
+      "1:10"
+     ],
+     [
+      null,
+      "0:35"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14IDSTMONT",
+    "wallclock_available": true,
+    "plays": 177,
+    "with_wallclock": 177,
+    "periods": {
+     "1": 39,
+     "2": 47,
+     "3": 44,
+     "4": 47
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 254,
+    "start_to_last_wallclock_min": 216,
+    "last_clock_fields": [
+     [
+      null,
+      "0:50"
+     ],
+     [
+      null,
+      "0:24"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14CSUWSU",
+    "wallclock_available": true,
+    "plays": 158,
+    "with_wallclock": 158,
+    "periods": {
+     "1": 36,
+     "2": 50,
+     "3": 40,
+     "4": 32
+    },
+    "wallclock_backsteps": 1,
+    "close_minus_last_wallclock_s": 264,
+    "start_to_last_wallclock_min": 195,
+    "last_clock_fields": [
+     [
+      null,
+      "0:55"
+     ],
+     [
+      null,
+      "0:33"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14WYOUTEP",
+    "wallclock_available": true,
+    "plays": 175,
+    "with_wallclock": 175,
+    "periods": {
+     "1": 46,
+     "2": 42,
+     "3": 39,
+     "4": 48
+    },
+    "wallclock_backsteps": 4,
+    "close_minus_last_wallclock_s": 162,
+    "start_to_last_wallclock_min": 212,
+    "last_clock_fields": [
+     [
+      null,
+      "1:12"
+     ],
+     [
+      null,
+      "0:32"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14TTUOKST",
+    "wallclock_available": true,
+    "plays": 196,
+    "with_wallclock": 196,
+    "periods": {
+     "1": 46,
+     "2": 57,
+     "3": 47,
+     "4": 46
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 129,
+    "start_to_last_wallclock_min": 232,
+    "last_clock_fields": [
+     [
+      null,
+      "0:48"
+     ],
+     [
+      null,
+      "0:43"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14USUSDSU",
+    "wallclock_available": true,
+    "plays": 188,
+    "with_wallclock": 188,
+    "periods": {
+     "1": 40,
+     "2": 47,
+     "3": 43,
+     "4": 58
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": 93,
+    "start_to_last_wallclock_min": 218,
+    "last_clock_fields": [
+     [
+      null,
+      "0:48"
+     ],
+     [
+      null,
+      "0:31"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14UNTUTSA",
+    "wallclock_available": true,
+    "plays": 184,
+    "with_wallclock": 184,
+    "periods": {
+     "1": 44,
+     "2": 52,
+     "3": 42,
+     "4": 46
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 50,
+    "start_to_last_wallclock_min": 214,
+    "last_clock_fields": [
+     [
+      null,
+      "0:41"
+     ],
+     [
+      null,
+      "0:15"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14EWUUTU",
+    "wallclock_available": true,
+    "plays": 186,
+    "with_wallclock": 186,
+    "periods": {
+     "1": 51,
+     "2": 44,
+     "3": 39,
+     "4": 52
+    },
+    "wallclock_backsteps": 1,
+    "close_minus_last_wallclock_s": 138,
+    "start_to_last_wallclock_min": 208,
+    "last_clock_fields": [
+     [
+      null,
+      "0:01"
+     ],
+     [
+      null,
+      "0:01"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAFGAME-26NOV14TEXLSU",
+    "wallclock_available": true,
+    "plays": 183,
+    "with_wallclock": 183,
+    "periods": {
+     "1": 45,
+     "2": 48,
+     "3": 38,
+     "4": 52
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 310,
+    "start_to_last_wallclock_min": 235,
+    "last_clock_fields": [
+     [
+      null,
+      "0:03"
+     ],
+     [
+      null,
+      "0:03"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   }
+  ],
+  "KXNCAAMBGAME": [
+   {
+    "event": "KXNCAAMBGAME-26NOV28LOUCREI",
+    "wallclock_available": true,
+    "plays": 489,
+    "with_wallclock": 489,
+    "periods": {
+     "1": 251,
+     "2": 238
+    },
+    "wallclock_backsteps": 9,
+    "close_minus_last_wallclock_s": 24,
+    "start_to_last_wallclock_min": 129,
+    "last_clock_fields": [
+     [
+      null,
+      "0:20"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28LMUUCSD",
+    "wallclock_available": true,
+    "plays": 549,
+    "with_wallclock": 549,
+    "periods": {
+     "1": 256,
+     "2": 293
+    },
+    "wallclock_backsteps": 13,
+    "close_minus_last_wallclock_s": -5,
+    "start_to_last_wallclock_min": 130,
+    "last_clock_fields": [
+     [
+      null,
+      "0:03"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28CALMINN",
+    "wallclock_available": true,
+    "plays": 414,
+    "with_wallclock": 414,
+    "periods": {
+     "1": 194,
+     "2": 220
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": -128,
+    "start_to_last_wallclock_min": 127,
+    "last_clock_fields": [
+     [
+      null,
+      "0:06"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28STNHND",
+    "wallclock_available": true,
+    "plays": 438,
+    "with_wallclock": 438,
+    "periods": {
+     "1": 209,
+     "2": 229
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": -11,
+    "start_to_last_wallclock_min": 116,
+    "last_clock_fields": [
+     [
+      null,
+      "0:07"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28SCSTDUQ",
+    "wallclock_available": true,
+    "plays": 531,
+    "with_wallclock": 531,
+    "periods": {
+     "1": 265,
+     "2": 266
+    },
+    "wallclock_backsteps": 4,
+    "close_minus_last_wallclock_s": 115,
+    "start_to_last_wallclock_min": 131,
+    "last_clock_fields": [
+     [
+      null,
+      "0:09"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28COOKSF",
+    "wallclock_available": true,
+    "plays": 420,
+    "with_wallclock": 420,
+    "periods": {
+     "1": 219,
+     "2": 201
+    },
+    "wallclock_backsteps": 5,
+    "close_minus_last_wallclock_s": 88,
+    "start_to_last_wallclock_min": 134,
+    "last_clock_fields": [
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28RIDARMY",
+    "wallclock_available": true,
+    "plays": 404,
+    "with_wallclock": 404,
+    "periods": {
+     "1": 206,
+     "2": 198
+    },
+    "wallclock_backsteps": 3,
+    "close_minus_last_wallclock_s": 232,
+    "start_to_last_wallclock_min": 126,
+    "last_clock_fields": [
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28PRSTSIU",
+    "wallclock_available": true,
+    "plays": 484,
+    "with_wallclock": 484,
+    "periods": {
+     "1": 226,
+     "2": 258
+    },
+    "wallclock_backsteps": 3,
+    "close_minus_last_wallclock_s": 71,
+    "start_to_last_wallclock_min": 128,
+    "last_clock_fields": [
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28CHSOMORE",
+    "wallclock_available": true,
+    "plays": 482,
+    "with_wallclock": 482,
+    "periods": {
+     "1": 239,
+     "2": 243
+    },
+    "wallclock_backsteps": 4,
+    "close_minus_last_wallclock_s": 5,
+    "start_to_last_wallclock_min": 127,
+    "last_clock_fields": [
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV28JOESMONM",
+    "wallclock_available": true,
+    "plays": 480,
+    "with_wallclock": 480,
+    "periods": {
+     "1": 221,
+     "2": 259
+    },
+    "wallclock_backsteps": 3,
+    "close_minus_last_wallclock_s": 34,
+    "start_to_last_wallclock_min": 125,
+    "last_clock_fields": [
+     [
+      null,
+      "0:18"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   }
+  ]
+ }
+}

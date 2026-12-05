@@ -605,6 +605,29 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     dates tried); a full slate needs a `groups` filter. The NHL scoreboard returned no events for 2026-11-20 (not
     checked further).
   - With Kalshi's 1-minute bid/ask candles of settled games, this makes an in-game rule replayable at the recorded ask.
+  - (director, 2026-12-05, `screens/2026-12-05-kalshi-late-leader/probe_*.py`, coverage only) **For a screen:**
+    - **The NHL's clock counts up:** `clock.displayValue` is the time elapsed in the period (`19:47`, `20:00` at its
+      end; `3:30` for an overtime goal at 3:30); basketball and football show the time left (`M:SS`, or seconds with a
+      decimal in basketball's last minute). `clock.value` was null in every summary looked at.
+    - The scoreboard refuses date ranges (`dates=20261101-20261107`: HTTP 400) and a comma list of `groups` (400): one
+      request per date and group. College football needs `groups=80` (FBS) and `81` (FCS); men's college basketball
+      `groups=50`. `limit=300` answers.
+    - **Matching Kalshi games by names** (normalized labels against ESPN's location, names and abbreviation, the
+      ticker's date): 349 of 355 games on 8 dates; misses were names like "University at Albany" against "UAlbany".
+    - 43 of 44 summaries carried a wall clock on every play (`wallclockAvailable` true); one small-college game had no
+      plays. Kalshi closed its game markets a median 88 s after ESPN's last play (−128 s to +768 s over 43 games).
+      Plays' wall clocks step back a few times a game (up to 12 in 525 NBA plays): use the running maximum.
+    - **Cost:** one summary a game at the lab's default 0.4 requests a second (ESPN publishes no limit), so about 2.4
+      hours for 3,400 games; split the download over several 17-minute runs.
+  - **Kalshi's live route lists settled markets only from its historical cutoff** (2026-10-06 on 12-05;
+    `/historical/cutoff`); older games are under `/historical/markets`. Asked for closes 09-01..12-04, it returned
+    3,531 games of five game series (NBA 392, NHL 459, NFL 133, college football 1,046, men's college basketball
+    1,501), two markets each; 3,359 of them closed 10-06..12-04, and 3,208 of those matched an ESPN game by names
+    (screen 32's `list`: 146 had no name match, 5 were not completed on ESPN).
+    - **A market can close before its game starts:** the markets of 25 college football games starting 10-17 or 10-18
+      UTC closed on 10-06 (24 between 01:27 and 01:31 UTC, one at 20:14), so the candle request's window (from 30 minutes after the
+      start) ended before it began and Kalshi answered HTTP 400 "end_ts must be after start_ts". Such games have no quotes to read; screen 32's fix
+      (commit ddc3490) records them as empty instead of failed downloads.
 - **Mac fetcher** (since 2026-11-29, `lab/macfetch.py`): Binance and Bybit public data from Daniel's Mac, which answer it with HTTP 200 (Ukrainian IP). The director adds requests to `lab/macfetch.json`; screens read `lab/macdata/` with `lab/mac.py`.
   - Forward only, every 30 minutes while the Mac is awake, with gaps while it sleeps.
   - Binance options (`eapi`): REQUEST_WEIGHT 400 a minute per IP. `/eapi/v1/mark` (implied vols and greeks) and `/eapi/v1/ticker` (bid, ask, index) each return about 1,600 options; one gzipped hourly snapshot of each was 74 KB on 2026-11-28, so about 3.5 MB a day in git.

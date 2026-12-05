@@ -1,0 +1,481 @@
+{
+ "nba_range_limit300_error": "HTTP Error 400: Bad Request",
+ "nba_range_limit100_error": "HTTP Error 400: Bad Request",
+ "KXNBAGAME": {
+  "kalshi_events": 7,
+  "espn_events": 7,
+  "matched": 7,
+  "score_hist": {
+   "1.0": 7
+  },
+  "unmatched": []
+ },
+ "KXNHLGAME": {
+  "kalshi_events": 16,
+  "espn_events": 16,
+  "matched": 16,
+  "score_hist": {
+   "0.9": 2,
+   "1.0": 14
+  },
+  "unmatched": []
+ },
+ "KXNFLGAME": {
+  "kalshi_events": 2,
+  "espn_events": 2,
+  "matched": 2,
+  "score_hist": {
+   "0.9": 1,
+   "1.0": 1
+  },
+  "unmatched": []
+ },
+ "KXNCAAFGAME": {
+  "kalshi_events": 0,
+  "espn_events": 1,
+  "matched": 0,
+  "score_hist": {},
+  "unmatched": []
+ },
+ "KXNCAAMBGAME": {
+  "kalshi_events": 71,
+  "espn_events": 86,
+  "matched": 68,
+  "score_hist": {
+   "0.4": 1,
+   "0.5": 2,
+   "0.9": 4,
+   "1.0": 64
+  },
+  "unmatched": [
+   [
+    [
+     "UTEP",
+     "Florida A&M"
+    ],
+    [
+     "Rhode Island Rams",
+     "Princeton Tigers"
+    ],
+    0.38,
+    0.36
+   ],
+   [
+    [
+     "Holy Cross",
+     "University at Albany"
+    ],
+    [
+     "Holy Cross Crusaders",
+     "UAlbany Great Danes"
+    ],
+    0.52,
+    0.47
+   ],
+   [
+    [
+     "Mercyhurst",
+     "University at Albany"
+    ],
+    [
+     "UAlbany Great Danes",
+     "Mercyhurst Lakers"
+    ],
+    0.52,
+    0.44
+   ]
+  ]
+ },
+ "shape": {
+  "KXNBAGAME": [
+   {
+    "event": "KXNBAGAME-26NOV22BOSGSW",
+    "wallclock_available": true,
+    "plays": 478,
+    "with_wallclock": 478,
+    "periods": {
+     "1": 102,
+     "2": 130,
+     "3": 116,
+     "4": 130
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 117,
+    "start_to_last_wallclock_min": 148,
+    "last_clock_fields": [
+     [
+      null,
+      "1.5"
+     ],
+     [
+      null,
+      "0.0"
+     ],
+     [
+      null,
+      "0.0"
+     ]
+    ]
+   },
+   {
+    "event": "KXNBAGAME-26NOV22INDNYK",
+    "wallclock_available": true,
+    "plays": 525,
+    "with_wallclock": 525,
+    "periods": {
+     "1": 104,
+     "2": 129,
+     "3": 163,
+     "4": 129
+    },
+    "wallclock_backsteps": 12,
+    "close_minus_last_wallclock_s": 79,
+    "start_to_last_wallclock_min": 157,
+    "last_clock_fields": [
+     [
+      null,
+      "14.5"
+     ],
+     [
+      null,
+      "0.0"
+     ],
+     [
+      null,
+      "0.0"
+     ]
+    ]
+   },
+   {
+    "event": "KXNBAGAME-26NOV22DENCHI",
+    "wallclock_available": true,
+    "plays": 526,
+    "with_wallclock": 526,
+    "periods": {
+     "1": 102,
+     "2": 124,
+     "3": 125,
+     "4": 119,
+     "5": 56
+    },
+    "wallclock_backsteps": 5,
+    "close_minus_last_wallclock_s": 101,
+    "start_to_last_wallclock_min": 160,
+    "last_clock_fields": [
+     [
+      null,
+      "0.0"
+     ],
+     [
+      null,
+      "0.0"
+     ],
+     [
+      null,
+      "0.0"
+     ]
+    ]
+   },
+   {
+    "event": "KXNBAGAME-26NOV22DALUTA",
+    "wallclock_available": true,
+    "plays": 470,
+    "with_wallclock": 470,
+    "periods": {
+     "1": 105,
+     "2": 114,
+     "3": 129,
+     "4": 122
+    },
+    "wallclock_backsteps": 7,
+    "close_minus_last_wallclock_s": 110,
+    "start_to_last_wallclock_min": 146,
+    "last_clock_fields": [
+     [
+      null,
+      "0.3"
+     ],
+     [
+      null,
+      "0.0"
+     ],
+     [
+      null,
+      "0.0"
+     ]
+    ]
+   }
+  ],
+  "KXNHLGAME": [
+   {
+    "event": "KXNHLGAME-26NOV03ANAVAN",
+    "wallclock_available": true,
+    "plays": 314,
+    "with_wallclock": 314,
+    "periods": {
+     "1": 109,
+     "2": 100,
+     "3": 105
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": -16,
+    "start_to_last_wallclock_min": 164,
+    "last_clock_fields": [
+     [
+      null,
+      "19:47"
+     ],
+     [
+      null,
+      "20:00"
+     ],
+     [
+      null,
+      "20:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNHLGAME-26NOV03CARNSH",
+    "wallclock_available": true,
+    "plays": 317,
+    "with_wallclock": 317,
+    "periods": {
+     "1": 113,
+     "2": 100,
+     "3": 104
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 89,
+    "start_to_last_wallclock_min": 160,
+    "last_clock_fields": [
+     [
+      null,
+      "19:48"
+     ],
+     [
+      null,
+      "20:00"
+     ],
+     [
+      null,
+      "20:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNHLGAME-26NOV03EDMNJ",
+    "wallclock_available": true,
+    "plays": 304,
+    "with_wallclock": 304,
+    "periods": {
+     "1": 103,
+     "2": 99,
+     "3": 74,
+     "4": 16,
+     "5": 12
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 4,
+    "start_to_last_wallclock_min": 167,
+    "last_clock_fields": [
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNHLGAME-26NOV03WPGMTL",
+    "wallclock_available": true,
+    "plays": 372,
+    "with_wallclock": 372,
+    "periods": {
+     "1": 110,
+     "2": 115,
+     "3": 127,
+     "4": 20
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 82,
+    "start_to_last_wallclock_min": 184,
+    "last_clock_fields": [
+     [
+      null,
+      "3:30"
+     ],
+     [
+      null,
+      "3:30"
+     ],
+     [
+      null,
+      "3:30"
+     ]
+    ]
+   }
+  ],
+  "KXNFLGAME": [
+   {
+    "event": "KXNFLGAME-26NOV16LACBAL",
+    "wallclock_available": true,
+    "plays": 184,
+    "with_wallclock": 184,
+    "periods": {
+     "1": 43,
+     "2": 51,
+     "3": 40,
+     "4": 50
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 95,
+    "start_to_last_wallclock_min": 189,
+    "last_clock_fields": [
+     [
+      null,
+      "0:06"
+     ],
+     [
+      null,
+      "0:06"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNFLGAME-26NOV23CINWAS",
+    "wallclock_available": true,
+    "plays": 181,
+    "with_wallclock": 181,
+    "periods": {
+     "1": 38,
+     "2": 49,
+     "3": 43,
+     "4": 51
+    },
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": 101,
+    "start_to_last_wallclock_min": 184,
+    "last_clock_fields": [
+     [
+      null,
+      "0:05"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   }
+  ],
+  "KXNCAAMBGAME": [
+   {
+    "event": "KXNCAAMBGAME-26NOV15PEPPORE",
+    "wallclock_available": false,
+    "plays": 0,
+    "with_wallclock": 0,
+    "periods": {},
+    "wallclock_backsteps": 0,
+    "close_minus_last_wallclock_s": null,
+    "start_to_last_wallclock_min": null,
+    "last_clock_fields": []
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV15ALSTSJSU",
+    "wallclock_available": true,
+    "plays": 396,
+    "with_wallclock": 396,
+    "periods": {
+     "1": 206,
+     "2": 190
+    },
+    "wallclock_backsteps": 8,
+    "close_minus_last_wallclock_s": 79,
+    "start_to_last_wallclock_min": 110,
+    "last_clock_fields": [
+     [
+      null,
+      "0:18"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV15CCARWIS",
+    "wallclock_available": true,
+    "plays": 527,
+    "with_wallclock": 527,
+    "periods": {
+     "1": 251,
+     "2": 276
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": -112,
+    "start_to_last_wallclock_min": 132,
+    "last_clock_fields": [
+     [
+      null,
+      "0:09"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   },
+   {
+    "event": "KXNCAAMBGAME-26NOV15TXSTUTSA",
+    "wallclock_available": true,
+    "plays": 478,
+    "with_wallclock": 478,
+    "periods": {
+     "1": 231,
+     "2": 247
+    },
+    "wallclock_backsteps": 2,
+    "close_minus_last_wallclock_s": 55,
+    "start_to_last_wallclock_min": 126,
+    "last_clock_fields": [
+     [
+      null,
+      "0:13"
+     ],
+     [
+      null,
+      "0:00"
+     ],
+     [
+      null,
+      "0:00"
+     ]
+    ]
+   }
+  ]
+ }
+}

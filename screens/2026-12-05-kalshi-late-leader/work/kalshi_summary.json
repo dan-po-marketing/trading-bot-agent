@@ -1,0 +1,206 @@
+{
+ "cutoff": {
+  "market_positions_last_updated_ts": "2026-10-06T00:00:00Z",
+  "market_settled_ts": "2026-10-06T00:00:00Z",
+  "orders_updated_ts": "2026-11-21T00:00:00Z",
+  "trades_created_ts": "2026-10-06T00:00:00Z"
+ },
+ "fees": {
+  "KXNBAGAME": {
+   "fee_type": "quadratic_with_maker_fees",
+   "fee_multiplier": 1,
+   "title": "NBA Game"
+  },
+  "KXNHLGAME": {
+   "fee_type": "quadratic_with_maker_fees",
+   "fee_multiplier": 1,
+   "title": "NHL Game"
+  },
+  "KXNFLGAME": {
+   "fee_type": "quadratic_with_maker_fees",
+   "fee_multiplier": 1,
+   "title": "NFL Game"
+  },
+  "KXNCAAFGAME": {
+   "fee_type": "quadratic_with_maker_fees",
+   "fee_multiplier": 1,
+   "title": "College Football Game"
+  },
+  "KXNCAAMBGAME": {
+   "fee_type": "quadratic_with_maker_fees",
+   "fee_multiplier": 1,
+   "title": "Men's College Basketball Game"
+  }
+ },
+ "markets": 7062,
+ "events_per_series": {
+  "KXNBAGAME": 392,
+  "KXNHLGAME": 459,
+  "KXNFLGAME": 133,
+  "KXNCAAFGAME": 1046,
+  "KXNCAAMBGAME": 1501
+ },
+ "markets_per_event": {
+  "2": 3531
+ },
+ "events_by_half_month": {
+  "KXNBAGAME": {
+   "2026-10-1": 53,
+   "2026-10-2": 96,
+   "2026-11-1": 109,
+   "2026-11-2": 105,
+   "2026-12-1": 29
+  },
+  "KXNHLGAME": {
+   "2026-09-2": 5,
+   "2026-10-1": 102,
+   "2026-10-2": 115,
+   "2026-11-1": 103,
+   "2026-11-2": 105,
+   "2026-12-1": 29
+  },
+  "KXNFLGAME": {
+   "2026-09-2": 1,
+   "2026-10-1": 31,
+   "2026-10-2": 29,
+   "2026-11-1": 39,
+   "2026-11-2": 31,
+   "2026-12-1": 2
+  },
+  "KXNCAAFGAME": {
+   "2026-10-1": 248,
+   "2026-10-2": 317,
+   "2026-11-1": 273,
+   "2026-11-2": 208
+  },
+  "KXNCAAMBGAME": {
+   "2026-11-1": 650,
+   "2026-11-2": 695,
+   "2026-12-1": 156
+  }
+ },
+ "close_minus_expected_expiration_min_quartiles": {
+  "KXNBAGAME": [
+   -34,
+   -26,
+   -20
+  ],
+  "KXNHLGAME": [
+   -20,
+   -16,
+   -9
+  ],
+  "KXNFLGAME": [
+   2,
+   10,
+   19
+  ],
+  "KXNCAAFGAME": [
+   11,
+   30,
+   71
+  ],
+  "KXNCAAMBGAME": [
+   -59,
+   -52,
+   -41
+  ]
+ },
+ "sample_labels": {
+  "KXNBAGAME": [
+   "Utah",
+   "Portland",
+   "Cleveland",
+   "Chicago",
+   "Washington",
+   "Miami"
+  ],
+  "KXNHLGAME": [
+   "Minnesota",
+   "Los Angeles",
+   "Vegas",
+   "Utah",
+   "Seattle",
+   "Dallas"
+  ],
+  "KXNFLGAME": [
+   "Los Angeles R",
+   "Kansas City",
+   "Tampa Bay",
+   "Carolina",
+   "Las Vegas",
+   "Cleveland"
+  ],
+  "KXNCAAFGAME": [
+   "Sacramento St.",
+   "Hawai'i",
+   "Utah St.",
+   "Texas St.",
+   "Oregon St.",
+   "Fresno St."
+  ],
+  "KXNCAAMBGAME": [
+   "Prairie View A&M",
+   "Jarvis Christian",
+   "UC San Diego",
+   "California Baptist",
+   "Sacramento St.",
+   "Cal State Fullerton"
+  ]
+ },
+ "sample_events": {
+  "KXNBAGAME": [
+   "KXNBAGAME-26DEC03UTAPOR",
+   "KXNBAGAME-26DEC03CLECHI",
+   "KXNBAGAME-26DEC03WASMIA"
+  ],
+  "KXNHLGAME": [
+   "KXNHLGAME-26DEC03MINLA",
+   "KXNHLGAME-26DEC03UTAVGK",
+   "KXNHLGAME-26DEC03DALSEA"
+  ],
+  "KXNFLGAME": [
+   "KXNFLGAME-26DEC03KCLAR",
+   "KXNFLGAME-26NOV30CARTB",
+   "KXNFLGAME-26NOV29LVCLE"
+  ],
+  "KXNCAAFGAME": [
+   "KXNCAAFGAME-26NOV28SACHAW",
+   "KXNCAAFGAME-26NOV28TXSTUSU",
+   "KXNCAAFGAME-26NOV28ORSTFRES"
+  ],
+  "KXNCAAMBGAME": [
+   "KXNCAAMBGAME-26DEC04JARVPV",
+   "KXNCAAMBGAME-26DEC03CBUUCSD",
+   "KXNCAAMBGAME-26DEC03SACCSF"
+  ]
+ },
+ "status_counts": {
+  "finalized": 7062
+ },
+ "type_counts": {
+  "binary": 7062
+ },
+ "close_range": {
+  "KXNBAGAME": [
+   "2026-10-04T03:29:29Z",
+   "2026-12-04T05:31:50Z"
+  ],
+  "KXNHLGAME": [
+   "2026-09-30T00:33:22Z",
+   "2026-12-04T05:53:30Z"
+  ],
+  "KXNFLGAME": [
+   "2026-09-29T03:11:23Z",
+   "2026-12-04T04:05:20Z"
+  ],
+  "KXNCAAFGAME": [
+   "2026-10-02T03:24:40Z",
+   "2026-11-29T07:24:21Z"
+  ],
+  "KXNCAAMBGAME": [
+   "2026-11-01T17:10:46Z",
+   "2026-12-04T23:02:09Z"
+  ]
+ }
+}
