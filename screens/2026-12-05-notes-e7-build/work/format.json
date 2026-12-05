@@ -1,0 +1,366 @@
+{
+ "games": 253,
+ "game_keys": {
+  "done": 253,
+  "ended_seen": 253,
+  "event_id": 253,
+  "fee_schedule": 253,
+  "final": 253,
+  "first_seen": 253,
+  "game_id": 253,
+  "id": 253,
+  "last_seen": 253,
+  "league": 253,
+  "outcomes": 253,
+  "slug": 253,
+  "start_ts": 253,
+  "t0": 253,
+  "t1": 253,
+  "tick": 253
+ },
+ "leagues": {
+  "nhl": 39,
+  "cbb": 122,
+  "nfl": 31,
+  "cfb": 19,
+  "nba": 42
+ },
+ "fee_schedules": {
+  "{\"feeSchedule\": {\"exponent\": 1, \"rate\": 0.05, \"rebateRate\": 0.15, \"takerOnly\": true}, \"feesEnabled\": true}": 253
+ },
+ "ticks": {
+  "0.001": 39,
+  "0.01": 214
+ },
+ "done_by_league": {
+  "nhl|1": 4,
+  "nhl|0": 35,
+  "cbb|1": 20,
+  "cbb|0": 102,
+  "nfl|0": 31,
+  "cfb|1": 5,
+  "cfb|0": 14,
+  "nba|1": 2,
+  "nba|0": 40
+ },
+ "outcomes_examples": {
+  "nhl": [
+   {
+    "slug": "nhl-sj-nyi-2026-12-04",
+    "outcomes": [
+     "Sharks",
+     "Islanders"
+    ]
+   },
+   {
+    "slug": "nhl-chi-stl-2026-12-04",
+    "outcomes": [
+     "Blackhawks",
+     "Blues"
+    ]
+   },
+   {
+    "slug": "nhl-buf-van-2026-12-04",
+    "outcomes": [
+     "Sabres",
+     "Canucks"
+    ]
+   }
+  ],
+  "cbb": [
+   {
+    "slug": "cbb-ill-uconn-2026-12-04",
+    "outcomes": [
+     "Illinois Fighting Illini",
+     "Connecticut Huskies"
+    ]
+   },
+   {
+    "slug": "cbb-brown-bryant-2026-12-04",
+    "outcomes": [
+     "Brown Bears",
+     "Bryant Bulldogs"
+    ]
+   },
+   {
+    "slug": "cbb-kanst-seton-2026-12-04",
+    "outcomes": [
+     "Kansas State Wildcats",
+     "Seton Hall Pirates"
+    ]
+   }
+  ],
+  "nfl": [
+   {
+    "slug": "nfl-det-atl-2026-12-06",
+    "outcomes": [
+     "Lions",
+     "Falcons"
+    ]
+   },
+   {
+    "slug": "nfl-jax-chi-2026-12-06",
+    "outcomes": [
+     "Jaguars",
+     "Bears"
+    ]
+   },
+   {
+    "slug": "nfl-cin-cle-2026-12-06",
+    "outcomes": [
+     "Bengals",
+     "Browns"
+    ]
+   }
+  ],
+  "cfb": [
+   {
+    "slug": "cfb-jaxst-librty-2026-12-04",
+    "outcomes": [
+     "Jacksonville State",
+     "Liberty"
+    ]
+   },
+   {
+    "slug": "cfb-sdst-boise-2026-12-04",
+    "outcomes": [
+     "San Diego State",
+     "Boise State"
+    ]
+   },
+   {
+    "slug": "cfb-wake-mia-2026-12-05",
+    "outcomes": [
+     "Wake Forest",
+     "Miami (FL)"
+    ]
+   }
+  ],
+  "nba": [
+   {
+    "slug": "nba-phi-atl-2026-12-04",
+    "outcomes": [
+     "76ers",
+     "Hawks"
+    ]
+   },
+   {
+    "slug": "nba-bos-det-2026-12-05",
+    "outcomes": [
+     "Celtics",
+     "Pistons"
+    ]
+   },
+   {
+    "slug": "nba-mil-mem-2026-12-12",
+    "outcomes": [
+     "Bucks",
+     "Grizzlies"
+    ]
+   }
+  ]
+ },
+ "snapshots": 577,
+ "first": "2026-12-04T20:55:08+00:00",
+ "last": "2026-12-05T06:31:09+00:00",
+ "snap_keys": {
+  "ts": 577,
+  "slot": 577,
+  "state_ts": 577,
+  "n": 577,
+  "rows": 577
+ },
+ "ts_minus_slot": {
+  "median": 8,
+  "p90": 9,
+  "max": 14
+ },
+ "ts_minus_state_ts": {
+  "median": 0,
+  "p90": 0,
+  "min": -2,
+  "max": 1
+ },
+ "slot_gaps": {
+  "60": 576
+ },
+ "rows_per_snapshot_max": 24,
+ "row_lengths": {
+  "10": 4072,
+  "11": 1207
+ },
+ "period_values": {
+  "cbb": {
+   "H2": 1142,
+   "H1": 886,
+   "HT": 318,
+   "VFT": 203,
+   "None": 195,
+   "FT": 111,
+   "End H2": 43,
+   "End H1": 32,
+   "OT": 32,
+   "End OT": 5
+  },
+  "cfb": {
+   "Q2": 283,
+   "Q4": 241,
+   "Q1": 203,
+   "Q3": 197,
+   "End Q2": 102,
+   "None": 79,
+   "End Q4": 75,
+   "End Q3": 19,
+   "End Q1": 18,
+   "VFT": 1
+  },
+  "nhl": {
+   "P1": 169,
+   "P2": 151,
+   "P3": 144,
+   "End P2": 75,
+   "End P1": 65,
+   "None": 52,
+   "VFT": 44,
+   "FT": 21
+  },
+  "nba": {
+   "Q3": 69,
+   "Q4": 66,
+   "Q2": 59,
+   "Q1": 51,
+   "NS": 46,
+   "HT": 33,
+   "VFT": 20,
+   "FT": 12,
+   "End Q1": 9,
+   "End Q3": 5,
+   "End Q4": 2,
+   "End Q2": 1
+  }
+ },
+ "elapsed_classes": {
+  "cbb": {
+   "None": 195,
+   "MM:SS": 2060,
+   "empty": 712
+  },
+  "cfb": {
+   "None": 79,
+   "MM:SS": 924,
+   "empty": 215
+  },
+  "nhl": {
+   "None": 52,
+   "MM:SS": 464,
+   "empty": 205
+  },
+  "nba": {
+   "None": 46,
+   "MM:SS": 245,
+   "empty": 82
+  }
+ },
+ "elapsed_other_examples": {},
+ "live_values": {
+  "None": 372,
+  "True": 4415,
+  "False": 492
+ },
+ "ended_values": {
+  "None": 372,
+  "False": 4415,
+  "True": 492
+ },
+ "state_age_live_s": {
+  "cfb": {
+   "n": 428,
+   "median": 36,
+   "p90": 97,
+   "share_le_120": 1.0
+  },
+  "nhl": {
+   "n": 282,
+   "median": 29,
+   "p90": 96,
+   "share_le_120": 1.0
+  },
+  "cbb": {
+   "n": 151,
+   "median": 24,
+   "p90": 97,
+   "share_le_120": 1.0
+  },
+  "nba": {
+   "n": 140,
+   "median": 22,
+   "p90": 97,
+   "share_le_120": 1.0
+  }
+ },
+ "book_present": {
+  "cbb|True": 2965,
+  "cfb|True": 1218,
+  "nhl|True": 721,
+  "nba|True": 373,
+  "cbb|False": 2
+ },
+ "levels_bids_asks": {
+  "10|10": 3311,
+  "0|10": 564,
+  "10|0": 261,
+  "2|10": 168,
+  "4|10": 99,
+  "6|10": 97,
+  "8|10": 92,
+  "1|10": 76,
+  "3|10": 72,
+  "7|10": 62,
+  "0|4": 62,
+  "9|10": 53
+ },
+ "score_classes": {
+  "None": 372,
+  "A-B": 4907
+ },
+ "clock_direction_within_period": {
+  "cbb": {
+   "down": 977,
+   "up": 301,
+   "same": 741
+  },
+  "cfb": {
+   "same": 354,
+   "down": 465,
+   "up": 85
+  },
+  "nhl": {
+   "down": 293,
+   "same": 125,
+   "up": 34
+  },
+  "nba": {
+   "down": 139,
+   "up": 22,
+   "same": 76
+  }
+ },
+ "games_reaching_last_period_live": {
+  "cbb": 20,
+  "cfb": 5,
+  "nhl": 4,
+  "nba": 2
+ },
+ "games_last5_fresh_state": {
+  "cfb": 4,
+  "nhl": 3,
+  "cbb": 2,
+  "nba": 1
+ },
+ "games_state_eligible_untied": {
+  "cfb": 4,
+  "nhl": 3,
+  "cbb": 2,
+  "nba": 1
+ }
+}

@@ -582,6 +582,19 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   `closed=false` with the same window worked (`screens/2026-12-03-notes-map-review/check_filter.py`).
   - A weekday's new markets numbered about 18,300 (24 hours to 12-03 14:00), 7,600 of them Yes/No. Most of these
     were sports.
+- **Gamma `/markets?slug=<slug>` answers nothing for a closed market** unless `closed=true` is passed (director,
+  2026-12-05, `screens/2026-12-05-notes-e7-build/probe_gamma.py`, 8 finished games). With it, a game's moneyline
+  answers with `conditionId` and `closedTime`, and the CLOB's `/markets/<conditionId>` with the `winner` flags.
+  - US games' results were published (`closedTime`) 15-28 minutes after the game record first saw the game end, and
+    2-3 hours after it for two college basketball games.
+- **The game record** (`lab/gamedata/`, Worker `lab-gamerec`, from 2026-12-04 21:00 UTC; same probes, format only):
+  - one snapshot a minute while games are on: score, period, clock left, live and ended flags, and the best 10 levels
+    of the first outcome's book;
+  - rows carry the state's update time (`state_upd`) only from 2026-12-05 03:10 UTC; earlier states were up to 300 s
+    stale;
+  - after the fix, a live state was 22-36 s old at the median and 96-97 s at the 90th percentile;
+  - college football clocks still jump back at times.
+  - It reaches the repository only through the lead's pushes until `GAMEREC_KEY` is a GitHub secret.
 - **Mac fetcher** (since 2026-11-29, `lab/macfetch.py`): Binance and Bybit public data from Daniel's Mac, which answer it with HTTP 200 (Ukrainian IP). The director adds requests to `lab/macfetch.json`; screens read `lab/macdata/` with `lab/mac.py`.
   - Forward only, every 30 minutes while the Mac is awake, with gaps while it sleeps.
   - Binance options (`eapi`): REQUEST_WEIGHT 400 a minute per IP. `/eapi/v1/mark` (implied vols and greeks) and `/eapi/v1/ticker` (bid, ask, index) each return about 1,600 options; one gzipped hourly snapshot of each was 74 KB on 2026-11-28, so about 3.5 MB a day in git.

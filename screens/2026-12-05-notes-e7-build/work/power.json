@@ -1,0 +1,258 @@
+{
+ "band_1c_mean_96.5": {
+  "q=0.000|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.814,
+   "mean_net_usd": 194.1
+  },
+  "q=0.000|4/day|n=112": {
+   "pass": 0.582,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 388.2
+  },
+  "q=0.000|8/day|n=224": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 776.5
+  },
+  "q=0.000|12/day|n=336": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 1164.2
+  },
+  "q=0.000|16/day|n=448": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 1552.8
+  },
+  "q=0.005|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.618,
+   "mean_net_usd": 165.5
+  },
+  "q=0.005|4/day|n=112": {
+   "pass": 0.335,
+   "pass_classic_t": 0.89,
+   "mean_net_usd": 330.1
+  },
+  "q=0.005|8/day|n=224": {
+   "pass": 0.88,
+   "pass_classic_t": 0.972,
+   "mean_net_usd": 659.9
+  },
+  "q=0.005|12/day|n=336": {
+   "pass": 0.971,
+   "pass_classic_t": 0.998,
+   "mean_net_usd": 988.8
+  },
+  "q=0.005|16/day|n=448": {
+   "pass": 0.998,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 1321.2
+  },
+  "q=0.010|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.46,
+   "mean_net_usd": 135.4
+  },
+  "q=0.010|4/day|n=112": {
+   "pass": 0.189,
+   "pass_classic_t": 0.696,
+   "mean_net_usd": 273.6
+  },
+  "q=0.010|8/day|n=224": {
+   "pass": 0.59,
+   "pass_classic_t": 0.811,
+   "mean_net_usd": 544.2
+  },
+  "q=0.010|12/day|n=336": {
+   "pass": 0.75,
+   "pass_classic_t": 0.942,
+   "mean_net_usd": 815.5
+  },
+  "q=0.010|16/day|n=448": {
+   "pass": 0.915,
+   "pass_classic_t": 0.972,
+   "mean_net_usd": 1086.5
+  },
+  "q=0.015|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.352,
+   "mean_net_usd": 107.5
+  },
+  "q=0.015|4/day|n=112": {
+   "pass": 0.108,
+   "pass_classic_t": 0.505,
+   "mean_net_usd": 216.4
+  },
+  "q=0.015|8/day|n=224": {
+   "pass": 0.333,
+   "pass_classic_t": 0.561,
+   "mean_net_usd": 427.0
+  },
+  "q=0.015|12/day|n=336": {
+   "pass": 0.434,
+   "pass_classic_t": 0.755,
+   "mean_net_usd": 644.1
+  },
+  "q=0.015|16/day|n=448": {
+   "pass": 0.639,
+   "pass_classic_t": 0.815,
+   "mean_net_usd": 856.5
+  },
+  "q=0.020|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.259,
+   "mean_net_usd": 77.7
+  },
+  "q=0.020|4/day|n=112": {
+   "pass": 0.061,
+   "pass_classic_t": 0.345,
+   "mean_net_usd": 157.0
+  },
+  "q=0.020|8/day|n=224": {
+   "pass": 0.17,
+   "pass_classic_t": 0.349,
+   "mean_net_usd": 313.5
+  },
+  "q=0.020|12/day|n=336": {
+   "pass": 0.203,
+   "pass_classic_t": 0.487,
+   "mean_net_usd": 469.7
+  },
+  "q=0.020|16/day|n=448": {
+   "pass": 0.325,
+   "pass_classic_t": 0.532,
+   "mean_net_usd": 626.8
+  }
+ },
+ "flat_97.5": {
+  "q=0.000|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.0,
+   "mean_net_usd": 136.6
+  },
+  "q=0.000|4/day|n=112": {
+   "pass": 0.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 273.2
+  },
+  "q=0.000|8/day|n=224": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 546.4
+  },
+  "q=0.000|12/day|n=336": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 819.5
+  },
+  "q=0.000|16/day|n=448": {
+   "pass": 1.0,
+   "pass_classic_t": 1.0,
+   "mean_net_usd": 1092.7
+  },
+  "q=0.005|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.0,
+   "mean_net_usd": 108.4
+  },
+  "q=0.005|4/day|n=112": {
+   "pass": 0.0,
+   "pass_classic_t": 0.577,
+   "mean_net_usd": 216.3
+  },
+  "q=0.005|8/day|n=224": {
+   "pass": 0.323,
+   "pass_classic_t": 0.893,
+   "mean_net_usd": 429.9
+  },
+  "q=0.005|12/day|n=336": {
+   "pass": 0.759,
+   "pass_classic_t": 0.972,
+   "mean_net_usd": 646.0
+  },
+  "q=0.005|16/day|n=448": {
+   "pass": 0.923,
+   "pass_classic_t": 0.973,
+   "mean_net_usd": 863.5
+  },
+  "q=0.010|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.0,
+   "mean_net_usd": 78.2
+  },
+  "q=0.010|4/day|n=112": {
+   "pass": 0.0,
+   "pass_classic_t": 0.331,
+   "mean_net_usd": 159.7
+  },
+  "q=0.010|8/day|n=224": {
+   "pass": 0.102,
+   "pass_classic_t": 0.611,
+   "mean_net_usd": 315.6
+  },
+  "q=0.010|12/day|n=336": {
+   "pass": 0.344,
+   "pass_classic_t": 0.752,
+   "mean_net_usd": 475.3
+  },
+  "q=0.010|16/day|n=448": {
+   "pass": 0.531,
+   "pass_classic_t": 0.703,
+   "mean_net_usd": 631.1
+  },
+  "q=0.015|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.0,
+   "mean_net_usd": 51.4
+  },
+  "q=0.015|4/day|n=112": {
+   "pass": 0.0,
+   "pass_classic_t": 0.18,
+   "mean_net_usd": 98.8
+  },
+  "q=0.015|8/day|n=224": {
+   "pass": 0.034,
+   "pass_classic_t": 0.345,
+   "mean_net_usd": 200.5
+  },
+  "q=0.015|12/day|n=336": {
+   "pass": 0.121,
+   "pass_classic_t": 0.432,
+   "mean_net_usd": 302.2
+  },
+  "q=0.015|16/day|n=448": {
+   "pass": 0.199,
+   "pass_classic_t": 0.338,
+   "mean_net_usd": 404.6
+  },
+  "q=0.020|2/day|n=56": {
+   "pass": 0.0,
+   "pass_classic_t": 0.0,
+   "mean_net_usd": 21.4
+  },
+  "q=0.020|4/day|n=112": {
+   "pass": 0.0,
+   "pass_classic_t": 0.106,
+   "mean_net_usd": 43.6
+  },
+  "q=0.020|8/day|n=224": {
+   "pass": 0.011,
+   "pass_classic_t": 0.169,
+   "mean_net_usd": 83.9
+  },
+  "q=0.020|12/day|n=336": {
+   "pass": 0.038,
+   "pass_classic_t": 0.197,
+   "mean_net_usd": 130.9
+  },
+  "q=0.020|16/day|n=448": {
+   "pass": 0.054,
+   "pass_classic_t": 0.113,
+   "mean_net_usd": 171.3
+  }
+ },
+ "break_even_loss_rate_at_97.5c": 0.02378,
+ "money_bar_usd_28d": 186.67
+}
