@@ -6,7 +6,9 @@
  },
  "last_digest_day": "2026-12-05",
  "requests": {
-  "director": [],
+  "director": [
+   "Lead directive 5 (reports/lead-20261205.md): build E7 'late-game leader' from the game record in lab/gamedata/ and register it as soon as the spacing allows, by 2026-12-13. E6 registers first, as planned."
+  ],
   "observer": []
  },
  "director_fails": 0,
