@@ -519,6 +519,30 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Limits:** the 578 most active of the 2,600 sampled wallets exceeded the request cap and are not in the return tables (in dollars they kept earning more often: 69% against 53%); one 120-day window; wallets treated as independent, with at least one family of five lookalikes among the 132.
   - **Lesson: a wallet study needs the luck arithmetic.** 45% against 23% reads like skill. Set against the 94 wallets that luck alone puts above the bar twice, the excess is 38 wallets of 754.
 
+- **Dev screen, family S, 2026-12-05 (strategy 47): Kalshi political favourites two weeks before the expected end.
+  FAIL on all four gates (luck t 0.12, stress −2.14% a month, money +0.45%, one_bet −0.32%). The favourites won about
+  what their ask said.**
+  - Director, screen S = 31 (bar t ≥ 2.63; `screens/2026-12-05-kalshi-politics-horizon/`; frozen 04:45 UTC, no
+    `--fix`, verdict 06:01 UTC). New family S (long-horizon compression), after Le (2026)'s slope of 1.31 and the
+    earners review's politics wallets; check A (item 11) had looked only 1-7 days out, on Polymarket.
+  - **The rule:** per event, at the first full hour ≥ max(open + 24 h, expected expiration − 14 days) and ≤ expiration
+    − 7 days, the side whose ask is 60-85¢ in a market with a two-sided quote 5¢ wide or less (narrowest spread first),
+    10 contracts at the next hour's ask if at most 1¢ worse, Kalshi's taker fee, held to settlement, $80 bank.
+  - **Result:** 1,950 events (expected expirations 2025-01..2026-11), 343 qualified, 314 filled, 253 taken under the
+    bank. They won 77.0% at a 75.3¢ mean fill: +0.44% a dollar, +$0.36 a month on $80; stress −2.1% a dollar. At the
+    midpoint with no fee +3.8% a dollar (t 1.06); the long-shot side at its ask −19.6% (t −2.19).
+  - **Lessons:**
+    - **No compression at two weeks on Kalshi.** Favourites won 2.9¢ more than the midpoint (t 1.06), and the
+      half-spread plus fee cost 2.6¢ a contract. With check A, the lab has now looked at 1, 3, 7 and 14 days before
+      the end on two venues and never found cheap political favourites at a price that can be traded.
+    - **Kalshi's political books two weeks out are mostly wide:** 53% of the 7,212 candidate markets had no
+      two-sided quote 5¢ wide or less, and 12% had no quote change in 7 days; the books that qualified were active
+      (the standing quote a median 0 hours old).
+    - **Ops:** listing all 5,397 Politics and Elections series on both routes took about 45 minutes at 4 requests a
+      second (about 2 series a second; 45,671 settled markets); hourly candles for 7,212 markets, one request each,
+      about 30 minutes, none refused by both routes. Runs that stop themselves after 8 minutes and resume from
+      per-series and per-event files fit inside a 10-minute shell call.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.

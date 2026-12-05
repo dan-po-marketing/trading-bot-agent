@@ -1,0 +1,372 @@
+{
+ "metrics": {
+  "units": 253,
+  "t": 0.12082413570502414,
+  "pct_month": 0.45304062938289247,
+  "stress_pct_month": -2.1435385255960764,
+  "pct_month_without_best": -0.31643473877980016,
+  "missing_share": 0.0,
+  "usd_month": 0.362432503506314,
+  "bank_usd": 80.0
+ },
+ "t_defined": true,
+ "months": 23.42505133470226,
+ "universe": {
+  "markets_listed": 45671,
+  "kept_markets": 7859,
+  "expiry_outside_window": 26249,
+  "no_decision_hour": 11563,
+  "events": 1950,
+  "candidate_markets": 7212
+ },
+ "choice": {
+  "market_outside_band": 1941,
+  "event_no_qualifying_market": 1607,
+  "market_not_two_sided_or_wide": 3834,
+  "event_qualifying": 343,
+  "event_filled": 314,
+  "payout_result": 313,
+  "market_no_quote_in_7_days": 854,
+  "event_fill_price_moved": 29,
+  "payout_value": 1
+ },
+ "markets_refused_by_both_routes": 0,
+ "filled_before_bank": 314,
+ "skipped_by_bank": 61,
+ "peak_at_work_usd": 79.93,
+ "primary": {
+  "units": 253,
+  "total_usd": 8.49,
+  "per_usd": 0.0043785230607372135,
+  "cost_usd": 1939.01,
+  "t": 0.12082413570502414,
+  "t_by_event": 0.13116597981153297,
+  "t_by_series": 0.12997775442480175,
+  "t_by_week": 0.12082413570502414,
+  "series": 184,
+  "weeks": 69,
+  "pct_month": 0.45304062938289247,
+  "usd_month": 0.362432503506314,
+  "pct_month_without_best": -0.31643473877980016,
+  "best": {
+   "event": [
+    "KXSECSTATEIN-26",
+    3.93
+   ],
+   "series": [
+    "KXPANAMAWEEKLY",
+    13.25
+   ],
+   "week": [
+    "2026-W27",
+    14.42
+   ]
+  },
+  "mean_usd": 0.033557312252964676,
+  "sd_usd": 4.069361030932901
+ },
+ "stress": {
+  "units": 253,
+  "total_usd": -40.17,
+  "per_usd": -0.020716757520590445,
+  "cost_usd": 1939.01,
+  "t": -0.6205699203173369,
+  "t_by_event": -0.6205699203173369,
+  "t_by_series": -0.6149596604615468,
+  "t_by_week": -0.5687198501724811,
+  "series": 184,
+  "weeks": 69,
+  "pct_month": -2.1435385255960764,
+  "usd_month": -1.714830820476861,
+  "pct_month_without_best": -2.8201645774894843,
+  "best": {
+   "event": [
+    "KXSECSTATEIN-26",
+    3.73
+   ],
+   "series": [
+    "KXPANAMAWEEKLY",
+    12.1
+   ],
+   "week": [
+    "2026-W42",
+    12.68
+   ]
+  },
+  "mean_usd": -0.15877470355731252,
+  "sd_usd": 4.069591805199245
+ },
+ "info_midpoint_no_fee": {
+  "units": 253,
+  "total_usd": 74.35,
+  "per_usd": 0.03834430972506592,
+  "cost_usd": 1939.01,
+  "t": 1.0603835373424753,
+  "t_by_event": 1.147613227484687,
+  "t_by_series": 1.1355484129234694,
+  "t_by_week": 1.0603835373424753,
+  "series": 184,
+  "weeks": 69,
+  "pct_month": 3.967440611851335,
+  "usd_month": 3.173952489481068,
+  "pct_month_without_best": 3.0682963709677447,
+  "best": {
+   "event": [
+    "KXPANAMAWEEKLY-26SEP20",
+    4.8
+   ],
+   "series": [
+    "KXPANAMAWEEKLY",
+    16.6
+   ],
+   "week": [
+    "2026-W27",
+    16.85
+   ]
+  },
+  "mean_usd": 0.29387351778656146,
+  "sd_usd": 4.073100883766028
+ },
+ "info_mirror_placebo": {
+  "units": 253,
+  "total_usd": -142.33,
+  "per_usd": -0.19636328518411253,
+  "cost_usd": 724.83,
+  "t": -2.191057976645591,
+  "t_by_event": -2.191057976645591,
+  "t_by_series": -2.1661610486650176,
+  "t_by_week": -2.02247155142658,
+  "series": 184,
+  "weeks": 69,
+  "pct_month": -7.594967347475465,
+  "usd_month": -6.075973877980372,
+  "pct_month_without_best": -8.771592303646573,
+  "best": {
+   "event": [
+    "KXTRUMPGOLFD-26NOV13",
+    8.3
+   ],
+   "series": [
+    "KXTRUMPGOLFD",
+    8.3
+   ],
+   "week": [
+    "2025-W04",
+    22.05
+   ]
+  },
+  "mean_usd": -0.562569169960475,
+  "sd_usd": 4.083967895319223
+ },
+ "info_all_filled_without_bank": {
+  "units": 314,
+  "total_usd": -33.55,
+  "per_usd": -0.013973053455779733,
+  "cost_usd": 2401.05,
+  "t": -0.4551485599935227,
+  "t_by_event": -0.45464151005191955,
+  "t_by_series": -0.4551485599935227,
+  "t_by_week": -0.4243975531013433,
+  "series": 223,
+  "weeks": 72,
+  "pct_month": -1.7902842303646531,
+  "usd_month": -1.4322273842917224,
+  "pct_month_without_best": -3.2049022615708243,
+  "best": {
+   "event": [
+    "KXSECSTATEIN-26",
+    3.93
+   ],
+   "series": [
+    "KXHORMUZWEEKLY",
+    15.44
+   ],
+   "week": [
+    "2025-W49",
+    26.51
+   ]
+  },
+  "mean_usd": -0.1068471337579616,
+  "sd_usd": 4.164459232433664
+ },
+ "wins": 0.7697628458498024,
+ "mean_fill": 0.7534387351778659,
+ "win_minus_ask_cents": 1.632411067193651,
+ "by_side": {
+  "no": {
+   "n": 175,
+   "pnl": 45.03,
+   "per_usd": 0.0333,
+   "win_minus_ask_cents": 3.84
+  },
+  "yes": {
+   "n": 78,
+   "pnl": -36.54,
+   "per_usd": -0.0623,
+   "win_minus_ask_cents": -3.32
+  }
+ },
+ "by_half_year_of_T": {
+  "2024H2": {
+   "n": 2,
+   "pnl": -4.3,
+   "per_usd": -0.3007,
+   "win_minus_ask_cents": -20.0
+  },
+  "2025H1": {
+   "n": 31,
+   "pnl": -22.16,
+   "per_usd": -0.0915,
+   "win_minus_ask_cents": -5.9
+  },
+  "2025H2": {
+   "n": 46,
+   "pnl": 76.29,
+   "per_usd": 0.2157,
+   "win_minus_ask_cents": 17.85
+  },
+  "2026H1": {
+   "n": 77,
+   "pnl": 2.91,
+   "per_usd": 0.005,
+   "win_minus_ask_cents": 1.7
+  },
+  "2026H2": {
+   "n": 97,
+   "pnl": -44.25,
+   "per_usd": -0.0597,
+   "win_minus_ask_cents": -3.26
+  }
+ },
+ "by_category": {
+  "Elections": {
+   "n": 90,
+   "pnl": -64.66,
+   "per_usd": -0.0944,
+   "win_minus_ask_cents": -5.86
+  },
+  "Politics": {
+   "n": 163,
+   "pnl": 73.15,
+   "per_usd": 0.0583,
+   "win_minus_ask_cents": 5.77
+  }
+ },
+ "by_fill_band": {
+  "0.60-0.70": {
+   "n": 63,
+   "pnl": -45.37,
+   "per_usd": -0.1092,
+   "win_minus_ask_cents": -5.59
+  },
+  "0.70-0.80": {
+   "n": 90,
+   "pnl": 26.39,
+   "per_usd": 0.0386,
+   "win_minus_ask_cents": 4.31
+  },
+  "0.80+": {
+   "n": 100,
+   "pnl": 27.47,
+   "per_usd": 0.0327,
+   "win_minus_ask_cents": 3.77
+  }
+ },
+ "by_december_decision": {
+  "december": {
+   "n": 9,
+   "pnl": 13.6,
+   "per_usd": 0.2048,
+   "win_minus_ask_cents": 16.33
+  },
+  "other": {
+   "n": 244,
+   "pnl": -5.11,
+   "per_usd": -0.0027,
+   "win_minus_ask_cents": 1.09
+  }
+ },
+ "all_filled_by_fill_band": {
+  "0.60-0.70": {
+   "n": 82,
+   "pnl": -71.68,
+   "per_usd": -0.1323,
+   "win_minus_ask_cents": -7.12
+  },
+  "0.70-0.80": {
+   "n": 115,
+   "pnl": 22.18,
+   "per_usd": 0.0253,
+   "win_minus_ask_cents": 3.3
+  },
+  "0.80+": {
+   "n": 117,
+   "pnl": 15.95,
+   "per_usd": 0.0162,
+   "win_minus_ask_cents": 2.39
+  }
+ },
+ "quote_age_h": {
+  "median": 0.0,
+  "share_over_24h": 0.01749271137026239
+ },
+ "supply_filled_by_month": {
+  "2024-12": 2,
+  "2025-01": 9,
+  "2025-02": 7,
+  "2025-03": 7,
+  "2025-04": 2,
+  "2025-05": 2,
+  "2025-06": 4,
+  "2025-07": 3,
+  "2025-08": 8,
+  "2025-09": 9,
+  "2025-10": 21,
+  "2025-11": 9,
+  "2025-12": 7,
+  "2026-01": 8,
+  "2026-02": 24,
+  "2026-03": 13,
+  "2026-04": 18,
+  "2026-05": 21,
+  "2026-06": 21,
+  "2026-07": 23,
+  "2026-08": 25,
+  "2026-09": 28,
+  "2026-10": 35,
+  "2026-11": 8
+ },
+ "taken_by_month": {
+  "2024-12": 2,
+  "2025-01": 9,
+  "2025-02": 7,
+  "2025-03": 7,
+  "2025-04": 2,
+  "2025-05": 2,
+  "2025-06": 4,
+  "2025-07": 3,
+  "2025-08": 8,
+  "2025-09": 8,
+  "2025-10": 11,
+  "2025-11": 9,
+  "2025-12": 7,
+  "2026-01": 7,
+  "2026-02": 12,
+  "2026-03": 11,
+  "2026-04": 13,
+  "2026-05": 17,
+  "2026-06": 17,
+  "2026-07": 20,
+  "2026-08": 25,
+  "2026-09": 22,
+  "2026-10": 22,
+  "2026-11": 8
+ },
+ "forward_power": {
+  "mean_stress_usd": -0.15877470355731252,
+  "sd_stress_usd": 4.069591805199245,
+  "units_needed_bar_2": null,
+  "units_needed_bar_2_63": null
+ },
+ "capacity": "not measured: hourly candles carry no sizes; each position is 10 contracts"
+}

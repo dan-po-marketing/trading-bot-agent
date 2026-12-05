@@ -4,14 +4,14 @@
  "handled": {
   "E1:flag:falsified": "2026-11-26T00:45:12Z"
  },
- "last_digest_day": "2026-12-04",
+ "last_digest_day": "2026-12-05",
  "requests": {
   "director": [],
   "observer": []
  },
  "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-05T02:18:24Z",
+ "screen_next_after": "2026-12-05T10:05:05Z",
  "director_backoff_until": "2026-12-04T20:41:43Z",
  "observer_fails": 0,
  "spend_marks": {}
