@@ -5,7 +5,7 @@ A Cloudflare Worker that records, once a minute, the live state and the order bo
 - **Worker:** `lab-gamerec`, https://lab-gamerec.daniel-polozhy.workers.dev, one cron `* * * * *` (the account's fifth and last free cron trigger; `lab-bookrec` uses four).
 - **Database:** D1 `lab-gamerec` (`adfab993-06d6-461d-958e-614296e4fa40`), its own. Schema in `schema.sql`.
 - **Leagues:** NBA, NHL, NFL, college football, college basketball (Gamma tags in `src/index.js`, `LEAGUES`). One moneyline market per game.
-- **What a minute does:** reads one page of 20 games of one league (rotation of 12 pages, so each page is re-read every 12 minutes); for every game from 5 minutes before its start until it is over, reads Gamma's `score`, `period`, `elapsed`, `live`, `ended` (stored as Gamma wrote them) and the best 10 bids and asks of the first outcome's token. One row in `snaps` per minute. Details and limits are in the header of `src/index.js`.
+- **What a minute does:** reads one page of 20 games of one league (rotation of 16 pages, so each page is re-read every 16 minutes); for every game from 5 minutes before its start until it is over, reads Gamma's `score`, `period`, `elapsed`, `live`, `ended` (stored as Gamma wrote them) and the best 10 bids and asks of the first outcome's token. One row in `snaps` per minute. Details and limits are in the header of `src/index.js`.
 - **Kept:** 45 days.
 
 ## Reading it

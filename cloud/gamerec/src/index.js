@@ -29,7 +29,9 @@ const SLUG_CHUNK = 20;
 // closed=false, so the earliest unresolved games come first. College basketball has the most games: 5 pages.
 const LEAGUES = { nba: 745, nhl: 899, nfl: 450, cfb: 100351, cbb: 102114 };
 const ROTATION = [["nba", 0], ["cbb", 0], ["nhl", 0], ["cbb", 20], ["nfl", 0], ["cbb", 40], ["cfb", 0], ["cbb", 60],
-  ["nba", 20], ["cbb", 80], ["nhl", 20], ["nfl", 20]];
+  ["nba", 20], ["cbb", 80], ["nhl", 20], ["cbb", 100], ["nfl", 20], ["cbb", 120], ["cfb", 20], ["cbb", 140]];
+// 16 pages: each is re-read every 16 minutes. Markets stay unclosed for hours after a game, so on a Saturday the
+// first 100 college basketball markets by start time were all started games (2026-12-05); hence pages to 160.
 
 const RETRIES = 2;
 const BACKOFF_MS = [1500];
