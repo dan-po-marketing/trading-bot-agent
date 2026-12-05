@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T00:14:43Z",
+ "updated": "2026-12-05T00:58:31Z",
  "sets": {
   "pm-updown": {
-   "cursor": 1796429423,
-   "cursor_iso": "2026-12-05T00:10:23Z",
-   "last_pull": "2026-12-05T00:14:43Z",
-   "snapshots_written": 23,
-   "snapshots_total": 929,
+   "cursor": 1796432123,
+   "cursor_iso": "2026-12-05T00:55:23Z",
+   "last_pull": "2026-12-05T00:58:31Z",
+   "snapshots_written": 8,
+   "snapshots_total": 937,
    "caught_up": true,
    "kind": "full",
    "step_s": 300,
@@ -16,11 +16,11 @@
    "last_error": null
   },
   "pm-stock-hit": {
-   "cursor": 1796429502,
-   "cursor_iso": "2026-12-05T00:11:42Z",
-   "last_pull": "2026-12-05T00:14:43Z",
-   "snapshots_written": 27,
-   "snapshots_total": 296,
+   "cursor": 1796432202,
+   "cursor_iso": "2026-12-05T00:56:42Z",
+   "last_pull": "2026-12-05T00:58:31Z",
+   "snapshots_written": 9,
+   "snapshots_total": 305,
    "caught_up": true,
    "kind": "rotating",
    "step_s": 1800,
