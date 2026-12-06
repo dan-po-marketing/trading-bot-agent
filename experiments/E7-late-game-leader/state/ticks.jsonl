@@ -11,3 +11,4 @@
 {"at": "2026-12-06T19:00:24Z", "snapshots": 122, "signals_new": 1, "fills_new": 1, "results_new": 0, "processed_through": "2026-12-06T18:54:08Z", "record_through": "2026-12-06T18:56:09Z"}
 {"at": "2026-12-06T22:02:20Z", "snapshots": 180, "signals_new": 14, "fills_new": 9, "results_new": 6, "processed_through": "2026-12-06T21:54:08Z", "record_through": "2026-12-06T21:56:08Z"}
 {"at": "2026-12-06T22:08:51Z", "snapshots": 0, "signals_new": 0, "fills_new": 0, "results_new": 0, "processed_through": "2026-12-06T21:54:08Z", "record_through": "2026-12-06T21:56:08Z"}
+{"at": "2026-12-06T23:25:51Z", "snapshots": 0, "signals_new": 0, "fills_new": 0, "results_new": 3, "processed_through": "2026-12-06T21:54:08Z", "record_through": "2026-12-06T21:56:08Z"}
