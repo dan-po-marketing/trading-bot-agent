@@ -152,25 +152,25 @@
   },
   "E4": {
    "fails_in_row": 0,
-   "ok_ticks": 33,
+   "ok_ticks": 34,
    "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7",
-   "last_tick": "2026-12-06T21:59:47Z",
+   "last_tick": "2026-12-06T22:07:19Z",
    "metrics": {
     "headline": "-1.32% \u0437\u0430 3/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 11, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 34",
     "day": 3,
     "days": 180,
     "units": 0,
-    "net_pct": -0.013162025491000002,
-    "monthly_pct": -0.11899821566078132,
+    "net_pct": -0.013197564710999999,
+    "monthly_pct": -0.11910475106135614,
     "control_net_pct": 0.0,
     "t": null,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.014037286891000002,
-    "net_wo_best_pct": -0.014135636541000002,
+    "net_stress_pct": -0.014072826111000001,
+    "net_wo_best_pct": -0.014171175760999999,
     "best_event": "1501044",
     "mean_per_usd": null,
     "pnl_by_side": {
-     "no": -14.14,
+     "no": -14.17,
      "yes": 0.97
     },
     "positions": 11,
@@ -204,33 +204,29 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 20616,
-    "yes_no_new": 7410,
-    "excluded_sports": 6245,
+    "listed": 20267,
+    "yes_no_new": 7362,
+    "excluded_sports": 6197,
     "excluded_asset_price": 210,
     "excluded_weather": 884,
     "excluded_life": 68,
-    "events_eligible": 1,
-    "s1_books": 3,
-    "forecast_no_edge": 1,
-    "forecasts": 1,
-    "bought": 0,
-    "llm_cost_usd": 0.2213
+    "events_eligible": 0,
+    "forecasts": 0
    },
    "error": ""
   },
   "E5": {
    "fails_in_row": 0,
-   "ok_ticks": 27,
+   "ok_ticks": 28,
    "exp_sha": "7a55feafbca7068043f332f1dba4d8462f28ef4f1b406d641e1e5201f1c23023",
-   "last_tick": "2026-12-06T22:02:20Z",
+   "last_tick": "2026-12-06T22:08:51Z",
    "metrics": {
     "headline": "-0.02% (-0 $) \u0437\u0430 2/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 2, \u0440\u0435\u0448\u0435\u043d\u043e 0; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 19",
     "day": 2,
     "days": 30,
     "units": 0,
     "net_pct": -0.00017558987500000068,
-    "monthly_pct": -0.0022928040701984433,
+    "monthly_pct": -0.0022875928853148824,
     "bank_usd": 400,
     "stake_usd": 5,
     "net_usd": -0.07,
@@ -278,27 +274,24 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 20520,
-    "yes_no_new": 7412,
-    "excluded_sports": 6247,
+    "listed": 20297,
+    "yes_no_new": 7400,
+    "excluded_sports": 6235,
     "excluded_asset_price": 210,
     "excluded_weather": 884,
     "excluded_life": 3,
-    "events_eligible": 9,
-    "s1_books": 68,
+    "events_eligible": 8,
+    "s1_books": 57,
     "events_no_book": 8,
-    "forecast_no_edge": 1,
-    "forecasts": 1,
-    "bought": 0,
-    "llm_cost_usd": 0.1619
+    "forecasts": 0
    },
    "error": ""
   },
   "E6": {
    "fails_in_row": 0,
-   "ok_ticks": 16,
+   "ok_ticks": 17,
    "exp_sha": "b7df2d3705e1cac63323d041e8e46c6b2f78bf6c560346e936c519504b78c306",
-   "last_tick": "2026-12-06T22:02:20Z",
+   "last_tick": "2026-12-06T22:08:51Z",
    "metrics": {
     "headline": "\u0441\u0442\u0430\u0440\u0442 2026-12-05; \u0440\u0430\u0437\u043e\u0431\u0440\u0430\u043d\u043e \u0434\u043d\u0435\u0439 0, \u0441\u0442\u0430\u0432\u043e\u043a \u043f\u043e\u043a\u0430 \u043d\u0435\u0442",
     "day": 1,
@@ -346,15 +339,15 @@
    },
    "step": {
     "days_waiting_record": 1,
-    "record_through": "2026-12-06T21:55:24Z"
+    "record_through": "2026-12-06T22:05:23Z"
    },
    "error": ""
   },
   "E7": {
    "fails_in_row": 0,
-   "ok_ticks": 12,
+   "ok_ticks": 13,
    "exp_sha": "843b3426b79fda6e43d3928ab95d31b3069fc548eda7d8c370a786115b7285db",
-   "last_tick": "2026-12-06T22:02:24Z",
+   "last_tick": "2026-12-06T22:08:53Z",
    "metrics": {
     "headline": "+11.28% (+113 $) \u0437\u0430 0/29 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 33, \u043f\u0440\u043e\u0438\u0433\u0440\u0430\u043d\u043e 0",
     "day": 0,
@@ -438,15 +431,15 @@
     "flags": []
    },
    "step": {
-    "snapshots": 180,
-    "signals_new": 14,
-    "fills_new": 9,
-    "results_new": 6,
+    "snapshots": 0,
+    "signals_new": 0,
+    "fills_new": 0,
+    "results_new": 0,
     "processed_through": "2026-12-06T21:54:08Z",
     "record_through": "2026-12-06T21:56:08Z"
    },
    "error": ""
   }
  },
- "last_tick": "2026-12-06T22:02:24Z"
+ "last_tick": "2026-12-06T22:08:53Z"
 }
