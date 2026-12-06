@@ -20,3 +20,4 @@
 {"key": "7217890", "payout": 1.0, "published_ts": 1796536588, "published_from": "gamma_closedTime", "cid": "0x8ba24e45d0410f72f6d0cd05cd074ac0b1e56599143d441d1d1fb15bc3609fef", "gamma_price": 1.0, "at": "2026-12-06T07:01:28Z"}
 {"key": "7218130", "payout": 1.0, "published_ts": 1796537529, "published_from": "gamma_closedTime", "cid": "0x4428c06dc0688dc7be5c1f866390c483db1f6f8e1ac033f1c18ade74d119e16f", "gamma_price": 1.0, "at": "2026-12-06T07:01:28Z"}
 {"key": "7465804", "payout": 1.0, "published_ts": 1796539261, "published_from": "gamma_closedTime", "cid": "0x26a5cda9b600f002a18e3da5a3e75f4a9a2bee779f5a1176f7778d5cc44903b9", "gamma_price": 1.0, "at": "2026-12-06T07:01:28Z"}
+{"key": "7218086", "payout": 1.0, "published_ts": 1796548158, "published_from": "gamma_closedTime", "cid": "0x7ceff346f0613a5ec209d716b1544fe66f4089d7ab43c5bd67f9a28feea5fd16", "gamma_price": 1.0, "at": "2026-12-06T10:00:36Z"}
