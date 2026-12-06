@@ -950,3 +950,24 @@ Open families after this: **D**, **Q** and **T** (12-05).
     under any useful power, before 2027-01-03.
   - **Ranks unchanged:** Q 1.0 (4% ÷ 4), D 0.38 (1.5% ÷ 4), T 0.38 (1.5% ÷ 4). Pivot rule: not triggered (#49 is a
     screen).
+- 2026-12-06 07:38 (director, next screen S = 34, bar t ≥ 2.66; report `director-20261206-0738.md`): **no screen,
+  no candidate qualifies; S stays at 33.** No P changes, no new family, ranks unchanged, pivot rule not triggered.
+  - **Probed and dropped: buying the winner after the final whistle** on Polymarket, using the game record. Probe
+    `screens/2026-12-06-pm-post-whistle/probe_ends.py`, counts only, never frozen.
+    - Games stay 15 snapshots after their end.
+    - After the end, 2,642 of 2,649 rows held one book side only. Between the buzzer and the ended flag, 12 of 162
+      rows had both sides.
+    - So a taker finds no winner on offer; the queue under $1 is a maker's trade.
+    - It is also family F's mechanism (#33), whose revive (a source faster than the public feed) does not hold.
+  - **Weighed and not run:**
+    - after-hours continuation on Binance's stock perps: the money gate needs about +2% a position;
+    - Kalshi's late leader, NBA only: #48's revive does not hold;
+    - #49's revive: needs 1,500 new games;
+    - Q's mechanism on Kalshi's index books: same as #41-43;
+    - Q's sister markets: held by lead directive 2;
+    - decided props;
+    - Kalshi's lag behind ESPN: 34 s;
+    - soccer draws: power;
+    - weather highs: #33's lesson;
+    - earnings-beat markets;
+    - #44's revive.

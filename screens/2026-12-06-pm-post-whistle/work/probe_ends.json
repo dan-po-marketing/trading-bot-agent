@@ -1,0 +1,88 @@
+{
+ "end_state_rows_before_ended_by_book_side": {
+  "asks_only": 107,
+  "bids_only": 43,
+  "both": 12
+ },
+ "games_by_number_of_end_state_rows_before_ended": {
+  "0": 106,
+  "1": 33,
+  "2": 14,
+  "3": 9,
+  "4": 8,
+  "5": 3,
+  "7": 1,
+  "8": 1,
+  "12": 1
+ },
+ "post_end_rows_by_book_side": {
+  "asks_only": 1737,
+  "bids_only": 905,
+  "both": 4,
+  "empty": 1,
+  "no_book": 2
+ },
+ "first_two_post_end_rows_by_book_side": {
+  "asks_only": 232,
+  "bids_only": 120
+ },
+ "ended_rows_level_counts_median": {
+  "bid_levels": 0,
+  "ask_levels": 10
+ },
+ "ended_rows_level_counts_p90": {
+  "bid_levels": 10,
+  "ask_levels": 10
+ },
+ "snapshots": 1419,
+ "first": "2026-12-04T20:55:08+00:00",
+ "last": "2026-12-06T06:56:08+00:00",
+ "games_known": 454,
+ "games_with_rows": {
+  "cbb": 140,
+  "cfb": 18,
+  "nhl": 16,
+  "nba": 5
+ },
+ "games_ended": {
+  "cbb": 139,
+  "cfb": 17,
+  "nhl": 16,
+  "nba": 4
+ },
+ "games_ended_by_utc_day": {
+  "2026-12-04": 1,
+  "2026-12-05": 121,
+  "2026-12-06": 54
+ },
+ "period_at_first_ended_row": {
+  "FT": 159,
+  "Q4": 11,
+  "End Q4": 4,
+  "OT": 2
+ },
+ "ended_games_with_no_row_after": 0,
+ "ended_games_whose_ended_flag_went_back_to_false": 4,
+ "rows_after_end": {
+  "median": 15.0,
+  "p10": 15,
+  "p90": 15,
+  "max": 16
+ },
+ "minutes_from_end_to_last_row": {
+  "median": 15.0,
+  "p10": 15.0,
+  "p90": 15.016666666666667,
+  "max": 16.0
+ },
+ "rows_after_end_with_two_sided_book": {
+  "median": 0.0,
+  "games_with_at_least_2": 1
+ },
+ "rows_after_end_by_league_median": {
+  "cbb": 15,
+  "cfb": 15,
+  "nhl": 15.0,
+  "nba": 15.0
+ }
+}

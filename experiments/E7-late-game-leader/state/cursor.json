@@ -1,17 +1,17 @@
 {
  "stage": "2026-12-05T23:32:37Z",
- "ts": 1796529248,
- "T": 1796529248,
+ "ts": 1796540048,
+ "T": 1796540048,
  "counts": {
-  "eligible_rows": 609,
-  "eligible_no_ask": 190,
-  "snapshots": 262,
-  "signals": 49,
-  "status_fill": 21,
-  "status_no_ask_at_limit": 3,
-  "cash_checks_with_reads": 27,
-  "status_cap": 25
+  "eligible_rows": 709,
+  "eligible_no_ask": 245,
+  "snapshots": 442,
+  "signals": 53,
+  "status_fill": 23,
+  "status_no_ask_at_limit": 4,
+  "cash_checks_with_reads": 28,
+  "status_cap": 26
  },
- "record_last_ts": 1796529368,
- "at": "2026-12-06T04:22:59Z"
+ "record_last_ts": 1796540168,
+ "at": "2026-12-06T07:01:28Z"
 }

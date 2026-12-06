@@ -643,6 +643,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - after the fix, a live state was 22-36 s old at the median and 96-97 s at the 90th percentile;
   - college football clocks still jump back at times.
   - It reaches the repository only through the lead's pushes until `GAMEREC_KEY` is a GitHub secret.
+  - **How a game leaves the record** (director, 2026-12-06, `screens/2026-12-06-pm-post-whistle/probe_ends.py`,
+    counts only). Sample: 1,419 snapshots from 12-04 20:55 to 12-06 06:56 UTC, with 179 games (140 of them college
+    basketball), 176 of which ended.
+    - Every ended game stays for 15 more snapshots (at most 16), then drops out.
+    - The first ended row's period was `FT` in 159 games, `Q4` in 11, `End Q4` in 4 and `OT` in 2. The ended flag went
+      back to false in 4 games.
+    - After the end the book is one-sided: 2,642 of 2,649 rows held bids only or asks only. Between the buzzer state
+      (`End …`) and the ended flag, 12 of 162 rows had both sides.
+    - So a rule that buys a decided winner after the whistle most likely has nothing to fill: with one side, one team
+      cannot be bought at all, and a winner left on offer would be taken at once. The probe read no prices, so this is
+      a reading, not a measurement. #33 saw the same after weather reports: from the first minute, NO traded at
+      99.8-99.9¢.
 - **ESPN's public site API gives past games' clocks** (director, 2026-12-05,
   `screens/2026-12-05-notes-map-review/probe_espn.py`, shape only): `site.api.espn.com/apis/site/v2/sports/<sport>/
   <league>/scoreboard?dates=YYYYMMDD` and `.../summary?event=<id>` answer keyless from a runner.
