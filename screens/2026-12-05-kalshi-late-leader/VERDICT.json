@@ -1,0 +1,119 @@
+{
+ "folder": "2026-12-05-kalshi-late-leader",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 837,
+  "mismatch_share": 0.0016,
+  "align_bad": 0,
+  "espn_failed_share": 0.0,
+  "candles_failed_share": 0.0,
+  "t": -1.6616,
+  "stress_pct_month": -78.7342,
+  "pct_month": -39.0574,
+  "pct_month_without_best": -45.5563
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "game",
+  "runs": [
+   "screen.py list",
+   "screen.py espn",
+   "screen.py candles",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 100
+   },
+   {
+    "metric": "mismatch_share",
+    "op": ">",
+    "value": 0.03
+   },
+   {
+    "metric": "align_bad",
+    "op": ">=",
+    "value": 1
+   },
+   {
+    "metric": "espn_failed_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "candles_failed_share",
+    "op": ">",
+    "value": 0.05
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.64
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "ade685bbe0363de8fb2f798966134f9067036c81e3cd1e31f67078248c4f2d10",
+ "gates_sha256": "00b25a847c4acb0f063d4721e38706799cb37128726b25ea9cdc6ca43c2daab1",
+ "results_sha256": "140eb0d2b9251cb0588ed26f8616b7e45a81146ceb72cfd09294289db4fd4ab9",
+ "results_run": {
+  "at": "2026-12-06T00:37:05Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py list",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py espn",
+   "ok_runs": 8
+  },
+  {
+   "command": "screen.py candles",
+   "ok_runs": 2
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 32,
+ "bar_t": 2.6328,
+ "frozen_at": "2026-12-05T17:57:10Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-05-kalshi-late-leader ade685bbe036",
+ "at": "2026-12-06T00:40:59Z"
+}

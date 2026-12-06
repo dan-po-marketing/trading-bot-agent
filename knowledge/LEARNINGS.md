@@ -543,6 +543,28 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       about 30 minutes, none refused by both routes. Runs that stop themselves after 8 minutes and resume from
       per-series and per-event files fit inside a 10-minute shell call.
 
+- **Dev screen, family T, 2026-12-05/06 (strategy 48): the late-game leader on Kalshi, bought at 95-98.5¢ in the last
+  five minutes. FAIL on all four gates (luck t −1.66, stress −78.73% a month, money −39.06%, one_bet −45.56%). A buyer
+  two minutes behind the score paid about a fair price.**
+  - Director, screen S = 32 (bar t ≥ 2.64; `screens/2026-12-05-kalshi-late-leader/`; frozen 12-05 17:57 UTC, one
+    `--fix` for markets that closed before their game, verdict 12-06 00:40 UTC; downloads split over two director
+    runs).
+  - **The rule:** at each whole minute, the game state from ESPN plays stamped at least 120 s earlier; in the final
+    regulation period or overtime with 0:01-5:00 left and a lead, a signal when the leader's Kalshi ask is 95-98.5¢;
+    100 contracts at the next minute's ask if ≤ 98.5¢, Kalshi's fee, one position a game, $1,000 in ten $100 slots.
+  - **Result:** 3,208 games (10-06..12-04) gave 837 positions, 13.95 a day: they won 94.86% at a 95.49¢ mean fill
+    (−0.63¢); 43 lost against a break-even 4.04%; −0.96% a dollar; before costs +0.10% (t 0.13).
+  - **Lessons:**
+    - **Late in a game, Kalshi prices the leader about fairly for anyone a minute or two behind.** The market's
+      midpoint crossed 50¢ a median 34 s after ESPN stamped a lead change (quartiles 6-70 s, 345 changes), so any
+      gain sits with traders who act within seconds, as the wallets of lead directive 5 did.
+    - **A wallet survey's "no losses" is not a loss rate.** 0 lost of about 240 fast buys at 97.5-98.2¢; a mechanical
+      buyer at 95-98.5¢ two minutes later lost 5.1% of 837. Size the luck test on losses (the binomial z), as here.
+    - **Supply is not the problem on Kalshi:** 13.95 fills a day, and takers bought a median 3,660 contracts at or
+      under the fill price within a minute of each fill (93% of fills ≥ 100 contracts).
+    - **Ops:** ESPN's site API served 3,208 game summaries at 0.4 requests a second with no failure (about 2.2
+      hours in 17-minute runs); its final scores disagreed with Kalshi's winner in 0.16% of games.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.

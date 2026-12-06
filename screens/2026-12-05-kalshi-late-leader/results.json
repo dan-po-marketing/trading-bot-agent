@@ -1,0 +1,341 @@
+{
+ "metrics": {
+  "units": 837,
+  "t": -1.6616,
+  "pct_month": -39.0574,
+  "stress_pct_month": -78.7342,
+  "pct_month_without_best": -45.5563,
+  "usd_month": -390.57,
+  "bank_usd": 1000.0,
+  "mismatch_share": 0.0016,
+  "align_bad": 0,
+  "espn_failed_share": 0.0,
+  "candles_failed_share": 0.0,
+  "t_classic": -1.2354,
+  "z_binom": -1.6616,
+  "t_by_date": -1.2135,
+  "losses": 43,
+  "q_star": 0.04037,
+  "loss_rate": 0.05137,
+  "win_rate": 0.94863,
+  "mean_fill": 0.9549,
+  "win_minus_ask_cents": -0.627,
+  "per_dollar": -0.0096,
+  "per_dollar_stress": -0.01917,
+  "pnl_usd": -769.92,
+  "pnl_stress_usd": -1552.05,
+  "months": 1.9713,
+  "fills_per_day": 13.95,
+  "best_removed_usd": 128.11,
+  "unresolved": 0
+ },
+ "counts": {
+  "matched_games": 3208,
+  "with_plays": 3201,
+  "eligible_minutes": 42582,
+  "no_wallclock": 7,
+  "mismatch": 5,
+  "mismatch_checked": 3175,
+  "signal_minutes": 3921,
+  "status_signal": 1163,
+  "status_filled": 837,
+  "status_above_limit": 153,
+  "status_no_quote_at_fill": 167,
+  "status_closed": 6
+ },
+ "by_league": {
+  "KXNBAGAME": {
+   "n": 129,
+   "usd": 402.0,
+   "per_dollar": 0.03242,
+   "losses": 1,
+   "mean_fill": 0.9583
+  },
+  "KXNCAAFGAME": {
+   "n": 188,
+   "usd": -759.64,
+   "per_dollar": -0.0423,
+   "losses": 16,
+   "mean_fill": 0.9522
+  },
+  "KXNCAAMBGAME": {
+   "n": 389,
+   "usd": -38.18,
+   "per_dollar": -0.00102,
+   "losses": 16,
+   "mean_fill": 0.957
+  },
+  "KXNFLGAME": {
+   "n": 32,
+   "usd": 10.91,
+   "per_dollar": 0.00353,
+   "losses": 1,
+   "mean_fill": 0.9628
+  },
+  "KXNHLGAME": {
+   "n": 99,
+   "usd": -385.01,
+   "per_dollar": -0.04102,
+   "losses": 9,
+   "mean_fill": 0.9447
+  }
+ },
+ "by_fill_cents": {
+  "44": {
+   "n": 1,
+   "usd": 54.27,
+   "per_dollar": 1.18675,
+   "losses": 0,
+   "mean_fill": 0.44
+  },
+  "52": {
+   "n": 1,
+   "usd": -53.75,
+   "per_dollar": -1.0,
+   "losses": 1,
+   "mean_fill": 0.52
+  },
+  "53": {
+   "n": 1,
+   "usd": 45.25,
+   "per_dollar": 0.82648,
+   "losses": 0,
+   "mean_fill": 0.53
+  },
+  "58": {
+   "n": 1,
+   "usd": -59.71,
+   "per_dollar": -1.0,
+   "losses": 1,
+   "mean_fill": 0.58
+  },
+  "61": {
+   "n": 2,
+   "usd": -125.34,
+   "per_dollar": -1.0,
+   "losses": 2,
+   "mean_fill": 0.61
+  },
+  "71": {
+   "n": 1,
+   "usd": 27.55,
+   "per_dollar": 0.38026,
+   "losses": 0,
+   "mean_fill": 0.71
+  },
+  "81": {
+   "n": 1,
+   "usd": 17.92,
+   "per_dollar": 0.21832,
+   "losses": 0,
+   "mean_fill": 0.81
+  },
+  "82": {
+   "n": 1,
+   "usd": 16.96,
+   "per_dollar": 0.20424,
+   "losses": 0,
+   "mean_fill": 0.82
+  },
+  "83": {
+   "n": 2,
+   "usd": -67.98,
+   "per_dollar": -0.40469,
+   "losses": 1,
+   "mean_fill": 0.83
+  },
+  "84": {
+   "n": 3,
+   "usd": 45.15,
+   "per_dollar": 0.17716,
+   "losses": 0,
+   "mean_fill": 0.84
+  },
+  "85": {
+   "n": 2,
+   "usd": -71.8,
+   "per_dollar": -0.41793,
+   "losses": 1,
+   "mean_fill": 0.85
+  },
+  "86": {
+   "n": 2,
+   "usd": -73.7,
+   "per_dollar": -0.42429,
+   "losses": 1,
+   "mean_fill": 0.86
+  },
+  "87": {
+   "n": 1,
+   "usd": 12.2,
+   "per_dollar": 0.13895,
+   "losses": 0,
+   "mean_fill": 0.87
+  },
+  "88": {
+   "n": 4,
+   "usd": -54.96,
+   "per_dollar": -0.15483,
+   "losses": 1,
+   "mean_fill": 0.88
+  },
+  "89": {
+   "n": 6,
+   "usd": 61.86,
+   "per_dollar": 0.11495,
+   "losses": 0,
+   "mean_fill": 0.89
+  },
+  "90": {
+   "n": 8,
+   "usd": -125.04,
+   "per_dollar": -0.17246,
+   "losses": 2,
+   "mean_fill": 0.9
+  },
+  "91": {
+   "n": 21,
+   "usd": 76.82,
+   "per_dollar": 0.03994,
+   "losses": 1,
+   "mean_fill": 0.91
+  },
+  "92": {
+   "n": 18,
+   "usd": 134.64,
+   "per_dollar": 0.08085,
+   "losses": 0,
+   "mean_fill": 0.92
+  },
+  "93": {
+   "n": 32,
+   "usd": 9.28,
+   "per_dollar": 0.0031,
+   "losses": 2,
+   "mean_fill": 0.93
+  },
+  "94": {
+   "n": 56,
+   "usd": 113.6,
+   "per_dollar": 0.02149,
+   "losses": 2,
+   "mean_fill": 0.94
+  },
+  "95": {
+   "n": 124,
+   "usd": -22.16,
+   "per_dollar": -0.00187,
+   "losses": 6,
+   "mean_fill": 0.95
+  },
+  "96": {
+   "n": 148,
+   "usd": 52.04,
+   "per_dollar": 0.00365,
+   "losses": 5,
+   "mean_fill": 0.96
+  },
+  "97": {
+   "n": 184,
+   "usd": -386.64,
+   "per_dollar": -0.02162,
+   "losses": 9,
+   "mean_fill": 0.97
+  },
+  "98": {
+   "n": 217,
+   "usd": -396.38,
+   "per_dollar": -0.01861,
+   "losses": 8,
+   "mean_fill": 0.98
+  }
+ },
+ "by_seconds_left": {
+  "0-60": {
+   "n": 101,
+   "usd": -137.42,
+   "per_dollar": -0.01441,
+   "losses": 7,
+   "mean_fill": 0.9407
+  },
+  "181-300": {
+   "n": 451,
+   "usd": -238.88,
+   "per_dollar": -0.00551,
+   "losses": 20,
+   "mean_fill": 0.9582
+  },
+  "61-180": {
+   "n": 285,
+   "usd": -393.62,
+   "per_dollar": -0.01442,
+   "losses": 16,
+   "mean_fill": 0.9547
+  }
+ },
+ "by_period": {
+  "overtime": {
+   "n": 24,
+   "usd": 3.62,
+   "per_dollar": 0.00158,
+   "losses": 1,
+   "mean_fill": 0.9537
+  },
+  "regulation": {
+   "n": 813,
+   "usd": -773.54,
+   "per_dollar": -0.00993,
+   "losses": 42,
+   "mean_fill": 0.9549
+  }
+ },
+ "by_half": {
+  "first": {
+   "n": 219,
+   "usd": -477.8,
+   "per_dollar": -0.02289,
+   "losses": 15,
+   "mean_fill": 0.9502
+  },
+  "second": {
+   "n": 618,
+   "usd": -292.12,
+   "per_dollar": -0.00493,
+   "losses": 28,
+   "mean_fill": 0.9566
+  }
+ },
+ "midpoint": {
+  "n": 837,
+  "mean_usd": 0.0986,
+  "t": 0.133,
+  "per_dollar": 0.00103
+ },
+ "tape": {
+  "known": 837,
+  "median_contracts": 3659.76,
+  "share_ge_stake": 0.9307,
+  "pnl_usd_ge_stake": -759.84,
+  "n_ge_stake": 779
+ },
+ "align": {
+  "events": 345,
+  "median_s": 34,
+  "quartiles_s": [
+   6,
+   70
+  ]
+ },
+ "best": {
+  "game": 54.27,
+  "date": [
+   "2026-11-07",
+   128.11000000000007
+  ],
+  "week": [
+   "2026-W49",
+   72.51000000000013
+  ]
+ },
+ "dates_with_fill": 59
+}
