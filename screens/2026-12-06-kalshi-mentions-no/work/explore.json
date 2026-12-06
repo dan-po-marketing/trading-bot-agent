@@ -1,0 +1,178 @@
+{
+ "about": "Exploration after the verdict; information only. prem = YES midpoint at the decision hour minus 1 if the word was said (positive: YES was dear, NO cheap). move = YES midpoint at the fill hour minus at the decision hour. no_* = NO payout minus a price, per contract, before the fee.",
+ "decisions": 2779,
+ "premium_all_decisions": {
+  "n": 2779,
+  "events": 468,
+  "mean_cents": 4.2,
+  "t_by_event": 3.5
+ },
+ "premium_by_status": {
+  "closed_in_fill_hour": {
+   "n": 6,
+   "events": 3,
+   "mean_cents": -8.5,
+   "t_by_event": -0.65
+  },
+  "fill_price_moved": {
+   "n": 795,
+   "events": 295,
+   "mean_cents": 15.14,
+   "t_by_event": 8.03
+  },
+  "fill_quote_not_two_sided": {
+   "n": 223,
+   "events": 103,
+   "mean_cents": 4.35,
+   "t_by_event": 1.25
+  },
+  "filled": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": -0.73,
+   "t_by_event": -0.53
+  }
+ },
+ "premium_by_month": {
+  "2026-07": {
+   "n": 1002,
+   "events": 157,
+   "mean_cents": 9.81,
+   "t_by_event": 5.32
+  },
+  "2026-08": {
+   "n": 674,
+   "events": 116,
+   "mean_cents": 3.17,
+   "t_by_event": 1.24
+  },
+  "2026-09": {
+   "n": 382,
+   "events": 78,
+   "mean_cents": 5.31,
+   "t_by_event": 1.93
+  },
+  "2026-10": {
+   "n": 434,
+   "events": 84,
+   "mean_cents": -2.5,
+   "t_by_event": -0.92
+  },
+  "2026-11": {
+   "n": 287,
+   "events": 38,
+   "mean_cents": -4.28,
+   "t_by_event": -1.01
+  }
+ },
+ "premium_by_decision_hour": {
+  "1": {
+   "n": 900,
+   "events": 256,
+   "mean_cents": 1.36,
+   "t_by_event": 0.7
+  },
+  "2": {
+   "n": 665,
+   "events": 248,
+   "mean_cents": 5.51,
+   "t_by_event": 2.61
+  },
+  "3": {
+   "n": 472,
+   "events": 228,
+   "mean_cents": 5.66,
+   "t_by_event": 2.52
+  },
+  "4": {
+   "n": 297,
+   "events": 164,
+   "mean_cents": 7.86,
+   "t_by_event": 2.48
+  },
+  "5": {
+   "n": 265,
+   "events": 138,
+   "mean_cents": 7.18,
+   "t_by_event": 2.33
+  },
+  "6": {
+   "n": 180,
+   "events": 106,
+   "mean_cents": -0.65,
+   "t_by_event": -0.17
+  }
+ },
+ "premium_by_mid_band": {
+  "0.20-0.40": {
+   "n": 971,
+   "events": 347,
+   "mean_cents": 2.39,
+   "t_by_event": 1.42
+  },
+  "0.40-0.60": {
+   "n": 780,
+   "events": 314,
+   "mean_cents": 4.57,
+   "t_by_event": 2.25
+  },
+  "0.60-0.80": {
+   "n": 1028,
+   "events": 380,
+   "mean_cents": 5.64,
+   "t_by_event": 3.05
+  }
+ },
+ "yes_mid_move_h_to_f_by_status": {
+  "fill_price_moved": {
+   "n": 795,
+   "events": 295,
+   "mean_cents": -9.13,
+   "t_by_event": -16.64
+  },
+  "filled": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": 3.52,
+   "t_by_event": 16.76
+  }
+ },
+ "filled_no_per_contract_before_fee": {
+  "no_protocol_fill": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": -2.01,
+   "t_by_event": -1.45
+  },
+  "no_fill_hour_ask": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": 0.9,
+   "t_by_event": 0.65
+  },
+  "no_decision_ask": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": -1.92,
+   "t_by_event": -1.38
+  },
+  "no_decision_mid": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": -0.73,
+   "t_by_event": -0.53
+  },
+  "no_fill_hour_mid": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": 2.79,
+   "t_by_event": 2.03
+  },
+  "fee": {
+   "n": 1755,
+   "events": 418,
+   "mean_cents": 1.56,
+   "t_by_event": 284.03
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "folder": "2026-12-06-kalshi-mentions-no",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 416,
+  "missing_share": 0.0,
+  "t": -2.821747160601861,
+  "stress_pct_month": -39.41086219081274,
+  "pct_month": -25.894527317205768,
+  "pct_month_without_best": -30.569806740962225
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "event",
+  "runs": [
+   "screen.py data",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 100
+   },
+   {
+    "metric": "missing_share",
+    "op": ">",
+    "value": 0.05
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.67
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "7335fc87a04f7910d3f963bebf7c964adf7fe517d3e76c93818024a72c1c44ee",
+ "gates_sha256": "4255b96ef4a9409bb99a475740268aa49b8b669e322ec8e7c7aef6ea13f5533e",
+ "results_sha256": "8f130654de0cbf9d983d5366a847cf6e7f20a8c66d1f053a62beaa8d347aafc3",
+ "results_run": {
+  "at": "2026-12-06T20:21:47Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py data",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 35,
+ "bar_t": 2.6666,
+ "frozen_at": "2026-12-06T19:35:13Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-06-kalshi-mentions-no 7335fc87a04f",
+ "at": "2026-12-06T20:21:51Z"
+}

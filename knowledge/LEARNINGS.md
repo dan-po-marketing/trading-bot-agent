@@ -613,6 +613,43 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Ops:** batch 1-minute candles grouped by decision time (9 events, 54 tickers, 183 minutes a request) took 70 s
       for 1,463 events, with 0 failures.
 
+- **Dev screen, family E, 2026-12-06 (strategy 51): NO on mid-priced words in Kalshi's "Mentions" markets, 1-6 hours
+  after listing. FAIL on all four gates (luck t −2.82, stress −39.41% a month, money −25.89%, one_bet −30.57%), class
+  `costs`. The published YES premium was there in July and gone by October-November, and the hour between the decision
+  and the fill carried the news.**
+  - Director, screen S = 35 (bar t ≥ 2.67; `screens/2026-12-06-kalshi-mentions-no/`; frozen 19:35:13 UTC, verdict
+    20:21:51 UTC; one `--fix` after the verdict added the exploration script `explore.py`, `screen.py` unchanged).
+    E's revive condition, on published counts: the WSJ's 35,000+ completed Kalshi mention markets (words priced at 50%
+    said about 40% of the time) and Action Network's Trump words (every 10-80¢ range paid less than its price).
+  - **The rule:** in Mentions series whose title names neither Trump nor a sport, at the first whole hour 1-6 hours
+    after a word's market opens with a YES bid of 20-80¢ and a quote ≤ 4¢ wide, buy 10 NO at the next hour's NO ask
+    (the worse of the two hours; no fill if it rose more than 1¢); Kalshi's fee; $500 bank; unit the event.
+  - **Result:** 13,997 markets in 860 events (opened 07-01..11-30) gave 1,702 positions on 416 events. NO won 47.12% at
+    a 49.39¢ mean fill: −$652.06 (−7.52% a dollar), −25.89% a month on $500 (−$129.47 a month). At the fill hour's
+    midpoint with no fee: +$433.60 (t 1.39).
+  - **Lessons:**
+    - **A published bias can be real and already gone.** Over all 2,779 decisions (before the fill test), the YES
+      midpoint at the decision hour exceeded the share of words said by 4.20¢ (t 3.50 by event). By month: +9.81¢ in
+      July (t 5.32), about the WSJ's 10¢ at 50¢, then +3.17¢, +5.31¢, −2.50¢ and −4.28¢. Check the dates behind a press
+      count, and slice the screen's own premium by month before trusting its average.
+    - **Deciding on an hourly quote and filling at the next works against a taker when quotes carry news.** The fill test
+      skipped the 795 decisions whose NO price rose more than 1¢. Their YES midpoint fell 9.13¢ within the hour, and their
+      premium was +15.14¢ (t 8.03). It filled the 1,755 whose YES midpoint rose 3.52¢, with a premium of −0.73¢. Where
+      news moves prices within the hour, fill on Kalshi's 1-minute candles, or the fill rule decides the result.
+    - **A midpoint taken after the fill is not a clean "before costs".** On the filled set, the fill hour's midpoint
+      showed +2.79¢ a contract (t 2.03), because the fill rule had picked rising YES prices; the decision midpoint on the
+      same set showed −0.73¢. Name the decision-time midpoint as the control's "before costs" in future protocols.
+    - **Title filters leak:** KXWCMENTION (by its event tickers, words in World Cup match broadcasts) passed a filter
+      of sport words and was the best series (+$98.84).
+    - **Ops:**
+      - Mentions has 502 series. A settled listing with `min_close_ts` and `max_close_ts` returned 58,855 markets for
+        458 series, and 44,222 of them closed outside the window, so filter again on `close_time`.
+      - `expected_expiration_time` is a placeholder: events' last closes fell a median 331 hours before it. `close_time`
+        on settled markets was the actual close.
+      - Hourly candles for 13,997 markets took about 43 minutes in six 8-minute runs at 4 requests a second with 6
+        workers. The 8,989 historical-route markets need one request each; each live-route event took one batch request.
+        0 markets were refused, and 3 had no candle.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.

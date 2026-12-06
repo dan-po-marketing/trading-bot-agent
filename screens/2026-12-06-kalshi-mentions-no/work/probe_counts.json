@@ -1,0 +1,184 @@
+{
+ "window": [
+  "2026-08-16T00:00:00Z",
+  "2026-12-06T00:00:00Z"
+ ],
+ "series_mentions": 502,
+ "markets": 12627,
+ "events": 674,
+ "events_by_group": {
+  "earnings": 133,
+  "politicians": 273,
+  "other": 154,
+  "trump": 101,
+  "press": 11,
+  "fed": 2
+ },
+ "markets_by_group": {
+  "earnings": 1902,
+  "politicians": 4831,
+  "other": 2228,
+  "trump": 3376,
+  "press": 194,
+  "fed": 96
+ },
+ "markets_by_route": {
+  "markets": 6646,
+  "historical/markets": 5981
+ },
+ "market_types": {
+  "binary": 12627
+ },
+ "can_close_early": {
+  "True": 12627
+ },
+ "fee_multiplier_of_markets": {
+  "1": 12627
+ },
+ "events_not_trump": 573,
+ "markets_not_trump": 9251,
+ "events_not_trump_by_month_of_end": {
+  "2026-08": 83,
+  "2026-09": 157,
+  "2026-10": 183,
+  "2026-11": 136,
+  "2026-12": 14
+ },
+ "markets_per_event_not_trump": {
+  "median": 15,
+  "p90": 21,
+  "max": 49
+ },
+ "hours_market_open_to_event_end": {
+  "0.05": 5.2,
+  "0.1": 6.1,
+  "0.25": 18.9,
+  "0.5": 69.1,
+  "0.75": 330.5,
+  "0.9": 768.3
+ },
+ "hours_event_first_open_to_end": {
+  "0.05": 5.3,
+  "0.1": 6.2,
+  "0.25": 18.9,
+  "0.5": 70.5,
+  "0.75": 338.6,
+  "0.9": 739.1
+ },
+ "hours_open_to_expected_expiration": {
+  "0.05": 330.7,
+  "0.1": 332.2,
+  "0.25": 352.5,
+  "0.5": 404.8,
+  "0.75": 711.5,
+  "0.9": 3042.5
+ },
+ "hours_event_end_minus_expected_expiration": {
+  "0.05": -3239.6,
+  "0.1": -2677.3,
+  "0.25": -347.8,
+  "0.5": -330.9,
+  "0.75": -314.4,
+  "0.9": -310.7
+ },
+ "share_markets_event_end_within_2h_of_open": 0.004,
+ "share_markets_event_end_within_6h_of_open": 0.099,
+ "share_markets_event_end_within_12h_of_open": 0.166,
+ "share_markets_event_end_within_24h_of_open": 0.33,
+ "share_markets_event_end_within_48h_of_open": 0.448,
+ "events_by_group_not_trump_by_month": {
+  "earnings": {
+   "2026-08": 17,
+   "2026-09": 19,
+   "2026-10": 39,
+   "2026-11": 50,
+   "2026-12": 8
+  },
+  "fed": {
+   "2026-09": 1,
+   "2026-10": 1
+  },
+  "other": {
+   "2026-08": 25,
+   "2026-09": 32,
+   "2026-10": 48,
+   "2026-11": 45,
+   "2026-12": 4
+  },
+  "politicians": {
+   "2026-08": 37,
+   "2026-09": 100,
+   "2026-10": 93,
+   "2026-11": 41,
+   "2026-12": 2
+  },
+  "press": {
+   "2026-08": 4,
+   "2026-09": 5,
+   "2026-10": 2
+  }
+ },
+ "events_per_series_top15": [
+  [
+   "KXWORLDNEWSMENTION",
+   63
+  ],
+  [
+   "KXVANCEMENTION",
+   30
+  ],
+  [
+   "KXLASTWORDMENTION",
+   22
+  ],
+  [
+   "KXPSAKIMENTION",
+   19
+  ],
+  [
+   "KXBERNIEMENTION",
+   18
+  ],
+  [
+   "KXMAMDANIMENTION",
+   15
+  ],
+  [
+   "KXALLINMENTION",
+   10
+  ],
+  [
+   "KXDEBATEMENTION",
+   9
+  ],
+  [
+   "KXTHEWEEKNIGHTMENTION",
+   9
+  ],
+  [
+   "KXPOLITICSMENTION",
+   9
+  ],
+  [
+   "KXFTNMENTION",
+   7
+  ],
+  [
+   "KXBURNHAMMENTION",
+   7
+  ],
+  [
+   "KXMTPMENTION",
+   7
+  ],
+  [
+   "KXFOXNEWSMENTION",
+   6
+  ],
+  [
+   "KXMELANIAMENTION",
+   6
+  ]
+ ],
+ "minutes": 4.4
+}
