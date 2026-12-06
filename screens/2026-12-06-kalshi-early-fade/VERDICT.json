@@ -1,0 +1,80 @@
+{
+ "folder": "2026-12-06-kalshi-early-fade",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 1781,
+  "t": -0.0379,
+  "stress_pct_month": -23.7364,
+  "pct_month": -0.9395,
+  "pct_month_without_best": -9.0199
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "game",
+  "runs": [
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 100
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.65
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "7a75d652841f13e6e6dbf7765e99fbd49a0ff78a659a0e86d5dd914279fe69d6",
+ "gates_sha256": "ef0c5204abaa2d3988e247e04beed83021cfffe24325fa50c6c6aee87c0621c1",
+ "results_sha256": "420346f4d66586ebce3f4ae103ab1c1cf79b0948cd8f67de63d56c912c4fa989",
+ "results_run": {
+  "at": "2026-12-06T01:27:32Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 33,
+ "bar_t": 2.6444,
+ "frozen_at": "2026-12-06T01:27:30Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-06-kalshi-early-fade 7a75d652841f",
+ "at": "2026-12-06T01:27:35Z"
+}

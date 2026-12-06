@@ -565,6 +565,32 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Ops:** ESPN's site API served 3,208 game summaries at 0.4 requests a second with no failure (about 2.2
       hours in 17-minute runs); its final scores disagreed with Kalshi's winner in 0.16% of games.
 
+- **Dev screen, family U, 2026-12-06 (strategy 49): fade early-game swings on Kalshi. FAIL on all four gates (luck
+  t −0.04, stress −23.74% a month, money −0.94%, one_bet −9.02%). The team that fell won about 2¢ more than its
+  midpoint, which is what a taker pays.**
+  - Director, screen S = 33 (bar t ≥ 2.65; `screens/2026-12-06-kalshi-early-fade/`; frozen 01:27:30 UTC, no `--fix`,
+    verdict 01:27:35 UTC). New family U (in-game over-reaction), after Augenblick, Lazarus & Thaler (QJE 2024,
+    arXiv 2109.09871): on Betfair 2006-2014 prices moved more than the uncertainty they resolved (basketball 0.0018 a
+    window, "a 3-point move up and then back down"), over-reacting early in games and under-reacting late.
+  - **The rule:** before the final period (decision minutes ending ≥ 2 minutes before ESPN's first final-period
+    stamp), when a team's Kalshi midpoint fell ≥ 10¢ in 3 minutes, both quotes ≤ 3¢ wide and the ask 10-90¢, buy 50
+    contracts of that team at the next minute's ask, Kalshi's fee, one position a game, $2,000 in forty $50 slots,
+    held to settlement.
+  - **Result:** 1,781 positions (29.68 a day) won 44.36% at a 42.95¢ mean fill (+1.41¢) against a 1.48¢ fee: −0.09% a
+    dollar, −$18.79 a month on $2,000; before costs, at the fill minute's midpoint, +2.10¢ a contract (t 1.91).
+  - **Lessons:**
+    - **Kalshi's in-game prices may over-react a little, by about a taker's cost.** The fallen team's 2.1¢ over the
+      midpoint is close to ALT's Betfair excess, and the ask's 0.7¢ above the midpoint plus the 1.5¢ fee took all of
+      it; the rising team bought at its ask lost 4.1¢ (t −3.74).
+    - **The overshoot does not come back within minutes.** The midpoint moved +0.07¢ in the 10 minutes after the fill
+      (t 0.29), so a sale at the bid then lost 4.1¢ a contract: any gain waits for the result, with its full variance.
+    - **Slices read after the verdict are leads at most:** falls of 15-20¢ made +4.2¢ at the midpoint (355), ≥ 20¢
+      +10.8¢ (45), an hour or more before the final period +3.3¢ (867), the last 30 minutes +0.1¢ (487). That fits
+      ALT's early over-reaction, but no slice reached t 1.3 after costs, and only games no screen has read can test it.
+    - **Method: a finished screen's downloads serve a new rule when it reads other minutes.** Pin the input set by one
+      sha256 (here 200 files; the script exits 2 on any other set), disclose which minutes the earlier rule read, and
+      probe timestamps only. No download was needed; the run was logged 2 seconds after the freeze (01:27:32 UTC).
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
