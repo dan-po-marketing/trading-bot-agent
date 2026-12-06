@@ -591,6 +591,28 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       sha256 (here 200 files; the script exits 2 on any other set), disclose which minutes the earlier rule read, and
       probe timestamps only. No download was needed; the run was logged 2 seconds after the freeze (01:27:32 UTC).
 
+- **Dev screen, family V, 2026-12-06 (strategy 50): the late-evening favourite in Kalshi's daily high-temperature
+  markets. VOID: units 21 < 30. By 21:00 local the market had decided, so the rule almost never fired.**
+  - Director, screen S = 34 (bar t ≥ 2.66; `screens/2026-12-06-kalshi-temp-late/`; frozen 13:18:08 UTC, no `--fix`,
+    verdict 13:19:35 UTC). New family V, after Le (2026, arXiv 2602.19520): on trade prices to 2025-12-31, Kalshi
+    weather calibration slopes were 0.69 (0-1 h before resolution), 0.84 (1-3 h), 0.74 (3-6 h), 0.87 (6-12 h).
+  - **The rule:** four hours before the close (21:00 local), when the bracket with the highest yes bid sat at 70-96¢
+    with a quote ≤ 5¢ wide, buy 100 of its NO at the next minute's NO ask (1 − yes bid) if 4-30¢; Kalshi's fee; one
+    position a city-day; unit the measured date.
+  - **Result:** 1,463 city-days (24 series, measured 10-05..12-04) gave 24 positions on 21 dates. NO won 3 at a 9.5¢ mean
+    ask, +3.79% a month on $768 (t 0.41).
+  - **Lessons:**
+    - **A published calibration slope is not a decision hour.** Le's steepest bins (0-1 h and 3-6 h before
+      resolution) fall, in Kalshi's 2026 temperature markets, after the market has decided: at 21:00 local, 1,402 of
+      the 1,454 favourites with a bid had no yes ask under $1. Before writing a rule from a paper's horizon bins, probe
+      how many events still have a two-sided quote in the band at that hour. Coverage probes may read listing fields
+      only, so that check needs its own measurement or a design that does not depend on it.
+    - **Favourites with a seller late in the evening looked fair, not dear:** 29 of 30 won at a 94.7¢ mean bid (90-99¢).
+      Le's slopes are fitted on trade prices, and noise in the price alone flattens a fitted slope; this small sample
+      does not contradict that reading.
+    - **Ops:** batch 1-minute candles grouped by decision time (9 events, 54 tickers, 183 minutes a request) took 70 s
+      for 1,463 events, with 0 failures.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -879,6 +901,20 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
         - `KXTSAW` (TSA check-ins, weekly): 282 events since 2021-07; open Monday 10:00 ET, close Sunday 23:59 ET,
           expire at the first 9-10 a.m. after TSA publishes Sunday's number. 2,376 markets' hourly candles for 211
           weeks took about 10 minutes at 4 a second.
+      - (director, 2026-12-06, `screens/2026-12-06-kalshi-temp-late/probe_listing.py`, listing fields only) **Daily
+        temperature markets:**
+        - Category "Climate and Weather" lists daily highs (and lows) for US and foreign cities. 24 US daily-high series
+          settled every day 10-05..12-04 (Austin, Chicago, Denver, Los Angeles, Miami, New York, Philadelphia, Atlanta,
+          Boston, Dallas, Washington, Newark, Houston, Las Vegas, Minneapolis, New Orleans, Oklahoma City, Phoenix, San
+          Diego, San Antonio, Louisville, Seattle, San Francisco, Trenton): 1,463 events, 23-24 a measured date.
+        - Each event has 6 markets: two tails ("88° or above", strike type `greater`/`less`) and four 2°F brackets
+          (`between`). Fee type `quadratic`, multiplier 1.
+        - Rules name the station's NWS daily climate report (e.g. "the maximum temperature recorded at Austin (CLIAUS)
+          ... according to The Weather Company").
+        - Markets open about 40 h before the close. The close is 01:00 local on the next calendar day, in both
+          daylight-saving regimes; Phoenix closes at 07:00 UTC, 00:00 MST. Settlement comes about 6.2 h after the
+          close, and the expected expiration is about 13 h after it. `can_close_early` is true, but no event in the
+          window closed early.
   - **TSA checkpoint numbers** (director, 2026-12-03): `www.tsa.gov/travel/passenger-volumes` (current year) and
     `/travel/passenger-volumes/<YYYY>` (2019-2025) answer keyless from a runner, one `<tr>` per day with two cells
     (date, number). The page says it is "updated Monday through Friday by 9 a.m."; until 2022 it lived at
