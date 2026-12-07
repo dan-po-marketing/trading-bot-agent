@@ -1,0 +1,33 @@
+{
+ "about": "Screen 36 (2026-12-07): late-game momentum on Kalshi. Every number the rules in PROTOCOL.md use.",
+ "source": "screens/2026-12-05-kalshi-late-leader/work",
+ "inputs_sha256": "3c3e5de78881aa7aee6175471afc2371d8ba288e7ec0a00a983529d3f9af7928",
+ "inputs_n_files": 200,
+ "series": {
+  "KXNBAGAME":    {"final_period": 4, "max_period": 99, "clock": "remaining"},
+  "KXNHLGAME":    {"final_period": 3, "max_period": 4, "clock": "elapsed", "period_len_s": 1200, "ot_len_s": 300},
+  "KXNFLGAME":    {"final_period": 4, "max_period": 99, "clock": "remaining"},
+  "KXNCAAFGAME":  {"final_period": 4, "max_period": 99, "clock": "remaining"},
+  "KXNCAAMBGAME": {"final_period": 2, "max_period": 99, "clock": "remaining"}
+ },
+ "start_lag_s": 120,
+ "state_lag_s": 60,
+ "look_back_s": 180,
+ "move_min": 0.10,
+ "spread_max": 0.03,
+ "ask_min": 0.10,
+ "ask_max": 0.90,
+ "fill_delay_s": 60,
+ "quote_max_age_s": 600,
+ "contracts": 50,
+ "slot_usd": 50,
+ "bank_usd": 2000,
+ "fee_rate": 0.07,
+ "stress_add": 0.01,
+ "settle_fallback_s": 3600,
+ "window_days": 60,
+ "month_days": 30.4375,
+ "info_after_s": [180, 600],
+ "clock_split_s": 300,
+ "half_split": "2026-11-05T00:00:00Z"
+}
