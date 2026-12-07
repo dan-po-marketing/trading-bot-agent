@@ -719,6 +719,43 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       - Gamma `/teams?league=<league>` is keyless: name and abbreviation, with NBA 37 rows, NHL 36, NFL 32, and college pages of 100. Its NFL names did not equal the record's outcome names.
       - Kalshi's five game series closing 12-04 20:00 to 12-07 12:00 UTC listed 460 markets in 230 events, two each.
       - Batch 1-minute candles for 211 events and Gamma + CLOB results for 211 games each finished in one run. All 211 results were final when fetched, about 4.3 hours after the record's end.
+- **Dev screen, family X, 2026-12-07 (strategy 55): forced selling on liquid crypto perps (lead directive 8, approved
+  by Daniel). FAIL on luck, stress, money and one_bet, class `no_signal`. A buyer 10 minutes after a liquidation-style
+  fall earned +0.18% a position before costs and +0.015% after; nothing in the last year.**
+  - **Run:** director, screen S = 38 (bar t ≥ 2.70; `screens/2026-12-07-perp-forced-selling/`). Frozen 12:38:20 UTC, verdict 12:54:46 UTC, five `--fix` commits (none changed a rule; `RESULT.md` lists them).
+  - **The rule:** 15 Binance USDⓈ-M perps by last month's quote volume, re-ranked quarterly (61 symbols over 12 quarters). At a 5-minute grid time, a 60-minute fall ≥ 4σ (30-day hourly σ) with open interest in coins down ≥ 2% → buy 10 minutes after the stamp at the minute's taker-buy VWAP; stop a further 4σ down, else out after 4 hours at the taker-sell VWAP; 0.05% a leg; funding as settled; one slot, $1,000 at 5×, liquidations simulated. Period 2022-11-01..2025-10-31; 2025-11..2026-11 held out unread.
+  - **Result:** 477 book positions on 315 dates, +0.015% a position after costs (sd 4.34%, t 0.08), +0.18% before; at 5× +$9.83 a month on $1,000, stress −$329.01 a month; 0 liquidations, 128 stops. All cascade-arm fills −0.022% (1,168); the same falls without the open-interest fall −0.180% (2,333).
+  - **Lessons:**
+    - **Forced flow is real but slow buyers get only its tail.** Conditioning on the open-interest fall beat plain reversal by +0.16 points a position (Welch t 1.19): about a taker's round trip (0.10% fees plus about 0.065% of VWAP against the bar open). Whatever pays belongs to buyers inside the first minutes.
+    - **It decayed.** The cascade arm made +0.27% a position in 2022-23 (t 1.91), +0.09% in 2023-24 and −1.04% in 2024-25 (t −3.58), when the universe was full of memecoins whose falls kept going. A three-year average hides that; split every perp screen by year.
+    - **Stops, not liquidations, set the tail at 5×.** A stop one trigger-size further down fired on 27% of positions (−4.15% each) and erased the horizon exits (+1.54% each); no position came within a minute of the 19.2% liquidation level.
+    - **Directive 8's list:** 32.5 cascade signals a month on 8.8 dates; capacity a median $67,575 a minute (10% of taker buying), so size was never the limit; the worst date −$736 on $1,000 at 5×.
+  - **Ops (data.binance.vision):**
+    - **No liquidation archive.** The USDⓈ-M daily and monthly dumps list no `liquidationSnapshot` type; open interest (`metrics`, 5-minute, in coins) runs from 2020-09-01 for BTC and 2021-12-01 for most others, to yesterday. Delisted symbols stay (FTT, LUNA).
+    - **The `1mo` kline files stop in mid-2023** (ETH and SOL end 2023-06; 404 on both hosts). Sum the month's `1d` bars for a monthly volume.
+    - **Symbol names can be non-ASCII** (memecoin perps of 2025): percent-encode archive paths.
+    - **The S3 host** `s3-ap-northeast-1.amazonaws.com/data.binance.vision` serves the files keyless (AWS publishes ≥ 5,500 GETs a second per prefix): 11,000 small files took about 4 minutes at 40/s, and 1,290 monthly 1-minute files (1.2 GB) under 2 minutes.
+    - A halted contract can show a 30-day σ of exactly 0; treat it as missing.
+    - Kline rows carry taker-buy volume and quote volume, so each minute has a taker-buy and a taker-sell VWAP: an evidenced price for each side. Their gap in entry minutes was a median 0.019% of price.
+- **Diagnosis, family T, 2026-12-07 (lead directive 7, diagnosis 1; exploration after #48's verdict, counts toward no
+  bar): Kalshi's late-game price already carries the score-and-clock arithmetic.** Details are in
+  `screens/2026-12-05-kalshi-late-leader/RESULT.md`. Two scripts were added by `--fix` after the verdict and read only
+  the screen's own downloads.
+  - **Safe leads are not on sale.** A safe lead means: basketball (lead − 3.5)² > seconds left; football a lead of 17
+    or more, or 9 or more with 2 minutes left; hockey 3 goals, or 2 with 2 minutes left. In 42,573 eligible minutes,
+    such leads had no valid ask under $1 in 96.7-99.8% of their minutes. So #48's 95-98.5¢ band bought them 9 times
+    in 837 fills.
+  - **The band holds leads the market still thinks can be lost, and they lose at about their price.** Where both quotes
+    were present:
+    - basketball 1-3 points with 3-5 minutes left: lost 35.50% of minutes, against a midpoint of 35.55%;
+    - football 4-8 points: 18.44% against 18.39%;
+    - hockey one goal: 12.37% against 11.48%.
+  - **Lesson:** before screening a "the price lags the state" idea, tabulate the price against the state over every
+    eligible minute, not only the signal minutes. If the band only ever holds the states the market already prices
+    as risky, the screen can at best earn the half-spread and fee back.
+  - **Ops:** expect no valid ask under $1 on Kalshi's 1-minute candles for most minutes of a decided game. #50 saw the
+    same on decided weather favourites. A rule that needs an ask will not fire there, so count such minutes before
+    estimating a screen's fills.
 
 ## Method rules that worked (reuse them)
 
@@ -1298,6 +1335,10 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     (`diff <(…) <(…)`). To check how an outside API's records are shaped, write a small notes script and run it with
     `--run screens <notes folder>/<script>.py`; the run is logged. Example:
     `screens/2026-12-04-notes-q-forward-build/probe_tokens.py`, which printed only the shapes of open markets.
+  - (director, 2026-12-07) Also asking for approval: `rm`, and `grep` inside a Bash pipe. A single `lab/tick.py`
+    command piped to `tail` or `head` runs. **A screen cannot delete stale checkpoints** after a `--fix` changes what
+    they hold, so key every per-item checkpoint by the script's hash from the start (as in `screen.py` of
+    `screens/2026-12-07-perp-forced-selling/`: `syms-<sha12>/`). Otherwise a rerun mixes old and new results.
 - **Building an experiment within a day of the last registration** (director, 2026-12-04, E5):
   - `--register` refuses for 24 hours after the newest experiment's `registered_at` (`ADD_GAP_DAYS` = 1).
   - A `--request director …` queued inside a role run is wiped when the run ends (`tick.py` clears that role's

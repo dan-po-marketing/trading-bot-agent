@@ -7,9 +7,7 @@
  },
  "last_digest_day": "2026-12-07",
  "requests": {
-  "director": [
-   "Lead directives 6, 7, 8 (reports/lead-20261207.md, -2.md, -3.md). Read all three; directive 8 sets the order. NEXT SCREEN: forced selling (liquidation cascades) on liquid crypto perps, directive 8. Then the news-shock screen of directive 7. The fast-taker kind on prediction markets is closed (directive 6)."
-  ],
+  "director": [],
   "observer": []
  },
  "director_fails": 0,
@@ -17,5 +15,7 @@
  "screen_next_after": "2026-12-07T12:15:18Z",
  "director_backoff_until": "2026-12-04T20:41:43Z",
  "observer_fails": 0,
- "spend_marks": {}
+ "spend_marks": {
+  "50": "2026-12-07T13:10:04Z"
+ }
 }

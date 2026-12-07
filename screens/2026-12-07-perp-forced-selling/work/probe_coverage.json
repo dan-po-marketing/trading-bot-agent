@@ -1,0 +1,142 @@
+{
+ "daily_types": [
+  "aggTrades",
+  "bookDepth",
+  "bookTicker",
+  "indexPriceKlines",
+  "klines",
+  "markPriceKlines",
+  "metrics",
+  "premiumIndexKlines",
+  "trades"
+ ],
+ "monthly_types": [
+  "aggTrades",
+  "bookTicker",
+  "fundingRate",
+  "indexPriceKlines",
+  "klines",
+  "markPriceKlines",
+  "premiumIndexKlines",
+  "trades"
+ ],
+ "metrics_symbols": 1069,
+ "liquidation_symbols": 0,
+ "metrics_span": {
+  "BTCUSDT": {
+   "files": 2288,
+   "first": "2020-09-01",
+   "last": "2026-12-06"
+  },
+  "ETHUSDT": {
+   "files": 1832,
+   "first": "2021-12-01",
+   "last": "2026-12-06"
+  },
+  "SOLUSDT": {
+   "files": 1832,
+   "first": "2021-12-01",
+   "last": "2026-12-06"
+  },
+  "DOGEUSDT": {
+   "files": 1832,
+   "first": "2021-12-01",
+   "last": "2026-12-06"
+  },
+  "XRPUSDT": {
+   "files": 1832,
+   "first": "2021-12-01",
+   "last": "2026-12-06"
+  },
+  "1000PEPEUSDT": {
+   "files": 1312,
+   "first": "2023-05-05",
+   "last": "2026-12-06"
+  },
+  "FTTUSDT": {
+   "files": 275,
+   "first": "2022-04-15",
+   "last": "2024-07-15"
+  },
+  "LUNA2USDT": {
+   "files": 1549,
+   "first": "2022-09-10",
+   "last": "2026-12-06"
+  },
+  "LUNAUSDT": {
+   "files": 195,
+   "first": "2021-12-01",
+   "last": "2024-06-20"
+  },
+  "APEUSDT": {
+   "files": 1726,
+   "first": "2022-03-17",
+   "last": "2026-12-06"
+  }
+ },
+ "metrics_missing_probe_syms": [],
+ "btc_monthly_kline_intervals": [
+  "12h",
+  "15m",
+  "1d",
+  "1h",
+  "1m",
+  "1mo",
+  "1w",
+  "2h",
+  "30m",
+  "3d",
+  "3m",
+  "4h",
+  "5m",
+  "6h",
+  "8h"
+ ],
+ "btc_1m_monthly_span": {
+  "files": 83,
+  "first": "2020-01",
+  "last": "2026-11"
+ },
+ "btc_funding_monthly_span": {
+  "files": 83,
+  "first": "2020-01",
+  "last": "2026-11"
+ },
+ "btc_bookdepth_span": {
+  "files": 1432,
+  "first": "2023-01-01",
+  "last": "2026-12-06"
+ },
+ "monthly_kline_symbols": 1094,
+ "monthly_kline_symbols_usdt_perp": 935,
+ "metrics_format": {
+  "columns": [
+   "create_time",
+   "symbol",
+   "sum_open_interest",
+   "sum_open_interest_value",
+   "count_toptrader_long_short_ratio",
+   "sum_toptrader_long_short_ratio",
+   "count_long_short_ratio",
+   "sum_taker_long_short_vol_ratio"
+  ],
+  "rows": 288
+ },
+ "kline_1m_format": {
+  "columns": [
+   "open_time",
+   "open",
+   "high",
+   "low",
+   "close",
+   "volume",
+   "close_time",
+   "quote_volume",
+   "count",
+   "taker_buy_volume",
+   "taker_buy_quote_volume",
+   "ignore"
+  ],
+  "rows": 43200
+ }
+}

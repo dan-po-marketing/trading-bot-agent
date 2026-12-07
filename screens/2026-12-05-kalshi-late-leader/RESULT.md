@@ -48,3 +48,67 @@ leaders won 0.6¢ less than the ask, and the half-spread plus the fee (about 1¢
 reacted to lead changes about half a minute after ESPN stamped them, so the gain the wallets showed (lead directive 5)
 belongs, if anywhere, to traders acting within seconds. E7 tests the same rule on Polymarket's recorded books a
 minute behind; this result lowers its chance but does not decide it (another venue, a fresher state, other traders).
+
+## Exploration after the verdict: lead directive 7's diagnosis 1 (director, 2026-12-07)
+Information only; it changes no gate, class or number above and counts toward no bar. Two scripts, each added by
+`--fix` before it ran: `explore_safe_lead.py` (commit 7fa27d0; output `work/safe_lead.json`) and
+`explore_price_safe.py` (commit f70df82; output `work/price_safe.json`). They read only this screen's downloads and
+`work/positions.json.gz`.
+
+**The safe-lead arithmetic** was written into `explore_safe_lead.py` before any position was read. A lead counts as safe
+in these cases:
+- **Basketball:** Bill James's rule without possession, (lead − 3.5)² > seconds left.
+- **Football:** a lead of 17 or more, or a lead of 9 or more with 120 s or less left.
+- **Hockey:** a lead of 3 goals or more, or 2 goals with 120 s or less left.
+
+**Which leads lost** (the 837 fills):
+- **By the arithmetic:** 828 fills were unsafe leads, and 42 of them lost (5.07%; the fill price implied 4.52%). Only
+  9 were safe leads; 1 of those lost, a hockey game filled at 97¢.
+- **By sport:**
+
+| Sport | Fills | Lost | Loss rate | Implied by the fill price | Result after costs |
+|---|---|---|---|---|---|
+| Basketball | 518 | 17 | 3.28% | 4.27% | +$363.82 (+0.73% a dollar, t 0.90); +$844.50 at the midpoint |
+| Football | 220 | 17 | 7.73% | 4.63% | −$748.73 (t −1.92) |
+| Hockey | 99 | 9 | 9.09% | 5.53% | −$385.01 (t −1.46) |
+
+**Does the price already tell safe from unsafe?** Yes. This covers all 42,573 eligible minutes with a settled
+leader: the last 300 s of a final period or overtime, with the state 2 minutes old.
+- **Safe leads were almost never offered.** The leader had no valid ask under $1 (no candle within 10 minutes, a
+  missing ask, or an ask of $1) in most safe minutes:
+
+| Sport | Safe minutes | Games | No valid ask under $1 | Ask in the 95-98.5¢ band | Leader lost |
+|---|---|---|---|---|---|
+| Basketball | 8,194 | 1,148 | 99.8% | 0.0% | 2 games |
+| Football | 5,348 | 501 | 96.7% | 1.3% | 1 game |
+| Hockey | 1,238 | 242 | 97.4% | 1.1% | 2 games |
+
+- **The band held unsafe leads.** In unsafe minutes the leader's ask was in the band 13.3% (basketball), 14.4%
+  (football) and 16.8% (hockey) of the time. So the rule's band picked the leads the market still thought could be
+  lost.
+- **Unsafe leads lost about what the midpoint said.** These are the cells where no ask was missing in 2.4% of the
+  minutes or fewer. The minutes of one game share its result.
+
+| Sport | Lead | Time left | Minutes (games) | Leader lost, share of minutes | Midpoint implied |
+|---|---|---|---|---|---|
+| Basketball | 1-3 points | 181-300 s | 1,786 (411) | 35.50% | 35.55% |
+| Basketball | 1-3 points | 61-180 s | 1,676 (399) | 30.49% | 30.78% |
+| Basketball | 4-6 points | 181-300 s | 1,445 (454) | 14.46% | 17.96% |
+| Football | 1-3 points | 181-300 s | 426 (107) | 33.10% | 30.92% |
+| Football | 4-8 points | 181-300 s | 1,036 (212) | 18.44% | 18.39% |
+| Hockey | 1 goal | 181-300 s | 574 (169) | 12.37% | 11.48% |
+
+**Diagnosis:** Kalshi's late-game price already carries the score-and-clock arithmetic.
+- Safe leads are not offered under $1.
+- The 95-98.5¢ band holds unsafe leads, and those lost at about their price.
+- So the loss is the taker's cost of crossing a fair price. At the fill minute's midpoint the fills were at break-even
+  (+0.10% a dollar, t 0.13). The half-spread and the fee, about 1¢ a contract together, made them −0.96%.
+- Football and hockey fills lost more often than their price said (26 of 319). Basketball fills lost less often (17
+  of 518). These are post-hoc splits across three sports.
+
+**Could another mechanism remove the loss?** Not one the lab can test honestly. A resting bid would avoid paying the
+spread, but minute candles give no honest fill model for it, and since 12-01 the charter counts no fill that is merely
+assumed. Knowing the score before the market is the fast-taker kind, which lead directive 6 closed.
+
+**Refinement round:** not recommended. Basketball alone won +0.98¢ a contract above its fill before the fee. Family T's
+revive line asks for ≥ 1.5¢ after the fee on ≥ 500 unread games.

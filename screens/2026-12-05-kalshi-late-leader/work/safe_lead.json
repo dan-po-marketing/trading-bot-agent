@@ -1,0 +1,628 @@
+{
+ "positions": 837,
+ "rule": ", fixed here before any position was read (seconds left and lead at the decision state):\n- basketball (NBA, men's college): Bill James's safe-lead rule without possession, the conservative case:\n  safe when lead - 3.5 > 0 and (lead - 3.5)^2 > seconds left;\n- football (NFL, college): safe when the lead is three scores (>= 17), or two scores (>= 9) with <= 120 s left;\n- hockey (NHL): safe when the lead is >= 3 goals, or 2 goals with <= 120 s left.",
+ "all": {
+  "safe": {
+   "n": 9,
+   "losses": 1,
+   "loss_rate_pct": 11.11,
+   "mean_fill_cents": 96.22,
+   "price_implied_loss_pct": 3.78,
+   "win_minus_fill_cents": -7.33,
+   "usd": -68.3,
+   "per_dollar_pct": -7.87,
+   "t": -0.68,
+   "before_costs_usd_mid": -59.0
+  },
+  "unsafe": {
+   "n": 828,
+   "losses": 42,
+   "loss_rate_pct": 5.07,
+   "mean_fill_cents": 95.48,
+   "price_implied_loss_pct": 4.52,
+   "win_minus_fill_cents": -0.55,
+   "usd": -701.62,
+   "per_dollar_pct": -0.88,
+   "t": -1.14,
+   "before_costs_usd_mid": 141.5
+  }
+ },
+ "by_league": {
+  "NBA": {
+   "safe": {
+    "n": 0
+   },
+   "unsafe": {
+    "n": 129,
+    "losses": 1,
+    "loss_rate_pct": 0.78,
+    "mean_fill_cents": 95.83,
+    "price_implied_loss_pct": 4.17,
+    "win_minus_fill_cents": 3.4,
+    "usd": 402.0,
+    "per_dollar_pct": 3.24,
+    "t": 3.82,
+    "before_costs_usd_mid": 506.0
+   }
+  },
+  "NCAAF": {
+   "safe": {
+    "n": 3,
+    "losses": 0,
+    "loss_rate_pct": 0.0,
+    "mean_fill_cents": 97.0,
+    "price_implied_loss_pct": 3.0,
+    "win_minus_fill_cents": 3.0,
+    "usd": 8.38,
+    "per_dollar_pct": 2.87,
+    "t": 5.17,
+    "before_costs_usd_mid": 11.0
+   },
+   "unsafe": {
+    "n": 185,
+    "losses": 16,
+    "loss_rate_pct": 8.65,
+    "mean_fill_cents": 95.19,
+    "price_implied_loss_pct": 4.81,
+    "win_minus_fill_cents": -3.84,
+    "usd": -768.02,
+    "per_dollar_pct": -4.35,
+    "t": -2.04,
+    "before_costs_usd_mid": -534.0
+   }
+  },
+  "NCAAMB": {
+   "safe": {
+    "n": 0
+   },
+   "unsafe": {
+    "n": 389,
+    "losses": 16,
+    "loss_rate_pct": 4.11,
+    "mean_fill_cents": 95.7,
+    "price_implied_loss_pct": 4.3,
+    "win_minus_fill_cents": 0.19,
+    "usd": -38.18,
+    "per_dollar_pct": -0.1,
+    "t": -0.1,
+    "before_costs_usd_mid": 338.5
+   }
+  },
+  "NFL": {
+   "safe": {
+    "n": 1,
+    "losses": 0,
+    "loss_rate_pct": 0.0,
+    "mean_fill_cents": 98.0,
+    "price_implied_loss_pct": 2.0,
+    "win_minus_fill_cents": 2.0,
+    "usd": 1.86,
+    "per_dollar_pct": 1.9,
+    "t": null,
+    "before_costs_usd_mid": 2.5
+   },
+   "unsafe": {
+    "n": 31,
+    "losses": 1,
+    "loss_rate_pct": 3.23,
+    "mean_fill_cents": 96.23,
+    "price_implied_loss_pct": 3.77,
+    "win_minus_fill_cents": 0.55,
+    "usd": 9.05,
+    "per_dollar_pct": 0.3,
+    "t": 0.09,
+    "before_costs_usd_mid": 33.5
+   }
+  },
+  "NHL": {
+   "safe": {
+    "n": 5,
+    "losses": 1,
+    "loss_rate_pct": 20.0,
+    "mean_fill_cents": 95.4,
+    "price_implied_loss_pct": 4.6,
+    "win_minus_fill_cents": -15.4,
+    "usd": -78.54,
+    "per_dollar_pct": -16.41,
+    "t": -0.77,
+    "before_costs_usd_mid": -72.5
+   },
+   "unsafe": {
+    "n": 94,
+    "losses": 8,
+    "loss_rate_pct": 8.51,
+    "mean_fill_cents": 94.43,
+    "price_implied_loss_pct": 5.57,
+    "win_minus_fill_cents": -2.94,
+    "usd": -306.47,
+    "per_dollar_pct": -3.44,
+    "t": -1.25,
+    "before_costs_usd_mid": -202.5
+   }
+  }
+ },
+ "basketball_cells": {
+  "1-3 pts, 0-60s": {
+   "n": 50,
+   "losses": 1,
+   "loss_rate_pct": 2.0,
+   "mean_fill_cents": 94.08,
+   "price_implied_loss_pct": 5.92,
+   "win_minus_fill_cents": 3.92,
+   "usd": 178.48,
+   "per_dollar_pct": 3.78,
+   "t": 1.61,
+   "before_costs_usd_mid": 240.0
+  },
+  "1-3 pts, 181-300s": {
+   "n": 19,
+   "losses": 2,
+   "loss_rate_pct": 10.53,
+   "mean_fill_cents": 95.42,
+   "price_implied_loss_pct": 4.58,
+   "win_minus_fill_cents": -5.95,
+   "usd": -118.78,
+   "per_dollar_pct": -6.53,
+   "t": -0.86,
+   "before_costs_usd_mid": -101.0
+  },
+  "1-3 pts, 61-180s": {
+   "n": 53,
+   "losses": 3,
+   "loss_rate_pct": 5.66,
+   "mean_fill_cents": 96.25,
+   "price_implied_loss_pct": 3.75,
+   "win_minus_fill_cents": -1.91,
+   "usd": -114.52,
+   "per_dollar_pct": -2.24,
+   "t": -0.68,
+   "before_costs_usd_mid": -65.5
+  },
+  "10+ pts, 181-300s": {
+   "n": 77,
+   "losses": 1,
+   "loss_rate_pct": 1.3,
+   "mean_fill_cents": 96.57,
+   "price_implied_loss_pct": 3.43,
+   "win_minus_fill_cents": 2.13,
+   "usd": 145.96,
+   "per_dollar_pct": 1.96,
+   "t": 1.43,
+   "before_costs_usd_mid": 207.5
+  },
+  "10+ pts, 61-180s": {
+   "n": 7,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 96.29,
+   "price_implied_loss_pct": 3.71,
+   "win_minus_fill_cents": 3.71,
+   "usd": 24.25,
+   "per_dollar_pct": 3.59,
+   "t": 4.03,
+   "before_costs_usd_mid": 30.5
+  },
+  "4-6 pts, 0-60s": {
+   "n": 20,
+   "losses": 1,
+   "loss_rate_pct": 5.0,
+   "mean_fill_cents": 94.45,
+   "price_implied_loss_pct": 5.55,
+   "win_minus_fill_cents": 0.55,
+   "usd": 3.84,
+   "per_dollar_pct": 0.2,
+   "t": 0.04,
+   "before_costs_usd_mid": 26.5
+  },
+  "4-6 pts, 181-300s": {
+   "n": 78,
+   "losses": 2,
+   "loss_rate_pct": 2.56,
+   "mean_fill_cents": 95.38,
+   "price_implied_loss_pct": 4.62,
+   "win_minus_fill_cents": 2.05,
+   "usd": 135.89,
+   "per_dollar_pct": 1.82,
+   "t": 1.02,
+   "before_costs_usd_mid": 206.0
+  },
+  "4-6 pts, 61-180s": {
+   "n": 69,
+   "losses": 3,
+   "loss_rate_pct": 4.35,
+   "mean_fill_cents": 95.48,
+   "price_implied_loss_pct": 4.52,
+   "win_minus_fill_cents": 0.17,
+   "usd": -8.71,
+   "per_dollar_pct": -0.13,
+   "t": -0.05,
+   "before_costs_usd_mid": 54.0
+  },
+  "7-9 pts, 0-60s": {
+   "n": 6,
+   "losses": 1,
+   "loss_rate_pct": 16.67,
+   "mean_fill_cents": 96.5,
+   "price_implied_loss_pct": 3.5,
+   "win_minus_fill_cents": -13.17,
+   "usd": -80.44,
+   "per_dollar_pct": -13.86,
+   "t": -0.8,
+   "before_costs_usd_mid": -75.0
+  },
+  "7-9 pts, 181-300s": {
+   "n": 118,
+   "losses": 3,
+   "loss_rate_pct": 2.54,
+   "mean_fill_cents": 96.04,
+   "price_implied_loss_pct": 3.96,
+   "win_minus_fill_cents": 1.42,
+   "usd": 135.41,
+   "per_dollar_pct": 1.19,
+   "t": 0.79,
+   "before_costs_usd_mid": 239.5
+  },
+  "7-9 pts, 61-180s": {
+   "n": 21,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 96.81,
+   "price_implied_loss_pct": 3.19,
+   "win_minus_fill_cents": 3.19,
+   "usd": 62.44,
+   "per_dollar_pct": 3.06,
+   "t": 7.71,
+   "before_costs_usd_mid": 82.0
+  }
+ },
+ "by_fill_cents": {
+  "44c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 44.0,
+   "price_implied_loss_pct": 56.0,
+   "win_minus_fill_cents": 56.0,
+   "usd": 54.27,
+   "per_dollar_pct": 118.67,
+   "t": null,
+   "before_costs_usd_mid": 57.0
+  },
+  "52c unsafe": {
+   "n": 1,
+   "losses": 1,
+   "loss_rate_pct": 100.0,
+   "mean_fill_cents": 52.0,
+   "price_implied_loss_pct": 48.0,
+   "win_minus_fill_cents": -52.0,
+   "usd": -53.75,
+   "per_dollar_pct": -100.0,
+   "t": null,
+   "before_costs_usd_mid": -50.0
+  },
+  "53c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 53.0,
+   "price_implied_loss_pct": 47.0,
+   "win_minus_fill_cents": 47.0,
+   "usd": 45.25,
+   "per_dollar_pct": 82.65,
+   "t": null,
+   "before_costs_usd_mid": 48.5
+  },
+  "58c unsafe": {
+   "n": 1,
+   "losses": 1,
+   "loss_rate_pct": 100.0,
+   "mean_fill_cents": 58.0,
+   "price_implied_loss_pct": 42.0,
+   "win_minus_fill_cents": -58.0,
+   "usd": -59.71,
+   "per_dollar_pct": -100.0,
+   "t": null,
+   "before_costs_usd_mid": -55.5
+  },
+  "61c unsafe": {
+   "n": 2,
+   "losses": 2,
+   "loss_rate_pct": 100.0,
+   "mean_fill_cents": 61.0,
+   "price_implied_loss_pct": 39.0,
+   "win_minus_fill_cents": -61.0,
+   "usd": -125.34,
+   "per_dollar_pct": -100.0,
+   "t": null,
+   "before_costs_usd_mid": -115.0
+  },
+  "71c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 71.0,
+   "price_implied_loss_pct": 29.0,
+   "win_minus_fill_cents": 29.0,
+   "usd": 27.55,
+   "per_dollar_pct": 38.03,
+   "t": null,
+   "before_costs_usd_mid": 30.0
+  },
+  "81c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 81.0,
+   "price_implied_loss_pct": 19.0,
+   "win_minus_fill_cents": 19.0,
+   "usd": 17.92,
+   "per_dollar_pct": 21.83,
+   "t": null,
+   "before_costs_usd_mid": 19.5
+  },
+  "82c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 82.0,
+   "price_implied_loss_pct": 18.0,
+   "win_minus_fill_cents": 18.0,
+   "usd": 16.96,
+   "per_dollar_pct": 20.42,
+   "t": null,
+   "before_costs_usd_mid": 19.0
+  },
+  "83c unsafe": {
+   "n": 2,
+   "losses": 1,
+   "loss_rate_pct": 50.0,
+   "mean_fill_cents": 83.0,
+   "price_implied_loss_pct": 17.0,
+   "win_minus_fill_cents": -33.0,
+   "usd": -67.98,
+   "per_dollar_pct": -40.47,
+   "t": -0.68,
+   "before_costs_usd_mid": -64.0
+  },
+  "84c unsafe": {
+   "n": 3,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 84.0,
+   "price_implied_loss_pct": 16.0,
+   "win_minus_fill_cents": 16.0,
+   "usd": 45.15,
+   "per_dollar_pct": 17.72,
+   "t": null,
+   "before_costs_usd_mid": 49.5
+  },
+  "85c unsafe": {
+   "n": 2,
+   "losses": 1,
+   "loss_rate_pct": 50.0,
+   "mean_fill_cents": 85.0,
+   "price_implied_loss_pct": 15.0,
+   "win_minus_fill_cents": -35.0,
+   "usd": -71.8,
+   "per_dollar_pct": -41.79,
+   "t": -0.72,
+   "before_costs_usd_mid": -66.5
+  },
+  "86c unsafe": {
+   "n": 2,
+   "losses": 1,
+   "loss_rate_pct": 50.0,
+   "mean_fill_cents": 86.0,
+   "price_implied_loss_pct": 14.0,
+   "win_minus_fill_cents": -36.0,
+   "usd": -73.7,
+   "per_dollar_pct": -42.43,
+   "t": -0.74,
+   "before_costs_usd_mid": -71.0
+  },
+  "87c unsafe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 87.0,
+   "price_implied_loss_pct": 13.0,
+   "win_minus_fill_cents": 13.0,
+   "usd": 12.2,
+   "per_dollar_pct": 13.9,
+   "t": null,
+   "before_costs_usd_mid": 15.0
+  },
+  "88c unsafe": {
+   "n": 4,
+   "losses": 1,
+   "loss_rate_pct": 25.0,
+   "mean_fill_cents": 88.0,
+   "price_implied_loss_pct": 12.0,
+   "win_minus_fill_cents": -13.0,
+   "usd": -54.96,
+   "per_dollar_pct": -15.48,
+   "t": -0.55,
+   "before_costs_usd_mid": -49.5
+  },
+  "89c unsafe": {
+   "n": 6,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 89.0,
+   "price_implied_loss_pct": 11.0,
+   "win_minus_fill_cents": 11.0,
+   "usd": 61.86,
+   "per_dollar_pct": 11.5,
+   "t": null,
+   "before_costs_usd_mid": 75.0
+  },
+  "90c unsafe": {
+   "n": 8,
+   "losses": 2,
+   "loss_rate_pct": 25.0,
+   "mean_fill_cents": 90.0,
+   "price_implied_loss_pct": 10.0,
+   "win_minus_fill_cents": -15.0,
+   "usd": -125.04,
+   "per_dollar_pct": -17.25,
+   "t": -0.96,
+   "before_costs_usd_mid": -114.0
+  },
+  "91c safe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 91.0,
+   "price_implied_loss_pct": 9.0,
+   "win_minus_fill_cents": 9.0,
+   "usd": 8.42,
+   "per_dollar_pct": 9.19,
+   "t": null,
+   "before_costs_usd_mid": 9.5
+  },
+  "91c unsafe": {
+   "n": 20,
+   "losses": 1,
+   "loss_rate_pct": 5.0,
+   "mean_fill_cents": 91.0,
+   "price_implied_loss_pct": 9.0,
+   "win_minus_fill_cents": 4.0,
+   "usd": 68.4,
+   "per_dollar_pct": 3.73,
+   "t": 0.68,
+   "before_costs_usd_mid": 98.5
+  },
+  "92c unsafe": {
+   "n": 18,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 92.0,
+   "price_implied_loss_pct": 8.0,
+   "win_minus_fill_cents": 8.0,
+   "usd": 134.64,
+   "per_dollar_pct": 8.08,
+   "t": null,
+   "before_costs_usd_mid": 161.0
+  },
+  "93c unsafe": {
+   "n": 32,
+   "losses": 2,
+   "loss_rate_pct": 6.25,
+   "mean_fill_cents": 93.0,
+   "price_implied_loss_pct": 7.0,
+   "win_minus_fill_cents": 0.75,
+   "usd": 9.28,
+   "per_dollar_pct": 0.31,
+   "t": 0.07,
+   "before_costs_usd_mid": 52.0
+  },
+  "94c safe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 94.0,
+   "price_implied_loss_pct": 6.0,
+   "win_minus_fill_cents": 6.0,
+   "usd": 5.6,
+   "per_dollar_pct": 5.93,
+   "t": null,
+   "before_costs_usd_mid": 7.5
+  },
+  "94c unsafe": {
+   "n": 55,
+   "losses": 2,
+   "loss_rate_pct": 3.64,
+   "mean_fill_cents": 94.0,
+   "price_implied_loss_pct": 6.0,
+   "win_minus_fill_cents": 2.36,
+   "usd": 108.0,
+   "per_dollar_pct": 2.08,
+   "t": 0.77,
+   "before_costs_usd_mid": 185.0
+  },
+  "95c unsafe": {
+   "n": 124,
+   "losses": 6,
+   "loss_rate_pct": 4.84,
+   "mean_fill_cents": 95.0,
+   "price_implied_loss_pct": 5.0,
+   "win_minus_fill_cents": 0.16,
+   "usd": -22.16,
+   "per_dollar_pct": -0.19,
+   "t": -0.09,
+   "before_costs_usd_mid": 107.5
+  },
+  "96c safe": {
+   "n": 1,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 96.0,
+   "price_implied_loss_pct": 4.0,
+   "win_minus_fill_cents": 4.0,
+   "usd": 3.73,
+   "per_dollar_pct": 3.87,
+   "t": null,
+   "before_costs_usd_mid": 4.5
+  },
+  "96c unsafe": {
+   "n": 147,
+   "losses": 5,
+   "loss_rate_pct": 3.4,
+   "mean_fill_cents": 96.0,
+   "price_implied_loss_pct": 4.0,
+   "win_minus_fill_cents": 0.6,
+   "usd": 48.31,
+   "per_dollar_pct": 0.34,
+   "t": 0.22,
+   "before_costs_usd_mid": 186.5
+  },
+  "97c safe": {
+   "n": 3,
+   "losses": 1,
+   "loss_rate_pct": 33.33,
+   "mean_fill_cents": 97.0,
+   "price_implied_loss_pct": 3.0,
+   "win_minus_fill_cents": -30.33,
+   "usd": -91.63,
+   "per_dollar_pct": -31.42,
+   "t": -0.92,
+   "before_costs_usd_mid": -89.0
+  },
+  "97c unsafe": {
+   "n": 181,
+   "losses": 8,
+   "loss_rate_pct": 4.42,
+   "mean_fill_cents": 97.0,
+   "price_implied_loss_pct": 3.0,
+   "win_minus_fill_cents": -1.42,
+   "usd": -295.01,
+   "per_dollar_pct": -1.68,
+   "t": -1.06,
+   "before_costs_usd_mid": -144.5
+  },
+  "98c safe": {
+   "n": 3,
+   "losses": 0,
+   "loss_rate_pct": 0.0,
+   "mean_fill_cents": 98.0,
+   "price_implied_loss_pct": 2.0,
+   "win_minus_fill_cents": 2.0,
+   "usd": 5.58,
+   "per_dollar_pct": 1.9,
+   "t": null,
+   "before_costs_usd_mid": 8.5
+  },
+  "98c unsafe": {
+   "n": 214,
+   "losses": 8,
+   "loss_rate_pct": 3.74,
+   "mean_fill_cents": 98.0,
+   "price_implied_loss_pct": 2.0,
+   "win_minus_fill_cents": -1.74,
+   "usd": -401.96,
+   "per_dollar_pct": -1.91,
+   "t": -1.45,
+   "before_costs_usd_mid": -232.5
+  }
+ }
+}

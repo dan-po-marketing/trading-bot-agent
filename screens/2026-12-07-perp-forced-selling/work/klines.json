@@ -1,0 +1,7 @@
+{
+ "files": 1290,
+ "missing": [
+  "data/futures/um/monthly/fundingRate/ALPACAUSDT/ALPACAUSDT-fundingRate-2025-07.zip",
+  "data/futures/um/monthly/fundingRate/ALPACAUSDT/ALPACAUSDT-fundingRate-2025-08.zip"
+ ]
+}

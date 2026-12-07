@@ -1,0 +1,102 @@
+{
+ "folder": "2026-12-07-perp-forced-selling",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 315,
+  "t": 0.076113,
+  "stress_pct_month": -32.901223,
+  "pct_month": 0.982707,
+  "pct_month_without_best": -4.104885,
+  "gap_vs_reversal": 0.001582
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "UTC date of entry",
+  "runs": [
+   "screen.py universe",
+   "screen.py klines",
+   "screen.py signals",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.7
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   },
+   {
+    "name": "forced",
+    "metric": "gap_vs_reversal",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ },
+ "protocol_sha256": "d1edec1aa8e18dbfe5a1ffc8a7e1fff6637c0b1769ba3ea82f127b8d911edfb0",
+ "gates_sha256": "43e912b7070023e698e0125bab6102bd63a3360f445edefef515f134b2658848",
+ "results_sha256": "cfa1e9ff2e26630a236a80fd0f0e52eda2dca39602049027435c8e63e0021f7f",
+ "results_run": {
+  "at": "2026-12-07T12:54:41Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py universe",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py klines",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py signals",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 38,
+ "bar_t": 2.6973,
+ "frozen_at": "2026-12-07T12:38:20Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-07-perp-forced-selling d1edec1aa8e1",
+ "at": "2026-12-07T12:54:46Z"
+}
