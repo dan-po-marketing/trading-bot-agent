@@ -20,6 +20,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import zipfile
 from array import array
@@ -83,8 +84,8 @@ def fetch(path: str) -> bytes | None:
     if miss.exists():
         return None
     for base in (S3, BV):
-        try:
-            data = c._send(urllib.request.Request(f"{base}/{path}", headers=c.HEADERS))
+        try:   # symbol names may hold non-ASCII characters: percent-encode the path
+            data = c._send(urllib.request.Request(f"{base}/{urllib.parse.quote(path, safe='/')}", headers=c.HEADERS))
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 miss.parent.mkdir(parents=True, exist_ok=True)
