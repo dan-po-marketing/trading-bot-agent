@@ -160,7 +160,11 @@ def phase_universe() -> None:
             return s, m, "late"
         d = fetch(f"data/futures/um/monthly/klines/{s}/1mo/{s}-1mo-{m}.zip")
         if d is None:
-            return s, m, None
+            # The archive's 1mo files stop in mid-2023 (probe_files.py); the month's quote volume is then the sum of
+            # the same month's daily bars, which aggregate the same trades.
+            d = fetch(f"data/futures/um/monthly/klines/{s}/1d/{s}-1d-{m}.zip")
+            if d is None:
+                return s, m, None
         rows = csv_rows(d)
         return s, m, (sum(float(r[7]) for r in rows) if rows else None)
 

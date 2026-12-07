@@ -1,0 +1,18 @@
+# reason: universe phase: the archive's 1mo kline files stop in mid-2023 (probe_files.py: ETH and SOL end 2023-06; HEAD 404 on both hosts), so rule 1's previous-month quote volume came out empty from the 2023-08 quarter on. Where the 1mo file is absent, the month's quote volume is now the sum of the same month's 1d bars (the same trades). No rule, number or threshold changed.
+# old sha256: 25e6133ebef0dde2b7f63a1fbe66e2303c54f236d03b8e98d16ebb3fc3f3b5b5
+# new sha256: 4e0c0461856f26cd0df628075e0647ffd10c9222e31e2041c1e3246d02c4b991
+--- a/screen.py
++++ b/screen.py
+@@ -160,7 +160,11 @@
+             return s, m, "late"
+         d = fetch(f"data/futures/um/monthly/klines/{s}/1mo/{s}-1mo-{m}.zip")
+         if d is None:
+-            return s, m, None
++            # The archive's 1mo files stop in mid-2023 (probe_files.py); the month's quote volume is then the sum of
++            # the same month's daily bars, which aggregate the same trades.
++            d = fetch(f"data/futures/um/monthly/klines/{s}/1d/{s}-1d-{m}.zip")
++            if d is None:
++                return s, m, None
+         rows = csv_rows(d)
+         return s, m, (sum(float(r[7]) for r in rows) if rows else None)
+ 
