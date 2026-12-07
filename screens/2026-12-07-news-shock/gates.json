@@ -1,0 +1,10 @@
+{"kind": "screen",
+ "unit": "event (a burst of coverage) with a resolved model-arm position; t clustered by UTC date",
+ "runs": ["screen.py check", "screen.py prices", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.71},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0},
+          {"name": "beats_mechanical", "metric": "model_minus_mech_pct_month", "op": ">", "value": 0},
+          {"name": "beats_exposure", "metric": "model_minus_exposure_pct_month", "op": ">", "value": 0}]}
