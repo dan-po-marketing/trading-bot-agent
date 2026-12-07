@@ -53,7 +53,7 @@ A result that is real but below the money bar (t ≥ the luck bar, net below +20
   - Ideas that fail the screen get a "dev-dead" row in `knowledge/strategies.md` and never get a slot.
   - A development result never counts toward the bar.
   - **Screens run back to back** (Daniel, 2026-11-23). Development screens do not hold a slot. The director runs them back to back: when a screen reaches its verdict, it starts the next-ranked candidate from the map.
-    - Screens have no spend ceiling since 2026-12-01 (it was 30% of the weekly limit). Two screen runs start at least 4 hours apart (6 until 2026-12-04).
+    - Screens have no spend ceiling since 2026-12-01 (it was 30% of the weekly limit). Two screen runs start at least 4 hours apart (6 until 2026-12-04). A lead request that names a screen and says the wait is lifted starts it at once (added 2026-12-07; the spacing is a pacing rule, not a proof rule).
     - A screen passes only at t ≥ max(2, √(2 ln S)), where S is the number of screens run so far (`lab/tick.py --status` shows S and the bar).
     - Each screen names a mechanism not yet in `knowledge/strategies.md`, or a revive condition that now holds.
     - The three registration conditions for live experiments do not change.
