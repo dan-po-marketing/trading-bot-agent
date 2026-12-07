@@ -1,0 +1,148 @@
+{
+ "metrics": {
+  "units": 3,
+  "t": 1.2827,
+  "pct_month": 53.7411,
+  "stress_pct_month": 37.7418,
+  "pct_month_without_best": 0.0,
+  "usd_month": 268.71,
+  "bank_usd": 500.0,
+  "matched_games": 211,
+  "winner_mismatch_share": 0.0,
+  "net_usd": 19.7097,
+  "net_stress_usd": 13.8419,
+  "net_before_fees_usd": 27.78,
+  "removed_for_one_bet_usd": 19.7097,
+  "days": 2.2299,
+  "signals": 672,
+  "fills": 3,
+  "unresolved_fills": 0
+ },
+ "record_sha256": "671092c6f456c216db58cc349bc541ec9617795dab6f18066e72239e0915d323",
+ "snapshots": 2238,
+ "counts": {
+  "decision_minutes": 29201,
+  "quoted_minutes": 28912,
+  "signals": 672,
+  "no_kalshi_quote": 289
+ },
+ "signal_status": {
+  "gone_at_fill": 571,
+  "no_kalshi_quote_at_fill": 41,
+  "no_pm_book_at_fill": 8,
+  "fill": 3,
+  "has_position": 49
+ },
+ "who_pays": {
+  "quoted_minutes": 28912,
+  "signal_share_of_quoted_minutes": 0.023243,
+  "signals_with_fill_quotes": 608,
+  "still_crossed_at_next_minute_share": 0.049342,
+  "signal_games": 162,
+  "fill_share_of_new_signals": 0.004815,
+  "pre_fee_cross_minutes_by_league": {
+   "cbb": 1580,
+   "cfb": 234,
+   "nba": 189,
+   "nhl": 113,
+   "nfl": 84
+  },
+  "signals_by_league": {
+   "cbb": 495,
+   "cfb": 78,
+   "nba": 44,
+   "nhl": 34,
+   "nfl": 21
+  }
+ },
+ "kalshi_tape": {
+  "fills_checked": 3,
+  "fills_covered_by_tape": 2
+ },
+ "settlement": {
+  "both_results": 211
+ },
+ "by_league_fills": {
+  "cbb": 3
+ },
+ "best_game": "7217871",
+ "best_date": "2026-12-05",
+ "by_eastern_date_usd": {
+  "2026-12-05": 19.7097
+ },
+ "positions": [
+  {
+   "gid": "7217920",
+   "league": "cbb",
+   "T": 1796497808,
+   "T2": 1796497868,
+   "k": 1,
+   "inst": [
+    "no",
+    1
+   ],
+   "n": 102,
+   "pm_avg": 0.39,
+   "pm_cost": 39.78,
+   "pm_fee": 1.21329,
+   "kq": 0.56,
+   "k_fee": 1.76,
+   "cost": 99.87329,
+   "locked_gain": 2.12671,
+   "pay_pm": 0.0,
+   "pay_k": 1.0,
+   "pnl": 2.12671,
+   "pnl_stress": 0.076,
+   "tape_contracts_at_or_better": 2494.4
+  },
+  {
+   "gid": "7217861",
+   "league": "cbb",
+   "T": 1796511068,
+   "T2": 1796511128,
+   "k": 1,
+   "inst": [
+    "no",
+    1
+   ],
+   "n": 74,
+   "pm_avg": 0.56,
+   "pm_cost": 41.44,
+   "pm_fee": 0.91168,
+   "kq": 0.4,
+   "k_fee": 1.25,
+   "cost": 73.20168,
+   "locked_gain": 0.79832,
+   "pay_pm": 1.0,
+   "pay_k": 0.0,
+   "pnl": 0.79832,
+   "pnl_stress": -0.68687,
+   "tape_contracts_at_or_better": 2276.6600000000017
+  },
+  {
+   "gid": "7217871",
+   "league": "cbb",
+   "T": 1796513109,
+   "T2": 1796513169,
+   "k": 1,
+   "inst": [
+    "yes",
+    0
+   ],
+   "n": 116,
+   "pm_avg": 0.22,
+   "pm_cost": 25.52,
+   "pm_fee": 0.99528,
+   "kq": 0.61,
+   "k_fee": 1.94,
+   "cost": 99.21528,
+   "locked_gain": 16.78472,
+   "pay_pm": 0.0,
+   "pay_k": 1.0,
+   "pnl": 16.78472,
+   "pnl_stress": 14.45282,
+   "tape_contracts_at_or_better": 0
+  }
+ ],
+ "mean_game_usd": 6.569917
+}

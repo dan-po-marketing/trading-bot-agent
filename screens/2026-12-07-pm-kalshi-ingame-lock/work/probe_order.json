@@ -1,0 +1,61 @@
+{
+ "match_counts": {
+  "ambiguous_game": 3,
+  "matched_cbb": 151,
+  "matched_cfb": 17,
+  "matched_codes": 56,
+  "matched_games": 211,
+  "matched_names": 95,
+  "matched_nba": 11,
+  "matched_nfl": 11,
+  "matched_nhl": 21,
+  "matched_one_code": 60,
+  "record_live_games": 243,
+  "unmatched_game": 29
+ },
+ "matched_by_league_how": {
+  "cbb_codes": 16,
+  "cbb_names": 84,
+  "cbb_one_code": 51,
+  "cfb_codes": 2,
+  "cfb_names": 11,
+  "cfb_one_code": 4,
+  "nba_codes": 11,
+  "nfl_codes": 10,
+  "nfl_one_code": 1,
+  "nhl_codes": 17,
+  "nhl_one_code": 4
+ },
+ "gamma_team_rows": {
+  "nba": 37,
+  "nhl": 36,
+  "nfl": 32,
+  "cfb": 100,
+  "cbb": 100
+ },
+ "label_side_check": {
+  "cbb_codes_agree": 30,
+  "cbb_codes_no_label_side": 2,
+  "cbb_names_agree": 168,
+  "cbb_one_code_agree": 93,
+  "cbb_one_code_no_label_side": 9,
+  "cfb_codes_agree": 4,
+  "cfb_names_agree": 22,
+  "cfb_one_code_agree": 8,
+  "nba_codes_no_label_side": 22,
+  "nfl_codes_no_label_side": 20,
+  "nfl_one_code_no_label_side": 2,
+  "nhl_codes_no_label_side": 34,
+  "nhl_one_code_no_label_side": 8
+ },
+ "gamma_side_check": {
+  "cbb_slug_order_agrees": 5,
+  "cbb_unknown": 297,
+  "cfb_no_unique_name": 2,
+  "cfb_unknown": 32,
+  "nba_slug_order_agrees": 22,
+  "nfl_no_unique_name": 22,
+  "nhl_slug_order_agrees": 42
+ },
+ "disagree_examples": []
+}

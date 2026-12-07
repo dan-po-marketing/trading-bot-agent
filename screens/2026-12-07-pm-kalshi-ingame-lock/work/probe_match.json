@@ -1,0 +1,251 @@
+{
+ "kalshi_markets": 460,
+ "kalshi_events": 230,
+ "kalshi_events_by_league": {
+  "nba": 11,
+  "nhl": 22,
+  "nfl": 12,
+  "cfb": 19,
+  "cbb": 166
+ },
+ "kalshi_markets_per_event": {
+  "2": 230
+ },
+ "counts": {
+  "games_cbb": 341,
+  "games_cfb": 24,
+  "games_nba": 51,
+  "games_nfl": 44,
+  "games_nhl": 54,
+  "live_cbb": 181,
+  "live_cfb": 17,
+  "live_nba": 11,
+  "live_nfl": 12,
+  "live_nhl": 22,
+  "matched_cbb": 16,
+  "matched_cfb": 2,
+  "matched_nba": 11,
+  "matched_nfl": 10,
+  "matched_nhl": 17,
+  "no_live_row_cbb": 160,
+  "no_live_row_cfb": 7,
+  "no_live_row_nba": 40,
+  "no_live_row_nfl": 32,
+  "no_live_row_nhl": 32,
+  "unmatched_cbb": 165,
+  "unmatched_cfb": 15,
+  "unmatched_nfl": 2,
+  "unmatched_nhl": 5
+ },
+ "kalshi_events_unmatched_by_league": {
+  "nhl": 5,
+  "nfl": 2,
+  "cfb": 17,
+  "cbb": 150
+ },
+ "unmatched_record_examples": [
+  {
+   "slug": "nhl-fla-mon-2026-12-05",
+   "outcomes": [
+    "Panthers",
+    "Canadiens"
+   ]
+  },
+  {
+   "slug": "nhl-wsh-cal-2026-12-05",
+   "outcomes": [
+    "Capitals",
+    "Flames"
+   ]
+  },
+  {
+   "slug": "nhl-wpg-las-2026-12-05",
+   "outcomes": [
+    "Jets",
+    "Golden Knights"
+   ]
+  },
+  {
+   "slug": "nhl-utah-lak-2026-12-05",
+   "outcomes": [
+    "Utah",
+    "Kings"
+   ]
+  },
+  {
+   "slug": "nhl-ott-mon-2026-12-06",
+   "outcomes": [
+    "Senators",
+    "Canadiens"
+   ]
+  },
+  {
+   "slug": "cbb-ill-uconn-2026-12-04",
+   "outcomes": [
+    "Illinois Fighting Illini",
+    "Connecticut Huskies"
+   ]
+  },
+  {
+   "slug": "cbb-brown-bryant-2026-12-04",
+   "outcomes": [
+    "Brown Bears",
+    "Bryant Bulldogs"
+   ]
+  },
+  {
+   "slug": "cbb-kanst-seton-2026-12-04",
+   "outcomes": [
+    "Kansas State Wildcats",
+    "Seton Hall Pirates"
+   ]
+  },
+  {
+   "slug": "cbb-harvrd-duke-2026-12-04",
+   "outcomes": [
+    "Harvard Crimson",
+    "Duke Blue Devils"
+   ]
+  },
+  {
+   "slug": "cbb-grmbst-tenst-2026-12-04",
+   "outcomes": [
+    "Grambling State Tigers",
+    "Tennessee State Tigers"
+   ]
+  },
+  {
+   "slug": "cbb-hawaii-loymry-2026-12-04",
+   "outcomes": [
+    "Hawaii Rainbow Warriors",
+    "Loyola Marymount Lions"
+   ]
+  },
+  {
+   "slug": "cbb-lafay-fairdk-2026-12-04",
+   "outcomes": [
+    "Lafayette Leopards",
+    "Fairleigh Dickinson Knights"
+   ]
+  },
+  {
+   "slug": "cbb-wag-hpnt-2026-12-04",
+   "outcomes": [
+    "Wagner Seahawks",
+    "High Point Panthers"
+   ]
+  },
+  {
+   "slug": "cbb-rider-cans-2026-12-04",
+   "outcomes": [
+    "Rider Broncs",
+    "Canisius Golden Griffins"
+   ]
+  },
+  {
+   "slug": "cbb-mstm-niagra-2026-12-04",
+   "outcomes": [
+    "Mount St. Mary's Mountaineers",
+    "Niagara Purple Eagles"
+   ]
+  },
+  {
+   "slug": "cbb-smho-rice-2026-12-04",
+   "outcomes": [
+    "Sam Houston Bearkats",
+    "Rice Owls"
+   ]
+  },
+  {
+   "slug": "cbb-merri-siena-2026-12-04",
+   "outcomes": [
+    "Merrimack College Warriors",
+    "Siena Saints"
+   ]
+  },
+  {
+   "slug": "cbb-colmb-nhvn-2026-12-04",
+   "outcomes": [
+    "Columbia Lions",
+    "New Haven Chargers"
+   ]
+  },
+  {
+   "slug": "cbb-sacred-marist-2026-12-04",
+   "outcomes": [
+    "Sacred Heart Pioneers",
+    "Marist Red Foxes"
+   ]
+  },
+  {
+   "slug": "cbb-manh-fair-2026-12-04",
+   "outcomes": [
+    "Manhattan Jaspers",
+    "Fairfield Stags"
+   ]
+  },
+  {
+   "slug": "cbb-norfst-flam-2026-12-04",
+   "outcomes": [
+    "Norfolk State Spartans",
+    "Florida A&M Rattlers"
+   ]
+  },
+  {
+   "slug": "cbb-bradly-ntx-2026-12-04",
+   "outcomes": [
+    "Bradley Braves",
+    "North Texas Mean Green"
+   ]
+  },
+  {
+   "slug": "cbb-wart-niowa-2026-12-04",
+   "outcomes": [
+    "Wartburg Knights",
+    "Northern Iowa Panthers"
+   ]
+  },
+  {
+   "slug": "cbb-yngst-robms-2026-12-05",
+   "outcomes": [
+    "Youngstown State Penguins",
+    "Robert Morris Colonials"
+   ]
+  },
+  {
+   "slug": "cbb-clvst-ipfw-2026-12-05",
+   "outcomes": [
+    "Cleveland State Vikings",
+    "Purdue Fort Wayne Mastodons"
+   ]
+  }
+ ],
+ "unmatched_kalshi_examples": [
+  "KXNHLGAME-26DEC06OTTMTL",
+  "KXNHLGAME-26DEC05UTALA",
+  "KXNHLGAME-26DEC05WPGVGK",
+  "KXNHLGAME-26DEC05WSHCGY",
+  "KXNHLGAME-26DEC05FLAMTL",
+  "KXNFLGAME-26DEC06HOUPIT",
+  "KXNFLGAME-26DEC06JACCHI",
+  "KXNCAAFGAME-26DEC05NAUSDAK",
+  "KXNCAAFGAME-26DEC05UNTUTSA",
+  "KXNCAAFGAME-26DEC05INDUCLA",
+  "KXNCAAFGAME-26DEC05TEXUGA",
+  "KXNCAAFGAME-26DEC05LEHSFA",
+  "KXNCAAFGAME-26DEC05AAMUPV",
+  "KXNCAAFGAME-26DEC05WEBSDST",
+  "KXNCAAFGAME-26DEC05HARVMTST",
+  "KXNCAAFGAME-26DEC05PEAYLAM",
+  "KXNCAAFGAME-26DEC05TOLBUFF",
+  "KXNCAAFGAME-26DEC05UNDMER",
+  "KXNCAAFGAME-26DEC05TNTCYSU",
+  "KXNCAAFGAME-26DEC04NDSUUNM",
+  "KXNCAAFGAME-26DEC04UTAHTTU",
+  "KXNCAAFGAME-26DEC04SDSUBSU",
+  "KXNCAAFGAME-26DEC04LTGASO",
+  "KXNCAAFGAME-26DEC04JVSTLIB",
+  "KXNCAAMBGAME-26DEC06VANCAL"
+ ],
+ "record_first_live_utc": "2026-12-04T21:02:08+00:00"
+}

@@ -695,6 +695,30 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **The falsifier did its job cheaply:** a pre-registered loss count stopped a rule whose break-even needs about 1
       loss in 40 after about one day, at a cost of $69 on paper. With #48 (Kalshi, −0.6¢ on 837 games), both venues
       say a buyer a minute or more behind the score gets no discount on the late leader.
+- **Dev screen, family G, 2026-12-07 (strategy 54): locked pairs across Polymarket and Kalshi during US games. VOID
+  (units 3 < 30), class `no_answer`. Crosses that cleared both fees showed in 2.3% of quoted game-minutes, and 95% of
+  them were gone at the next recorded minute.**
+  - **Run:** director, screen S = 37 (bar t ≥ 2.69; `screens/2026-12-07-pm-kalshi-ingame-lock/`). Frozen 08:53:27 UTC, verdict 08:55:52 UTC, no `--fix`.
+  - **The rule:** at a recorded minute of a live game, buy a team at Polymarket's best ask and "that team does not win" on Kalshi when the pair gains ≥ 0.5¢ after both taker fees. Kalshi's leg is the cheaper of NO on its market and YES on the other team's.
+    - Fill at the next recorded minute.
+    - Polymarket's asks are walked; Kalshi pays the worse of the candle closes within 60 s before and after.
+    - One position a game, $500 bank, stakes up to $100.
+  - **Result:** the record from 12-04 21:00 to 12-07 04:34 UTC; 211 of 243 live games matched.
+    - 672 signals in 162 games; 4.9% of the 608 with quotes at the next minute were still crossed then.
+    - 3 fills, all men's college basketball: +$19.71, stress +$13.84, before fees +$27.78.
+    - $16.78 of it came from one fill, 14.5¢ a pair, with no Kalshi trade at or under its price within a minute.
+    - Polymarket's and Kalshi's winners agreed in 211 of 211 games.
+  - **Lessons:**
+    - **Locked gaps between two venues live under a minute, as inside one venue** (#15 Polymarket, #45 Kalshi). A lab reading books a minute apart sees them (crosses of ≥ 1¢ before fees on 2,200 game-minute sides, 1,580 of them in college basketball) but cannot take them.
+    - **A locked pair's P&L cannot expose a fake fill.** It pays $1 a pair whatever the score, so a stale quote shows up as profit. The guard must sit in the fill rule (here, Kalshi candles on both sides of the fill minute, the worse one taken), with the tape as a check. Distrust any single large locked gain.
+    - **Matching Polymarket games to Kalshi events** (same league and date):
+      - Kalshi labels pro teams by city ("San Jose") and Polymarket by nickname ("Sharks"), so pro teams match only on codes. Some codes differ: Polymarket mon, cal, las, utah, lak against Kalshi MTL, CGY, VGK, UTA, LA. One agreeing code that is unique on the date was enough.
+      - College teams match on names: Kalshi's school label is the start of Polymarket's "school + nickname".
+      - The slug's first code is the record's first outcome: 0 disagreements against Gamma's `/teams` and Kalshi's labels.
+    - **Ops:**
+      - Gamma `/teams?league=<league>` is keyless: name and abbreviation, with NBA 37 rows, NHL 36, NFL 32, and college pages of 100. Its NFL names did not equal the record's outcome names.
+      - Kalshi's five game series closing 12-04 20:00 to 12-07 12:00 UTC listed 460 markets in 230 events, two each.
+      - Batch 1-minute candles for 211 events and Gamma + CLOB results for 211 games each finished in one run. All 211 results were final when fetched, about 4.3 hours after the record's end.
 
 ## Method rules that worked (reuse them)
 
