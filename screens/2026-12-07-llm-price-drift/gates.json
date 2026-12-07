@@ -1,0 +1,6 @@
+{"kind": "measurement",
+ "unit": "question (event) with a 7-day path",
+ "runs": ["measure.py interim", "measure.py final"],
+ "void": [{"metric": "units", "op": "<", "value": 100}],
+ "pass": [{"name": "slope", "metric": "slope_t_7d", "op": ">=", "value": 2.0},
+          {"name": "beats_spread", "metric": "move_minus_spread_c", "op": ">", "value": 0}]}
