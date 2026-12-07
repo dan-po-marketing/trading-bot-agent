@@ -1,0 +1,15 @@
+# reason: signals phase: a symbol whose price did not move for 30 days (a halted contract) got sigma = 0, so rule 4's fall test became r <= 0 (true on a flat hour) and z = r/sigma divided by zero. A zero sigma is now treated like a missing sigma (rule 3: no decisions that day). No rule, number or threshold changed.
+# old sha256: 4e0c0461856f26cd0df628075e0647ffd10c9222e31e2041c1e3246d02c4b991
+# new sha256: d37bc9657763b75e6e1844cc0691022433ef4016bf2e4b0aed4e10eb1dbffceb
+--- a/screen.py
++++ b/screen.py
+@@ -291,7 +291,8 @@
+         xs = [hr[h] for h in range(d - span, d, 3_600_000) if h in hr]
+         if len(xs) >= P["sigma_min_hours"]:
+             m = sum(xs) / len(xs)
+-            out[d] = math.sqrt(sum((x - m) ** 2 for x in xs) / (len(xs) - 1))
++            sd = math.sqrt(sum((x - m) ** 2 for x in xs) / (len(xs) - 1))
++            out[d] = sd if sd > 0 else None    # a price frozen for 30 days (a halted contract) has no σ
+         else:
+             out[d] = None
+     return out

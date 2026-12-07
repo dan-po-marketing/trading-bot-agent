@@ -291,7 +291,8 @@ def sigma_by_day(b: Bars, days: list[int]) -> dict:
         xs = [hr[h] for h in range(d - span, d, 3_600_000) if h in hr]
         if len(xs) >= P["sigma_min_hours"]:
             m = sum(xs) / len(xs)
-            out[d] = math.sqrt(sum((x - m) ** 2 for x in xs) / (len(xs) - 1))
+            sd = math.sqrt(sum((x - m) ** 2 for x in xs) / (len(xs) - 1))
+            out[d] = sd if sd > 0 else None    # a price frozen for 30 days (a halted contract) has no σ
         else:
             out[d] = None
     return out
