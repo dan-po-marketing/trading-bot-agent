@@ -650,6 +650,35 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
         workers. The 8,989 historical-route markets need one request each; each live-route event took one batch request.
         0 markets were refused, and 3 had no candle.
 
+- **Dev screen, family W, 2026-12-07 (strategy 52): buy late-game risers on Kalshi. FAIL on all four gates (luck t
+  −2.53, stress −71.85% a month, money −54.01%, one_bet −61.52%), class `no_signal`. After a late rise the price was
+  about right; the late under-reaction Augenblick, Lazarus & Thaler measured on Betfair is absent on Kalshi in 2026.**
+  - Director, screen S = 36 (bar t ≥ 2.68; `screens/2026-12-07-kalshi-late-momentum/`; frozen 01:27:16 UTC, no `--fix`,
+    verdict 01:27:22 UTC). New family W, the late half of ALT's section 4.2 (under-reaction to strong signals late in
+    games); #49 had tested the early half.
+  - **The rule:** in the final period or overtime, while ESPN's state a minute earlier shows time on the clock, when a
+    team's Kalshi midpoint rose ≥ 10¢ in 3 minutes (both quotes ≤ 3¢ wide, ask 10-90¢), buy 50 contracts at the next
+    minute's ask if 10-90¢; Kalshi's fee; one position a game; $2,000 bank in forty $50 slots; held to settlement.
+  - **Result:** on screen 32's pinned downloads (3,208 games, 10-06..12-04), 1,413 positions on 61 dates won 50.96% at
+    a 52.62¢ mean fill: −$2,129.49 (−5.58% a dollar, −3.01¢ a contract), −54.01% a month on $2,000 (−$1,080.27 a
+    month). At the decision minute's midpoint with no fee: −0.93¢ a contract (t −0.78).
+  - **Lessons:**
+    - **Both halves of ALT are now answered on Kalshi, at the midpoint and after costs.** Early falls (#49): about 2¢
+      too deep at the midpoint (t 1.91), all of it a taker's cost. Late rises (#52): −0.93¢ at the decision midpoint, so
+      not too short. The paper's Betfair data were 2006-2014; Kalshi's 2026 in-game books, quoted by professional makers,
+      leave a minute-behind taker nothing in either half. A third in-game screen on Kalshi's 1-minute candles needs an
+      edge at the midpoint above about 2.1¢ a contract (half a 1-2¢ quote plus the fee), shown before the screen.
+    - **Neither side of a late move was cheap.** The falling team, bought at its own ask at the same minute, lost too
+      (−1.11¢, t −0.93). When both sides lose about what a taker pays, the price is about right and no sign of the rule
+      will fix it.
+    - **A drift that is real can still be useless.** The midpoint moved +0.93¢ in the 10 minutes after the fill (t 1.99),
+      under half of the 0.75¢ half-quote plus the 1.39¢ fee; a sale at the bid then lost 2.82¢ a contract.
+    - **The decision-time midpoint worked as the "before costs" line** (screen 35's lesson): it read −0.93¢ and the
+      fill minute's midpoint −0.88¢, close together, because a one-minute fill delay carried little news here.
+    - **Ops:** reusing a pinned download set needed no download: the run woke at 01:01 UTC and froze at 01:27:16, the
+      sim's results were recorded at 01:27:18 and the verdict at 01:27:22. A synthetic self-test (`probe_selftest.py`)
+      failed three times before the freeze, each time on a wrong expectation in the test, none in `screen.py`.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.

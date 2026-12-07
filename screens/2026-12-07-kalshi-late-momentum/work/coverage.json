@@ -1,0 +1,96 @@
+{
+ "inputs_sha256": "3c3e5de78881aa7aee6175471afc2371d8ba288e7ec0a00a983529d3f9af7928",
+ "n_input_files": 200,
+ "games": 3208,
+ "by_series": {
+  "KXNCAAFGAME": {
+   "games": 815,
+   "no_late_window": 64,
+   "with_late_window": 751
+  },
+  "KXNHLGAME": {
+   "games": 420,
+   "with_late_window": 420
+  },
+  "KXNBAGAME": {
+   "games": 389,
+   "with_late_window": 388,
+   "no_late_window": 1
+  },
+  "KXNFLGAME": {
+   "games": 116,
+   "with_late_window": 116
+  },
+  "KXNCAAMBGAME": {
+   "games": 1468,
+   "no_late_window": 41,
+   "with_late_window": 1420,
+   "no_wallclock": 7
+  }
+ },
+ "late_decision_minutes_p10_p50_p90": {
+  "KXNHLGAME": [
+   32,
+   37,
+   43
+  ],
+  "KXNBAGAME": [
+   25,
+   30,
+   40
+  ],
+  "KXNFLGAME": [
+   34,
+   43,
+   55
+  ],
+  "KXNCAAFGAME": [
+   34,
+   44,
+   54
+  ],
+  "KXNCAAMBGAME": [
+   47,
+   57,
+   69
+  ]
+ },
+ "of_which_clock_5min_or_less_p50": {
+  "KXNHLGAME": 9,
+  "KXNBAGAME": 13,
+  "KXNFLGAME": 18,
+  "KXNCAAFGAME": 17,
+  "KXNCAAMBGAME": 15
+ },
+ "candles_per_minute_both_markets_p10_p50_p90": {
+  "KXNHLGAME": [
+   1.9,
+   2.0,
+   2.0
+  ],
+  "KXNBAGAME": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "KXNFLGAME": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "KXNCAAFGAME": [
+   1.4,
+   2.0,
+   2.0
+  ],
+  "KXNCAAMBGAME": [
+   1.4,
+   2.0,
+   2.0
+  ]
+ },
+ "total_with_late_window": 3095,
+ "total_late_minutes": 147917,
+ "total_late_minutes_clock_5min_or_less": 47490,
+ "median_candles_per_minute": 2.0
+}

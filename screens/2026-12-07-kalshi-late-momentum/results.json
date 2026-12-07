@@ -1,0 +1,239 @@
+{
+ "metrics": {
+  "units": 1413,
+  "t": -2.5344,
+  "pct_month": -54.0136,
+  "stress_pct_month": -71.8492,
+  "pct_month_without_best": -61.5208,
+  "usd_month": -1080.27,
+  "bank_usd": 2000.0,
+  "t_by_date": -2.5847,
+  "win_rate": 0.50955,
+  "mean_fill": 0.52619,
+  "win_minus_fill_cents": -1.663,
+  "fee_cents_per_contract": 1.386,
+  "per_dollar": -0.05581,
+  "per_dollar_stress": -0.07289,
+  "pnl_usd": -2129.49,
+  "pnl_stress_usd": -2832.66,
+  "months": 1.9713,
+  "fills_per_day": 23.55,
+  "best_removed_usd": 295.97,
+  "unresolved": 0,
+  "max_open_positions": 17
+ },
+ "counts": {
+  "games": 3208,
+  "with_final_period": 3201,
+  "decision_minutes": 147917,
+  "minutes_not_in_progress": 12341,
+  "no_wallclock": 7,
+  "signal_minutes": 12105,
+  "status_signal": 1449,
+  "status_filled": 1413,
+  "status_out_of_band_at_fill": 33,
+  "status_no_quote_at_fill": 3
+ },
+ "decision_midpoint_no_fee": {
+  "n": 1413,
+  "cents_per_contract": -0.93,
+  "t": -0.775
+ },
+ "fill_midpoint_no_fee": {
+  "n": 1413,
+  "cents_per_contract": -0.878,
+  "t": -0.739
+ },
+ "mirror_faller_at_ask": {
+  "n": 1413,
+  "cents_per_contract": -1.106,
+  "t": -0.93
+ },
+ "mid_move_next_180_s": {
+  "n": 1403,
+  "mean_cents": 0.277,
+  "t": 1.089
+ },
+ "mid_move_next_600_s": {
+  "n": 1352,
+  "mean_cents": 0.927,
+  "t": 1.986
+ },
+ "exit_at_bid_after_180_s": {
+  "n": 1405,
+  "cents_per_contract": -3.845,
+  "t": -14.638
+ },
+ "exit_at_bid_after_600_s": {
+  "n": 1368,
+  "cents_per_contract": -2.821,
+  "t": -5.985
+ },
+ "by_league": {
+  "KXNBAGAME": {
+   "n": 206,
+   "usd": -147.56,
+   "per_dollar": -0.02684,
+   "t": -0.487,
+   "win_rate": 0.5194,
+   "mean_fill": 0.5196,
+   "decision_mid_cents_per_contract": 0.905
+  },
+  "KXNCAAFGAME": {
+   "n": 279,
+   "usd": -314.85,
+   "per_dollar": -0.04334,
+   "t": -0.818,
+   "win_rate": 0.4982,
+   "mean_fill": 0.5071,
+   "decision_mid_cents_per_contract": -0.785
+  },
+  "KXNCAAMBGAME": {
+   "n": 659,
+   "usd": -1440.84,
+   "per_dollar": -0.08009,
+   "t": -2.482,
+   "win_rate": 0.5023,
+   "mean_fill": 0.532,
+   "decision_mid_cents_per_contract": -2.388
+  },
+  "KXNFLGAME": {
+   "n": 57,
+   "usd": 148.65,
+   "per_dollar": 0.0914,
+   "t": 0.887,
+   "win_rate": 0.614,
+   "mean_fill": 0.5565,
+   "decision_mid_cents_per_contract": 7.754
+  },
+  "KXNHLGAME": {
+   "n": 212,
+   "usd": -374.89,
+   "per_dollar": -0.06492,
+   "t": -1.177,
+   "win_rate": 0.5094,
+   "mean_fill": 0.5315,
+   "decision_mid_cents_per_contract": -0.705
+  }
+ },
+ "by_rise_cents": {
+  "10-15": {
+   "n": 898,
+   "usd": -983.56,
+   "per_dollar": -0.04365,
+   "t": -1.486,
+   "win_rate": 0.48,
+   "mean_fill": 0.4883,
+   "decision_mid_cents_per_contract": -0.192
+  },
+  "15-20": {
+   "n": 301,
+   "usd": -958.15,
+   "per_dollar": -0.10971,
+   "t": -2.385,
+   "win_rate": 0.515,
+   "mean_fill": 0.5659,
+   "decision_mid_cents_per_contract": -4.199
+  },
+  "20+": {
+   "n": 214,
+   "usd": -187.78,
+   "per_dollar": -0.02726,
+   "t": -0.575,
+   "win_rate": 0.6262,
+   "mean_fill": 0.6294,
+   "decision_mid_cents_per_contract": 0.572
+  }
+ },
+ "by_fill_cents": {
+  "10-29": {
+   "n": 297,
+   "usd": -441.9,
+   "per_dollar": -0.13028,
+   "t": -1.281,
+   "win_rate": 0.1987,
+   "mean_fill": 0.2166,
+   "decision_mid_cents_per_contract": -2.84
+  },
+  "30-49": {
+   "n": 369,
+   "usd": -421.62,
+   "per_dollar": -0.0555,
+   "t": -0.904,
+   "win_rate": 0.3875,
+   "mean_fill": 0.3952,
+   "decision_mid_cents_per_contract": -0.093
+  },
+  "50-69": {
+   "n": 316,
+   "usd": -520.41,
+   "per_dollar": -0.05438,
+   "t": -1.192,
+   "win_rate": 0.5728,
+   "mean_fill": 0.5889,
+   "decision_mid_cents_per_contract": -0.682
+  },
+  "70-90": {
+   "n": 431,
+   "usd": -745.56,
+   "per_dollar": -0.04237,
+   "t": -1.757,
+   "win_rate": 0.7819,
+   "mean_fill": 0.8057,
+   "decision_mid_cents_per_contract": -0.51
+  }
+ },
+ "by_clock_left": {
+  "5_min_or_less": {
+   "n": 88,
+   "usd": 17.58,
+   "per_dollar": 0.00946,
+   "t": 0.09,
+   "win_rate": 0.4205,
+   "mean_fill": 0.4089,
+   "decision_mid_cents_per_contract": 2.631
+  },
+  "over_5_min": {
+   "n": 1325,
+   "usd": -2147.07,
+   "per_dollar": -0.05915,
+   "t": -2.628,
+   "win_rate": 0.5155,
+   "mean_fill": 0.534,
+   "decision_mid_cents_per_contract": -1.166
+  }
+ },
+ "by_half": {
+  "first": {
+   "n": 382,
+   "usd": -1014.28,
+   "per_dollar": -0.10103,
+   "t": -2.397,
+   "win_rate": 0.4712,
+   "mean_fill": 0.512,
+   "decision_mid_cents_per_contract": -3.516
+  },
+  "second": {
+   "n": 1031,
+   "usd": -1115.21,
+   "per_dollar": -0.03967,
+   "t": -1.537,
+   "win_rate": 0.5238,
+   "mean_fill": 0.5315,
+   "decision_mid_cents_per_contract": 0.029
+  }
+ },
+ "best": {
+  "game": 43.1,
+  "date": [
+   "2026-11-14",
+   295.96999999999997
+  ],
+  "week": [
+   "2026-W47",
+   -62.580000000000034
+  ]
+ },
+ "dates_with_fill": 61,
+ "inputs_sha256": "3c3e5de78881aa7aee6175471afc2371d8ba288e7ec0a00a983529d3f9af7928"
+}
