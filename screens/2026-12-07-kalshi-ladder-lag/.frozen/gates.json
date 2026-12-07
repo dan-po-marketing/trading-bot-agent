@@ -1,0 +1,12 @@
+{"kind": "screen",
+ "unit": "UTC date of the event close",
+ "runs": ["screen.py klines", "screen.py list", "screen.py candles", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30},
+          {"metric": "list_failed_slices", "op": ">", "value": 0},
+          {"metric": "candles_failed_share", "op": ">", "value": 0.05},
+          {"metric": "perp_absent_share", "op": ">", "value": 0.05}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.73},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0},
+          {"name": "lag", "metric": "lag_move_c", "op": ">", "value": 0}]}
