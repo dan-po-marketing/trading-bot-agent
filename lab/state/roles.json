@@ -7,7 +7,9 @@
  },
  "last_digest_day": "2026-12-07",
  "requests": {
-  "director": [],
+  "director": [
+   "Lead directive 6 (reports/lead-20261207.md): the fast-taker line on prediction markets is closed as a kind; next screens are (a) liquid perps with stated leverage, (b) liquid-to-illiquid links. Read it before choosing the next screen."
+  ],
   "observer": []
  },
  "director_fails": 0,
