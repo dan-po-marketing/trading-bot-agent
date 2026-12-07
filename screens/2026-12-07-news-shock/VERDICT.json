@@ -1,0 +1,101 @@
+{
+ "folder": "2026-12-07-news-shock",
+ "kind": "screen",
+ "verdict": "VOID",
+ "failed": [],
+ "void_because": [
+  "units 20 < 30"
+ ],
+ "metrics": {
+  "units": 20,
+  "t": 0.4190862021268412,
+  "stress_pct_month": 0.6184930719649184,
+  "pct_month": 1.4935207888042095,
+  "pct_month_without_best": -1.8399069336198157,
+  "model_minus_mech_pct_month": 12.000957830758407,
+  "model_minus_exposure_pct_month": 1.5266670540811405
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "event (a burst of coverage) with a resolved model-arm position; t clustered by UTC date",
+  "runs": [
+   "screen.py check",
+   "screen.py prices",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.71
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   },
+   {
+    "name": "beats_mechanical",
+    "metric": "model_minus_mech_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "beats_exposure",
+    "metric": "model_minus_exposure_pct_month",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ },
+ "protocol_sha256": "9ab053f38dec79c58f8c985b651dd56e493221def256379d1321078b028dbb95",
+ "gates_sha256": "2ded7a9baf09d2fb7a1afbbfe31cc30da3cddbf9a4d5d68b4b8e99d9ee85b447",
+ "results_sha256": "64fb3540ec92817d0758d0cef6d2953fade8a6bfdb5ecaee36e82996d2512ba2",
+ "results_run": {
+  "at": "2026-12-07T14:41:05Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py check",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py prices",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 39,
+ "bar_t": 2.7069,
+ "frozen_at": "2026-12-07T14:40:15Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-07-news-shock 9ab053f38dec",
+ "at": "2026-12-07T14:41:11Z"
+}

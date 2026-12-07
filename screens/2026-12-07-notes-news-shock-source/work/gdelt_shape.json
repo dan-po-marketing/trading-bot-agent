@@ -1,0 +1,56 @@
+{
+ "20260701000000": {
+  "status": 200,
+  "bytes": 5314932
+ },
+ "20260701120000": {
+  "status": 200,
+  "bytes": 6512535
+ },
+ "20260815180000": {
+  "status": 200,
+  "bytes": 3132400
+ },
+ "20260915060000": {
+  "status": 200,
+  "bytes": 2733708
+ },
+ "20261015123000": {
+  "status": 200,
+  "bytes": 6171084
+ },
+ "20261115180000": {
+  "status": 200,
+  "bytes": 2258684
+ },
+ "20261203000000": {
+  "status": 200,
+  "bytes": 5343982
+ },
+ "20261206120000": {
+  "status": 200,
+  "bytes": 2063122
+ },
+ "timing": {
+  "zip_bytes": 6171084,
+  "raw_bytes": 19189887,
+  "download_s": 0.12,
+  "unzip_s": 0.06,
+  "scan_s": 0.06,
+  "lines": 1429,
+  "keyword_counts": {
+   "bitcoin": 22,
+   "crypto": 12,
+   "ethereum": 0,
+   "stablecoin": 4,
+   "btc": 0,
+   "page_title": 2858,
+   "page_precisepubtimestamp": 1566
+  },
+  "layout": {
+   "fields": 27,
+   "date_field_1": "20261015123000",
+   "has_title": true
+  }
+ }
+}

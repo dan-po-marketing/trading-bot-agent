@@ -1,0 +1,5479 @@
+[
+ {
+  "id": "C-202607011600",
+  "universe": "crypto",
+  "burst_batch": "20260701160000",
+  "decision": "2026-07-01T17:00:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 10,
+   "security": 1
+  },
+  "n_headlines": 10,
+  "headlines": [
+   {
+    "b": "20260701151500",
+    "dom": "wtvm.com",
+    "title": "From HOAs to crypto, new Georgia laws are now in effect"
+   },
+   {
+    "b": "20260701151500",
+    "dom": "wtvm.com",
+    "title": "From HOAs to crypto: New Georgia laws now in effect statewide"
+   },
+   {
+    "b": "20260701153000",
+    "dom": "ibtimes.com",
+    "title": "Trump Embraced Crypto After Returning To The White House. His Financial Disclosure Shows A $1.4 Billion Windfall."
+   },
+   {
+    "b": "20260701153000",
+    "dom": "mondaq.com",
+    "title": "FCTM Breaking News: CME Sues CFTC Over Approval Of Bitcoin Perpetual Futures Contract"
+   },
+   {
+    "b": "20260701154500",
+    "dom": "wn.com",
+    "title": "Crypto, global deals: Trump made White House comeback with a $2.2 billion jackpot"
+   },
+   {
+    "b": "20260701160000",
+    "dom": "coindesk.com",
+    "title": "Bitcoin (BTC) climbs toward $60,000 level after Fed Chair Warsh said inflation risks has come down"
+   },
+   {
+    "b": "20260701160000",
+    "dom": "coindesk.com",
+    "title": "Citi slashes BTC, ETH targets as ETF bid evaporates"
+   },
+   {
+    "b": "20260701160000",
+    "dom": "coindesk.com",
+    "title": "Prices of tokenized Google stock inflated 7,700% in rare DeFi lending exploit"
+   },
+   {
+    "b": "20260701160000",
+    "dom": "coindesk.com",
+    "title": "XRP, HYPE funds are the bright spots as investors flee bitcoin, ether ETFs: Crypto Daily"
+   },
+   {
+    "b": "20260701160000",
+    "dom": "econotimes.com",
+    "title": "Bitcoin Tumbles Below $60,000 Amidst Persistent ETF Outflows"
+   }
+  ]
+ },
+ {
+  "id": "C-202607071500",
+  "universe": "crypto",
+  "burst_batch": "20260707150000",
+  "decision": "2026-07-07T16:00:00Z",
+  "reach": 8,
+  "baseline": 1.5,
+  "cats": {
+   "regulation": 8,
+   "security": 1
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260707141500",
+    "dom": "arabherald.com",
+    "title": "Bitcoin Suisse enters Middle East through ADGM licence"
+   },
+   {
+    "b": "20260707141500",
+    "dom": "benzinga.com",
+    "title": "Bitcoin Rebounds Above $63,000: The $487M ETF Reversal May Be Driving the Rally"
+   },
+   {
+    "b": "20260707141500",
+    "dom": "indiatimes.com",
+    "title": "ED's 3,500-page charge sheet maps Bengaluru hacker Sriki's darknet and crypto laundering network behind govt portal breach"
+   },
+   {
+    "b": "20260707141500",
+    "dom": "rttnews.com",
+    "title": "Crypto Markets Cheer Monday's Bitcoin Spot ETF Flows"
+   },
+   {
+    "b": "20260707143000",
+    "dom": "yahoo.com",
+    "title": "Coinbase Wins UK License to Offer Stocks and Derivatives Alongside Crypto"
+   },
+   {
+    "b": "20260707150000",
+    "dom": "bostonglobe.com",
+    "title": "'Groundbreaking' $100m Bitcoin bond in N.H. nears final approval"
+   },
+   {
+    "b": "20260707150000",
+    "dom": "coindesk.com",
+    "title": "Bitcoin pulls back from $64,500 as weak ETF flows, falling open interest cloud outlook"
+   },
+   {
+    "b": "20260707150000",
+    "dom": "coindesk.com",
+    "title": "Bitcoin, XRP draw Japanese firms as weak yen drives treasury diversification"
+   },
+   {
+    "b": "20260707150000",
+    "dom": "zazoom.it",
+    "title": "Kyriba partners with Merge to Bring Stablecoin Payments and Best-in-Class Treasury Management to Global Enterprises"
+   }
+  ]
+ },
+ {
+  "id": "M-202607090600",
+  "universe": "market",
+  "burst_batch": "20260709060000",
+  "decision": "2026-07-09T07:00:00Z",
+  "reach": 16,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 2,
+   "security": 14
+  },
+  "n_headlines": 11,
+  "headlines": [
+   {
+    "b": "20260709051500",
+    "dom": "sentinel.ht",
+    "title": "SEEQC Files for Nasdaq IPO in Quantum Chip Push"
+   },
+   {
+    "b": "20260709051500",
+    "dom": "stardem.com",
+    "title": "Asian stocks slip and oil prices jump as Iran and US launch fresh attacks"
+   },
+   {
+    "b": "20260709053000",
+    "dom": "winnipegfreepress.com",
+    "title": "Asian stocks slip and oil prices jump as Iran and US launch fresh attacks \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260709060000",
+    "dom": "dailypolitical.com",
+    "title": "Invesco Equal Weight 0-30 Years Treasury ETF (NASDAQ:PLW)  Shares Down 0.7%   \u2013 Here's Why"
+   },
+   {
+    "b": "20260709060000",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Financial Services Headlines at 12 AM ET: Fed Officials Flagged Risks That Would Warrant Higher Rates | JPMorgan ..."
+   },
+   {
+    "b": "20260709060000",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Markets Headlines at 1 AM ET: Oil Prices Rise After Fresh U.S. Attacks in the Middle East | China's ..."
+   },
+   {
+    "b": "20260709060000",
+    "dom": "tickerreport.com",
+    "title": "Invesco Equal Weight 0-30 Years Treasury ETF (NASDAQ:PLW)  Shares Down 0.7%   \u2013 Should You Sell?"
+   },
+   {
+    "b": "20260709061500",
+    "dom": "livemint.com",
+    "title": "US-Iran war: BPCL, GAIL to HPCL \u2014 oil and gas stocks rise despite soaring crude oil prices"
+   },
+   {
+    "b": "20260709061500",
+    "dom": "themarketsdaily.com",
+    "title": "iShares S&P/TSX Global Gold Index ETF (TSE:XGD)  Shares Down 3.5%   \u2013 Here's Why"
+   },
+   {
+    "b": "20260709064500",
+    "dom": "cointelegraph.com",
+    "title": "Fed May Buy Equity ETFs To Support US Stocks, Analyst Says"
+   },
+   {
+    "b": "20260709064500",
+    "dom": "ibtimes.com.au",
+    "title": "ASX 200 Slips as Oil Prices Surge on Iran Ceasefire Collapse While Energy Stocks Buck the Trend Today"
+   }
+  ]
+ },
+ {
+  "id": "M-202607100830",
+  "universe": "market",
+  "burst_batch": "20260710083000",
+  "decision": "2026-07-10T09:30:00Z",
+  "reach": 12,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 10,
+   "regulation": 2,
+   "security": 1
+  },
+  "n_headlines": 7,
+  "headlines": [
+   {
+    "b": "20260710074500",
+    "dom": "businesstoday.in",
+    "title": "War proof stocks: Do US Iran missile attacks warrant portfolio changes? Stocks to track"
+   },
+   {
+    "b": "20260710074500",
+    "dom": "dailypolitical.com",
+    "title": "TCW Transform Systems ETF (NASDAQ:PWRD) Shares Pass Above 200-Day Moving Average   \u2013 Time to Sell?"
+   },
+   {
+    "b": "20260710074500",
+    "dom": "idahopress.com",
+    "title": "Asian stocks climb and oil prices slip as traders monitor Iran war developments"
+   },
+   {
+    "b": "20260710081500",
+    "dom": "leadership.ng",
+    "title": "SEC Urges Policy Consistency As S&P Places Nigeria On 2027 Frontier Market Watchlist"
+   },
+   {
+    "b": "20260710081500",
+    "dom": "winnipegfreepress.com",
+    "title": "Asian stocks climb and oil prices slip as traders monitor Iran war developments \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260710084500",
+    "dom": "dailypolitical.com",
+    "title": "iShares Core S&P Mid-Cap ETF $IJH Shares Purchased by First Horizon Corp"
+   },
+   {
+    "b": "20260710090000",
+    "dom": "seekingalpha.com",
+    "title": "Baker Hughes set to win conditional E.U. approval for Chart Industries deal - Bloomberg (BKR:NASDAQ)"
+   }
+  ]
+ },
+ {
+  "id": "C-202607132215",
+  "universe": "crypto",
+  "burst_batch": "20260713221500",
+  "decision": "2026-07-13T23:15:00Z",
+  "reach": 8,
+  "baseline": 1.5,
+  "cats": {
+   "macro": 1,
+   "regulation": 7
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260713213000",
+    "dom": "batonrougepost.com",
+    "title": "Trump calls for passage of Clarity Act to regulate cryptocurrencies in honour of Senator Lindsey Graham"
+   },
+   {
+    "b": "20260713220000",
+    "dom": "fool.com",
+    "title": "Crypto Market Today, July 13: Crypto Slides on Renewed Inflation Fears"
+   },
+   {
+    "b": "20260713223000",
+    "dom": "coindesk.com",
+    "title": "Trump's crypto riches loom over Clarity Act talks to ban conflicts for U.S. officials"
+   },
+   {
+    "b": "20260713224500",
+    "dom": "esecurityplanet.com",
+    "title": "SpaceX and Starlink X Accounts Hacked in Crypto Scam"
+   },
+   {
+    "b": "20260713224500",
+    "dom": "wn.com",
+    "title": "Russia, Iran, North Korea moved $104 billion in crypto to bypass sanctions: Report"
+   }
+  ]
+ },
+ {
+  "id": "M-202607141400",
+  "universe": "market",
+  "burst_batch": "20260714140000",
+  "decision": "2026-07-14T15:00:00Z",
+  "reach": 13,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 10,
+   "regulation": 8
+  },
+  "n_headlines": 21,
+  "headlines": [
+   {
+    "b": "20260714131500",
+    "dom": "finanzen.ch",
+    "title": "Weaker-Than-Expected Inflation Data May Lead To Rebound On Wall Street"
+   },
+   {
+    "b": "20260714133000",
+    "dom": "theglobeandmail.com",
+    "title": "Premarket: S&P 500 futures turn positive after June inflation data"
+   },
+   {
+    "b": "20260714133000",
+    "dom": "themarketsdaily.com",
+    "title": "Vanguard S&P 500 ETF $VOO Shares Sold by V2 Financial group LLC"
+   },
+   {
+    "b": "20260714133000",
+    "dom": "yahoo.com",
+    "title": "Want to Buy SK Hynix? These 3 ETFs Let You Own It and Thousands of Other Stocks."
+   },
+   {
+    "b": "20260714134500",
+    "dom": "dailypolitical.com",
+    "title": "Defiance Daily Target 2X Long HOOD ETF (NASDAQ:HOOX) Short Interest Update"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "dailypolitical.com",
+    "title": "Retirement Planning Group LLC Reduces Position in Vanguard S&P 500 ETF $VOO"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "dailypolitical.com",
+    "title": "VictoryShares Free Cash Flow ETF (NASDAQ:VFLO) Sees Large Increase in Short Interest"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "dailypolitical.com",
+    "title": "iShares MSCI UAE ETF (NASDAQ:UAE) Short Interest Down 56.0% in June"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "livemint.com",
+    "title": "US stock market today: S&P, Dow futures steady as investors await inflation data; crude at one-month high"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "tickerreport.com",
+    "title": "Retirement Planning Group LLC Lowers Holdings in Vanguard S&P 500 ETF $VOO"
+   },
+   {
+    "b": "20260714134500",
+    "dom": "yahoo.com",
+    "title": "S&P 500 and Nasdaq set to open higher as CPI, bank earnings take focus; IBM tumbles"
+   },
+   {
+    "b": "20260714140000",
+    "dom": "courant.com",
+    "title": "Stocks edge higher on Wall Street after report on inflation"
+   },
+   {
+    "b": "20260714140000",
+    "dom": "dailyadvance.com",
+    "title": "Stocks waver after CPI report while oil prices jump as fighting flares in the Middle East"
+   },
+   {
+    "b": "20260714140000",
+    "dom": "rttnews.com",
+    "title": "U.S. Stocks May Regain Ground On Weaker-Than-Expected Inflation Data"
+   },
+   {
+    "b": "20260714140000",
+    "dom": "themarketsdaily.com",
+    "title": "Thornburg Core Plus Bond ETF (NASDAQ:TPLS) Sees Significant Increase in Short Interest"
+   },
+   {
+    "b": "20260714141500",
+    "dom": "capitalgazette.com",
+    "title": "Wall Street calms, stocks hold steadier after inflation data comes in"
+   },
+   {
+    "b": "20260714141500",
+    "dom": "indiatimes.com",
+    "title": "US stocks today: S&P 500 and Nasdaq open higher as CPI, bank earnings take focus"
+   },
+   {
+    "b": "20260714143000",
+    "dom": "local10.com",
+    "title": "Wall Street calms, and stocks hold steadier after US inflation data comes in less bad than expected"
+   },
+   {
+    "b": "20260714143000",
+    "dom": "seekingalpha.com",
+    "title": "Global inflation expectations plunge as rate hike fears fade: BofA (VTIP:NASDAQ)"
+   },
+   {
+    "b": "20260714143000",
+    "dom": "themarketsdaily.com",
+    "title": "Summit Wealth Group LLC Grows Stake in Vanguard S&P 500 ETF $VOO"
+   },
+   {
+    "b": "20260714144500",
+    "dom": "benzinga.com",
+    "title": "Oil Is At $72. Diesel Is Pricing In $140. That's The Inflation Warning Wall Street May Be Missing - Marat"
+   }
+  ]
+ },
+ {
+  "id": "C-202607151900",
+  "universe": "crypto",
+  "burst_batch": "20260715190000",
+  "decision": "2026-07-15T20:00:00Z",
+  "reach": 8,
+  "baseline": 1.5,
+  "cats": {
+   "regulation": 8,
+   "security": 1
+  },
+  "n_headlines": 11,
+  "headlines": [
+   {
+    "b": "20260715181500",
+    "dom": "fox35orlando.com",
+    "title": "Federal prosecutors to drop charges against alleged mastermind of $722 million crypto Ponzi scheme"
+   },
+   {
+    "b": "20260715183000",
+    "dom": "themarketsdaily.com",
+    "title": "ProShares Bitcoin ETF (NYSEARCA:BITO) Sees Large Volume Increase  \u2013 Time to Buy?"
+   },
+   {
+    "b": "20260715184500",
+    "dom": "dailypolitical.com",
+    "title": "Grayscale Ethereum Mini Trust ETF (NYSEARCA:ETH) Sees Large Increase in Short Interest"
+   },
+   {
+    "b": "20260715184500",
+    "dom": "yahoo.com",
+    "title": "South Korea Moves to Treat Crypto as National Wealth Under New Law"
+   },
+   {
+    "b": "20260715190000",
+    "dom": "rstreet.org",
+    "title": "From Policy to Practice: Navigating the Post-Quantum Cryptography Transition"
+   },
+   {
+    "b": "20260715190000",
+    "dom": "seekingalpha.com",
+    "title": "Bitcoin price recovers near $65K ahead of White House Clarit Act meeting"
+   },
+   {
+    "b": "20260715190000",
+    "dom": "themarketsdaily.com",
+    "title": "REX Crypto Equity Premium Income ETF (NASDAQ:CEPI) Sees Large Drop in Short Interest"
+   },
+   {
+    "b": "20260715191500",
+    "dom": "benzinga.com",
+    "title": "BlackRock's Bitcoin, Ethereum Holdings Value Sees 39% Decrease Despite ETF Inflow Boom - BlackRock (NYSE:"
+   },
+   {
+    "b": "20260715194500",
+    "dom": "cointelegraph.com",
+    "title": "Bitcoin Gets Second Inflation Boost as US PPI Sparks Three-Week Highs"
+   },
+   {
+    "b": "20260715194500",
+    "dom": "cointelegraph.com",
+    "title": "US Senator Blasts AG Nominee for 'Dismantling' DOJ Crypto Unit, Trump's CZ Pardon"
+   },
+   {
+    "b": "20260715194500",
+    "dom": "yahoo.com",
+    "title": "Crypto ETFs End 8-Week Outflow Streak With $282M Inflows as Bitcoin and Ethereum Demand Rebounds"
+   }
+  ]
+ },
+ {
+  "id": "M-202607152315",
+  "universe": "market",
+  "burst_batch": "20260715231500",
+  "decision": "2026-07-16T00:15:00Z",
+  "reach": 12,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 8,
+   "regulation": 10,
+   "security": 1
+  },
+  "n_headlines": 26,
+  "headlines": [
+   {
+    "b": "20260715223000",
+    "dom": "channelnewsasia.com",
+    "title": "US stocks gain after reassuring inflation data, tech giants advance"
+   },
+   {
+    "b": "20260715223000",
+    "dom": "redstate.com",
+    "title": "Zillow Faces Buyer Lawsuit, As Wall Street Climate Scores Reportedly Crush Home Values"
+   },
+   {
+    "b": "20260715223000",
+    "dom": "somdnews.com",
+    "title": "Trump addresses a defense technology gathering as the Iran war has reduced US weapon stocks"
+   },
+   {
+    "b": "20260715223000",
+    "dom": "yahoo.com",
+    "title": "Stocks Rally on Fed-Friendly CPI Report"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "dailypolitical.com",
+    "title": "REX AI Equity Premium Income ETF (NASDAQ:AIPI) to Issue Dividend of $0.24"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "dailypolitical.com",
+    "title": "YieldMax S&P 500 0DTE Covered Call Strategy ETF (NASDAQ:SDTY) Declares Dividend Increase \u2013 $0.21 Per Share"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "themarketsdaily.com",
+    "title": "Global X Artificial Intelligence & Technology ETF (NASDAQ:AIQ) Share Price Passes Above 200-Day Moving Average   \u2013 What's Next?"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "themarketsdaily.com",
+    "title": "NEOS Enhanced Income Credit Select ETF Announces Monthly Dividend of $0.33 (NASDAQ:HYBI)"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "themarketsdaily.com",
+    "title": "YieldMax R2000 0DTE Covered Call Strategy ETF (NASDAQ:RDTY) Announces Dividend of $0.30"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "tickerreport.com",
+    "title": "Invesco RAFI Strategic US ETF (NASDAQ:IUS) Short Interest Update"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "tickerreport.com",
+    "title": "Kurv Technology Titans Select ETF (NASDAQ:KQQQ) Short Interest Down 51.2% in June"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "tickerreport.com",
+    "title": "REX Crypto Equity Premium Income ETF (NASDAQ:CEPI) Plans Dividend of $0.26"
+   },
+   {
+    "b": "20260715224500",
+    "dom": "tickerreport.com",
+    "title": "SPDR SSGA My2029 Corporate Bond ETF (NASDAQ:MYCI) Short Interest Up 158.2% in June"
+   },
+   {
+    "b": "20260715230000",
+    "dom": "athens-times.com",
+    "title": "Wall Street Rallies on Tech Gains, Inflation Data"
+   },
+   {
+    "b": "20260715230000",
+    "dom": "attackofthefanboy.com",
+    "title": "One top fed official had dinner with Wall Street bankers following interest rate vote. Now Elizabeth Warren is pressing Fed Chair for investigation"
+   },
+   {
+    "b": "20260715230000",
+    "dom": "fool.com",
+    "title": "9 Best Quantum Computing Stocks for 2026 and How to Invest"
+   },
+   {
+    "b": "20260715231500",
+    "dom": "oilprice.com",
+    "title": "Five Oil and Gas Stocks Ready for a Hormuz Spike and a Hawkish Fed"
+   },
+   {
+    "b": "20260715231500",
+    "dom": "yahoo.com",
+    "title": "Stocks Supported as Bond Yields Slide on Weak CPI Report"
+   },
+   {
+    "b": "20260715233000",
+    "dom": "fool.com",
+    "title": "SPDR Gold Shares vs Sprott Gold Miners ETF. Should Investors Go For Bullion or Mining Stocks to Play the Comnmodity Boom?"
+   },
+   {
+    "b": "20260715233000",
+    "dom": "fool.com",
+    "title": "Stock Market Today, July 15: Lucid Spikes 29% After Dismissing Bankruptcy and Take-Private Rumors"
+   },
+   {
+    "b": "20260715233000",
+    "dom": "fool.com",
+    "title": "Stock Market Today, July 15: Markets Rise on Cooler Inflation and Strong Earnings Start"
+   },
+   {
+    "b": "20260715233000",
+    "dom": "rttnews.com",
+    "title": "Canadian Stocks Advance As Investors Parse BoC Monetary Policy Amid U.S.-Iran War"
+   },
+   {
+    "b": "20260715234500",
+    "dom": "dailypolitical.com",
+    "title": "REX Crypto Equity Premium Income ETF Announces Dividend of $0.26 (NASDAQ:CEPI)"
+   },
+   {
+    "b": "20260715234500",
+    "dom": "themarketsdaily.com",
+    "title": "REX AI Equity Premium Income ETF Announces Dividend of $0.24 (NASDAQ:AIPI)"
+   },
+   {
+    "b": "20260715234500",
+    "dom": "tickerreport.com",
+    "title": "REX FANG & Innovation Equity Premium Income ETF Declares Dividend of $0.20 (NASDAQ:FEPI)"
+   },
+   {
+    "b": "20260715234500",
+    "dom": "yahoo.com",
+    "title": "Had You Bought This Magnificent Vanguard ETF at the Start of January, You'd Be Crushing the S&P 500 in 2026"
+   }
+  ]
+ },
+ {
+  "id": "M-202607220700",
+  "universe": "market",
+  "burst_batch": "20260722070000",
+  "decision": "2026-07-22T08:00:00Z",
+  "reach": 10,
+  "baseline": 1.5,
+  "cats": {
+   "macro": 8,
+   "regulation": 2
+  },
+  "n_headlines": 8,
+  "headlines": [
+   {
+    "b": "20260722061500",
+    "dom": "asiabulletin.com",
+    "title": "Sensex falls over 400 points, Nifty slips below 24,150 amid crude surge, pharma stocks under pressure following Trump's tariff announcement"
+   },
+   {
+    "b": "20260722061500",
+    "dom": "indiatimes.com",
+    "title": "Pharma stocks bleed after Trump announces up to 200% tariff on generic drugs; Aurobindo, Sun Pharma & Cipla slide over 3%"
+   },
+   {
+    "b": "20260722061500",
+    "dom": "seekingalpha.com",
+    "title": "Trump outlines plans for up to 200% tariffs on generic drug imports starting in 2028 (VTRS:NASDAQ)"
+   },
+   {
+    "b": "20260722063000",
+    "dom": "dailypolitical.com",
+    "title": "Invesco Alerian Galaxy Blckchain Users & Decntralizd Comm. ETF (OTCMKTS:BLKCF) versus DeFi Technologies (NASDAQ:DEFT) Head-To-Head Comparison"
+   },
+   {
+    "b": "20260722064500",
+    "dom": "freepressjournal.in",
+    "title": "Pharma Stocks Slide Up To 3% After Trump Announces 100% Tariff Plan On Generic Drugs"
+   },
+   {
+    "b": "20260722064500",
+    "dom": "weekendpost.co.bw",
+    "title": "BCP's Make-or-Break Congress: Lucas, Dow clash over party's future"
+   },
+   {
+    "b": "20260722070000",
+    "dom": "cityam.com",
+    "title": "FTSE 100 Live: Stocks to rise; inflation eases in boost for Healey"
+   },
+   {
+    "b": "20260722073000",
+    "dom": "yahoo.com",
+    "title": "Stocks Pressured as Middle East Hostilities Boost Inflation Risks"
+   }
+  ]
+ },
+ {
+  "id": "C-202607232000",
+  "universe": "crypto",
+  "burst_batch": "20260723200000",
+  "decision": "2026-07-23T21:00:00Z",
+  "reach": 9,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 10
+  },
+  "n_headlines": 10,
+  "headlines": [
+   {
+    "b": "20260723191500",
+    "dom": "capitolfax.com",
+    "title": "Capitol Fax.com - Your Illinois News Radar \u00bb Cryptocurrency trade group sues to block Illinois' Digital Asset Tax"
+   },
+   {
+    "b": "20260723191500",
+    "dom": "icaew.com",
+    "title": "HMRC targets tax liabilities from cryptoassets"
+   },
+   {
+    "b": "20260723191500",
+    "dom": "yahoo.com",
+    "title": "Bitcoin News: BTC Treasury Strategy Casualty as Satsuma Technology Votes to Wind Down"
+   },
+   {
+    "b": "20260723191500",
+    "dom": "yahoo.com",
+    "title": "Institutional Capital Returns: Bitcoin ETFs Pull $900NM in Six-Day Streak"
+   },
+   {
+    "b": "20260723193000",
+    "dom": "law360.com",
+    "title": "Crypto Miner Poolin Hits Ch. 11 After China Ban, Market Slump"
+   },
+   {
+    "b": "20260723194500",
+    "dom": "bravenewcoin.com",
+    "title": "Bitcoin (BTC) Price Prediction: $64.9K Rejection Could Send Bitcoin Toward the $63K Support Floor"
+   },
+   {
+    "b": "20260723194500",
+    "dom": "cpapracticeadvisor.com",
+    "title": "Digital Asset Industry Group Sues to Block Illinois' First-in-the-Nation Crypto Tax"
+   },
+   {
+    "b": "20260723200000",
+    "dom": "bostonglobe.com",
+    "title": "Crypto ATM ban in Massachusetts gains steam as amendment passes state Senate"
+   },
+   {
+    "b": "20260723200000",
+    "dom": "indiatimes.com",
+    "title": "House panel bats for interim crypto self-regulation under RBI/SEBI oversight, stresses investor protection norms"
+   },
+   {
+    "b": "20260723200000",
+    "dom": "thereporterethiopia.com",
+    "title": "NBE Reaffirms Ban On Virtual Assets, Warns Public Against Crypto Transactions"
+   }
+  ]
+ },
+ {
+  "id": "M-202607232130",
+  "universe": "market",
+  "burst_batch": "20260723213000",
+  "decision": "2026-07-23T22:30:00Z",
+  "reach": 17,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 14,
+   "regulation": 5,
+   "security": 2
+  },
+  "n_headlines": 13,
+  "headlines": [
+   {
+    "b": "20260723204500",
+    "dom": "fool.com",
+    "title": "Brent Crude Tops $100 After Reports of Tanker Attacks Near Saudi Arabia. Should Investors Buy Oil Stocks Now?"
+   },
+   {
+    "b": "20260723204500",
+    "dom": "fool.com",
+    "title": "Donald Trump's USTR Hit Brazil With a 25% Section 301 Tariff on July 15. Here's How That Could Play Out for These 2 Stocks."
+   },
+   {
+    "b": "20260723204500",
+    "dom": "fool.com",
+    "title": "Is It Too Late to Buy the Vanguard S&P 500 ETF? Here's What History Says."
+   },
+   {
+    "b": "20260723204500",
+    "dom": "fool.com",
+    "title": "Is an S&P 500 ETF a Safe Investment During a Market Crash?"
+   },
+   {
+    "b": "20260723204500",
+    "dom": "londonmercury.com",
+    "title": "U.S. stocks tumble on dramatic escalation of Iran war"
+   },
+   {
+    "b": "20260723210000",
+    "dom": "themarketsdaily.com",
+    "title": "Pacer US Large Cap Cash Cows Growth Leaders ETF (NASDAQ:COWG) Trading Up 1.3%  \u2013 Still a Buy?"
+   },
+   {
+    "b": "20260723210000",
+    "dom": "tickerreport.com",
+    "title": "US Treasury 3 Year Note ETF (NASDAQ:UTRE) Trading Down 0.1%  \u2013 What's Next?"
+   },
+   {
+    "b": "20260723213000",
+    "dom": "dailypolitical.com",
+    "title": "Pacer Emerging Markets Cash Cows 100 ETF (NASDAQ:ECOW) Trading Up 0.4%  \u2013 Should You Buy?"
+   },
+   {
+    "b": "20260723213000",
+    "dom": "rttnews.com",
+    "title": "Canadian Stocks Slump Amid Crude Oil Spike, U.S. Fed Rate Hike Concerns"
+   },
+   {
+    "b": "20260723220000",
+    "dom": "tickerreport.com",
+    "title": "Essential 40 Stock ETF (NASDAQ:ESN) Shares Up 0.9%  \u2013 Should You Buy?"
+   },
+   {
+    "b": "20260723220000",
+    "dom": "tickerreport.com",
+    "title": "iShares S&P 500 BuyWrite ETF (BATS:IVVW) Trading 0.6% Higher   \u2013 Here's Why"
+   },
+   {
+    "b": "20260723221500",
+    "dom": "benzinga.com",
+    "title": "Trump Hits 60 Countries with 10% to 12.5% Tariffs as Temporary Levies Expire - State Street SPDR S&P 500"
+   },
+   {
+    "b": "20260723221500",
+    "dom": "fool.com",
+    "title": "Meet the Only Vanguard ETF That Has a Higher SpaceX Weighting Than the QQQ Nasdaq-100 ETF"
+   }
+  ]
+ },
+ {
+  "id": "C-202607242100",
+  "universe": "crypto",
+  "burst_batch": "20260724210000",
+  "decision": "2026-07-24T22:00:00Z",
+  "reach": 14,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 7,
+   "security": 8
+  },
+  "n_headlines": 10,
+  "headlines": [
+   {
+    "b": "20260724201500",
+    "dom": "ladysmithchronicle.com",
+    "title": "Former Comox Valley resident accused of $4.6 million in crypto fraud"
+   },
+   {
+    "b": "20260724201500",
+    "dom": "wdbj7.com",
+    "title": "Danville Police warns public of bitcoin scam"
+   },
+   {
+    "b": "20260724203000",
+    "dom": "wgnsradio.com",
+    "title": "Murfreesboro Fraud Investigations Help Lead to Statewide Ban on Bitcoin ATMs"
+   },
+   {
+    "b": "20260724204500",
+    "dom": "memeburn.com",
+    "title": "Bitcoin ETF Inflows Hit $727M as 2026 Deficit Shrinks"
+   },
+   {
+    "b": "20260724204500",
+    "dom": "yahoo.com",
+    "title": "Crypto ETFs: A More Selective Market Emerges"
+   },
+   {
+    "b": "20260724210000",
+    "dom": "britainnews.net",
+    "title": "Parliament panel calls for broader policy consultation before bringing crypto under securities law framework"
+   },
+   {
+    "b": "20260724210000",
+    "dom": "econotimes.com",
+    "title": "Police Union Flips to Back CLARITY Act After Crypto Crackdown Tweaks"
+   },
+   {
+    "b": "20260724210000",
+    "dom": "foxnews.com",
+    "title": "Senate Clarity Act ethics rules on Trump crypto face Dem pushback"
+   },
+   {
+    "b": "20260724210000",
+    "dom": "hackaday.com",
+    "title": "Codeberg Bans Cryptocurrency And LLM-Generated Code Projects"
+   },
+   {
+    "b": "20260724213000",
+    "dom": "independent.co.uk",
+    "title": "British olympic sprinter CJ Ujah denies role in alleged cryptocurrency fraud"
+   }
+  ]
+ },
+ {
+  "id": "C-202607272315",
+  "universe": "crypto",
+  "burst_batch": "20260727231500",
+  "decision": "2026-07-28T00:15:00Z",
+  "reach": 9,
+  "baseline": 1.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 7,
+   "security": 5
+  },
+  "n_headlines": 8,
+  "headlines": [
+   {
+    "b": "20260727223000",
+    "dom": "foreignpolicyjournal.com",
+    "title": "BitMine Immersion Technologies (NYSE: BMNR) Closes In On 5% Ethereum Supply Target With $11.8 Billion Treasury"
+   },
+   {
+    "b": "20260727223000",
+    "dom": "nzcity.co.nz",
+    "title": "Crypto ATMs are here to stay despite their scam risks. How should NZ regulate them? - 28-Jul-2026"
+   },
+   {
+    "b": "20260727224500",
+    "dom": "etftrends.com",
+    "title": "Top-Performing ETFs: Options, Crypto Miners, & Energy"
+   },
+   {
+    "b": "20260727224500",
+    "dom": "scoop.co.nz",
+    "title": "Crypto ATMs Are Here To Stay Despite Their Scam Risks. How Should NZ Regulate Them?"
+   },
+   {
+    "b": "20260727224500",
+    "dom": "yahoo.com",
+    "title": "Apple sued after alleged App Store crypto scam cost users $1.8M"
+   },
+   {
+    "b": "20260727230000",
+    "dom": "techtimes.com",
+    "title": "Signal Backup Recovery Key Flaw Exploited by Russian Spies Gets Formal Cryptographic Fix Today"
+   },
+   {
+    "b": "20260727231500",
+    "dom": "fool.com",
+    "title": "Crypto Market Today, July 27: Bitcoin Steadies as Ahead of Fed Meeting"
+   },
+   {
+    "b": "20260727231500",
+    "dom": "interest.co.nz",
+    "title": "How should crypto ATMs be regulated?"
+   }
+  ]
+ },
+ {
+  "id": "M-202607281915",
+  "universe": "market",
+  "burst_batch": "20260728191500",
+  "decision": "2026-07-28T20:15:00Z",
+  "reach": 14,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 17
+  },
+  "n_headlines": 21,
+  "headlines": [
+   {
+    "b": "20260728183000",
+    "dom": "actionnewsjax.com",
+    "title": "The $10K experiment: Comparing returns across crypto, stocks, ETFs and collectibles"
+   },
+   {
+    "b": "20260728183000",
+    "dom": "tickerreport.com",
+    "title": "Invesco S&P SmallCap 600 Revenue ETF (NYSEARCA:RWJ) Sets New 12-Month High  \u2013 Time to Buy?"
+   },
+   {
+    "b": "20260728183000",
+    "dom": "tickerreport.com",
+    "title": "Vanguard S&P Mid-Cap 400 Value ETF (NYSEARCA:IVOV) Reaches New 1-Year High  \u2013 Here's What Happened"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "californiatelegraph.com",
+    "title": "iTrustCapital Announces Its Next Chapter With U.S. Stocks, ETFs, Crypto Loans and AI-Powered Quant Technology"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "dailypolitical.com",
+    "title": "Invesco Dorsey Wright Technology Momentum ETF (NASDAQ:PTF) Trading Down 11.7%  \u2013 Here's What Happened"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "themarketsdaily.com",
+    "title": "Fidelity Disruptive Finance ETF (NASDAQ:FDFF) Short Interest Update"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "themarketsdaily.com",
+    "title": "First Trust Nasdaq Oil & Gas ETF (NASDAQ:FTXN) Sees Large Increase in Short Interest"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "themarketsdaily.com",
+    "title": "iShares S&P/TSX 60 Index ETF (TSE:XIU) Reaches New 1-Year High  \u2013 Should You Buy?"
+   },
+   {
+    "b": "20260728184500",
+    "dom": "themarketsdaily.com",
+    "title": "iShares iBonds Dec 2029 Term Treasury ETF (NASDAQ:IBTJ) Sees Large Volume Increase  \u2013 Here's What Happened"
+   },
+   {
+    "b": "20260728191500",
+    "dom": "benzinga.com",
+    "title": "China Developments Spark KOSPI Crash, US Semi Stocks Follow As Fed Decision Looms - United States Oil Fun"
+   },
+   {
+    "b": "20260728193000",
+    "dom": "benzinga.com",
+    "title": "Bitcoin, Ethereum, XRP, Dogecoin Slide 2% as Asian Tech Stocks Tumble Ahead of Fed Rate Decision"
+   },
+   {
+    "b": "20260728193000",
+    "dom": "fool.com",
+    "title": "3 Nuclear Stocks to Watch as AI Strains the Electric Grid"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "dailypolitical.com",
+    "title": "F/m Emerald Life Sciences Innovation ETF (NASDAQ:LFSC) Short Interest Update"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "dailypolitical.com",
+    "title": "Short Interest in Defiance Daily Target 2X Long IONQ ETF (NASDAQ:IONX) Increases By 226.8%"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "themarketsdaily.com",
+    "title": "BMO S&P/TSX Capped Composite Index ETF (TSE:ZCN) Sets New 1-Year High  \u2013 What's Next?"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "themarketsdaily.com",
+    "title": "Defiance Daily Target 2X Long ORCL ETF (NASDAQ:ORCX) Short Interest Up 116.0% in July"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco S&P 500 GARP ETF (NYSEARCA:SPGP) Sets New 1-Year High  \u2013 Here's What Happened"
+   },
+   {
+    "b": "20260728194500",
+    "dom": "themarketsdaily.com",
+    "title": "Vanguard S&P Small-Cap 600 Value ETF (NYSEARCA:VIOV) Short Interest Update"
+   },
+   {
+    "b": "20260728200000",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco S&P 500 Equal Weight Consumer Staples ETF (NYSEARCA:RSPS) Sees Significant Decline in Short Interest"
+   },
+   {
+    "b": "20260728200000",
+    "dom": "tickerreport.com",
+    "title": "SPDR S&P Fossil Fuel Reserves Free ETF (NYSEARCA:SPYX) Sees Large Decline in Short Interest"
+   },
+   {
+    "b": "20260728200000",
+    "dom": "tickerreport.com",
+    "title": "Short Interest in Xtrackers S&P MidCap 400 Scored & Screened ETF (NYSEARCA:MIDE) Declines By 68.1%"
+   }
+  ]
+ },
+ {
+  "id": "C-202607291345",
+  "universe": "crypto",
+  "burst_batch": "20260729134500",
+  "decision": "2026-07-29T14:45:00Z",
+  "reach": 9,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 3,
+   "regulation": 5,
+   "security": 3
+  },
+  "n_headlines": 11,
+  "headlines": [
+   {
+    "b": "20260729130000",
+    "dom": "finanznachrichten.de",
+    "title": "Cryptos Rise While War Widens, Crude Climbs, FOMC Looms And Chip Dip Grows"
+   },
+   {
+    "b": "20260729131500",
+    "dom": "allafrica.com",
+    "title": "Africa: Onafriq Partners With Privy to Build Regulated Stablecoin Infrastructure for B2bs Across Africa"
+   },
+   {
+    "b": "20260729131500",
+    "dom": "finanznachrichten.de",
+    "title": "EQS Newswire: Bison Bank: Bison Bank becomes Portugal's first MiCA-Regulated Crypto-Asset Service Provider"
+   },
+   {
+    "b": "20260729131500",
+    "dom": "ibtimes.com.au",
+    "title": "Apple Sued by Bitcoin Holders Over Counterfeit Sparrow Wallet App That Drained $1.8 Million in Crypto"
+   },
+   {
+    "b": "20260729131500",
+    "dom": "sina.com.hk",
+    "title": "Bison Bank becomes Portugal's first MiCA-Regulated Crypto-Asset Service Provider"
+   },
+   {
+    "b": "20260729131500",
+    "dom": "techtimes.com",
+    "title": "Crypto Hacks Hit All-Time High as North Korea Drains Over $600M and AI Agents Become New Target"
+   },
+   {
+    "b": "20260729133000",
+    "dom": "forbes.com",
+    "title": "Bitcoin Is Suddenly Braced For A Huge Fed Price Shock"
+   },
+   {
+    "b": "20260729133000",
+    "dom": "nknews.org",
+    "title": "North Korea drove over half of global crypto theft in first half of 2026: Report"
+   },
+   {
+    "b": "20260729134500",
+    "dom": "yahoo.com",
+    "title": "Bitcoin and ethereum prices today, Wednesday, July 29, 2026:  Crypto investors watching the Fed decision closely"
+   },
+   {
+    "b": "20260729140000",
+    "dom": "investmentexecutive.com",
+    "title": "Crypto fund manager gets jail for tax evasion - Investment Executive"
+   },
+   {
+    "b": "20260729141500",
+    "dom": "pqbnews.com",
+    "title": "RCMP: PQB resident reports losing $600K in cryptocurrency scam"
+   }
+  ]
+ },
+ {
+  "id": "M-202607292045",
+  "universe": "market",
+  "burst_batch": "20260729204500",
+  "decision": "2026-07-29T21:45:00Z",
+  "reach": 21,
+  "baseline": 4.5,
+  "cats": {
+   "macro": 20,
+   "regulation": 1,
+   "security": 1
+  },
+  "n_headlines": 18,
+  "headlines": [
+   {
+    "b": "20260729201500",
+    "dom": "fool.com",
+    "title": "Iran Just Launched a Surprise Missile Attack on U.S. Forces, Ending the Ceasefire Lull. Here's What It Means for Oil Stocks."
+   },
+   {
+    "b": "20260729201500",
+    "dom": "union-bulletin.com",
+    "title": "Oil prices jump following fighting with Iran, Wall Street swings after the Fed holds rates steady"
+   },
+   {
+    "b": "20260729201500",
+    "dom": "watoday.com.au",
+    "title": "Markets today: Fed stays on hold, Oil jumps on Middle East conflict, Wall Street mixed, ASX set to rise"
+   },
+   {
+    "b": "20260729203000",
+    "dom": "bignewsnetwork.com",
+    "title": "Dow Jones plunges 1,152 points despite Fed holding rates"
+   },
+   {
+    "b": "20260729203000",
+    "dom": "californiatelegraph.com",
+    "title": "Wall Street tumbles after Federal Reserve leaves rates unchanged"
+   },
+   {
+    "b": "20260729204500",
+    "dom": "10news.com",
+    "title": "US Stocks tumble after Fed leaves interest rates unchanged"
+   },
+   {
+    "b": "20260729204500",
+    "dom": "australiannews.net",
+    "title": "U.S. stocks plummet as official interest rates left on hold"
+   },
+   {
+    "b": "20260729204500",
+    "dom": "dailypolitical.com",
+    "title": "Canary Marinade Solana ETF (NASDAQ:SOLC) Short Interest Down 44.9% in July"
+   },
+   {
+    "b": "20260729204500",
+    "dom": "ibtimes.com",
+    "title": "The Fed Did What Investors Anticipated. Stocks Plunged Anyway And Nasdaq Entered Correction Territory"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "aol.com",
+    "title": "Wall Street closes down sharply after Fed holds rates unchanged"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "dailypolitical.com",
+    "title": "GraniteShares 2x Long VRT Daily ETF (NASDAQ:VRTL) Sees Significant Growth in Short Interest"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "dailypolitical.com",
+    "title": "Touchstone Dynamic International ETF (NASDAQ:TDI) Short Interest Update"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "dailypolitical.com",
+    "title": "Vanguard Long-Term Corporate Bond ETF (NASDAQ:VCLT) Reaches New 52-Week Low  \u2013 What's Next?"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "themarketsdaily.com",
+    "title": "Thornburg Multi Sector Bond ETF (NASDAQ:TMB) Short Interest Update"
+   },
+   {
+    "b": "20260729210000",
+    "dom": "themarketsdaily.com",
+    "title": "iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT) Hits New 1-Year Low  \u2013 Should You Sell?"
+   },
+   {
+    "b": "20260729211500",
+    "dom": "freerepublic.com",
+    "title": "Stock market today: Dow plunges by 1,100 points, S&P 500 and Nasdaq sink as yields rise on Fed's hawkish hold"
+   },
+   {
+    "b": "20260729211500",
+    "dom": "indiatimes.com",
+    "title": "US stocks: US market closes down sharply after Fed holds rates unchanged"
+   },
+   {
+    "b": "20260729213000",
+    "dom": "investinglive.com",
+    "title": "US stocks close near lows as markets don't like the Fed decision/comments"
+   }
+  ]
+ },
+ {
+  "id": "C-202608011400",
+  "universe": "crypto",
+  "burst_batch": "20260801140000",
+  "decision": "2026-08-01T15:00:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 5,
+   "security": 3
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260801131500",
+    "dom": "concordmonitor.com",
+    "title": "Skimmers, scammers and crypto ATM rackets: Ways to avoid rising fraud in New Hampshire"
+   },
+   {
+    "b": "20260801131500",
+    "dom": "kdhlradio.com",
+    "title": "What Minnesota's Crypto Kiosk Ban Means For Consumers"
+   },
+   {
+    "b": "20260801131500",
+    "dom": "pqbnews.com",
+    "title": "RCMP urge caution after cryptocurrency investment scam costs PQB residents $600K"
+   },
+   {
+    "b": "20260801134500",
+    "dom": "yahoo.com",
+    "title": "South Korea's 22% Crypto Tax Crashes Trading Volume"
+   },
+   {
+    "b": "20260801140000",
+    "dom": "coindesk.com",
+    "title": "Solana (SOL) news: Foundation's new CISO warns AI is making crypto scams more convincing"
+   }
+  ]
+ },
+ {
+  "id": "M-202608031445",
+  "universe": "market",
+  "burst_batch": "20260803144500",
+  "decision": "2026-08-03T15:45:00Z",
+  "reach": 19,
+  "baseline": 3.5,
+  "cats": {
+   "macro": 14,
+   "regulation": 2,
+   "security": 4
+  },
+  "n_headlines": 14,
+  "headlines": [
+   {
+    "b": "20260803140000",
+    "dom": "ibtimes.com.au",
+    "title": "Dow Opens Higher as Trump Calls Off \"Massive\" Iran Attack to Pursue Talks, Sending Oil Prices Sharply Down"
+   },
+   {
+    "b": "20260803140000",
+    "dom": "koreatimes.co.kr",
+    "title": "Lee's approval hits new low amid housing, stock market turmoil"
+   },
+   {
+    "b": "20260803140000",
+    "dom": "wptf.com",
+    "title": "BEFORE THE BELL: Wall Street gains, oil prices tumble after Trump says he'll order forces to ease up on Iran attacks"
+   },
+   {
+    "b": "20260803141500",
+    "dom": "dailypolitical.com",
+    "title": "S&A Financial Services Inc. Invests $1.91 Million in Vanguard S&P 500 ETF $VOO"
+   },
+   {
+    "b": "20260803141500",
+    "dom": "news.am",
+    "title": "Wall Street Journal: DNA test data in US found to be vulnerable to hacking for 30 years"
+   },
+   {
+    "b": "20260803141500",
+    "dom": "reporterherald.com",
+    "title": "Falling oil prices help calm Wall Street's inflation worries"
+   },
+   {
+    "b": "20260803141500",
+    "dom": "santamariatimes.com",
+    "title": "Falling oil prices help calm Wall Street's inflation worries, while chip stocks get back to sinking"
+   },
+   {
+    "b": "20260803143000",
+    "dom": "khqa.com",
+    "title": "Wall Street gains, oil prices tumble after Trump says he'll order forces to ease up on Iran attacks"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "dailypolitical.com",
+    "title": "Comparing ASUSTeK Computer (OTCMKTS:ASUUY) and CPI Card Group (NASDAQ:PMTS)"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "tickerreport.com",
+    "title": "CPI Card Group (NASDAQ:PMTS) and ASUSTeK Computer (OTCMKTS:ASUUY) Critical Analysis"
+   },
+   {
+    "b": "20260803150000",
+    "dom": "goskagit.com",
+    "title": "Falling oil prices help calm worries about inflation, and Wall Street rallies"
+   },
+   {
+    "b": "20260803153000",
+    "dom": "naharnet.com",
+    "title": "Wall Street gains, oil prices tumble after Trump backs down from Iran attacks"
+   },
+   {
+    "b": "20260803153000",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco BuyBack Achievers ETF (NASDAQ:PKW) Reaches New 12-Month High  \u2013 Should You Buy?"
+   },
+   {
+    "b": "20260803153000",
+    "dom": "themarketsdaily.com",
+    "title": "Quantum Computing Stocks Worth Watching \u2013 August 2nd"
+   }
+  ]
+ },
+ {
+  "id": "C-202608031500",
+  "universe": "crypto",
+  "burst_batch": "20260803150000",
+  "decision": "2026-08-03T16:00:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 6,
+   "security": 2
+  },
+  "n_headlines": 14,
+  "headlines": [
+   {
+    "b": "20260803141500",
+    "dom": "news.am",
+    "title": "Hackers steal $86M worth of bitcoin from offline cryptocurrency wallets"
+   },
+   {
+    "b": "20260803143000",
+    "dom": "econotimes.com",
+    "title": "Senate CLARITY Act Faces Wednesday Deadline for Friday Crypto Vote Before Recess"
+   },
+   {
+    "b": "20260803143000",
+    "dom": "jpost.com",
+    "title": "Thousands of Bitcoin wallets hacked within half an hour"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "benzinga.com",
+    "title": "CLARITY Act Failure Wouldn't Be Devastating for Crypto, Ex-CFTC Chairman Says"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "capital.com",
+    "title": "Bitcoin price prediction | Fed Meeting and ETF Flow Reversal"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "theconversation.com",
+    "title": "Nigeria's new digital economy rules leave gaps in crypto regulation \u2013 financial law expert explains"
+   },
+   {
+    "b": "20260803144500",
+    "dom": "tribuneonlineng.com",
+    "title": "NRS releases fresh tax rules for cryptocurrency, digital assets"
+   },
+   {
+    "b": "20260803150000",
+    "dom": "manilatimes.net",
+    "title": "Hashdex Announces Closure of Hashdex Bitcoin ETF"
+   },
+   {
+    "b": "20260803151500",
+    "dom": "bizcommunity.com",
+    "title": "Treasury and SA Reserve Bank draft cross-border crypto rules"
+   },
+   {
+    "b": "20260803153000",
+    "dom": "nypost.com",
+    "title": "Coldcard software flaw linked to millions in crypto hacks from over 1K bitcoin wallets"
+   },
+   {
+    "b": "20260803153000",
+    "dom": "thenextweb.com",
+    "title": "Trump-backed American Bitcoin posts $57m loss but grows its BTC treasury"
+   },
+   {
+    "b": "20260803154500",
+    "dom": "ftadviser.com",
+    "title": "'Cryptofluencers' breaching FCA rules, Adclear finds"
+   },
+   {
+    "b": "20260803154500",
+    "dom": "it-online.co.za",
+    "title": "Treasury, SARB invite comments on cross-border crypto oversight"
+   },
+   {
+    "b": "20260803154500",
+    "dom": "patch.com",
+    "title": "Ashburn FBI Agent Accused Of Stealing $1M In Crypto Using FBI Intelligence: Court Docs"
+   }
+  ]
+ },
+ {
+  "id": "C-202608041600",
+  "universe": "crypto",
+  "burst_batch": "20260804160000",
+  "decision": "2026-08-04T17:00:00Z",
+  "reach": 15,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 1,
+   "security": 14
+  },
+  "n_headlines": 6,
+  "headlines": [
+   {
+    "b": "20260804151500",
+    "dom": "kfdm.com",
+    "title": "FBI agent accused in $1 million cryptocurrency theft: Report"
+   },
+   {
+    "b": "20260804154500",
+    "dom": "ibtimes.com",
+    "title": "Clarity Act: The Biggest Crypto Bill in US History Is Stalling, and Trump's Wallet Is Why"
+   },
+   {
+    "b": "20260804160000",
+    "dom": "pymnts.com",
+    "title": "PYMNTS | FBI Agent Allegedly Admits to $1 Million Crypto Theft"
+   },
+   {
+    "b": "20260804161500",
+    "dom": "insidermonkey.com",
+    "title": "Brazilian Court Opens Path to Unfreeze $527M in Tether & Assets Tied to Gurhan Kiziloz Tax Case"
+   },
+   {
+    "b": "20260804164500",
+    "dom": "forbes.com",
+    "title": "Hackers Stole $100 Million in Bitcoin\u2014Here's How"
+   },
+   {
+    "b": "20260804164500",
+    "dom": "wellandtribune.ca",
+    "title": "Hackers steal more than $100 million worth of Bitcoin from Canada-based company"
+   }
+  ]
+ },
+ {
+  "id": "M-202608050130",
+  "universe": "market",
+  "burst_batch": "20260805013000",
+  "decision": "2026-08-05T02:30:00Z",
+  "reach": 12,
+  "baseline": 2.5,
+  "cats": {
+   "macro": 9,
+   "regulation": 2,
+   "security": 1
+  },
+  "n_headlines": 6,
+  "headlines": [
+   {
+    "b": "20260805010000",
+    "dom": "finanzen.ch",
+    "title": "Singapore Stock Market May Halt Losing Streak"
+   },
+   {
+    "b": "20260805010000",
+    "dom": "indiagazette.com",
+    "title": "Record-breaking day for U.S. stocks Tuesday as war jitters subside"
+   },
+   {
+    "b": "20260805011500",
+    "dom": "kitco.com",
+    "title": "US Senator Wyden urges regulators to probe Wall Street banks over Epstein accounts"
+   },
+   {
+    "b": "20260805013000",
+    "dom": "yahoo.com",
+    "title": "Circle's Trust Charter Approval Sends a Key Signal to Wall Street"
+   },
+   {
+    "b": "20260805014500",
+    "dom": "investmentwatchblog.com",
+    "title": "Dow and S&P smash fresh records on Hormuz peace hopes and Fed injection"
+   },
+   {
+    "b": "20260805021500",
+    "dom": "yahoo.com",
+    "title": "China AI hardware stocks slump after news US plans to ban imports of Chinese components"
+   }
+  ]
+ },
+ {
+  "id": "C-202608051730",
+  "universe": "crypto",
+  "burst_batch": "20260805173000",
+  "decision": "2026-08-05T18:30:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 8
+  },
+  "n_headlines": 3,
+  "headlines": [
+   {
+    "b": "20260805164500",
+    "dom": "sandiegosun.com",
+    "title": "Putin signs crypto bill"
+   },
+   {
+    "b": "20260805180000",
+    "dom": "coindesk.com",
+    "title": "Coldcard hack could lift demand for regulated bitcoin products, analysts say"
+   },
+   {
+    "b": "20260805181500",
+    "dom": "windsorstar.com",
+    "title": "How Coinkite's cold wallets were compromised in bitcoin hack"
+   }
+  ]
+ },
+ {
+  "id": "C-202608110245",
+  "universe": "crypto",
+  "burst_batch": "20260811024500",
+  "decision": "2026-08-11T03:45:00Z",
+  "reach": 13,
+  "baseline": 1.5,
+  "cats": {
+   "regulation": 13
+  },
+  "n_headlines": 4,
+  "headlines": [
+   {
+    "b": "20260811023000",
+    "dom": "africaleader.com",
+    "title": "Senate moves crypto regulation bill toward September vote"
+   },
+   {
+    "b": "20260811024500",
+    "dom": "bignewsnetwork.com",
+    "title": "US Senate advances landmark cryptocurrency bill"
+   },
+   {
+    "b": "20260811024500",
+    "dom": "bruneinews.net",
+    "title": "US Senate advances bill creating crypto rulebook"
+   },
+   {
+    "b": "20260811030000",
+    "dom": "cointelegraph.com",
+    "title": "Thailand's 0% Crypto Tax, Bitcoin Red Team Forced To Use Chinese AI: Asia Express"
+   }
+  ]
+ },
+ {
+  "id": "M-202608111330",
+  "universe": "market",
+  "burst_batch": "20260811133000",
+  "decision": "2026-08-11T14:30:00Z",
+  "reach": 19,
+  "baseline": 3.5,
+  "cats": {
+   "macro": 19
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260811124500",
+    "dom": "capital.com",
+    "title": "US equities face big inflation test"
+   },
+   {
+    "b": "20260811124500",
+    "dom": "idahopress.com",
+    "title": "Oil prices settle, Wall Street inches higher ahead of new inflation numbers due this week"
+   },
+   {
+    "b": "20260811124500",
+    "dom": "proactiveinvestors.com",
+    "title": "Nasdaq set to lead tentative Wall Street rebound ahead of July CPI"
+   },
+   {
+    "b": "20260811130000",
+    "dom": "dailydemocrat.com",
+    "title": "Oil prices settle, Wall Street inches up ahead of inflation numbers"
+   },
+   {
+    "b": "20260811141500",
+    "dom": "dailypolitical.com",
+    "title": "Orrstown Financial Services Inc. Acquires 3,424 Shares of iShares Core S&P 500 ETF $IVV"
+   }
+  ]
+ },
+ {
+  "id": "M-202608121500",
+  "universe": "market",
+  "burst_batch": "20260812150000",
+  "decision": "2026-08-12T16:00:00Z",
+  "reach": 21,
+  "baseline": 5.0,
+  "cats": {
+   "macro": 24,
+   "regulation": 2
+  },
+  "n_headlines": 22,
+  "headlines": [
+   {
+    "b": "20260812141500",
+    "dom": "2news.com",
+    "title": "Wall Street flirts with a record after AI stocks jump and worries about inflation ease a bit"
+   },
+   {
+    "b": "20260812141500",
+    "dom": "citizensvoice.com",
+    "title": "Wall Street flirts with record after AI stocks jump, inflation cools"
+   },
+   {
+    "b": "20260812143000",
+    "dom": "rttnews.com",
+    "title": "French Equities Subdued Ahead Of U.S. Inflation Report"
+   },
+   {
+    "b": "20260812143000",
+    "dom": "rttnews.com",
+    "title": "Tame Inflation Data May Lead To Initial Strength On Wall Street"
+   },
+   {
+    "b": "20260812143000",
+    "dom": "rttnews.com",
+    "title": "U.S. Stocks May Move Back To The Upside On Tame Inflation Data"
+   },
+   {
+    "b": "20260812144500",
+    "dom": "indiatimes.com",
+    "title": "US STOCKS SNAPSHOT-S&P 500, Nasdaq open higher after inflation data, earnings boost"
+   },
+   {
+    "b": "20260812144500",
+    "dom": "livecharts.co.uk",
+    "title": "Dow Jones Stocks - Dow Jones futures: 3 Nvidia partners lead earnings movers; CPI inflation data due"
+   },
+   {
+    "b": "20260812144500",
+    "dom": "livecharts.co.uk",
+    "title": "Stock Market Today - Stock market today: Dow and S&P 500 futures muted ahead of CPI data, Nasdaq rises"
+   },
+   {
+    "b": "20260812144500",
+    "dom": "moneycontrol.com",
+    "title": "US stocks, bonds rise as tame CPI curbs Fed-hike bets"
+   },
+   {
+    "b": "20260812144500",
+    "dom": "themarketsdaily.com",
+    "title": "Roundhill S&P 500 Target 20 Managed Distribution ETF (NYSEARCA:XPAY) Short Interest Update"
+   },
+   {
+    "b": "20260812150000",
+    "dom": "businesstimes.com.sg",
+    "title": "S&P 500, Nasdaq open higher after inflation data, earnings boost"
+   },
+   {
+    "b": "20260812150000",
+    "dom": "ibtimes.com",
+    "title": "A Tame Inflation Read Reinforced Bets That The Fed Won't Hike. Stocks Are Rising"
+   },
+   {
+    "b": "20260812150000",
+    "dom": "themarketsdaily.com",
+    "title": "Defiance Daily Target 1.5X Short MSTR ETF (NASDAQ:SMST) Short Interest Update"
+   },
+   {
+    "b": "20260812150000",
+    "dom": "wptf.com",
+    "title": "BEFORE THE BELL: Wall Street points to a higher open ahead of critical July inflation data"
+   },
+   {
+    "b": "20260812151500",
+    "dom": "goskagit.com",
+    "title": "Wall Street flirts with a record after AI stocks rise and worries about inflation ease a bit"
+   },
+   {
+    "b": "20260812151500",
+    "dom": "livemint.com",
+    "title": "Wall Street rises after in-line consumer inflation data"
+   },
+   {
+    "b": "20260812151500",
+    "dom": "yahoo.com",
+    "title": "1 Vanguard ETF That Outperforms the S&P 500 and Still Has Room to Run"
+   },
+   {
+    "b": "20260812154500",
+    "dom": "247wallst.com",
+    "title": "Live Nasdaq Composite: Market Sentiment Remains Hopeful on Cooling Inflation Signals, AI Earnings"
+   },
+   {
+    "b": "20260812154500",
+    "dom": "247wallst.com",
+    "title": "SPDR S&P International Dividend ETF (DWX) Stock News & Articles"
+   },
+   {
+    "b": "20260812154500",
+    "dom": "247wallst.com",
+    "title": "The International Dividend Trade Keeps Working: These 3 ETFs Outyield SCHD by 2 Points and Beat the S&P 500 Too"
+   },
+   {
+    "b": "20260812154500",
+    "dom": "247wallst.com",
+    "title": "iShares Dow Jones Technology Sector ETF (IYW) Stock News & Articles"
+   },
+   {
+    "b": "20260812154500",
+    "dom": "finanzen.ch",
+    "title": "U.S. Stocks Seeing Modest Strength Following Tame Inflation Data"
+   }
+  ]
+ },
+ {
+  "id": "M-202608131600",
+  "universe": "market",
+  "burst_batch": "20260813160000",
+  "decision": "2026-08-13T17:00:00Z",
+  "reach": 20,
+  "baseline": 4.5,
+  "cats": {
+   "macro": 19,
+   "regulation": 1
+  },
+  "n_headlines": 14,
+  "headlines": [
+   {
+    "b": "20260813151500",
+    "dom": "courant.com",
+    "title": "Stocks tick toward records as oil prices drop, inflation gets less bad"
+   },
+   {
+    "b": "20260813151500",
+    "dom": "livemint.com",
+    "title": "Wall Street surges as oil prices and wholesale inflation ease, tech stocks advance"
+   },
+   {
+    "b": "20260813151500",
+    "dom": "thegazette.com",
+    "title": "US stocks rise toward records as oil prices drop and inflation gets less bad"
+   },
+   {
+    "b": "20260813153000",
+    "dom": "shafaqna.com",
+    "title": "US: Stock market rises amid inflation and oil data \u2013 Shafaqna English | International Shia News & Fatwas"
+   },
+   {
+    "b": "20260813154500",
+    "dom": "columbian.com",
+    "title": "U.S. stocks rise toward records as oil prices drop and inflation gets less bad"
+   },
+   {
+    "b": "20260813154500",
+    "dom": "indiatimes.com",
+    "title": "US stock market today: Wall Street moves towards all-time high as inflation moderates and oil prices drop"
+   },
+   {
+    "b": "20260813154500",
+    "dom": "japanherald.com",
+    "title": "Tokyo stocks end higher on tech gains after U.S. CPI release"
+   },
+   {
+    "b": "20260813154500",
+    "dom": "kitco.com",
+    "title": "Tech stocks power S&P 500 to record high as oil, producer inflation weaken"
+   },
+   {
+    "b": "20260813160000",
+    "dom": "fool.com",
+    "title": "Sam Altman Told the White House He Supports Slowing AI Development. Here's Why That Matters for AI Stocks."
+   },
+   {
+    "b": "20260813163000",
+    "dom": "lufkindailynews.com",
+    "title": "Stocks rise as traders reduce rate hike bets, oil prices drop"
+   },
+   {
+    "b": "20260813163000",
+    "dom": "moneylife.in",
+    "title": "Govt Earned \u20b92.01 Lakh Crore in 2 Years from LTCG Tax on Equities; Says No Relief Planned for Retail Investors"
+   },
+   {
+    "b": "20260813163000",
+    "dom": "nbcnews.com",
+    "title": "Stocks rise, interest rates fall after inflation report"
+   },
+   {
+    "b": "20260813164500",
+    "dom": "themarketsdaily.com",
+    "title": "GraniteShares 2x Long MU Daily ETF (NASDAQ:MULL) Short Interest Up 226.7% in July"
+   },
+   {
+    "b": "20260813164500",
+    "dom": "yahoo.com",
+    "title": "Stock market today: S&P 500 and Nasdaq gain on soft inflation data, Dow dips"
+   }
+  ]
+ },
+ {
+  "id": "C-202608190045",
+  "universe": "crypto",
+  "burst_batch": "20260819004500",
+  "decision": "2026-08-19T01:45:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 8,
+   "security": 1
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260819000000",
+    "dom": "foreignpolicyjournal.com",
+    "title": "Strategy (NASDAQ: MSTR) Lags Bitcoin ETF By Nine Points As Dollar Reserve Climbs To $4.8 Billion"
+   },
+   {
+    "b": "20260819001500",
+    "dom": "americanbanker.com",
+    "title": "SEC proposes rules to ease crypto fundraising"
+   },
+   {
+    "b": "20260819001500",
+    "dom": "proactiveinvestors.com.au",
+    "title": "On the Chain: US Treasury takes next step on landmark stablecoin rules"
+   },
+   {
+    "b": "20260819001500",
+    "dom": "rte.ie",
+    "title": "US securities regulator reveals long-awaited crypto rules"
+   },
+   {
+    "b": "20260819004500",
+    "dom": "cointelegraph.com",
+    "title": "SEC Proposes New Crypto Rules in Absence of CLARITY Act"
+   },
+   {
+    "b": "20260819004500",
+    "dom": "econotimes.com",
+    "title": "SEC Proposes 'Regulation Crypto Assets' Framework for Crypto Fundraising"
+   },
+   {
+    "b": "20260819004500",
+    "dom": "koaa.com",
+    "title": "Trump's crypto company gets controversial approval to start its own bank"
+   },
+   {
+    "b": "20260819004500",
+    "dom": "wmtv15news.com",
+    "title": "Wisconsin lawmakers examine cryptocurrency regulations as scams grow"
+   },
+   {
+    "b": "20260819010000",
+    "dom": "manilatimes.net",
+    "title": "SICC Grants Freezing of Crypto Assets Worth S$75 Million in Transfers Dispute"
+   }
+  ]
+ },
+ {
+  "id": "M-202608191500",
+  "universe": "market",
+  "burst_batch": "20260819150000",
+  "decision": "2026-08-19T16:00:00Z",
+  "reach": 17,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 3,
+   "regulation": 2,
+   "security": 12
+  },
+  "n_headlines": 15,
+  "headlines": [
+   {
+    "b": "20260819141500",
+    "dom": "ibtimes.com.au",
+    "title": "Dow Rises as Target's Earnings Beat Offsets Lowe's Weak Guidance Ahead of Fed Minutes Release Wednesday"
+   },
+   {
+    "b": "20260819141500",
+    "dom": "rttnews.com",
+    "title": "Canadian Stocks Poised For Gains As Tariff Pause Signals Trade Deal"
+   },
+   {
+    "b": "20260819141500",
+    "dom": "yahoo.com",
+    "title": "Dow rises 230 points after Treasury doubles bond buybacks"
+   },
+   {
+    "b": "20260819143000",
+    "dom": "idahostatejournal.com",
+    "title": "US stocks look to halt their 3-day slide as pressure from the bond market eases"
+   },
+   {
+    "b": "20260819143000",
+    "dom": "mainlinemedianews.com",
+    "title": "US stocks look at halt 3-day slide as pressure from bond market eases"
+   },
+   {
+    "b": "20260819143000",
+    "dom": "proactiveinvestors.com",
+    "title": "Dow rises as bond yields ease, Canada tariff pause lifts sentiment"
+   },
+   {
+    "b": "20260819150000",
+    "dom": "castanetkamloops.net",
+    "title": "US stocks look at halt their 3-day slide as pressure from the bond market eases"
+   },
+   {
+    "b": "20260819150000",
+    "dom": "tickerreport.com",
+    "title": "Vanguard S&P Small-Cap 600 Value ETF (NYSEARCA:VIOV) Short Interest Update"
+   },
+   {
+    "b": "20260819150000",
+    "dom": "tribdem.com",
+    "title": "U.S. stocks look to halt their 3-day slide as pressure from bond market eases"
+   },
+   {
+    "b": "20260819151500",
+    "dom": "247wallst.com",
+    "title": "Dividend Stocks Lost the Yield War But May Still Beat the Market"
+   },
+   {
+    "b": "20260819153000",
+    "dom": "indiatimes.com",
+    "title": "US stock market today: Wall Street snaps 3-day slide as Treasury yields fall"
+   },
+   {
+    "b": "20260819153000",
+    "dom": "rttnews.com",
+    "title": "U.S. Stocks May Regain Ground Amid Pullback By Crude Oil, Treasury Yields"
+   },
+   {
+    "b": "20260819153000",
+    "dom": "tickerreport.com",
+    "title": "Short Interest in iShares S&P 500 3% Capped ETF (NYSEARCA:TOPC) Decreases By 40.0%"
+   },
+   {
+    "b": "20260819154500",
+    "dom": "fool.com",
+    "title": "2 Nuclear Stocks to Buy and What Each One Needs to Go Right"
+   },
+   {
+    "b": "20260819154500",
+    "dom": "rttnews.com",
+    "title": "Pullback By Crude Oil, Treasury Yields May Lead To Initial Rebound On Wall Street"
+   }
+  ]
+ },
+ {
+  "id": "C-202608200145",
+  "universe": "crypto",
+  "burst_batch": "20260820014500",
+  "decision": "2026-08-20T02:45:00Z",
+  "reach": 10,
+  "baseline": 1.5,
+  "cats": {
+   "regulation": 17,
+   "security": 1
+  },
+  "n_headlines": 15,
+  "headlines": [
+   {
+    "b": "20260820010000",
+    "dom": "mondaq.com",
+    "title": "US Sanctions Dubai Crypto Exchange Shelbit For Channeling Funds In Iran Crypto Scheme"
+   },
+   {
+    "b": "20260820010000",
+    "dom": "wdsu.com",
+    "title": "White House push for crypto regulation"
+   },
+   {
+    "b": "20260820011500",
+    "dom": "udn.com",
+    "title": "The Ultimate Guide to Binance Fee Reduction 2026_ Avoid PTT Scams, Use Referral Code QY999 for 20% Permanent Savings! - web3\u5305\u5de5\u5934 \u7684\u90e8\u843d\u683c"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Bitcoin Treasury Firm Metaplanet Makes Entry Into Japan's Yen Bond Market With BitBonds Issuance"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Decentralized Finance Protocol Compound Approves Budget For Institutional DeFi Expansion Efforts"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Filling The Regulatory Tank: Regulation Crypto Assets Proposing Release"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "HMRC Reportedly Sends Out Over 80,000 Letters Warning Crypto Investors To Pay Their Taxes"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Regulation Crypto Assets: SEC Proposes New Rules For Crypto"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "SEC To Meet On Regulation Crypto: Crypto Asset Exemption [Postponed]"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Statement On Regulation Crypto Assets | Crowdfund Insider"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "Statement On Regulation Crypto Assets: Fit-for-purpose Exemptions For Crypto Market Innovation"
+   },
+   {
+    "b": "20260820013000",
+    "dom": "crowdfundinsider.com",
+    "title": "This Week: Big Crypto Meetings In Washington, DC As White House Hosts Digital Asset Insiders, CFTC Holds Innovation Advisory Committee Meeting"
+   },
+   {
+    "b": "20260820021500",
+    "dom": "oann.com",
+    "title": "Trump hosts crypto and finance execs at WH, issuing call for Congress to pass the Clarity Act"
+   },
+   {
+    "b": "20260820023000",
+    "dom": "businesstimes.com.sg",
+    "title": "Trump asks congress to pass crypto bill alongside executives"
+   },
+   {
+    "b": "20260820023000",
+    "dom": "businesstimes.com.sg",
+    "title": "Vietnam rushes to pilot regulated crypto market as pressure from global watchdog builds"
+   }
+  ]
+ },
+ {
+  "id": "C-202608251400",
+  "universe": "crypto",
+  "burst_batch": "20260825140000",
+  "decision": "2026-08-25T15:00:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 7,
+   "security": 1
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260825131500",
+    "dom": "arabherald.com",
+    "title": "UAE leads the region into new era of regulated stablecoins: Report"
+   },
+   {
+    "b": "20260825131500",
+    "dom": "blueprint.ng",
+    "title": "SEC proposes N2bn capital threshold for crypto firms, N30m registration fee"
+   },
+   {
+    "b": "20260825131500",
+    "dom": "econotimes.com",
+    "title": "U.S. Unleashes New Iran Sanctions, Targets Oil, Crypto and Trade Networks"
+   },
+   {
+    "b": "20260825131500",
+    "dom": "hedgeco.net",
+    "title": "Spot Bitcoin ETFs Took In $337.6 Million on August 24, a Sixth Straight Inflow:"
+   },
+   {
+    "b": "20260825131500",
+    "dom": "memeburn.com",
+    "title": "2,000 Hacked WordPress Sites Became a Crypto Wallet Theft Network"
+   },
+   {
+    "b": "20260825133000",
+    "dom": "manilatimes.net",
+    "title": "Finloop Becomes an Authorised Distributor for Regulated Hong Kong Dollar Stablecoin HKDAP via Beta Access"
+   },
+   {
+    "b": "20260825141500",
+    "dom": "crowdfundinsider.com",
+    "title": "Las Vegas Entrepreneur Found Guilty In Multimillion Dollar Crypto Investment Fraud"
+   },
+   {
+    "b": "20260825143000",
+    "dom": "investors.com",
+    "title": "Bitcoin Tests $80K, Analyst Sees Further Upside. BTC ETFs Form Bases."
+   },
+   {
+    "b": "20260825144500",
+    "dom": "cointelegraph.com",
+    "title": "Thailand SEC Seeks Feedback on Bitcoin and Ether ETF Rules"
+   }
+  ]
+ },
+ {
+  "id": "M-202608251415",
+  "universe": "market",
+  "burst_batch": "20260825141500",
+  "decision": "2026-08-25T15:15:00Z",
+  "reach": 13,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 10,
+   "regulation": 4
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260825133000",
+    "dom": "businesstimes.com.sg",
+    "title": "Nasdaq-listed Ohmyhome shareholders approve 50-to-1 share consolidation as troubled firm faces delisting"
+   },
+   {
+    "b": "20260825133000",
+    "dom": "fool.com",
+    "title": "These 3 Tech ETFs Can Beat the S&P 500 This Year"
+   },
+   {
+    "b": "20260825133000",
+    "dom": "sentinelandenterprise.com",
+    "title": "Wall Street points to gains amid US pressure on Iran, Canada trade war"
+   },
+   {
+    "b": "20260825133000",
+    "dom": "theyeshivaworld.com",
+    "title": "Wall Street Points To Gains As US Raises Pressure On Iran And Trade War With Canada Intensifies"
+   },
+   {
+    "b": "20260825140000",
+    "dom": "dailypolitical.com",
+    "title": "Financial Comparison: LeGrand (OTCMKTS:LGRDY) & Powell Industries (NASDAQ:POWL)"
+   },
+   {
+    "b": "20260825141500",
+    "dom": "ibtimes.com.au",
+    "title": "Dow Rises as Wall Street Awaits Nvidia Earnings and Fed's Jackson Hole Symposium Amid Iran and Canada Tensions"
+   },
+   {
+    "b": "20260825141500",
+    "dom": "newsmakers.pk",
+    "title": "ECC Approves Disposal of PASSCO Wheat Stocks to Recipient Agencies"
+   },
+   {
+    "b": "20260825141500",
+    "dom": "yahoo.com",
+    "title": "Investors rotate into tech stocks as inflation concerns ease: AlphaCheck"
+   },
+   {
+    "b": "20260825150000",
+    "dom": "ibtimes.com",
+    "title": "The SEC Reportedly Wants To Know More About Wall Street Banks' Role In The Fall Of Situational Awareness"
+   }
+  ]
+ },
+ {
+  "id": "M-202608261515",
+  "universe": "market",
+  "burst_batch": "20260826151500",
+  "decision": "2026-08-26T16:15:00Z",
+  "reach": 15,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 15
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260826143000",
+    "dom": "citizensvoice.com",
+    "title": "US stocks, bonds drift following latest update on inflation"
+   },
+   {
+    "b": "20260826143000",
+    "dom": "indiatimes.com",
+    "title": "US stocks today: US stocks slip at open after inflation data; Nvidia in focus"
+   },
+   {
+    "b": "20260826144500",
+    "dom": "dailyadvance.com",
+    "title": "US stocks and bonds drift following the latest update on inflation, while oil prices fall"
+   },
+   {
+    "b": "20260826153000",
+    "dom": "prnewswire.com",
+    "title": "Infrastructure Capital announces a dividend for The Infrastructure Capital Nasdaq Option Income ETF (QVOL)"
+   },
+   {
+    "b": "20260826154500",
+    "dom": "columbian.com",
+    "title": "U.S. stocks and bonds drift following the latest update on inflation, while oil prices fall"
+   },
+   {
+    "b": "20260826154500",
+    "dom": "proactiveinvestors.com",
+    "title": "Wall Street opens slightly lower as sticky inflation keeps investors cautious ahead of Nvidia"
+   },
+   {
+    "b": "20260826154500",
+    "dom": "themarketsdaily.com",
+    "title": "AB Corporate Bond ETF (NASDAQ:EYEG) Short Interest Down 88.1% in August"
+   },
+   {
+    "b": "20260826154500",
+    "dom": "themarketsdaily.com",
+    "title": "WEBs Defined Volatility SPY ETF (NASDAQ:DVSP) Short Interest Up 900.0% in August"
+   },
+   {
+    "b": "20260826160000",
+    "dom": "themarketsdaily.com",
+    "title": "Short Interest in Invesco QQQ Hedged Advantage ETF (NASDAQ:QQHG) Declines By 92.0%"
+   }
+  ]
+ },
+ {
+  "id": "M-202608271700",
+  "universe": "market",
+  "burst_batch": "20260827170000",
+  "decision": "2026-08-27T18:00:00Z",
+  "reach": 18,
+  "baseline": 4.5,
+  "cats": {
+   "macro": 16,
+   "regulation": 3,
+   "security": 1
+  },
+  "n_headlines": 14,
+  "headlines": [
+   {
+    "b": "20260827161500",
+    "dom": "canoncitydailyrecord.com",
+    "title": "Patriot missile stocks are 'beyond critical' due to Iran war: official"
+   },
+   {
+    "b": "20260827161500",
+    "dom": "themarketsdaily.com",
+    "title": "Calamos Laddered S&P 500 Structured Alt Protection ETF (BATS:CPSL) Sees Significant Decline in Short Interest"
+   },
+   {
+    "b": "20260827163000",
+    "dom": "krmg.com",
+    "title": "Exclusive: US Patriot missile stocks in Europe are 'beyond critical' due to Iran war, officials say"
+   },
+   {
+    "b": "20260827163000",
+    "dom": "winnipegfreepress.com",
+    "title": "Exclusive: US Patriot missile stocks in Europe are 'beyond critical' due to Iran war, officials say \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260827164500",
+    "dom": "brandonsun.com",
+    "title": "Exclusive: US Patriot missile stocks in Europe are 'beyond critical' due to Iran war, officials say \u2013 Brandon Sun"
+   },
+   {
+    "b": "20260827170000",
+    "dom": "indiatimes.com",
+    "title": "US runs short of Patriot missiles in Europe as Iran war drains stocks"
+   },
+   {
+    "b": "20260827170000",
+    "dom": "themarketsdaily.com",
+    "title": "Short Interest in GraniteShares YieldBOOST SPY ETF (NASDAQ:YSPY) Rises By 645.3%"
+   },
+   {
+    "b": "20260827170000",
+    "dom": "tickerreport.com",
+    "title": "Invesco BulletShares 2033 Corporate Bond ETF (NASDAQ:BSCX) Sees Unusually-High Trading Volume  \u2013 Still a Buy?"
+   },
+   {
+    "b": "20260827171500",
+    "dom": "seekingalpha.com",
+    "title": "Bitcoin Bottomed, And I Bought The Wrong Treasury Company: Strive Now Beats Strategy (NASDAQ:ASST)"
+   },
+   {
+    "b": "20260827173000",
+    "dom": "independent.co.uk",
+    "title": "US Patriot missile stocks in Europe are 'beyond critical' due to Iran war, report says"
+   },
+   {
+    "b": "20260827173000",
+    "dom": "proactiveinvestors.co.uk",
+    "title": "FTSE 100 Live: London drops 100 points as ex-div stocks and US inflation take their toll"
+   },
+   {
+    "b": "20260827173000",
+    "dom": "reviewjournal.com",
+    "title": "Officials: US Patriot missile stocks in Europe are 'beyond critical' due to Iran war | Politics and Government"
+   },
+   {
+    "b": "20260827174500",
+    "dom": "themarketsdaily.com",
+    "title": "GraniteShares 2x Long DELL Daily ETF (NASDAQ:DLLL) Short Interest Up 231.1% in August"
+   },
+   {
+    "b": "20260827174500",
+    "dom": "yahoo.com",
+    "title": "Wall Street Feared a $200 Billion Bill for Meta. It Settled for $12.6 Billion"
+   }
+  ]
+ },
+ {
+  "id": "M-202608281800",
+  "universe": "market",
+  "burst_batch": "20260828180000",
+  "decision": "2026-08-28T19:00:00Z",
+  "reach": 18,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 15,
+   "regulation": 5
+  },
+  "n_headlines": 17,
+  "headlines": [
+   {
+    "b": "20260828171500",
+    "dom": "247wallst.com",
+    "title": "Think the S&P 500 Is Too Expensive? These 2 ETFs Are Built for Exactly That"
+   },
+   {
+    "b": "20260828171500",
+    "dom": "fool.com",
+    "title": "Stock Market Midday, Aug. 28: Stocks Edge Higher on Fed's Clear Inflation Message"
+   },
+   {
+    "b": "20260828171500",
+    "dom": "ktbb.com",
+    "title": "US stocks hold steady after expectations rise for the Federal Reserve to raise interest rates \u2013 KTBB News, Weather, Talk"
+   },
+   {
+    "b": "20260828171500",
+    "dom": "ktbb.com",
+    "title": "US stocks rise with expectations for the Fed to hike rates to get inflation under control \u2013 KTBB News, Weather, Talk"
+   },
+   {
+    "b": "20260828171500",
+    "dom": "pilotonline.com",
+    "title": "US stocks rise with expectations for the Fed to hike rates"
+   },
+   {
+    "b": "20260828173000",
+    "dom": "aol.co.uk",
+    "title": "Stocks rise as Fed chairman fuels US rate-hike bets"
+   },
+   {
+    "b": "20260828173000",
+    "dom": "thesunchronicle.com",
+    "title": "US stocks drift after expectations rise for the Fed to hike rates to get inflation under control"
+   },
+   {
+    "b": "20260828173000",
+    "dom": "tickerreport.com",
+    "title": "First Trust Dorsey Wright DALI Equity ETF (NASDAQ:DALI) Sees Large Increase in Short Interest"
+   },
+   {
+    "b": "20260828173000",
+    "dom": "tickerreport.com",
+    "title": "iShares Asia 50 ETF (NASDAQ:AIA) Sees Strong Trading Volume  \u2013 Time to Buy?"
+   },
+   {
+    "b": "20260828174500",
+    "dom": "theyeshivaworld.com",
+    "title": "Wall Street Is Stuck In A Holding Pattern Ahead Of A Big Speech By The Head Of The Federal Reserve"
+   },
+   {
+    "b": "20260828174500",
+    "dom": "ventureburn.com",
+    "title": "AI Rally Cools As Wall Street Mute After Fed Chair Warsh's Speech"
+   },
+   {
+    "b": "20260828180000",
+    "dom": "2news.com",
+    "title": "US stocks drift lower after expectations rise for the Fed to hike rates to get handle on inflation"
+   },
+   {
+    "b": "20260828180000",
+    "dom": "dailylocal.com",
+    "title": "US stocks drift lower after expectations rise for Fed to hike rates"
+   },
+   {
+    "b": "20260828180000",
+    "dom": "finanzen.ch",
+    "title": "European Stocks Close Higher Despite Fed Chair's Hawkish Tone At Jackson Hole"
+   },
+   {
+    "b": "20260828180000",
+    "dom": "moneycontrol.com",
+    "title": "Tech selloff drags S&P 500 after Warsh vows to fight inflation"
+   },
+   {
+    "b": "20260828184500",
+    "dom": "abccolumbia.com",
+    "title": "US stocks hold steady after expectations rise for the Federal Reserve to raise interest rates"
+   },
+   {
+    "b": "20260828184500",
+    "dom": "yahoo.com",
+    "title": "Stocks Lower as Fed's Warsh Comments Boost Rate-Hike Bets"
+   }
+  ]
+ },
+ {
+  "id": "C-202609012145",
+  "universe": "crypto",
+  "burst_batch": "20260901214500",
+  "decision": "2026-09-01T22:45:00Z",
+  "reach": 9,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 8
+  },
+  "n_headlines": 7,
+  "headlines": [
+   {
+    "b": "20260901211500",
+    "dom": "tickerreport.com",
+    "title": "Hashdex Bitcoin ETF (NYSEARCA:DEFI) Sees Large Drop in Short Interest"
+   },
+   {
+    "b": "20260901213000",
+    "dom": "2news.com",
+    "title": "Justice Department seizes more than $560,000 in cryptocurrency donations for Hamas"
+   },
+   {
+    "b": "20260901213000",
+    "dom": "memeburn.com",
+    "title": "Warsh Jackson Hole Speech: Inflation Warning Hits Crypto"
+   },
+   {
+    "b": "20260901213000",
+    "dom": "winnipegfreepress.com",
+    "title": "Justice Department seizes more than $560,000 in cryptocurrency donations for Hamas \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260901214500",
+    "dom": "ibtimes.co.uk",
+    "title": "Trump Media CEO, CFO, CTO Sold Shares To Cover Tax as Bitcoin Bet Takes $238M Crypto Hit"
+   },
+   {
+    "b": "20260901221500",
+    "dom": "americanbazaaronline.com",
+    "title": "DOJ seizes $560,000 in cryptocurrency tied to alleged Hamas fundraising scheme"
+   },
+   {
+    "b": "20260901223000",
+    "dom": "cointelegraph.com",
+    "title": "Binance Adds Options on 1,000 US Stocks and ETFs"
+   }
+  ]
+ },
+ {
+  "id": "C-202609030215",
+  "universe": "crypto",
+  "burst_batch": "20260903021500",
+  "decision": "2026-09-03T03:15:00Z",
+  "reach": 8,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 8
+  },
+  "n_headlines": 2,
+  "headlines": [
+   {
+    "b": "20260903014500",
+    "dom": "komonews.com",
+    "title": "DOJ seizes $560,000 in crypto donations intended for Hamas"
+   },
+   {
+    "b": "20260903023000",
+    "dom": "theyeshivaworld.com",
+    "title": "Justice Department Seizes More Than $560,000 In Cryptocurrency Donations For Hamas"
+   }
+  ]
+ },
+ {
+  "id": "M-202609041415",
+  "universe": "market",
+  "burst_batch": "20260904141500",
+  "decision": "2026-09-04T15:15:00Z",
+  "reach": 17,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 19
+  },
+  "n_headlines": 14,
+  "headlines": [
+   {
+    "b": "20260904133000",
+    "dom": "rttnews.com",
+    "title": "U.S. Stocks May Give Back Ground As Strong Jobs Data Renews Rate Hike Concerns"
+   },
+   {
+    "b": "20260904134500",
+    "dom": "investors.com",
+    "title": "Stock Market Today: Dow Falls On Surprise Jobs Report; Lululemon Plunges On Earnings"
+   },
+   {
+    "b": "20260904134500",
+    "dom": "newstribune.com",
+    "title": "Wall Street ends sharply higher as Waller remarks ease rate hike fears"
+   },
+   {
+    "b": "20260904140000",
+    "dom": "baltimoresun.com",
+    "title": "Stocks wobble after strong jobs report raises prospects of rate hike"
+   },
+   {
+    "b": "20260904140000",
+    "dom": "postregister.com",
+    "title": "Stocks wobble after a surprisingly strong jobs report raises prospects of an interest rate hike"
+   },
+   {
+    "b": "20260904140000",
+    "dom": "theglobeandmail.com",
+    "title": "Wall Street's week ahead: Investors to pore over inflation data for signals on rate trajectory"
+   },
+   {
+    "b": "20260904140000",
+    "dom": "yahoo.com",
+    "title": "Stock Market Today (Sept. 4, 2026): S&P 500 edges lower after key jobs report"
+   },
+   {
+    "b": "20260904141500",
+    "dom": "hellenicshippingnews.com",
+    "title": "Asia stocks rise as reduced Fed hike bets lift tech; U.S. jobs data awaited | Hellenic Shipping News Worldwide"
+   },
+   {
+    "b": "20260904141500",
+    "dom": "livecharts.co.uk",
+    "title": "Dow Jones Stocks - Dow Jones futures: Jobs report due after bullish market move; Tesla falls after Cybercab news"
+   },
+   {
+    "b": "20260904141500",
+    "dom": "livecharts.co.uk",
+    "title": "FTSE Stocks - FTSE 100 Live: Index Opened Flat at 10,834.77 Ahead of US Non-farm Payroll Report, Brent at USD 95.54"
+   },
+   {
+    "b": "20260904141500",
+    "dom": "proactiveinvestors.com",
+    "title": "Wall Street futures drop as jobs report shows stronger than expected growth"
+   },
+   {
+    "b": "20260904143000",
+    "dom": "indiatimes.com",
+    "title": "US stocks today: US stocks subdued after jobs report fuels rate-hike bets"
+   },
+   {
+    "b": "20260904144500",
+    "dom": "yahoo.com",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq edge lower after hot jobs report fuels Fed rate-hike bets"
+   },
+   {
+    "b": "20260904150000",
+    "dom": "fool.com",
+    "title": "The Federal Reserve's Initial September Inflation Forecast Has Arrived, and It Contains a Glaring Red Flag for Wall Street"
+   }
+  ]
+ },
+ {
+  "id": "C-202609070530",
+  "universe": "crypto",
+  "burst_batch": "20260907053000",
+  "decision": "2026-09-07T06:30:00Z",
+  "reach": 8,
+  "baseline": 0.0,
+  "cats": {
+   "regulation": 5,
+   "security": 4
+  },
+  "n_headlines": 8,
+  "headlines": [
+   {
+    "b": "20260907044500",
+    "dom": "proactiveinvestors.com.au",
+    "title": "On the Chain: Bitcoin holds around US$80,000 as ETF demand battles rate uncertainty"
+   },
+   {
+    "b": "20260907050000",
+    "dom": "businesstimes.com.sg",
+    "title": "Bitcoin-based Liquid Network hit by US$320 million hack, halts transactions"
+   },
+   {
+    "b": "20260907050000",
+    "dom": "ghanamma.com",
+    "title": "BoG to roll out crypto guidelines soon, clear path for licensing \u2013 Asiama \u2013 Ghanamma.com"
+   },
+   {
+    "b": "20260907050000",
+    "dom": "moneycontrol.com",
+    "title": "Bitcoin surges past $80,500 amid strong ETF inflows; here are the key levels to watch"
+   },
+   {
+    "b": "20260907051500",
+    "dom": "lufkindailynews.com",
+    "title": "Bitcoin-based Liquid Network says $320 million withdrawn in hack"
+   },
+   {
+    "b": "20260907053000",
+    "dom": "tribuneonlineng.com",
+    "title": "Crypto Tax: Nigeria leads globally with 12.31% revenue potential \u2014Chainalysis"
+   },
+   {
+    "b": "20260907053000",
+    "dom": "yahoo.com",
+    "title": "Bitcoin ETFs Dodge the Inflow Slump That Caught Ethereum, Solana, and XRP"
+   },
+   {
+    "b": "20260907060000",
+    "dom": "thehindubusinessline.com",
+    "title": "Bitcoin drops below $80,000 as US jobs data spurs Fed-hike bets"
+   }
+  ]
+ },
+ {
+  "id": "C-202609081800",
+  "universe": "crypto",
+  "burst_batch": "20260908180000",
+  "decision": "2026-09-08T19:00:00Z",
+  "reach": 9,
+  "baseline": 2.0,
+  "cats": {
+   "security": 9
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260908171500",
+    "dom": "dailynews.com",
+    "title": "$320 million Bitcoin-linked hack exposes cracks in crypto's plumbing \u2013 Daily News"
+   },
+   {
+    "b": "20260908171500",
+    "dom": "ocregister.com",
+    "title": "$320 million Bitcoin-linked hack exposes cracks in crypto's plumbing \u2013 Orange County Register"
+   },
+   {
+    "b": "20260908173000",
+    "dom": "abcnews.com",
+    "title": "Man pleads guilty to orchestrating $240 million bitcoin theft from DC resident"
+   },
+   {
+    "b": "20260908173000",
+    "dom": "winchesterstar.com",
+    "title": "Singapore man pleads guilty to orchestrating $240 million bitcoin theft from DC resident"
+   },
+   {
+    "b": "20260908174500",
+    "dom": "winnipegfreepress.com",
+    "title": "Singapore man pleads guilty to orchestrating $240 million bitcoin theft from DC resident \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260908174500",
+    "dom": "wsbradio.com",
+    "title": "Man pleads guilty in one of the largest cryptocurrency thefts in US history"
+   },
+   {
+    "b": "20260908180000",
+    "dom": "insurancejournal.com",
+    "title": "A $320 Million Hack Exposes the Cracks in Crypto's Plumbing"
+   },
+   {
+    "b": "20260908183000",
+    "dom": "techradar.com",
+    "title": "Liquid Network halts new transactions after 'nice guy' hackers steal nearly all its Bitcoin \u2014 but then return most of it after a patch is issued"
+   },
+   {
+    "b": "20260908184500",
+    "dom": "taylorvilledailynews.com",
+    "title": "Singapore man pleads guilty to orchestrating $240 million bitcoin theft from DC resident \u2013 Taylorville Daily News"
+   }
+  ]
+ },
+ {
+  "id": "M-202609092100",
+  "universe": "market",
+  "burst_batch": "20260909210000",
+  "decision": "2026-09-09T22:00:00Z",
+  "reach": 18,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 2,
+   "regulation": 16
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260909201500",
+    "dom": "messenger-inquirer.com",
+    "title": "Stocks fall on Wall Street as oil prices jump back above $100 a barrel after Iran war escalates"
+   },
+   {
+    "b": "20260909203000",
+    "dom": "247wallst.com",
+    "title": "The SEC Cleared XRP, Bitcoin, Ethereum and Solana for Nasdaq Texas Commodity Trusts. What It Does and Does Not Do."
+   },
+   {
+    "b": "20260909203000",
+    "dom": "oklahomacitysun.com",
+    "title": "Nasdaq drops 0.64% as soaring Treasury yields weigh on tech stocks"
+   },
+   {
+    "b": "20260909210000",
+    "dom": "indiatimes.com",
+    "title": "US stocks today: US stocks retreat as oil crosses $100, yields rise ahead of inflation data"
+   },
+   {
+    "b": "20260909214500",
+    "dom": "yahoo.com",
+    "title": "Wall Street Futures Fall as Oil Surge and Fed Rate Fears Weigh: Dow Jones, S&P, Nasdaq"
+   }
+  ]
+ },
+ {
+  "id": "C-202609101845",
+  "universe": "crypto",
+  "burst_batch": "20260910184500",
+  "decision": "2026-09-10T19:45:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 7,
+   "security": 2
+  },
+  "n_headlines": 12,
+  "headlines": [
+   {
+    "b": "20260910180000",
+    "dom": "aol.com",
+    "title": "Singaporean crypto kingpin pleads guilty to orchestrating $240 million bitcoin heist"
+   },
+   {
+    "b": "20260910181500",
+    "dom": "coinspeaker.com",
+    "title": "Treasury Yield Weighs on Bitcoin as Traders Eye Infrastructure"
+   },
+   {
+    "b": "20260910181500",
+    "dom": "coinspeaker.com",
+    "title": "XRP News: ETF Flows Show Two-Days Lead Over Bitcoin"
+   },
+   {
+    "b": "20260910181500",
+    "dom": "dodd-frank.com",
+    "title": "The SEC Releases New Interpretation on Crypto Assets"
+   },
+   {
+    "b": "20260910183000",
+    "dom": "247wallst.com",
+    "title": "Hyperliquid Just Became the Fifth-Largest Holding in Hashdex's Crypto ETF. Multicoin Is Selling Into It"
+   },
+   {
+    "b": "20260910183000",
+    "dom": "247wallst.com",
+    "title": "What Is the Best Crypto to Buy Before the Fed Decides on September 16: XRP or Solana?"
+   },
+   {
+    "b": "20260910183000",
+    "dom": "calcuttanews.net",
+    "title": "SEBI preparing markets for quantum computing risks, post-quantum cryptography: Tuhin Kanta Pandey"
+   },
+   {
+    "b": "20260910183000",
+    "dom": "techcabal.com",
+    "title": "KclautX launches in Nigeria with an all-in-one hub for crypto, gift cards, and bill payments"
+   },
+   {
+    "b": "20260910183000",
+    "dom": "wealthmanagement.com",
+    "title": "Senate Crypto Bill Faces Uncertain Future Next Week"
+   },
+   {
+    "b": "20260910184500",
+    "dom": "kob.com",
+    "title": "Crypto ATMs are now banned in Albuquerque"
+   },
+   {
+    "b": "20260910193000",
+    "dom": "digg.com",
+    "title": "Researchers halve estimated quantum attack cost for Bitcoin and Ethereum, CoinDesk reports \u8def Digg"
+   },
+   {
+    "b": "20260910193000",
+    "dom": "econotimes.com",
+    "title": "Capitol Hill Showdown: Treasury Chief Pushes Senate for Landmark Crypto Clarity"
+   }
+  ]
+ },
+ {
+  "id": "M-202609111400",
+  "universe": "market",
+  "burst_batch": "20260911140000",
+  "decision": "2026-09-11T15:00:00Z",
+  "reach": 20,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 8,
+   "regulation": 16
+  },
+  "n_headlines": 17,
+  "headlines": [
+   {
+    "b": "20260911131500",
+    "dom": "greekherald.com",
+    "title": "5% US Treasury yield tolerable for equities, 6-7% could be breaking point: YES Securities"
+   },
+   {
+    "b": "20260911133000",
+    "dom": "fool.com",
+    "title": "2 Dividend Stocks to Buy Now With Higher Yields Than the 30-Year U.S. Treasury Bond"
+   },
+   {
+    "b": "20260911133000",
+    "dom": "fool.com",
+    "title": "The S&P 500 Is Doing Something It Hasn't Done in Decades. This ETF Could Be the Smarter Buy Right Now."
+   },
+   {
+    "b": "20260911133000",
+    "dom": "investors.com",
+    "title": "CPI Inflation Data May Seal Fed Rate Hike, But Stocks Rise (Live Coverage)"
+   },
+   {
+    "b": "20260911133000",
+    "dom": "investors.com",
+    "title": "Stock Market Today: Dow Rallies On Surprise Inflation Report; Nvidia Rebounds"
+   },
+   {
+    "b": "20260911133000",
+    "dom": "livecharts.co.uk",
+    "title": "Stock Market Today - Stock Market Today (Sept. 11, 2026): Nasdaq futures edge higher ahead of key inflation report"
+   },
+   {
+    "b": "20260911133000",
+    "dom": "rttnews.com",
+    "title": "UK Stocks Rise On GDP Growth, Oil Price Decline"
+   },
+   {
+    "b": "20260911134500",
+    "dom": "aol.com",
+    "title": "Stocks, bonds rally after August inflation report"
+   },
+   {
+    "b": "20260911134500",
+    "dom": "aol.com",
+    "title": "The 10-Year Treasury Pays Nearly 5% These 6 Dividend Stocks Still Pay More"
+   },
+   {
+    "b": "20260911134500",
+    "dom": "idahostatejournal.com",
+    "title": "Wall Street heads for gains after oil prices ease and inflation update comes in near expectations"
+   },
+   {
+    "b": "20260911134500",
+    "dom": "tickerreport.com",
+    "title": "Angel Oak Income ETF (NASDAQ:CARY) Reaches New 1-Year Low  \u2013 What's Next?"
+   },
+   {
+    "b": "20260911134500",
+    "dom": "tickerreport.com",
+    "title": "SEI Select Small Cap ETF (NASDAQ:SEIS) Short Interest Up 2,838.8% in August"
+   },
+   {
+    "b": "20260911140000",
+    "dom": "newspressnow.com",
+    "title": "Wall Street rises after oil prices ease and inflation update comes in near expectations"
+   },
+   {
+    "b": "20260911141500",
+    "dom": "baltimoresun.com",
+    "title": "Wall Street rises after oil prices ease, inflation near expectations"
+   },
+   {
+    "b": "20260911141500",
+    "dom": "themarketsdaily.com",
+    "title": "Short Interest in Invesco BulletShares 2032 Corporate Bond ETF (NASDAQ:BSCW) Declines By 80.1%"
+   },
+   {
+    "b": "20260911143000",
+    "dom": "bhpioneer.com",
+    "title": "US stocks jump after oil prices ease and inflation update comes in near expectations"
+   },
+   {
+    "b": "20260911144500",
+    "dom": "tickerreport.com",
+    "title": "Dimensional Global ex US Core Fixed Income ETF (NASDAQ:DFGX) Short Interest Down 82.2% in August"
+   }
+  ]
+ },
+ {
+  "id": "C-202609140315",
+  "universe": "crypto",
+  "burst_batch": "20260914031500",
+  "decision": "2026-09-14T04:15:00Z",
+  "reach": 11,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 10,
+   "security": 2
+  },
+  "n_headlines": 8,
+  "headlines": [
+   {
+    "b": "20260914023000",
+    "dom": "averyjournal.com",
+    "title": "Trump agrees to new bipartisan ethics provision in massive crypto bill, GOP aide says"
+   },
+   {
+    "b": "20260914023000",
+    "dom": "winnipegfreepress.com",
+    "title": "Trump agrees to new bipartisan ethics provision in massive crypto bill, GOP aide says \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20260914024500",
+    "dom": "openpr.com",
+    "title": "Bitcoin Price Prediction Faces a New Threat as Quantum Attack"
+   },
+   {
+    "b": "20260914024500",
+    "dom": "openpr.com",
+    "title": "Crypto News Turns Ugly as a Second Bridge Hack Hits in One Week"
+   },
+   {
+    "b": "20260914024500",
+    "dom": "yahoo.com",
+    "title": "Trump agrees to new bipartisan ethics provision in massive crypto bill, Republican senators say"
+   },
+   {
+    "b": "20260914030000",
+    "dom": "wokv.com",
+    "title": "Trump agrees to bipartisan ethics provision in crypto bill, GOP senators say"
+   },
+   {
+    "b": "20260914031500",
+    "dom": "abcnews.com",
+    "title": "Trump agrees to new bipartisan ethics provision in massive crypto bill"
+   },
+   {
+    "b": "20260914034500",
+    "dom": "taylorvilledailynews.com",
+    "title": "Trump agrees to new bipartisan ethics provision in massive crypto bill, GOP aide says \u2013 Taylorville Daily News"
+   }
+  ]
+ },
+ {
+  "id": "C-202609151000",
+  "universe": "crypto",
+  "burst_batch": "20260915100000",
+  "decision": "2026-09-15T11:00:00Z",
+  "reach": 10,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 10
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260915093000",
+    "dom": "wbaa.org",
+    "title": "This  bill could reshape crypto in America -- and it's sparking a major battle"
+   },
+   {
+    "b": "20260915103000",
+    "dom": "cointelegraph.com",
+    "title": "US Crypto Tax Bill Leaves Out Mining, Staking Deferral"
+   },
+   {
+    "b": "20260915103000",
+    "dom": "theepochtimes.com",
+    "title": "Senate to Hold Key Vote on Major Crypto Bill"
+   },
+   {
+    "b": "20260915104500",
+    "dom": "investinglive.com",
+    "title": "Zcash outperformed most cryptocurrencies following ETF launch, now focus shifts to Clarity Act and FOMC"
+   },
+   {
+    "b": "20260915104500",
+    "dom": "yahoo.com",
+    "title": "US Senate to vote on advancing landmark crypto bill"
+   }
+  ]
+ },
+ {
+  "id": "M-202609151445",
+  "universe": "market",
+  "burst_batch": "20260915144500",
+  "decision": "2026-09-15T15:45:00Z",
+  "reach": 20,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 17,
+   "regulation": 8
+  },
+  "n_headlines": 20,
+  "headlines": [
+   {
+    "b": "20260915140000",
+    "dom": "dailyadvance.com",
+    "title": "Wall Street points to more losses as oil, bond yields rise and odds of a Fed rate hike increase"
+   },
+   {
+    "b": "20260915140000",
+    "dom": "durangoherald.com",
+    "title": "AI stocks hold a bit steadier on Wall Street as investors looks ahead to Fed decision"
+   },
+   {
+    "b": "20260915141500",
+    "dom": "247wallst.com",
+    "title": "Wall Street Panic: 10-Year Treasury Hits 5.04% and Threatens to Crush Stocks, Mortgages, and the Fed's Credibility"
+   },
+   {
+    "b": "20260915141500",
+    "dom": "eastbaytimes.com",
+    "title": "AI stocks hold steadier on Wall Street as investors look to Fed call"
+   },
+   {
+    "b": "20260915141500",
+    "dom": "ibtimes.com.au",
+    "title": "Nasdaq Dips Again as AI Slowdown Fears Persist, But BofA Calls the Selloff 'Noise' Ahead of This Week's Fed"
+   },
+   {
+    "b": "20260915143000",
+    "dom": "aol.com",
+    "title": "The Fed Is Expected to Raise Interest Rates Wednesday. Should You Buy the S&P 500 Before It Does?"
+   },
+   {
+    "b": "20260915143000",
+    "dom": "postregister.com",
+    "title": "AI stocks hold steadier as Wall Street drifts lower ahead of the Federal Reserve's meeting"
+   },
+   {
+    "b": "20260915143000",
+    "dom": "pr-inside.com",
+    "title": "LAWSUIT ALERT: Investors in Aardvark Therapeutics, Inc. (NASDAQ:AARD) ..."
+   },
+   {
+    "b": "20260915143000",
+    "dom": "rttnews.com",
+    "title": "Higher Treasury Yields May Weigh On Wall Street"
+   },
+   {
+    "b": "20260915144500",
+    "dom": "cp24.com",
+    "title": "Markets today: AI stocks hold steadier ahead to U.S. Fed decision"
+   },
+   {
+    "b": "20260915144500",
+    "dom": "dailypolitical.com",
+    "title": "PGIM S&P 500 Buffer 20 ETF \u2013 June (BATS:PBJN) Short Interest Update"
+   },
+   {
+    "b": "20260915144500",
+    "dom": "dailypolitical.com",
+    "title": "Short Interest in PGIM S&P 500 Buffer 12 ETF \u2013 October (BATS:OCTP) Expands By 93.9%"
+   },
+   {
+    "b": "20260915144500",
+    "dom": "livemint.com",
+    "title": "Wall Street drops as oil prices, Treasury yields rise"
+   },
+   {
+    "b": "20260915144500",
+    "dom": "seekingalpha.com",
+    "title": "September FOMC preview: possibility of rate hike, hawkish dot plot, divided Fed (VTIP:NASDAQ)"
+   },
+   {
+    "b": "20260915150000",
+    "dom": "indiatimes.com",
+    "title": "New charges on UPI payments: Here's what you will be charged for stock market investments"
+   },
+   {
+    "b": "20260915150000",
+    "dom": "prnewswire.com",
+    "title": "NASDAQ: CAPR LAWSUIT ALERT: Investors who lost money with shares of Capricor Therapeutics, Inc.should contact the Shareholders Foundation"
+   },
+   {
+    "b": "20260915150000",
+    "dom": "tickerreport.com",
+    "title": "Short Interest in Direxion Daily MSFT Bear 1X ETF (NASDAQ:MSFD) Expands By 155.3%"
+   },
+   {
+    "b": "20260915150000",
+    "dom": "tickerreport.com",
+    "title": "Short Interest in Running Oak Efficient Growth ETF (NASDAQ:RUNN) Rises By 156.7%"
+   },
+   {
+    "b": "20260915151500",
+    "dom": "dailypolitical.com",
+    "title": "Short Interest in Simplify Bitcoin Strategy PLUS Income ETF (NASDAQ:MAXI) Increases By 161.1%"
+   },
+   {
+    "b": "20260915153000",
+    "dom": "finanznachrichten.de",
+    "title": "U.S. Stocks Mostly Lower As Treasury Yields Jump Ahead Of Fed Decision"
+   }
+  ]
+ },
+ {
+  "id": "C-202609161500",
+  "universe": "crypto",
+  "burst_batch": "20260916150000",
+  "decision": "2026-09-16T16:00:00Z",
+  "reach": 8,
+  "baseline": 2.0,
+  "cats": {
+   "macro": 3,
+   "regulation": 6,
+   "security": 1
+  },
+  "n_headlines": 18,
+  "headlines": [
+   {
+    "b": "20260916143000",
+    "dom": "247wallst.com",
+    "title": "The Fed Decides at 2 pm ET Wednesday. What a Hike Does to Bitcoin, XRP and Ethereum the Day After Congress Failed."
+   },
+   {
+    "b": "20260916143000",
+    "dom": "baystreet.ca",
+    "title": "Baystreet.ca - Crypto Prices Drop As Clarity Act Fails To Pass U.S. Senate Vote"
+   },
+   {
+    "b": "20260916143000",
+    "dom": "mprnews.org",
+    "title": "A Trump-backed crypto bill just suffered a bruising defeat in the Senate. Here's why"
+   },
+   {
+    "b": "20260916143000",
+    "dom": "yahoo.com",
+    "title": "Bitcoin ETFs See $450 Million In Outflows After Clarity Act Vote"
+   },
+   {
+    "b": "20260916144500",
+    "dom": "coindesk.com",
+    "title": "Bitcoin loses touch with the Dollar Index, U.S. stocks ahead of the Fed: Crypto Daily"
+   },
+   {
+    "b": "20260916144500",
+    "dom": "coindesk.com",
+    "title": "Bitcoin traders brace for Fed hike, but a surprise hold could pose bigger risk"
+   },
+   {
+    "b": "20260916144500",
+    "dom": "irishtimes.com",
+    "title": "Hackers say they breached Italian state email to target Revolut 'crypto whales' \u2013 The Irish Times"
+   },
+   {
+    "b": "20260916144500",
+    "dom": "techspot.com",
+    "title": "Crypto prices tumble as Senate blocks Clarity Act amid concerns over Trump family's crypto ties"
+   },
+   {
+    "b": "20260916150000",
+    "dom": "wtoc.com",
+    "title": "US Senate fails to advance cryptocurrency regulation bill"
+   },
+   {
+    "b": "20260916151500",
+    "dom": "933thedrive.com",
+    "title": "Analysis-Crypto bill's defeat shows limits of industry's political machine"
+   },
+   {
+    "b": "20260916151500",
+    "dom": "coinspeaker.com",
+    "title": "Fed Rate Odds and the BOJ: Bitcoin Volatility Ahead"
+   },
+   {
+    "b": "20260916151500",
+    "dom": "rttnews.com",
+    "title": "Clarity Act Defeat Weighs On Crypto Ahead Of FOMC"
+   },
+   {
+    "b": "20260916151500",
+    "dom": "webpronews.com",
+    "title": "Bitcoin Drops Below $76,000 After Senate Rejects Landmark Crypto Bill"
+   },
+   {
+    "b": "20260916153000",
+    "dom": "cointelegraph.com",
+    "title": "Deutsche Bank Awaits Regulatory Nod for Institutional Crypto Custody"
+   },
+   {
+    "b": "20260916153000",
+    "dom": "hot96.com",
+    "title": "Analysis-Crypto bill's defeat shows limits of industry's political machine | HOT 96 | The Tri State's #1 Hit Music Station"
+   },
+   {
+    "b": "20260916153000",
+    "dom": "investinglive.com",
+    "title": "Ethereum trades near the key $2,360 support ahead of the FOMC decision. What to watch next?"
+   },
+   {
+    "b": "20260916154500",
+    "dom": "investorideas.com",
+    "title": "Bitcoin Has Gone Idiosyncratic Into the Fed"
+   },
+   {
+    "b": "20260916154500",
+    "dom": "wabx.net",
+    "title": "Analysis-Crypto bill's defeat shows limits of industry's political machine | WABX 107.5"
+   }
+  ]
+ },
+ {
+  "id": "M-202609161915",
+  "universe": "market",
+  "burst_batch": "20260916191500",
+  "decision": "2026-09-16T20:15:00Z",
+  "reach": 18,
+  "baseline": 3.5,
+  "cats": {
+   "macro": 13,
+   "regulation": 7
+  },
+  "n_headlines": 22,
+  "headlines": [
+   {
+    "b": "20260916183000",
+    "dom": "ibtimes.com",
+    "title": "Oil Is Still Above $100 And Treasury Yields Have Surged. Investors Still Aren't Giving Up On Stocks."
+   },
+   {
+    "b": "20260916183000",
+    "dom": "news8000.com",
+    "title": "Wall Street holds steady ahead of the Fed's decision as oil prices and bond yields ease"
+   },
+   {
+    "b": "20260916184500",
+    "dom": "dailypolitical.com",
+    "title": "First Trust Alternative Absolute Return Strategy ETF (NASDAQ:FAAR) Short Interest Update"
+   },
+   {
+    "b": "20260916184500",
+    "dom": "themarketsdaily.com",
+    "title": "Astoria US Quality Growth Kings ETF (NASDAQ:GQQQ)  Shares Down 1%   \u2013 Should You Sell?"
+   },
+   {
+    "b": "20260916184500",
+    "dom": "themarketsdaily.com",
+    "title": "Short Interest in iShares Paris-Aligned Climate MSCI World ex USA ETF (NASDAQ:PABD) Declines By 56.0%"
+   },
+   {
+    "b": "20260916184500",
+    "dom": "yahoo.com",
+    "title": "Wall Street gyrates higher after Fed hikes interest rate to battle inflation"
+   },
+   {
+    "b": "20260916190000",
+    "dom": "aol.com",
+    "title": "BIDU DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Baidu (NASDAQ: BIDU) Investors of Securities Class Action Lawsuit Deadline on November 13, 2026"
+   },
+   {
+    "b": "20260916190000",
+    "dom": "dailyadvance.com",
+    "title": "Wall Street holds steady after the Fed hikes interest rates as oil prices ease"
+   },
+   {
+    "b": "20260916190000",
+    "dom": "dailymail.com",
+    "title": "Stocks SURGE higher after Fed raises interest rates for the first time in three years"
+   },
+   {
+    "b": "20260916190000",
+    "dom": "tickerreport.com",
+    "title": "First Trust NASDAQ BuyWrite Income ETF (NASDAQ:FTQI) Short Interest Update"
+   },
+   {
+    "b": "20260916190000",
+    "dom": "tickerreport.com",
+    "title": "iShares ESG MSCI USA Min Vol Factor ETF (NASDAQ:ESMV) Trading Up 0.5% Following Dividend Announcement"
+   },
+   {
+    "b": "20260916191500",
+    "dom": "brisbanetimes.com.au",
+    "title": "ASX set to slide, Wall Street steady as Fed raises rates, signals one more hike this year"
+   },
+   {
+    "b": "20260916191500",
+    "dom": "hindustantimes.com",
+    "title": "US Fed Rate Hike: Why Wall Street expects more hikes and what it means for stocks"
+   },
+   {
+    "b": "20260916193000",
+    "dom": "afr.com",
+    "title": "ASX to drop, S&P 500 turns negative on bleak inflation outlook"
+   },
+   {
+    "b": "20260916193000",
+    "dom": "foreignpolicyjournal.com",
+    "title": "Strategy (NASDAQ: MSTR) Faces Inflation Threat and Dilution Risk Even As Bitcoin Surges"
+   },
+   {
+    "b": "20260916194500",
+    "dom": "aol.com",
+    "title": "S&P 500 Gains, Crude Falls Ahead Of Fed's Expected First Hike Since 2023: Stock Market Today"
+   },
+   {
+    "b": "20260916194500",
+    "dom": "dailypolitical.com",
+    "title": "VictoryShares US 500 Enhanced Volatility Wtd ETF (NASDAQ:CFO) Short Interest Down 42.4% in August"
+   },
+   {
+    "b": "20260916194500",
+    "dom": "dailypolitical.com",
+    "title": "Xtrackers S&P MidCap 400 Scored & Screened ETF (NYSEARCA:MIDE) Short Interest Up 99.1% in August"
+   },
+   {
+    "b": "20260916194500",
+    "dom": "themarketsdaily.com",
+    "title": "Best Nuclear Stocks To Follow Now \u2013 September 16th"
+   },
+   {
+    "b": "20260916194500",
+    "dom": "themarketsdaily.com",
+    "title": "Global X Autonomous & Electric Vehicles ETF (NASDAQ:DRIV) Short Interest Up 70.2% in August"
+   },
+   {
+    "b": "20260916200000",
+    "dom": "watoday.com.au",
+    "title": "ASX set to slump, Wall Street falls as Warsh speaks after Fed raises rates"
+   },
+   {
+    "b": "20260916200000",
+    "dom": "yahoo.com",
+    "title": "Crypto Stocks MSTR, COIN, CRCL, HOOD Tumble 3-5% Ahead of CLARITY Act Senate Vote"
+   }
+  ]
+ },
+ {
+  "id": "M-202609190000",
+  "universe": "market",
+  "burst_batch": "20260919000000",
+  "decision": "2026-09-19T01:00:00Z",
+  "reach": 23,
+  "baseline": 5.5,
+  "cats": {
+   "macro": 1,
+   "regulation": 22
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20260918231500",
+    "dom": "austinglobe.com",
+    "title": "U.S. stocks close week mixed on rising Treasury yields, oil prices"
+   },
+   {
+    "b": "20260918233000",
+    "dom": "aa.com.tr",
+    "title": "US warns allies of weapons delivery delays due to stocks depleted by Iran war: Report"
+   },
+   {
+    "b": "20260919001500",
+    "dom": "yahoo.com",
+    "title": "Stocks Look Priced for Perfection. These 3 Dividend ETFs Are Built for the Pullback"
+   },
+   {
+    "b": "20260919003000",
+    "dom": "morningstar.com",
+    "title": "What's Next for Stocks After the Fed Rate Hike"
+   },
+   {
+    "b": "20260919004500",
+    "dom": "yahoo.com",
+    "title": "How Defined-Maturity Bond ETFs Could Help You Outperform the S&P 500 Over the Next 5-10 Years"
+   }
+  ]
+ },
+ {
+  "id": "M-202609231445",
+  "universe": "market",
+  "burst_batch": "20260923144500",
+  "decision": "2026-09-23T15:45:00Z",
+  "reach": 18,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 1,
+   "security": 16
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20260923140000",
+    "dom": "fortmorgantimes.com",
+    "title": "US stocks drift after oil prices halt their weeklong drop"
+   },
+   {
+    "b": "20260923141500",
+    "dom": "thehindubusinessline.com",
+    "title": "S&P Global, Fitch, ADB, OECD raise India's GDP forecast to around 7% for FY27"
+   },
+   {
+    "b": "20260923141500",
+    "dom": "tickerreport.com",
+    "title": "Defiance Leveraged Long + Income MSTR ETF (NASDAQ:MST) Plans $0.10 Dividend"
+   },
+   {
+    "b": "20260923143000",
+    "dom": "bnnbloomberg.ca",
+    "title": "Markets today: U.S. stocks drift after oil prices halt their drop"
+   },
+   {
+    "b": "20260923144500",
+    "dom": "baltimoresun.com",
+    "title": "US stocks slip after oil prices halt their drop, bond yields rise"
+   },
+   {
+    "b": "20260923144500",
+    "dom": "goskagit.com",
+    "title": "US stocks slip after oil prices halt their drop and a strong economic report raises bond yields"
+   },
+   {
+    "b": "20260923151500",
+    "dom": "cointelegraph.com",
+    "title": "Winners And Losers Of SEC's New Tokenized Stocks Rules"
+   },
+   {
+    "b": "20260923153000",
+    "dom": "aol.com",
+    "title": "Treasury Bills vs. Dividend Stocks: Which Belongs in Your Retirement Portfolio?"
+   },
+   {
+    "b": "20260923153000",
+    "dom": "calcuttanews.net",
+    "title": "S&P Global upgrades India GDP growth forecast for FY27 to 7%; sees moderation in H2"
+   }
+  ]
+ },
+ {
+  "id": "M-202609300000",
+  "universe": "market",
+  "burst_batch": "20260930000000",
+  "decision": "2026-09-30T01:00:00Z",
+  "reach": 25,
+  "baseline": 5.0,
+  "cats": {
+   "macro": 2,
+   "regulation": 30
+  },
+  "n_headlines": 23,
+  "headlines": [
+   {
+    "b": "20260929231500",
+    "dom": "tickerreport.com",
+    "title": "First Trust Nasdaq Lux Digital Health Solutions ETF (NASDAQ:EKG) Short Interest Update"
+   },
+   {
+    "b": "20260929231500",
+    "dom": "tickerreport.com",
+    "title": "IDX Alternative FIAT ETF (NASDAQ:GLDB) Sees Significant Decline in Short Interest"
+   },
+   {
+    "b": "20260929231500",
+    "dom": "watoday.com.au",
+    "title": "ASX set for a slow start ahead of inflation data; stocks slip on Wall Street"
+   },
+   {
+    "b": "20260929233000",
+    "dom": "aol.com",
+    "title": "DAVA DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Endava plc (NASDAQ: DAVA) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026"
+   },
+   {
+    "b": "20260929233000",
+    "dom": "aol.com",
+    "title": "Forget the Headline Yield. This Nasdaq Income ETF Told the IRS Most of Your Payout Was Return of Capital"
+   },
+   {
+    "b": "20260929233000",
+    "dom": "bozemandailychronicle.com",
+    "title": "Stocks slip on Wall Street as rising Treasury yields pressure the market"
+   },
+   {
+    "b": "20260929233000",
+    "dom": "cincinnatisun.com",
+    "title": "Dow Jones dips 131 points after Treasury yields hit highest level since 2002"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "dailypolitical.com",
+    "title": "JPMorgan U.S. Tech Leaders ETF (NASDAQ:JTEK) Short Interest Update"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "dailypolitical.com",
+    "title": "NestYield Visionary ETF (NASDAQ:EGGQ) Short Interest Update"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "dailypolitical.com",
+    "title": "SPDR S&P Fossil Fuel Reserves Free ETF (NYSEARCA:SPYX) Short Interest Update"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "dailypolitical.com",
+    "title": "YieldMax Nasdaq 100 0DTE Covered Call Strategy ETF (NASDAQ:QDTY) Shares Set to Pay Dividend of $0.21"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "kiplinger.com",
+    "title": "Stocks Grind Lower Under Interest Rate Pressure: Stock Market Today"
+   },
+   {
+    "b": "20260929234500",
+    "dom": "thebusinessjournal.com",
+    "title": "Stocks fall as Treasury yields hit 24-year high"
+   },
+   {
+    "b": "20260930000000",
+    "dom": "themarketsdaily.com",
+    "title": "14,960 iShares Core S&P Mid-Cap ETF $IJH Shares Sold by Cim Investment Management Inc."
+   },
+   {
+    "b": "20260930000000",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco S&P 500 Pure Growth ETF (NYSEARCA:RPG) Sees Large Increase in Short Interest"
+   },
+   {
+    "b": "20260930000000",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco S&P MidCap Quality ETF (NYSEARCA:XMHQ) Short Interest Update"
+   },
+   {
+    "b": "20260930000000",
+    "dom": "wptf.com",
+    "title": "THE CLOSING BELL: Stocks slip on Wall Street as rising Treasury yields pressure the market"
+   },
+   {
+    "b": "20260930001500",
+    "dom": "bignewsnetwork.com",
+    "title": "US stocks end lower as Treasury yields rise"
+   },
+   {
+    "b": "20260930001500",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Markets Headlines at 7 PM ET: Bond Yields Keep Rising Despite Drop in Oil Price, Dovish Fed Speech | Fed's ..."
+   },
+   {
+    "b": "20260930001500",
+    "dom": "proactiveinvestors.com",
+    "title": "MARKETS LIVE: Wall Street closes lower as Treasury yields hit multi-year highs"
+   },
+   {
+    "b": "20260930001500",
+    "dom": "tickerreport.com",
+    "title": "YieldMax Nasdaq 100 0DTE Covered Call Strategy ETF (NASDAQ:QDTY) Announces Dividend of $0.21"
+   },
+   {
+    "b": "20260930001500",
+    "dom": "tickerreport.com",
+    "title": "iShares Core S&P Small-Cap ETF $IJR Stock Sold by Cim Investment Management Inc."
+   },
+   {
+    "b": "20260930004500",
+    "dom": "abccolumbia.com",
+    "title": "Stocks hold steady on Wall Street as oil prices ease, Treasury yields remain stable"
+   }
+  ]
+ },
+ {
+  "id": "C-202610012230",
+  "universe": "crypto",
+  "burst_batch": "20261001223000",
+  "decision": "2026-10-01T23:30:00Z",
+  "reach": 8,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 8,
+   "security": 3
+  },
+  "n_headlines": 7,
+  "headlines": [
+   {
+    "b": "20261001214500",
+    "dom": "stcatharinesstandard.ca",
+    "title": "Supreme Court to examine jurisdictional question in alleged cryptocurrency fraud case"
+   },
+   {
+    "b": "20261001220000",
+    "dom": "247wallst.com",
+    "title": "SEC Proposes New Rule for Investment Advisers to Hold Bitcoin for Clients: Which Coins Will See Over $100 Trillion in Managed Funds First?"
+   },
+   {
+    "b": "20261001220000",
+    "dom": "govinfosecurity.com",
+    "title": "Cryptohack Roundup: $387M Bitget Hack"
+   },
+   {
+    "b": "20261001221500",
+    "dom": "cointelegraph.com",
+    "title": "Illinois Agrees to Delay 0.2% Crypto Tax After Industry Lawsuit"
+   },
+   {
+    "b": "20261001221500",
+    "dom": "newsroomamerica.com",
+    "title": "SEC Chairman Atkins Issues Statement on Proposal Addressing Crypto Asset Custody"
+   },
+   {
+    "b": "20261001221500",
+    "dom": "newsroomamerica.com",
+    "title": "SEC Proposes Framework for Crypto Asset Custody by Advisers and Funds"
+   },
+   {
+    "b": "20261001223000",
+    "dom": "coindesk.com",
+    "title": "SEC maps out crypto custody in new proposal that furthers its digital assets agenda"
+   }
+  ]
+ },
+ {
+  "id": "M-202610021630",
+  "universe": "market",
+  "burst_batch": "20261002163000",
+  "decision": "2026-10-02T17:30:00Z",
+  "reach": 17,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 12,
+   "regulation": 8,
+   "security": 2
+  },
+  "n_headlines": 18,
+  "headlines": [
+   {
+    "b": "20261002154500",
+    "dom": "broomfieldenterprise.com",
+    "title": "US stocks rise toward record after latest jobs report released"
+   },
+   {
+    "b": "20261002154500",
+    "dom": "businessinsider.com",
+    "title": "Fed Rate Hike Odds Plunge, Stocks Soar After Dismal Jobs Report"
+   },
+   {
+    "b": "20261002154500",
+    "dom": "seekingalpha.com",
+    "title": "Flux Power surges after rejecting Solidion takeover proposal (FLUX:NASDAQ)"
+   },
+   {
+    "b": "20261002154500",
+    "dom": "themarketsdaily.com",
+    "title": "SPDR S&P 400 Mid Cap Growth ETF (NYSEARCA:MDYG) Short Interest Update"
+   },
+   {
+    "b": "20261002154500",
+    "dom": "tickerreport.com",
+    "title": "IQM Quantum Computers (NASDAQ:IQMX) Shares Gap Up \u2013 Time to Buy?"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "dailypolitical.com",
+    "title": "Direxion Daily TSLA Bull 2X ETF (NASDAQ:TSLL) Stock Price Up 10% \u2013 Time to Buy?"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "dailypolitical.com",
+    "title": "Invesco BulletShares 2026 High Yield Corporate Bond ETF (NASDAQ:BSJQ) Sees Unusually-High Trading Volume \u2013 Still a Buy?"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "dailypolitical.com",
+    "title": "iShares MSCI Global Gold Miners ETF (NASDAQ:RING) Sees Significant Drop in Short Interest"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "rttnews.com",
+    "title": "Raytheon To Accelerate Anti-air, Anti-surface Missile Production For DoW"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "themarketsdaily.com",
+    "title": "First Trust Flexible Municipal High Income ETF (NASDAQ:MFLX) Sees Significant Decline in Short Interest"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "themarketsdaily.com",
+    "title": "Quantum (NASDAQ:QMCO) Shares Gap Down \u2013 Time to Sell?"
+   },
+   {
+    "b": "20261002160000",
+    "dom": "themarketsdaily.com",
+    "title": "The Intelligent Real Estate ETF (NASDAQ:REAI) Sees Significant Decrease in Short Interest"
+   },
+   {
+    "b": "20261002161500",
+    "dom": "wn.com",
+    "title": "Europe agrees to release diesel stocks days after Trump's export ban threat"
+   },
+   {
+    "b": "20261002163000",
+    "dom": "riotimesonline.com",
+    "title": "Colombia Stocks Fall as Rate Hike Hits COLCAP"
+   },
+   {
+    "b": "20261002163000",
+    "dom": "thegazette.com",
+    "title": "US stocks rise near their record after the latest jobs report eases worries about inflation"
+   },
+   {
+    "b": "20261002164500",
+    "dom": "aol.co.uk",
+    "title": "London stocks up as soft US jobs report eases rate fears"
+   },
+   {
+    "b": "20261002170000",
+    "dom": "businesstimes.com.sg",
+    "title": "Wall Street opens higher as softer payrolls data, lower yields lift sentiment"
+   },
+   {
+    "b": "20261002170000",
+    "dom": "moneytalksnews.com",
+    "title": "Europe to Release Diesel Stocks After Trump Threatens Export Ban"
+   }
+  ]
+ },
+ {
+  "id": "C-202610080945",
+  "universe": "crypto",
+  "burst_batch": "20261008094500",
+  "decision": "2026-10-08T10:45:00Z",
+  "reach": 10,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 9,
+   "security": 2
+  },
+  "n_headlines": 8,
+  "headlines": [
+   {
+    "b": "20261008093000",
+    "dom": "cointelegraph.com",
+    "title": "Bitcoin ETF Outflows Hit $485M, Erasing October Inflows"
+   },
+   {
+    "b": "20261008093000",
+    "dom": "cointelegraph.com",
+    "title": "Greece Plans 10% Capital Gains Tax on Cryptocurrencies"
+   },
+   {
+    "b": "20261008093000",
+    "dom": "ualrpublicradio.org",
+    "title": "As crypto and prediction markets expand, their regulator shrinks"
+   },
+   {
+    "b": "20261008094500",
+    "dom": "247wallst.com",
+    "title": "Bitcoin ETFs Now Hold More Bitcoin Than Satoshi. Are They Helping or Hindering Bitcoin?"
+   },
+   {
+    "b": "20261008094500",
+    "dom": "design-reuse.com",
+    "title": "Xiphera launches nQrux\u00ae Root of Trust with Post-Quantum Cryptography"
+   },
+   {
+    "b": "20261008094500",
+    "dom": "pr.com",
+    "title": "Kyeson Blake Utley Launches GhostKey Development, a Texas Firm for Post-Quantum Cryptography and In-House Penetration Testing"
+   },
+   {
+    "b": "20261008101500",
+    "dom": "coindesk.com",
+    "title": "Greece prepares 10% capital gains tax on cryptocurrency"
+   },
+   {
+    "b": "20261008101500",
+    "dom": "mondaq.com",
+    "title": "CFTC Issues Advance Notice Of Proposed Rulemaking On Regulation Crypto Asset Transactions And Regulation Crypto Asset Markets"
+   }
+  ]
+ },
+ {
+  "id": "M-202610082000",
+  "universe": "market",
+  "burst_batch": "20261008200000",
+  "decision": "2026-10-08T21:00:00Z",
+  "reach": 21,
+  "baseline": 3.5,
+  "cats": {
+   "macro": 18,
+   "regulation": 7,
+   "security": 2
+  },
+  "n_headlines": 17,
+  "headlines": [
+   {
+    "b": "20261008191500",
+    "dom": "dailypolitical.com",
+    "title": "iShares Core S&P 500 ETF $IVV Stock Position Increased by YHB Investment Advisors Inc."
+   },
+   {
+    "b": "20261008191500",
+    "dom": "fool.com",
+    "title": "Should You Buy These 4 Quantum Computing Stocks Before 2027?"
+   },
+   {
+    "b": "20261008193000",
+    "dom": "caribbeanherald.com",
+    "title": "Nasdaq dives 376 points on Iran war twists and turns"
+   },
+   {
+    "b": "20261008193000",
+    "dom": "themarketsdaily.com",
+    "title": "Gradient Investments LLC Makes New Investment in State Street SPDR Portfolio S&P 500 ETF $SPYM"
+   },
+   {
+    "b": "20261008193000",
+    "dom": "themarketsdaily.com",
+    "title": "Gridiron Partners LLC Acquires 5,826 Shares of Vanguard Total Stock Market ETF $VTI"
+   },
+   {
+    "b": "20261008194500",
+    "dom": "dailypolitical.com",
+    "title": "75,721 iShares Core S&P Mid-Cap ETF $IJH Shares Bought by Leverty Financial Group LLC"
+   },
+   {
+    "b": "20261008194500",
+    "dom": "dailypolitical.com",
+    "title": "Tactive Advisors LLC Sells 18,829 Shares of Invesco NASDAQ 100 ETF $QQQM"
+   },
+   {
+    "b": "20261008194500",
+    "dom": "dailypolitical.com",
+    "title": "Valeo Financial Advisors LLC Buys 1,553 Shares of Vanguard S&P 500 ETF $VOO"
+   },
+   {
+    "b": "20261008200000",
+    "dom": "aol.com",
+    "title": "3 Nuclear Energy Stocks Down 40% or More From Their Highs -- Only 1 Is a Real Opportunity Right Now."
+   },
+   {
+    "b": "20261008200000",
+    "dom": "dailypolitical.com",
+    "title": "6,871 Vanguard Total Stock Market ETF $VTI Shares Sold by Everhart Financial Group Inc."
+   },
+   {
+    "b": "20261008200000",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Markets Headlines at 3 PM ET: U.S. Stocks Slip, Oil Rises on Fresh Tanker Attack | Tanker ..."
+   },
+   {
+    "b": "20261008200000",
+    "dom": "rttnews.com",
+    "title": "European Stocks Settle Weak As Oil's Surge Fuels On Inflation, Rate Worries"
+   },
+   {
+    "b": "20261008200000",
+    "dom": "rttnews.com",
+    "title": "Swiss Stocks Fall As Oil's Rise Triggers Inflation Worries"
+   },
+   {
+    "b": "20261008201500",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco NASDAQ 100 ETF $QQQM Shares Sold by Gradient Investments LLC"
+   },
+   {
+    "b": "20261008201500",
+    "dom": "tickerreport.com",
+    "title": "First Trust Managed Municipal ETF (NASDAQ:FMB) Sees Strong Trading Volume \u2013 Should You Buy?"
+   },
+   {
+    "b": "20261008201500",
+    "dom": "tickerreport.com",
+    "title": "iShares Core S&P Mid-Cap ETF $IJH Shares Sold by Valeo Financial Advisors LLC"
+   },
+   {
+    "b": "20261008204500",
+    "dom": "themarketsdaily.com",
+    "title": "iShares Core S&P 500 ETF $IVV Stock Sold by Gradient Investments LLC"
+   }
+  ]
+ },
+ {
+  "id": "M-202610141245",
+  "universe": "market",
+  "burst_batch": "20261014124500",
+  "decision": "2026-10-14T13:45:00Z",
+  "reach": 14,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 10,
+   "regulation": 17
+  },
+  "n_headlines": 30,
+  "headlines": [
+   {
+    "b": "20261014120000",
+    "dom": "dailypolitical.com",
+    "title": "Invesco S&P 500 Quality ETF $SPHQ Stock Acquired by Focus Financial Network Inc."
+   },
+   {
+    "b": "20261014120000",
+    "dom": "dailypolitical.com",
+    "title": "SGI Enhanced Global Income ETF (NASDAQ:GINX) Sees Large Growth in Short Interest"
+   },
+   {
+    "b": "20261014120000",
+    "dom": "dailypolitical.com",
+    "title": "Vanguard S&P Mid-Cap 400 Growth ETF (NYSEARCA:IVOG) Stock Short Interest Report for September"
+   },
+   {
+    "b": "20261014120000",
+    "dom": "goskagit.com",
+    "title": "US futures mostly higher as Wall Street braces for latest consumer inflation report"
+   },
+   {
+    "b": "20261014120000",
+    "dom": "tickerreport.com",
+    "title": "Foundation Wealth Management LLC PA Makes New $1.81 Million Investment in SPDR S&P 600 Small Cap Value ETF $SLYV"
+   },
+   {
+    "b": "20261014120000",
+    "dom": "tickerreport.com",
+    "title": "Invesco S&P 500 Quality ETF $SPHQ Stock: Focus Financial Network Inc. Boosts Position"
+   },
+   {
+    "b": "20261014121500",
+    "dom": "dailypolitical.com",
+    "title": "First Trust Income Opportunities ETF (NASDAQ:FCEF) Declares Monthly Dividend of $0.14"
+   },
+   {
+    "b": "20261014123000",
+    "dom": "pr-inside.com",
+    "title": "Perpetuals Moves to Offer Tokenized U.S. Stocks Under SEC Innovation ..."
+   },
+   {
+    "b": "20261014123000",
+    "dom": "tickerreport.com",
+    "title": "Invesco NASDAQ 100 ETF $QQQM Stock Sold by Focus Financial Network Inc."
+   },
+   {
+    "b": "20261014124500",
+    "dom": "dailypolitical.com",
+    "title": "129,015 Shares in iShares Core S&P Mid-Cap ETF $IJH Purchased by First Citizens Bank & Trust Co."
+   },
+   {
+    "b": "20261014124500",
+    "dom": "dailypolitical.com",
+    "title": "F/m High Yield 100 ETF (NASDAQ:ZTOP) Shares Shorted: Short Interest Down 47.1% in September"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "investors.com",
+    "title": "Stock Market Today: Dow Rises Ahead Of CPI Inflation Report; Bank Of America Dives"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "jpost.com",
+    "title": "Iran's stock market surges despite war, currency crisis, worsening economy"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "thehindu.com",
+    "title": "Stock markets close lower amid elevated crude oil, rising inflation"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "themarketsdaily.com",
+    "title": "F/m 2-Year Investment Grade Corporate Bond ETF (NASDAQ:ZTWO) Stock Short Interest Report for September"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "tickerreport.com",
+    "title": "129,015 Shares in iShares Core S&P Mid-Cap ETF $IJH Bought by First Citizens Bank & Trust Co."
+   },
+   {
+    "b": "20261014124500",
+    "dom": "tickerreport.com",
+    "title": "ERShares Private-Public Crossover ETF (NASDAQ:XOVR) Stock Short Interest Falls 48.8%"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "tickerreport.com",
+    "title": "F/m High Yield 100 ETF (NASDAQ:ZTOP) Stock Short Interest Declines 47.1%"
+   },
+   {
+    "b": "20261014124500",
+    "dom": "tickerreport.com",
+    "title": "REX FANG & Innovation Equity Premium Income ETF (NASDAQ:FEPI) Declares Dividend of $0.21"
+   },
+   {
+    "b": "20261014130000",
+    "dom": "tickerreport.com",
+    "title": "Janus Henderson Mid Cap Growth Alpha ETF (NASDAQ:JMID) Stock Short Interest Report for September"
+   },
+   {
+    "b": "20261014130000",
+    "dom": "tickerreport.com",
+    "title": "Virginia Estate & Retirement Planning Advisors Inc. Acquires New Stake in Invesco S&P 500 Quality ETF $SPHQ"
+   },
+   {
+    "b": "20261014131500",
+    "dom": "247wallst.com",
+    "title": "The IRS Hates This: 2 High-Yield Stocks to Hide in Your Roth IRA Immediately"
+   },
+   {
+    "b": "20261014131500",
+    "dom": "advocate-news.com",
+    "title": "US futures mostly higher as Wall Street braced for inflation report"
+   },
+   {
+    "b": "20261014131500",
+    "dom": "dailypolitical.com",
+    "title": "First Citizens Bank & Trust Co. Sells 4,498 Shares of iShares Core S&P 500 ETF $IVV"
+   },
+   {
+    "b": "20261014131500",
+    "dom": "rttnews.com",
+    "title": "Inflation Data May Contribute To Initial Weakness On Wall Street"
+   },
+   {
+    "b": "20261014131500",
+    "dom": "tickerreport.com",
+    "title": "4,498 iShares Core S&P 500 ETF $IVV Shares Sold by First Citizens Bank & Trust Co."
+   },
+   {
+    "b": "20261014133000",
+    "dom": "dailypolitical.com",
+    "title": "First Trust S-Network E-Commerce ETF (NASDAQ:ISHP) Stock Short Interest Climbs 184.2%"
+   },
+   {
+    "b": "20261014133000",
+    "dom": "dailypolitical.com",
+    "title": "XY Planning Network Inc. Purchases 10,961 Shares of iShares Core S&P Mid-Cap ETF $IJH"
+   },
+   {
+    "b": "20261014133000",
+    "dom": "hawaiitelegraph.com",
+    "title": "Perpetuals Moves to Offer Tokenized U.S. Stocks Under SEC Innovation Exemption"
+   },
+   {
+    "b": "20261014133000",
+    "dom": "seekingalpha.com",
+    "title": "Perpetuals.com to offer tokenized U.S. equities using SEC's new innovation exemption (PDC:NASDAQ)"
+   }
+  ]
+ },
+ {
+  "id": "C-202610152015",
+  "universe": "crypto",
+  "burst_batch": "20261015201500",
+  "decision": "2026-10-15T21:15:00Z",
+  "reach": 11,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 11
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20261015193000",
+    "dom": "cbs4local.com",
+    "title": "Top cryptocurrency White House adviser announces departure from the administration"
+   },
+   {
+    "b": "20261015201500",
+    "dom": "thearabianpost.com",
+    "title": "Australia proposes mandatory crypto tax reporting from 2027"
+   },
+   {
+    "b": "20261015204500",
+    "dom": "cointelegraph.com",
+    "title": "White House Crypto Adviser's Company Financially Benefitted from GENIUS Act: WSJ"
+   },
+   {
+    "b": "20261015204500",
+    "dom": "openpr.com",
+    "title": "Crypto Update: Korea Sets Crypto Tax Rules for November, as"
+   },
+   {
+    "b": "20261015210000",
+    "dom": "govinfosecurity.com",
+    "title": "Cryptohack Roundup: Ledger Halts Sales Amid $86M Theft Probe"
+   }
+  ]
+ },
+ {
+  "id": "M-202610190900",
+  "universe": "market",
+  "burst_batch": "20261019090000",
+  "decision": "2026-10-19T10:00:00Z",
+  "reach": 10,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 10
+  },
+  "n_headlines": 2,
+  "headlines": [
+   {
+    "b": "20261019081500",
+    "dom": "stardem.com",
+    "title": "Asian shares are mixed with tech stocks volatile, and oil falls on Trump's Russian sanctions waiver"
+   },
+   {
+    "b": "20261019084500",
+    "dom": "aol.com",
+    "title": "If I Were Starting Over in the Stock Market, I'd Put $1,000 in Each of These 4 ETFs"
+   }
+  ]
+ },
+ {
+  "id": "C-202610212330",
+  "universe": "crypto",
+  "burst_batch": "20261021233000",
+  "decision": "2026-10-22T00:30:00Z",
+  "reach": 10,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 10,
+   "security": 2
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20261021224500",
+    "dom": "kenya-today.com",
+    "title": "Binance assists in tracing $11\u202fmillion linked to Ghana and Nigeria online scams"
+   },
+   {
+    "b": "20261021224500",
+    "dom": "kenya-today.com",
+    "title": "Binance backs West African scam crackdown as Kenya sees surge in cyber threats"
+   },
+   {
+    "b": "20261021224500",
+    "dom": "sunny943.com",
+    "title": "North Carolina AG Says DOJ Investigation of Crypto Kiosk Companies Is Underway"
+   },
+   {
+    "b": "20261021230000",
+    "dom": "bostonherald.com",
+    "title": "Crypto companies can keep paying rewards, say federal bank regulators"
+   },
+   {
+    "b": "20261021231500",
+    "dom": "opinionnigeria.com",
+    "title": "Crypto's Cult of Personality Meets the Rule of Law -By Fransiscus Nanga Roka"
+   }
+  ]
+ },
+ {
+  "id": "M-202610222100",
+  "universe": "market",
+  "burst_batch": "20261022210000",
+  "decision": "2026-10-22T22:00:00Z",
+  "reach": 17,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 4,
+   "security": 13
+  },
+  "n_headlines": 5,
+  "headlines": [
+   {
+    "b": "20261022203000",
+    "dom": "bostonstar.com",
+    "title": "Nasdaq dives 2.6% as U.S. and Israel gear up for more attacks on Iran"
+   },
+   {
+    "b": "20261022204500",
+    "dom": "afghanistannews.net",
+    "title": "U.S. stocks join global retreat as war drums start beating again"
+   },
+   {
+    "b": "20261022210000",
+    "dom": "finanzen.ch",
+    "title": "Canadian Stocks Slump Amid Renewed Middle East War Tensions"
+   },
+   {
+    "b": "20261022210000",
+    "dom": "indiatimes.com",
+    "title": "Disclosure of frauds hit public sector bank stocks harder: Study | Guwahati News"
+   },
+   {
+    "b": "20261022210000",
+    "dom": "kiplinger.com",
+    "title": "5 Stocks to Avoid as Interest Rates Rise This Fall"
+   }
+  ]
+ },
+ {
+  "id": "C-202610230100",
+  "universe": "crypto",
+  "burst_batch": "20261023010000",
+  "decision": "2026-10-23T02:00:00Z",
+  "reach": 9,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 9
+  },
+  "n_headlines": 2,
+  "headlines": [
+   {
+    "b": "20261023001500",
+    "dom": "canoncitydailyrecord.com",
+    "title": "Trump and crypto firm sued for profiting from foreign government"
+   },
+   {
+    "b": "20261023010000",
+    "dom": "coindesk.com",
+    "title": "Senate's top Democratic investigator looking into Tether payments to Bo Hines' firm"
+   }
+  ]
+ },
+ {
+  "id": "C-202610271830",
+  "universe": "crypto",
+  "burst_batch": "20261027183000",
+  "decision": "2026-10-27T19:30:00Z",
+  "reach": 10,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 10,
+   "security": 9
+  },
+  "n_headlines": 3,
+  "headlines": [
+   {
+    "b": "20261027180000",
+    "dom": "wjla.com",
+    "title": "6 accused scammers in Africa charged after dating scheme drained Americans' crypto wallets"
+   },
+   {
+    "b": "20261027181500",
+    "dom": "hometownregister.com",
+    "title": "Conservative group blames Lummis for stalled crypto bill"
+   },
+   {
+    "b": "20261027191500",
+    "dom": "thebftonline.com",
+    "title": "Crypto licencing could hurt unprepared firms \u2014 CDABI"
+   }
+  ]
+ },
+ {
+  "id": "M-202610280330",
+  "universe": "market",
+  "burst_batch": "20261028033000",
+  "decision": "2026-10-28T04:30:00Z",
+  "reach": 10,
+  "baseline": 1.0,
+  "cats": {
+   "macro": 10
+  },
+  "n_headlines": 3,
+  "headlines": [
+   {
+    "b": "20261028024500",
+    "dom": "canberratimes.com.au",
+    "title": "Asian stocks rally, $US steady before Fed decision"
+   },
+   {
+    "b": "20261028031500",
+    "dom": "investors.com",
+    "title": "Stock Market Rally Strengthens As Fed Meeting, Key Earnings Loom Large"
+   },
+   {
+    "b": "20261028033000",
+    "dom": "shafaqna.com",
+    "title": "Global Stocks Rise Ahead of Fed Decision"
+   }
+  ]
+ },
+ {
+  "id": "C-202610292245",
+  "universe": "crypto",
+  "burst_batch": "20261029224500",
+  "decision": "2026-10-29T23:45:00Z",
+  "reach": 8,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 3,
+   "security": 5
+  },
+  "n_headlines": 15,
+  "headlines": [
+   {
+    "b": "20261029221500",
+    "dom": "aol.com",
+    "title": "Franklin Templeton Just Launched ETFs That Turn Stock Dividends Into Bitcoin. Is That a Smarter Way to Own BTC?"
+   },
+   {
+    "b": "20261029221500",
+    "dom": "express.co.uk",
+    "title": "Binance hacked LIVE: Cryptocurrency exchange 'hacked' as Bitcoin investors issued message | World | News"
+   },
+   {
+    "b": "20261029223000",
+    "dom": "calgarysun.com",
+    "title": "LILLEY: Leaked crypto bill shows Carney flip flop on seniors"
+   },
+   {
+    "b": "20261029223000",
+    "dom": "mirror.co.uk",
+    "title": "Binance 'hacked' as $2.7bn 'drained' from wallets on crypto exchange \u2013 live"
+   },
+   {
+    "b": "20261029223000",
+    "dom": "vladtv.com",
+    "title": "EXCLUSIVE: Ossi Ketola on Losing Millions From Valve's Crackdown and the Crypto Crash"
+   },
+   {
+    "b": "20261029224500",
+    "dom": "bnonews.com",
+    "title": "Binance investigates possible hack after billions moved from crypto wallets"
+   },
+   {
+    "b": "20261029224500",
+    "dom": "cnbc.com",
+    "title": "Circle, Tether freeze funds impacted by potential Binance 'security issue'"
+   },
+   {
+    "b": "20261029224500",
+    "dom": "gizmodo.com",
+    "title": "Binance Investigating Possibly Massive Hack"
+   },
+   {
+    "b": "20261029230000",
+    "dom": "el-balad.com",
+    "title": "Whale Alert Flags $113.3 Million Binance Hack USDT Transfer to Bitfinex"
+   },
+   {
+    "b": "20261029230000",
+    "dom": "hindustantimes.com",
+    "title": "Crypto giant Binance investigating security concerns amid reports of hack: 'User funds are completely safe'"
+   },
+   {
+    "b": "20261029230000",
+    "dom": "iheart.com",
+    "title": "Iowa Investigators Recover More Than $3 Million In Stolen Cryptocurrency"
+   },
+   {
+    "b": "20261029231500",
+    "dom": "investmentwatchblog.com",
+    "title": "Polymarket accounts drained after hackers exploit third-party software. Millions in crypto gone."
+   },
+   {
+    "b": "20261029233000",
+    "dom": "indiatimes.com",
+    "title": "Binance hacked? Tether, Circle freeze USD 2.38 billion, Ripple holds USD 200 million after world's largest cryptocurrency exchange probes security issue, claim reports"
+   },
+   {
+    "b": "20261029233000",
+    "dom": "news.az",
+    "title": "Has Binance been hacked following a $2B outflow?"
+   },
+   {
+    "b": "20261029233000",
+    "dom": "zerohedge.com",
+    "title": "Binance Investigates Possible Hack After Billions Transferred Out; Tether And Circle Freeze Stablecoins"
+   }
+  ]
+ },
+ {
+  "id": "C-202610310545",
+  "universe": "crypto",
+  "burst_batch": "20261031054500",
+  "decision": "2026-10-31T06:45:00Z",
+  "reach": 9,
+  "baseline": 1.0,
+  "cats": {
+   "security": 10
+  },
+  "n_headlines": 23,
+  "headlines": [
+   {
+    "b": "20261031050000",
+    "dom": "kimt.com",
+    "title": "$3M recovered in Iowa financial exploitation crypto case"
+   },
+   {
+    "b": "20261031050000",
+    "dom": "prokerala.com",
+    "title": "N. Korean hackers behind $6.36 billion Binance crypto theft: US firm"
+   },
+   {
+    "b": "20261031051500",
+    "dom": "business-standard.com",
+    "title": "Binance crypto exchange's $6.3 bn heist rattles crypto, draws scrutiny"
+   },
+   {
+    "b": "20261031051500",
+    "dom": "business-standard.com",
+    "title": "Binance hack exposes unsolvable crypto risk: Billions can vanish overnight"
+   },
+   {
+    "b": "20261031051500",
+    "dom": "kcci.com",
+    "title": "What to know about the $6.3B hack on Binance"
+   },
+   {
+    "b": "20261031051500",
+    "dom": "straitstimes.com",
+    "title": "Binance seeks to shore up confidence after record US$6.3 billion heist; Trump weighs in"
+   },
+   {
+    "b": "20261031054500",
+    "dom": "moneytalksnews.com",
+    "title": "The $6.3B Binance Heist \u2013 Is Your Crypto Safe on Exchanges?"
+   },
+   {
+    "b": "20261031054500",
+    "dom": "thejakartapost.com",
+    "title": "Crypto exchanges call for quick moves to bolster defenses after Binance heist - Tech"
+   },
+   {
+    "b": "20261031054500",
+    "dom": "udaipurkiran.com",
+    "title": "Trump Comments on Binance Hack, Questions North Korea's Role"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "asiaone.com",
+    "title": "What to know about the $8b hack on Binance, likely the biggest-ever crypto theft"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "krwg.org",
+    "title": "$6 billion cryptocurrency heist puts investors on edge"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "law360.com",
+    "title": "Binance's $6.3B Crypto Hack Puts Customer Trust To The Test"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "thenationalnews.com",
+    "title": "How the Binance heist raises regulatory and investment questions"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "thenationalnews.com",
+    "title": "US CFTC boss says Binance hack 'proves his point' about need for crypto market regulations"
+   },
+   {
+    "b": "20261031060000",
+    "dom": "tribtoday.com",
+    "title": "Blockchain intelligence firms link North Korea to $6.3B hack on Binance"
+   },
+   {
+    "b": "20261031061500",
+    "dom": "geo.tv",
+    "title": "Crypto faces billion-dollar reckoning as Binance mega-hack exposes security gaps"
+   },
+   {
+    "b": "20261031061500",
+    "dom": "hindustantimes.com",
+    "title": "Bitcoin slides below $77,000 as record $6.3B Binance hack rattles crypto"
+   },
+   {
+    "b": "20261031061500",
+    "dom": "tickerreport.com",
+    "title": "Calamos Bitcoin Structured Alt Protection ETF \u2013 January (BATS:CBOJ) Stock Short Interest Report for October"
+   },
+   {
+    "b": "20261031063000",
+    "dom": "aol.com",
+    "title": "Expert warns of 'AI hacking bloodbath' following massive Binance cryptocurrency theft"
+   },
+   {
+    "b": "20261031063000",
+    "dom": "business-standard.com",
+    "title": "Binance's $6.3 bn hack signals the start of a risky era for crypto security"
+   },
+   {
+    "b": "20261031063000",
+    "dom": "business-standard.com",
+    "title": "US probing possible North Korean link to $6.3 bn Binance hack: Trump"
+   },
+   {
+    "b": "20261031063000",
+    "dom": "indiatimes.com",
+    "title": "Binance heist: Crypto exchanges call for quick moves to bolster defenses after Binance heist"
+   },
+   {
+    "b": "20261031063000",
+    "dom": "thisdaylive.com",
+    "title": "Binance Says $6.3bn Stolen in Biggest Crypto Heist in History \u2013 THISDAYLIVE"
+   }
+  ]
+ },
+ {
+  "id": "M-202610312100",
+  "universe": "market",
+  "burst_batch": "20261031210000",
+  "decision": "2026-10-31T22:00:00Z",
+  "reach": 10,
+  "baseline": 2.5,
+  "cats": {
+   "regulation": 10,
+   "security": 1
+  },
+  "n_headlines": 17,
+  "headlines": [
+   {
+    "b": "20261031204500",
+    "dom": "bozemandailychronicle.com",
+    "title": "Trump lawsuit against Wall Street Journal over Epstein birthday letter is dismissed with prejudice"
+   },
+   {
+    "b": "20261031204500",
+    "dom": "brandonsun.com",
+    "title": "Trump lawsuit against Wall Street Journal over Epstein birthday letter is dismissed with prejudice \u2013 Brandon Sun"
+   },
+   {
+    "b": "20261031204500",
+    "dom": "themarketsdaily.com",
+    "title": "SPDR Portfolio S&P 500 Value ETF (NYSEARCA:SPYV) Shares Shorted: Short Interest Up 158.1% in October"
+   },
+   {
+    "b": "20261031204500",
+    "dom": "tickerreport.com",
+    "title": "Analyzing Quanterix (NASDAQ:QTRX) and Quantum-Si (NASDAQ:QSI)"
+   },
+   {
+    "b": "20261031210000",
+    "dom": "somersetcountygazette.co.uk",
+    "title": "Trump lawsuit against Wall Street Journal over Epstein birthday letter rejected"
+   },
+   {
+    "b": "20261031210000",
+    "dom": "theguardian.com",
+    "title": "Judge dismisses Trump lawsuit against Wall Street Journal over Epstein birthday letter"
+   },
+   {
+    "b": "20261031210000",
+    "dom": "themarketsdaily.com",
+    "title": "Global X S&P 500 Risk Managed Income ETF (NYSEARCA:XRMI) Stock Short Interest Report for October"
+   },
+   {
+    "b": "20261031211500",
+    "dom": "cinaradio.com",
+    "title": "Trump lawsuit against Wall Street Journal over Epstein birthday letter dismissed with prejudice"
+   },
+   {
+    "b": "20261031211500",
+    "dom": "wokv.com",
+    "title": "Trump lawsuit against Wall Street Journal over Epstein birthday letter is dismissed"
+   },
+   {
+    "b": "20261031213000",
+    "dom": "deadline.com",
+    "title": "Judge Again Tosses Out Trump's Lawsuit Against Wall Street Journal"
+   },
+   {
+    "b": "20261031213000",
+    "dom": "koco.com",
+    "title": "'Grasping at straws': Trump lawsuit against Wall Street Journal dismissed"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "click2houston.com",
+    "title": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "dailypolitical.com",
+    "title": "Azenta (NASDAQ: AZTA) buys SynPlexity and licenses Elegen DNA tech for GENEWIZ"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "dailypolitical.com",
+    "title": "iShares Total Return Active ETF (NASDAQ:BRTR) Sees Significant Decline in Short Interest"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "hot96.com",
+    "title": "Judge ends Trump's attempts to sue Wall Street Journal over Epstein reporting | HOT 96 | The Tri State's #1 Hit Music Station"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "manilatimes.net",
+    "title": "Trump's lawsuit against Wall Street Journal over Epstein letter dismissed with prejudice"
+   },
+   {
+    "b": "20261031214500",
+    "dom": "newser.com",
+    "title": "Judge Dismisses Trump's Suit Against Wall Street Journal"
+   }
+  ]
+ },
+ {
+  "id": "C-202611010645",
+  "universe": "crypto",
+  "burst_batch": "20261101064500",
+  "decision": "2026-11-01T07:45:00Z",
+  "reach": 16,
+  "baseline": 2.0,
+  "cats": {
+   "security": 17
+  },
+  "n_headlines": 19,
+  "headlines": [
+   {
+    "b": "20261101060000",
+    "dom": "aol.co.uk",
+    "title": "Binance says 90% of losses from $6.3bn hack covered as FBI says North Korea behind attack"
+   },
+   {
+    "b": "20261101060000",
+    "dom": "dailypioneer.com",
+    "title": "FBI blames North Korean hackers for biggest crypto heist in history"
+   },
+   {
+    "b": "20261101060000",
+    "dom": "northerndailyleader.com.au",
+    "title": "Binance covers $6b of $6.3b stolen in record hack"
+   },
+   {
+    "b": "20261101061500",
+    "dom": "channelnewsasia.com",
+    "title": "Binance's US$6b crypto heist: Five things to know about North Korea's TraderTraitor hackers"
+   },
+   {
+    "b": "20261101061500",
+    "dom": "digg.com",
+    "title": "Binance announces 95% coverage of stolen assets, sets phased withdrawal start for Nov. 1 \u00b7 Digg"
+   },
+   {
+    "b": "20261101061500",
+    "dom": "digg.com",
+    "title": "FBI attributes $6 billion-plus Binance theft to North Korea \u00b7 Digg"
+   },
+   {
+    "b": "20261101061500",
+    "dom": "geo.tv",
+    "title": "FBI says North Korea behind $6bn crypto theft from Binance"
+   },
+   {
+    "b": "20261101061500",
+    "dom": "texarkanagazette.com",
+    "title": "What to know about the $6.3B hack on Binance, likely the biggest-ever crypto theft"
+   },
+   {
+    "b": "20261101063000",
+    "dom": "aninews.in",
+    "title": "North Korea behind over USD 6 billion Binance crypto theft, says FBI"
+   },
+   {
+    "b": "20261101063000",
+    "dom": "nbcbayarea.com",
+    "title": "FBI blames North Korea for stolen billions from Binance \u2013 NBC Bay Area"
+   },
+   {
+    "b": "20261101063000",
+    "dom": "oskynews.org",
+    "title": "Iowa Insurance Division Recovers Over $3 Million in Stolen Cryptocurrency in Major Senior Financial Exploitation Case - Oskaloosa News"
+   },
+   {
+    "b": "20261101063000",
+    "dom": "prokerala.com",
+    "title": "N. Korea responsible for over $6 billion crypto theft from Binance: FBI"
+   },
+   {
+    "b": "20261101063000",
+    "dom": "themunicheye.com",
+    "title": "Binance says it has replaced 90% of funds lost in record $6.3bn hack"
+   },
+   {
+    "b": "20261101064500",
+    "dom": "forbesindia.com",
+    "title": "The $6.3 billion heist: What we know about the Binance hack"
+   },
+   {
+    "b": "20261101070000",
+    "dom": "ibtimes.co.uk",
+    "title": "Who Is TraderTraitor? FBI Identifies North Korean Hackers Behind the $6.3B Binance Attack"
+   },
+   {
+    "b": "20261101070000",
+    "dom": "thehindubusinessline.com",
+    "title": "Binance to resume withdrawals after recovering bulk of $6 billion in stolen funds"
+   },
+   {
+    "b": "20261101071500",
+    "dom": "businesstoday.in",
+    "title": "Binance to resume crypto withdrawals after $6.3 billion security breach. What's open from today?"
+   },
+   {
+    "b": "20261101073000",
+    "dom": "khaama.com",
+    "title": "FBI Blames North Korea for $6.3 Billion Binance Crypto Theft"
+   },
+   {
+    "b": "20261101073000",
+    "dom": "koreaherald.com",
+    "title": "North Korea's cyber terrorism gains renewed scrutiny following record Binance crypto heist"
+   }
+  ]
+ },
+ {
+  "id": "C-202611020815",
+  "universe": "crypto",
+  "burst_batch": "20261102081500",
+  "decision": "2026-11-02T09:15:00Z",
+  "reach": 12,
+  "baseline": 2.0,
+  "cats": {
+   "security": 12
+  },
+  "n_headlines": 13,
+  "headlines": [
+   {
+    "b": "20261102074500",
+    "dom": "lufkindailynews.com",
+    "title": "Binance sees outflows stabilising as exchange returns online after $6.3 billion\u00a0heist"
+   },
+   {
+    "b": "20261102074500",
+    "dom": "weekendpost.co.bw",
+    "title": "North Korea linked $6.3bn Binance Heist"
+   },
+   {
+    "b": "20261102080000",
+    "dom": "mainemirror.com",
+    "title": "Binance hit by $6.3 billion hack blamed on North Korea"
+   },
+   {
+    "b": "20261102080000",
+    "dom": "shanghainews.net",
+    "title": "Binance vows to cover losses after record $6.3 billion hack"
+   },
+   {
+    "b": "20261102081500",
+    "dom": "business-standard.com",
+    "title": "Bitcoin's resilience after Binance hack masks lingering market jitters"
+   },
+   {
+    "b": "20261102081500",
+    "dom": "dunyanews.tv",
+    "title": "Dollar rangebound ahead of US midterms; bitcoin reels from crypto heist"
+   },
+   {
+    "b": "20261102081500",
+    "dom": "it-online.co.za",
+    "title": "FBI says North Korea behind Binance hack"
+   },
+   {
+    "b": "20261102081500",
+    "dom": "kenya-today.com",
+    "title": "Binance users withdraw $3.64bn as exchange reopens after record $6.3bn hack"
+   },
+   {
+    "b": "20261102083000",
+    "dom": "bignewsnetwork.com",
+    "title": "Hackers steal $6.3 billion from Binance in record crypto heist"
+   },
+   {
+    "b": "20261102083000",
+    "dom": "enca.com",
+    "title": "Binance resumes withdrawals after more than $6bn stolen in hack"
+   },
+   {
+    "b": "20261102084500",
+    "dom": "hani.co.kr",
+    "title": "FBI identifies North Korean hackers as responsible for unprecedented Binance breach"
+   },
+   {
+    "b": "20261102084500",
+    "dom": "hani.co.kr",
+    "title": "[Editorial] Binance heist should be South Korea's wake-up call about crypto security"
+   },
+   {
+    "b": "20261102084500",
+    "dom": "theguardian.com",
+    "title": "Crypto 'scammers on overdrive' as Binance customers pull billions from accounts after $6.3bn hack \u2013 business live | Business"
+   }
+  ]
+ },
+ {
+  "id": "C-202611030915",
+  "universe": "crypto",
+  "burst_batch": "20261103091500",
+  "decision": "2026-11-03T10:15:00Z",
+  "reach": 10,
+  "baseline": 2.0,
+  "cats": {
+   "regulation": 1,
+   "security": 10
+  },
+  "n_headlines": 11,
+  "headlines": [
+   {
+    "b": "20261103083000",
+    "dom": "aa.com.tr",
+    "title": "Binance says it has covered 95% of $6.3B North Korean crypto hack"
+   },
+   {
+    "b": "20261103083000",
+    "dom": "deccanchronicle.com",
+    "title": "North Korea Denies Role in $6.3 Billion Binance Crypto Heist"
+   },
+   {
+    "b": "20261103083000",
+    "dom": "indiatimes.com",
+    "title": "Binance co-CEO says company is in very strong financial health after $6.3 billion heist"
+   },
+   {
+    "b": "20261103083000",
+    "dom": "insidebitcoins.com",
+    "title": "FBI: North Korea behind $6bn Binance hack"
+   },
+   {
+    "b": "20261103084500",
+    "dom": "businesstoday.in",
+    "title": "North Korea denies role in $6.3 billion Binance hack, calls claim a 'grave political provocation'"
+   },
+   {
+    "b": "20261103084500",
+    "dom": "dailymirror.lk",
+    "title": "North Korea denies being behind record $6.3bn Binance hack  - International"
+   },
+   {
+    "b": "20261103090000",
+    "dom": "finchannel.com",
+    "title": "FBI Attributes $6 Billion Binance Hack to North Korea as Exchange Restores Withdrawals"
+   },
+   {
+    "b": "20261103090000",
+    "dom": "hani.co.kr",
+    "title": "North Korea slams US for 'trite provocation,' denies responsibility for Binance hack"
+   },
+   {
+    "b": "20261103090000",
+    "dom": "koreaherald.com",
+    "title": "[Key Points] Kim Yo-jong rejects crypto theft claims, keeps diplomatic door ajar"
+   },
+   {
+    "b": "20261103091500",
+    "dom": "mcall.com",
+    "title": "North Korea denies involvement in Binance hack and criticizes FBI probe as 'a trite provocation'"
+   },
+   {
+    "b": "20261103100000",
+    "dom": "english.pravda.ru",
+    "title": "Locate Technologies liquidates 12.3 million Bitcoin following Binance breach"
+   }
+  ]
+ },
+ {
+  "id": "M-202611041545",
+  "universe": "market",
+  "burst_batch": "20261104154500",
+  "decision": "2026-11-04T16:45:00Z",
+  "reach": 12,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 1,
+   "regulation": 13
+  },
+  "n_headlines": 18,
+  "headlines": [
+   {
+    "b": "20261104150000",
+    "dom": "nationalmortgagenews.com",
+    "title": "Wall Street critic Sherrod Brown heads back to Senate"
+   },
+   {
+    "b": "20261104150000",
+    "dom": "themarketsdaily.com",
+    "title": "Sabra Healthcare REIT (NASDAQ:SBRA) Stock Rated Strong-Buy in New Coverage at Huntington Sec"
+   },
+   {
+    "b": "20261104151500",
+    "dom": "actionforex.com",
+    "title": "Democrats Sweep Congress, Stocks Rebound and Dollar Sinks \u2014 What's Really Being Repriced?"
+   },
+   {
+    "b": "20261104151500",
+    "dom": "indiatimes.com",
+    "title": "Data centre stocks fall after Democrats win Congress: Texas and Georgia host the AI data-centre boom and both swung blue; AI cloud stocks fell and solar jumped up to 10% as the fight over who pays for power begins"
+   },
+   {
+    "b": "20261104151500",
+    "dom": "oilprice.com",
+    "title": "Renewables Stocks Soar as Democrats Sweep U.S. Congress"
+   },
+   {
+    "b": "20261104153000",
+    "dom": "aol.com",
+    "title": "Dow Futures Surge After Democrats Win Congress\u2014What Investors Should Know"
+   },
+   {
+    "b": "20261104153000",
+    "dom": "businesstoday.in",
+    "title": "Budget 2027: FICCI seeks removal of LTCG tax on equities, suggests higher STT to offset revenue loss"
+   },
+   {
+    "b": "20261104153000",
+    "dom": "cbsnews.com",
+    "title": "Stocks soar after Democrats take control of Congress"
+   },
+   {
+    "b": "20261104153000",
+    "dom": "themarketsdaily.com",
+    "title": "Invesco S&P MidCap Quality ETF (NYSEARCA:XMHQ) Sets New 52-Week High \u2013 Time to Buy?"
+   },
+   {
+    "b": "20261104153000",
+    "dom": "yahoo.com",
+    "title": "Stock market today: Dow jumps over 1,000 points, S&P 500 and Nasdaq gain after Democrats win control of Congress"
+   },
+   {
+    "b": "20261104154500",
+    "dom": "ketv.com",
+    "title": "Dow jumps by 1,000 points as Democrats take control of Congress"
+   },
+   {
+    "b": "20261104154500",
+    "dom": "themarketsdaily.com",
+    "title": "Powell Industries, Inc. (NASDAQ:POWL) Announces Quarterly Dividend of $0.09"
+   },
+   {
+    "b": "20261104154500",
+    "dom": "winnipegfreepress.com",
+    "title": "S&P/TSX composite up nearly 500 points after Democrats take control of Congress \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20261104160000",
+    "dom": "ibtimes.com.au",
+    "title": "Dow Soars More Than 1,000 Points as Wall Street Cheers Gridlock After Democrats Win Congress in Midterm Sweep"
+   },
+   {
+    "b": "20261104161500",
+    "dom": "prokerala.com",
+    "title": "FICCI seeks LTCG tax exemption on equities in Budget wish list"
+   },
+   {
+    "b": "20261104163000",
+    "dom": "aol.com",
+    "title": "AI's circular financing is a 'feature,' not a bug, Wall Street's elite bond committee tells Treasury"
+   },
+   {
+    "b": "20261104163000",
+    "dom": "iheart.com",
+    "title": "Wall Street Rallies As Democrats Win Congress In Midterms"
+   },
+   {
+    "b": "20261104163000",
+    "dom": "niagarafallsreview.ca",
+    "title": "S&P/TSX composite up nearly 500 points after Democrats take control of Congress"
+   }
+  ]
+ },
+ {
+  "id": "M-202611051700",
+  "universe": "market",
+  "burst_batch": "20261105170000",
+  "decision": "2026-11-05T18:00:00Z",
+  "reach": 11,
+  "baseline": 2.5,
+  "cats": {
+   "macro": 6,
+   "regulation": 4,
+   "security": 2
+  },
+  "n_headlines": 17,
+  "headlines": [
+   {
+    "b": "20261105161500",
+    "dom": "aol.com",
+    "title": "AMD Tumbles 13%, NVIDIA Slides 7% as AI Regulation Fears Hit Chip Stocks; Intel Sinks 8%"
+   },
+   {
+    "b": "20261105161500",
+    "dom": "fool.com",
+    "title": "The Federal Reserve's Initial November Inflation Forecast Has Arrived, and Things Are Getting Downright Ugly for Wall Street"
+   },
+   {
+    "b": "20261105161500",
+    "dom": "messenger-inquirer.com",
+    "title": "S&P 500 tumbles 3% as AI chip stocks drag Wall Street toward its worst day since Trump's tariff announcements in 2025"
+   },
+   {
+    "b": "20261105161500",
+    "dom": "tickerreport.com",
+    "title": "iShares Biotechnology ETF (NASDAQ:IBB) Reaches New 52-Week High \u2013 Here's What Happened"
+   },
+   {
+    "b": "20261105163000",
+    "dom": "wfmj.com",
+    "title": "The Nasdaq composite drops 3% as AI chip stocks tumble on worries Democrats in Congress will restrict the industry"
+   },
+   {
+    "b": "20261105164500",
+    "dom": "247wallst.com",
+    "title": "Texas Instruments Drops 4.9% as AMD's Quantum Announcement Rattles Analog Chip Stocks"
+   },
+   {
+    "b": "20261105164500",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Company Headlines at 11 AM ET: Wendy's Rejects $1.4 Billion Buyout Offer from Nelson Peltz's Trian | Zipline ..."
+   },
+   {
+    "b": "20261105164500",
+    "dom": "morningstar.com",
+    "title": "Dow Jones Top Markets Headlines at 11 AM ET: Bank of England Raises Rates for First Time Since Start of Iran War | U.S. ..."
+   },
+   {
+    "b": "20261105170000",
+    "dom": "prnewswire.com",
+    "title": "What 3.4% GDP Growth and a 4.2% Jobless Rate Say About a Hard Day on Wall Street"
+   },
+   {
+    "b": "20261105170000",
+    "dom": "seekingalpha.com",
+    "title": "Enterprise software stocks collapse as sector trudges through red Thursday"
+   },
+   {
+    "b": "20261105171500",
+    "dom": "247wallst.com",
+    "title": "Wall Street Is Already Bracing for a 2027 Debt Ceiling Fight"
+   },
+   {
+    "b": "20261105171500",
+    "dom": "foreignpolicyjournal.com",
+    "title": "D-Wave (NASDAQ: QBTS) Cuts Optimization Time By 8x With Upgraded Stride Solver, Adds Three-Course Quantum Training Program"
+   },
+   {
+    "b": "20261105173000",
+    "dom": "indiatimes.com",
+    "title": "Equities likely to open higher; Inflation eyed"
+   },
+   {
+    "b": "20261105173000",
+    "dom": "indiatimes.com",
+    "title": "Equities shrug inflation to end higher"
+   },
+   {
+    "b": "20261105173000",
+    "dom": "indiatimes.com",
+    "title": "Stocks ease ahead of inflation data"
+   },
+   {
+    "b": "20261105173000",
+    "dom": "moneycontrol.com",
+    "title": "Nasdaq 100 plunges 4.5% as chip stocks tumble on fears of tougher AI regulations after US midterm elections"
+   },
+   {
+    "b": "20261105173000",
+    "dom": "nikkei.com",
+    "title": "US midterms live: Nasdaq tumbles 4% on AI regulation fears"
+   }
+  ]
+ },
+ {
+  "id": "M-202611071500",
+  "universe": "market",
+  "burst_batch": "20261107150000",
+  "decision": "2026-11-07T16:00:00Z",
+  "reach": 16,
+  "baseline": 4.0,
+  "cats": {
+   "macro": 11,
+   "regulation": 7,
+   "security": 2
+  },
+  "n_headlines": 13,
+  "headlines": [
+   {
+    "b": "20261107141500",
+    "dom": "dailypolitical.com",
+    "title": "Critical Review: Zapata Quantum (OTCMKTS:ZPTA) & Five9 (NASDAQ:FIVN)"
+   },
+   {
+    "b": "20261107141500",
+    "dom": "idahopress.com",
+    "title": "From high-flying AI stocks to tariff-hit alcohol companies, the midterms shook up Wall Street"
+   },
+   {
+    "b": "20261107143000",
+    "dom": "fool.com",
+    "title": "Democrats Just Swept Congress. Here's What History Says the S&P 500 Does Next."
+   },
+   {
+    "b": "20261107144500",
+    "dom": "247wallst.com",
+    "title": "Wall Street Already Has 10 Leveraged Anthropic ETFs Lined Up, and Half Bet Against It"
+   },
+   {
+    "b": "20261107144500",
+    "dom": "themarketsdaily.com",
+    "title": "VanEck Pharmaceutical ETF (NASDAQ:PPH) Reaches New 1-Year High \u2013 Here's What Happened"
+   },
+   {
+    "b": "20261107144500",
+    "dom": "tickerreport.com",
+    "title": "15,868 Shares in Invesco S&P MidCap 400 Pure Growth ETF $RFG Purchased by Integrity Alliance LLC."
+   },
+   {
+    "b": "20261107144500",
+    "dom": "tickerreport.com",
+    "title": "First Trust Capital Strength ETF (NASDAQ:FTCS) Sets New 52-Week High \u2013 What's Next?"
+   },
+   {
+    "b": "20261107150000",
+    "dom": "dailypolitical.com",
+    "title": "Advanced Drainage Systems, Inc. (NYSE:WMS) Stock Rated \"Moderate Buy\" by Wall Street Analysts"
+   },
+   {
+    "b": "20261107150000",
+    "dom": "themarketsdaily.com",
+    "title": "10,358 Shares in Invesco S&P 500 Equal Weight Utilities ETF $RSPU Purchased by Integrity Alliance LLC."
+   },
+   {
+    "b": "20261107151500",
+    "dom": "themarketsdaily.com",
+    "title": "D.A. Davidson & CO. Makes New Investment in Global X S&P 500 Covered Call ETF $XYLD"
+   },
+   {
+    "b": "20261107151500",
+    "dom": "tickerreport.com",
+    "title": "D.A. Davidson & CO. Acquires New Shares in Global X S&P 500 Covered Call ETF $XYLD"
+   },
+   {
+    "b": "20261107153000",
+    "dom": "dailypolitical.com",
+    "title": "1,278 Vanguard S&P 500 ETF $VOO Shares Bought by Birchwood Financial Partners Inc."
+   },
+   {
+    "b": "20261107153000",
+    "dom": "tickerreport.com",
+    "title": "iShares S&P Mid-Cap 400 Value ETF $IJJ Shares Sold by Burke & Herbert Bank & Trust Co."
+   }
+  ]
+ },
+ {
+  "id": "C-202611091845",
+  "universe": "crypto",
+  "burst_batch": "20261109184500",
+  "decision": "2026-11-09T19:45:00Z",
+  "reach": 10,
+  "baseline": 2.5,
+  "cats": {
+   "regulation": 10
+  },
+  "n_headlines": 6,
+  "headlines": [
+   {
+    "b": "20261109180000",
+    "dom": "coloradohometownweekly.com",
+    "title": "Crypto foundation demanded employees endorse suicide pledge, then fired leaders who objected, lawsuit alleges"
+   },
+   {
+    "b": "20261109181500",
+    "dom": "kitco.com",
+    "title": "Crypto SWOT: U.S. spot bitcoin ETFs saw $430.2 million in net outflows on November 5"
+   },
+   {
+    "b": "20261109183000",
+    "dom": "medianama.com",
+    "title": "Indonesia's OJK counts 2 licensed crypto exchanges & 28 digital-asset traders as of Sept 2026"
+   },
+   {
+    "b": "20261109191500",
+    "dom": "investmentwatchblog.com",
+    "title": "Poland votes to give government ministers power to freeze citizens' assets without a court order. Crypto holdings are explicitly covered by the proposed restrictions"
+   },
+   {
+    "b": "20261109191500",
+    "dom": "techweez.com",
+    "title": "Kenya's Crypto Rules Put It Among Africa's Most Regulated Markets"
+   },
+   {
+    "b": "20261109193000",
+    "dom": "gizmodo.com",
+    "title": "North Korean Hackers Use Memecoins to Launder Binance Hack"
+   }
+  ]
+ },
+ {
+  "id": "M-202611101045",
+  "universe": "market",
+  "burst_batch": "20261110104500",
+  "decision": "2026-11-10T11:45:00Z",
+  "reach": 12,
+  "baseline": 3.0,
+  "cats": {
+   "macro": 12,
+   "regulation": 1
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20261110100000",
+    "dom": "themarketsdaily.com",
+    "title": "SPDR S&P Biotech ETF (NYSEARCA:XBI) Stock Price Crosses Above Fifty Day Moving Average \u2013 Time to Sell?"
+   },
+   {
+    "b": "20261110101500",
+    "dom": "reflector.com",
+    "title": "Asian stocks rise after technology shares advance on Wall Street ahead of US inflation data"
+   },
+   {
+    "b": "20261110103000",
+    "dom": "crookwellgazette.com.au",
+    "title": "Stocks rise as oil prices dip heading into US CPI print"
+   },
+   {
+    "b": "20261110103000",
+    "dom": "dailyadvance.com",
+    "title": "World shares rise after technology shares advance on Wall Street ahead of US inflation data"
+   },
+   {
+    "b": "20261110104500",
+    "dom": "asiaone.com",
+    "title": "Asian stocks climb as oil prices slide ahead US CPI"
+   },
+   {
+    "b": "20261110110000",
+    "dom": "cityam.com",
+    "title": "FTSE 100 Live: Stocks climb; Trump says Iran war 'effectively over'"
+   },
+   {
+    "b": "20261110111500",
+    "dom": "fool.com",
+    "title": "Stock Market Sell-Off: Meet the Unstoppable Vanguard ETF Obliterating the S&P 500 in 2026"
+   },
+   {
+    "b": "20261110111500",
+    "dom": "fool.com",
+    "title": "This Vanguard ETF Has Outperformed the S&P 500 and Nasdaq Composite"
+   },
+   {
+    "b": "20261110113000",
+    "dom": "zerohedge.com",
+    "title": "Stocks extend rebound and crude slips as US-Iran talks gain traction; focus turns to US CPI - Newsquawk EU Market Open"
+   }
+  ]
+ },
+ {
+  "id": "C-202611130000",
+  "universe": "crypto",
+  "burst_batch": "20261113000000",
+  "decision": "2026-11-13T01:00:00Z",
+  "reach": 16,
+  "baseline": 3.0,
+  "cats": {
+   "regulation": 2,
+   "security": 14
+  },
+  "n_headlines": 13,
+  "headlines": [
+   {
+    "b": "20261112231500",
+    "dom": "executivegov.com",
+    "title": "GSA Issues RFI on Post-Quantum Cryptography Readiness"
+   },
+   {
+    "b": "20261112233000",
+    "dom": "interest.co.nz",
+    "title": "It took almost a year of anti-money laundering work to open a small crypto broker. Here is what the Omnibus Bill should fix"
+   },
+   {
+    "b": "20261112234500",
+    "dom": "cointelegraph.com",
+    "title": "US DOJ, Business and DeFi Groups Challenge Illinois Crypto Tax"
+   },
+   {
+    "b": "20261112234500",
+    "dom": "gizmodo.com",
+    "title": "Binance Says It Has Replaced All $6.3 Billion in Crypto Stolen in Record-Breaking Heist"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "bostonherald.com",
+    "title": "FBI says US has seized $1.2B in cryptocurrency stolen from Binance"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "hngnews.com",
+    "title": "FBI says US has seized $1.2 billion worth of cryptocurrency stolen from Binance"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "koreatimes.co.kr",
+    "title": "FBI says US has seized $1.2 bil. worth of cryptocurrency stolen from Binance"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "livemint.com",
+    "title": "US Details $2.7 Billion Freeze After North Korea's Binance Hack"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "wdbo.com",
+    "title": "US seizes $1.2 billion in cryptocurrency stolen from Binance"
+   },
+   {
+    "b": "20261113000000",
+    "dom": "winnipegfreepress.com",
+    "title": "FBI says US has seized $1.2 billion worth of cryptocurrency stolen from Binance \u2013 Winnipeg Free Press"
+   },
+   {
+    "b": "20261113004500",
+    "dom": "econotimes.com",
+    "title": "Ethlabs Urges Ethereum to Make Quantum and AI Security a 2027 Priority"
+   },
+   {
+    "b": "20261113004500",
+    "dom": "govinfosecurity.com",
+    "title": "Cryptohack Roundup: Binance Hackers Launder Funds, CFO Exits"
+   },
+   {
+    "b": "20261113004500",
+    "dom": "mynbc5.com",
+    "title": "FBI seizes $1.2 billion in stolen Binance crypto"
+   }
+  ]
+ },
+ {
+  "id": "C-202611191045",
+  "universe": "crypto",
+  "burst_batch": "20261119104500",
+  "decision": "2026-11-19T11:45:00Z",
+  "reach": 8,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 1,
+   "security": 7
+  },
+  "n_headlines": 9,
+  "headlines": [
+   {
+    "b": "20261119100000",
+    "dom": "channelnewsasia.com",
+    "title": "Binance says Asia expansion plans remain on track after US$6.3 billion hack"
+   },
+   {
+    "b": "20261119100000",
+    "dom": "lankabusinessonline.com",
+    "title": "Opinion: Binance and Polymarket hacks \u2013 Lanka Business Online"
+   },
+   {
+    "b": "20261119101500",
+    "dom": "thehindubusinessline.com",
+    "title": "Binance secures $6.5 billion global freezing order after October hack"
+   },
+   {
+    "b": "20261119103000",
+    "dom": "dailypost.co.uk",
+    "title": "Scam alert as fraudsters pose as cybercrime officers to steal cryptocurrency"
+   },
+   {
+    "b": "20261119103000",
+    "dom": "hindustantimes.com",
+    "title": "5 held for cheating man of  \u20b955 lakh in cryptocurrency investment fraud in Delhi"
+   },
+   {
+    "b": "20261119103000",
+    "dom": "rediff.com",
+    "title": "Delhi Police Busts Rs 55 Lakh Cryptocurrency Investment Fraud Syndicate"
+   },
+   {
+    "b": "20261119103000",
+    "dom": "technode.com",
+    "title": "Huawei details Kirin 9050 security architecture with post-quantum cryptography support \u00b7 TechNode"
+   },
+   {
+    "b": "20261119104500",
+    "dom": "fow.com",
+    "title": "HPC backs FCA's tech-neutral crypto regulation, seeks protection for blockchain infrastructure"
+   },
+   {
+    "b": "20261119110000",
+    "dom": "euobserver.com",
+    "title": "EU should tax Big Tech and crypto to help farmers in next budget, Spanish socialist MEP says"
+   }
+  ]
+ },
+ {
+  "id": "C-202611280715",
+  "universe": "crypto",
+  "burst_batch": "20261128071500",
+  "decision": "2026-11-28T08:15:00Z",
+  "reach": 15,
+  "baseline": 1.0,
+  "cats": {
+   "regulation": 15
+  },
+  "n_headlines": 6,
+  "headlines": [
+   {
+    "b": "20261128064500",
+    "dom": "thailand-business-news.com",
+    "title": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan \u2013 Thailand Business News"
+   },
+   {
+    "b": "20261128064500",
+    "dom": "tribuneindia.com",
+    "title": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan"
+   },
+   {
+    "b": "20261128070000",
+    "dom": "econotimes.com",
+    "title": "U.S. Spot Ether ETFs Log $69.27 Million in Net Outflows as ETHA Leads Ninth Straight Withdrawal Session"
+   },
+   {
+    "b": "20261128071500",
+    "dom": "moneycontrol.com",
+    "title": "Indian regulators have become more friendly, they have innovative ideas: Binance Co-CEO Yi He"
+   },
+   {
+    "b": "20261128073000",
+    "dom": "indiatimes.com",
+    "title": "Binance gets in-principle approval to set up Asia hub in Bhutan's Gelephu Mindfulness City"
+   },
+   {
+    "b": "20261128073000",
+    "dom": "indiatimes.com",
+    "title": "Binance gets preliminary approval to establish Asia hub in Bhutan"
+   }
+  ]
+ }
+]

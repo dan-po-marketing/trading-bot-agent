@@ -1,0 +1,31 @@
+{
+ "days": 171,
+ "bad_days": [
+  [
+   "20261201",
+   "FileNotFoundError(2, 'No such file or directory')"
+  ],
+  [
+   "20261202",
+   "FileNotFoundError(2, 'No such file or directory')"
+  ],
+  [
+   "20261203",
+   "FileNotFoundError(2, 'No such file or directory')"
+  ],
+  [
+   "20261204",
+   "FileNotFoundError(2, 'No such file or directory')"
+  ]
+ ],
+ "batch_status": {
+  "ok": 16032
+ },
+ "articles_seen": 16109708,
+ "rows_kept": 238819,
+ "kept_by_universe_terms": {
+  "crypto=False,market=True": 202737,
+  "crypto=True,market=False": 33848,
+  "crypto=True,market=True": 2234
+ }
+}

@@ -756,6 +756,46 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Ops:** expect no valid ask under $1 on Kalshi's 1-minute candles for most minutes of a decided game. #50 saw the
     same on decided weather favourites. A rule that needs an ask will not fire there, so count such minutes before
     estimating a screen's fills.
+- **Dev screen, family Y, 2026-12-07 (strategy 56): news shocks on liquid perps, judged by the model (lead directive
+  7, Daniel's broken-encryption example). VOID: units 20 < 30, class `no_answer`. The judge called 20 of 76 shocks;
+  the shocks' first moves did not continue over the next day.**
+  - **Run:** director, screen S = 39 (bar t ≥ 2.71; `screens/2026-12-07-news-shock/`). Judged 14:29:42-14:38:58 UTC,
+    frozen 14:40:15, verdict 14:41:11; no `--fix`.
+  - **The rule:**
+    - Events: a burst of English coverage in GDELT's GKG, counted as distinct outlets in the trailing hour whose
+      title names crypto or stock-market terms plus a security, regulation or macro term. Crypto needs ≥ 8 outlets,
+      the market ≥ 10, and both ≥ 4 × the usual reach for that time of day.
+    - The call: an hour after the burst, Claude Opus 5.5 read the headlines blind and said long, short or none, at
+      size 0.5 or 1.
+    - The trade: BTC+ETH or SPY+QQQ perps at the next minutes' taker VWAP, a 2σ stop, a 24-hour hold, $1,000 at 5×.
+  - **Result:**
+    - 76 events (07-01..11-28); 20 model trades.
+    - Model arm: +0.148% an event unlevered (t 0.42), +1.49% a month ($14.94), −1.84% without its best event.
+    - Mechanical arm (the first move's direction): −0.274% an event (t −1.29).
+    - Continuation from the decision to +24 h, signed by the shock: −0.33% (t −1.22).
+  - **Lessons:**
+    - **An hour after a market-wide burst of news, BTC, ETH and the index perps had stopped moving in the news's
+      direction.** The first move reversed slightly (not significantly) over the next day, so "enter when the news
+      says the move will continue" found no slow reader to pay it on these markets.
+    - **A blind judge trades rarely.** Under an instruction that asks for a new, market-wide fact, the model traded
+      26% of the bursts (20 of 76, about 4 a month). Build the power arithmetic on the judge's call rate, not on the
+      event count: here it set the void before any price was read.
+    - **In-session judging works as a frozen input when the run has no model token.** The director judged the
+      events one at a time before the freeze through a probe that refuses any event but the next. Each call was
+      logged with its time. The calls became a frozen top-level file (`judgments.json`), which `screen.py check`
+      verified. Reuse this for any screen whose signal is the model's judgment on post-cutoff data.
+    - **One event can make a small arm.** One crypto long (+$165.33) carried the model arm; the other 19 calls lost
+      −$91.26. Report the result without the best event next to every model-arm number.
+  - **Ops:**
+    - **GDELT 2.0 GKG** (`data.gdeltproject.org/gdeltv2/<stamp>.gkg.csv.zip`, keyless) answered for every
+      15-minute batch 2026-06-17..11-30 (16,032 files, 0 missing).
+      - Each file is 2-6.5 MB zipped (about 19 MB raw, about 1,400 rows, 27 fields). The title and the precise
+        publication time sit in field 26's XML (`<PAGE_TITLE>`, `<PAGE_PRECISEPUBTIMESTAMP>`).
+      - One file downloads in about 0.1 s, but parsing is CPU-bound: about 9 days of files a minute on the runner's
+        2 cores with several worker processes. Scan in parallel date ranges, each under `--run`'s 20 minutes.
+    - **Binance's TradFi perps** (SPYUSDT, QQQUSDT, IWMUSDT) have archive bars only from the 2026-06 monthly file
+      (404 for 2025-12 and 2026-03). An index-perp history screen cannot start before June 2026.
+    - The index perps are thin: their entry minute traded a median $57,768, against $3.77M on BTC/ETH.
 
 ## Method rules that worked (reuse them)
 
@@ -780,6 +820,11 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 
 ## Ops and cost rules (GitHub Actions, Mac, Claude Code)
 
+- **The director's shell refuses some commands without approval** (2026-12-07): shell variables (`$x`, loops over
+  them), `pkill`, `python -c`, `cp`, and a `;` or other shell character inside an argument (it reads as a second
+  command). Put any loop or copy in a `probe*.py` or notes script run through `--run`. Keep reasons passed as
+  arguments to plain words and commas. A background scan cannot be stopped early, so give every scan its own
+  deadline under 20 minutes.
 - **GitHub's hourly cron is not hourly.** The v1 workflow (`17 * * * *`) actually started 3-5 times a day, with gaps of 4-10 hours (Nov 1-18, 2026). Design every scheduled job to catch up from point-in-time history, not to rely on a tick at a given hour.
 - **What GitHub's US runners can reach** (probe 2026-11-18): OKX, Gate, Hyperliquid, dYdX, Kraken, Deribit, Polymarket gamma and CLOB, Kalshi, Yahoo chart API, Stooq, CoinGecko, DefiLlama, ntfy, and Binance's `data-api.binance.vision` and `data.binance.vision`. Blocked: Binance `api` and `fapi` (451), Bybit (403).
 - **Correction 2026-11-29: Kalshi is not US-only.** Since October 2025 it has accepted traders from more than 140 countries in one shared pool. Its member agreement restricts 38, among them Canada, France, Poland, Russia, Singapore, Taiwan, Thailand, the UK and Venezuela (cointelegraph.com, Kalshi $300M raise; news.kalshi.com, "$5 billion valuation amid international expansion"). Whether Daniel's country is open is not checked. E3 was stopped on the US-only belief (map, 11-22). On 2026-11-30 Daniel added Kalshi to the charter's venue list, so a Kalshi leg now passes the venue condition.
