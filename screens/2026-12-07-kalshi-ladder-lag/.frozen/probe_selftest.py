@@ -156,6 +156,27 @@ far = [[f"F{k}", 200 + k, "yes"] for k in range(5)] + [[f"G{k}", 10 + k, "yes"] 
 pick2 = S.select({"close": C, "strikes": far}, flat)
 check("select_two_each_side", sorted(x[1] for x in pick2) == [13, 14, 200, 201], sorted(x[1] for x in pick2))
 
+# ---- candle request plan: every request within the cap; every ticker covered from a to b, no gap, no overlap
+def plan_ok(minutes: int, ntk: int) -> tuple[bool, int]:
+    a = C - 3 * 60 - (minutes - 1) * 60
+    b = C - 3 * 60
+    tks = [f"T{i}" for i in range(ntk)]
+    plan = S.chunk_plan(a, b, tks)
+    ok = all(len(p) * ((cb - ca) // 60 + 1) <= 10000 and len(p) <= 100 for p, ca, cb in plan)
+    cover = {t: [] for t in tks}
+    for p, ca, cb in plan:
+        for t in p:
+            cover[t].append((ca, cb))
+    for t, iv in cover.items():
+        iv.sort()
+        ok = ok and iv[0][0] == a and iv[-1][1] == b and all(x[1] + 60 == y[0] for x, y in zip(iv, iv[1:]))
+    return ok, len(plan)
+
+
+for mins, ntk, want in ((58, 350, 4), (118, 150, 2), (1498, 350, None), (10138, 350, None), (10198, 50, None)):
+    ok, nreq = plan_ok(mins, ntk)
+    check(f"chunk_plan_{mins}x{ntk}", ok and (want is None or nreq == want), nreq)
+
 # ---- bookkeeping
 pos = [{"date": "2026-10-10", "pnl": 10.0, "series": "A"}, {"date": "2026-10-11", "pnl": -4.0, "series": "B"},
        {"date": "2026-10-11", "pnl": 6.0, "series": "A"}]

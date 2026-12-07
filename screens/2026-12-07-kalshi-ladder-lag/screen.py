@@ -412,12 +412,39 @@ def plan_candles():
         es = groups[key]
         a = int(key.split("-")[2])
         b = es[0]["close"] - int(P["candle_end_offset_min"]) * 60
-        minutes = (b - a) // 60 + 1
-        n = max(1, min(int(P["candle_max_tickers"]), int(P["candle_max_periods"]) // minutes))
         tks = sorted(x[0] for e in es for x in sel[e["event"]])
-        for k in range(0, len(tks), n):
-            jobs.append([key, k // n, tks[k:k + n], a, b])
+        for j, (part, ca, cb) in enumerate(chunk_plan(a, b, tks)):
+            jobs.append([key, j, part, ca, cb])
     return events, sel, jobs, no_ref
+
+
+def chunk_plan(a: int, b: int, tks: list) -> list:
+    """Requests for candles of `tks` with period ends from a to b. Daily and weekly events open 25 h and 7 days before
+    their close (list phase), so one ticker's window can exceed the cap of ticker-minutes a request: the window is split
+    into consecutive time chunks, choosing the chunking with the fewest requests (one chunk whenever the whole window
+    fits, as for the hourly events)."""
+    cap_p, cap_t = int(P["candle_max_periods"]), int(P["candle_max_tickers"])
+    minutes = (b - a) // 60 + 1
+    best = None
+    for kc in range(1, 1000):
+        span = -(-minutes // kc)
+        n = min(cap_t, cap_p // span)
+        if n >= 1:
+            cost = -(-len(tks) // n) * kc
+            if best is None or cost < best[0]:
+                best = (cost, kc, span, n)
+        if span <= 1:
+            break
+    _, kc, span, n = best
+    out = []
+    for ci in range(kc):
+        ca = a + ci * span * 60
+        if ca > b:
+            break
+        cb = min(b, ca + (span - 1) * 60)
+        for k in range(0, len(tks), n):
+            out.append((tks[k:k + n], ca, cb))
+    return out
 
 
 def cand_file(key: str, k: int):
@@ -685,8 +712,11 @@ def cmd_sim() -> int:
     jobs = rgz(LOGS / "candle_jobs.json.gz")
     perps = {sym: Perp(sym) for sym in sorted({v["perp"] for v in SER.values()})}
     files_by_key = defaultdict(list)
+    lost = defaultdict(set)   # tickers with a missing time chunk: dropped, so no standing quote is read from a gap
     for key, k, tks, a, b in jobs:
         files_by_key[key].append(k)
+        if not cand_file(key, k).exists():
+            lost[key].update(tks)
     events_by_key = defaultdict(list)
     for ev in sel:
         events_by_key[gkey(events[ev])].append(ev)
@@ -710,7 +740,11 @@ def cmd_sim() -> int:
         for k in files_by_key[key]:
             f = cand_file(key, k)
             if f.exists():
-                raw.update(rgz(f))
+                for tk, rows in rgz(f).items():
+                    raw.setdefault(tk, []).extend(rows)
+        for tk in lost[key]:
+            raw.pop(tk, None)
+        counts["tickers_dropped_missing_chunk"] += len(lost[key])
         for ev in sorted(events_by_key[key]):
             e = events[ev]
             strikes = sel[ev]
