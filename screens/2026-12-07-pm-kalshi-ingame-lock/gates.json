@@ -1,0 +1,10 @@
+{"kind": "screen",
+ "unit": "game",
+ "runs": ["screen.py list", "screen.py candles", "screen.py results", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30},
+          {"metric": "matched_games", "op": "<", "value": 60},
+          {"metric": "winner_mismatch_share", "op": ">", "value": 0.05}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.69},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0}]}
