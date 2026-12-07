@@ -1,0 +1,72 @@
+{
+ "BNBUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "BTCUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "CLUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 58
+ },
+ "DOGEUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "ETHUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "HYPEUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "SOLUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "XAGUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 64
+ },
+ "XAUUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "XRPUSDT": {
+  "files": 8,
+  "missing_files": [],
+  "minutes": 87840,
+  "absent": 0,
+  "zero_trade": 0
+ }
+}

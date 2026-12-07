@@ -1,0 +1,249 @@
+{
+ "all_ok": true,
+ "checks": {
+  "fee_50c": {
+   "ok": true,
+   "info": 0.44
+  },
+  "fee_5c": {
+   "ok": true,
+   "info": 0.09
+  },
+  "fee_51c": {
+   "ok": true,
+   "info": 0.44
+  },
+  "dollars": {
+   "ok": true,
+   "info": null
+  },
+  "strike_custom": {
+   "ok": true,
+   "info": null
+  },
+  "strike_floor": {
+   "ok": true,
+   "info": null
+  },
+  "csv_header_dropped": {
+   "ok": true,
+   "info": [
+    [
+     "1759795200000",
+     "1",
+     "1",
+     "1",
+     "1.5",
+     "1",
+     "1759795259999",
+     "1",
+     "7",
+     "1",
+     "1",
+     "0"
+    ]
+   ]
+  },
+  "sigma_with_jump": {
+   "ok": true,
+   "info": 0.0006731324866862932
+  },
+  "sigma_flat": {
+   "ok": true,
+   "info": 0.0005042194840893314
+  },
+  "logp_needs_trade": {
+   "ok": true,
+   "info": null
+  },
+  "grid_len": {
+   "ok": true,
+   "info": 54
+  },
+  "grid_standing": {
+   "ok": true,
+   "info": null
+  },
+  "grid_before_first_and_order": {
+   "ok": true,
+   "info": [
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.4,
+     0.45
+    ],
+    [
+     0.4,
+     0.45
+    ]
+   ]
+  },
+  "grid_none_before_first": {
+   "ok": true,
+   "info": null
+  },
+  "signal_yes_at_tau45": {
+   "ok": true,
+   "info": {
+    "side": "yes",
+    "tau": 45,
+    "fill": 0.51,
+    "edge": 0.27257,
+    "p": 0.78257
+   }
+  },
+  "pnl_yes": {
+   "ok": true,
+   "info": 11.81
+  },
+  "pnl_stress_yes": {
+   "ok": true,
+   "info": 11.56
+  },
+  "lag_yes": {
+   "ok": true,
+   "info": 30.0
+  },
+  "no_signal_before_jump": {
+   "ok": true,
+   "info": {
+    "rule_decision_minutes": 6,
+    "rule_signals": 1
+   }
+  },
+  "loss_when_side_loses": {
+   "ok": true,
+   "info": null
+  },
+  "miss_then_fill": {
+   "ok": true,
+   "info": {
+    "tau": 44,
+    "fill": 0.6,
+    "counts": {
+     "rule_decision_minutes": 7,
+     "rule_signals": 2,
+     "rule_missed": 1
+    }
+   }
+  },
+  "signal_no": {
+   "ok": true,
+   "info": {
+    "side": "no",
+    "fill": 0.51,
+    "win": 1.0,
+    "pnl": 11.81
+   }
+  },
+  "quiet_no_signal": {
+   "ok": true,
+   "info": {
+    "rule_decision_minutes": 41
+   }
+  },
+  "wiggle_signals_only_late": {
+   "ok": true,
+   "info": 19
+  },
+  "placebo_static_no_signal": {
+   "ok": true,
+   "info": {
+    "placebo_decision_minutes": 41
+   }
+  },
+  "anchor_spread_filter": {
+   "ok": true,
+   "info": null
+  },
+  "placebo_reversion_signal": {
+   "ok": true,
+   "info": {
+    "side": "no",
+    "tau": 40,
+    "fill": 0.31
+   }
+  },
+  "commodity_yes": {
+   "ok": true,
+   "info": null
+  },
+  "select_band": {
+   "ok": true,
+   "info": {
+    "n": 13,
+    "s_r": 100.05,
+    "lo": 98.5,
+    "hi": 101.5
+   }
+  },
+  "select_two_each_side": {
+   "ok": true,
+   "info": [
+    13,
+    14,
+    200,
+    201
+   ]
+  },
+  "chunk_plan_58x350": {
+   "ok": true,
+   "info": 4
+  },
+  "chunk_plan_118x150": {
+   "ok": true,
+   "info": 2
+  },
+  "chunk_plan_1498x350": {
+   "ok": true,
+   "info": 54
+  },
+  "chunk_plan_10138x350": {
+   "ok": true,
+   "info": 357
+  },
+  "chunk_plan_10198x50": {
+   "ok": true,
+   "info": 51
+  },
+  "book_pct_month": {
+   "ok": true,
+   "info": 2.4350000000000005
+  },
+  "without_best": {
+   "ok": true,
+   "info": {
+    "best_date": "2026-10-10",
+    "best_date_usd": 10.0,
+    "pct_month_without_best_date": 0.4058333333333334,
+    "best_series": "A",
+    "best_series_usd": 16.0,
+    "pct_month_without_best_series": -0.8116666666666668,
+    "pct_month_without_best": -0.8116666666666668
+   }
+  }
+ }
+}

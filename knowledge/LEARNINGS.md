@@ -851,6 +851,67 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **First interim reading (12-07 16:41):** 62 events, none with 7 days of path. At 1 day, slope 0.23 (t 1.32, 51
     events); on gaps of 6¢ or more the midpoint moved +1.07¢ toward the forecast against a 3.16¢ spread. 46 of 62
     forecasts led to no bet (44 with no 6¢ edge inside the 35-92¢ band, 2 missed because the price moved).
+- **Dev screen, family Q (a second sub-family), 2026-12-07 (strategy 58): do Kalshi's hourly crypto and metal ladders
+  lag the Binance perp by more than a minute? (lead directive 6, item 3b, kind (b)). FAIL on luck, stress, money and
+  one_bet, class `costs`. The midpoints lag the perp by about 2¢; the asks a taker pays do not.**
+  - **Run:** director, screen S = 41 (bar t ≥ 2.73; `screens/2026-12-07-kalshi-ladder-lag/`). Frozen 22:36:56 UTC; one
+    `--fix` at 22:49:45, before any candle was read (below, "Windows longer than the cap"); verdict 23:14:14 UTC.
+  - **The rule:** 10 series of hourly "above $K" ladders (7 coins, gold, silver, WTI), events closing 10-08..12-06.
+    At each minute 50 to 10 minutes before the close, the ladder's own midpoint 5 minutes earlier, moved by the perp's
+    log move since and scaled by the perp's 60-minute 1-minute volatility, gives P. Buy the side whose price is ≥ 8¢
+    under P, at the quote standing one minute later if at most 1¢ worse. 25 contracts, one position an event, held to
+    settlement, quadratic taker fee, $250 bank. Placebo: the perp's move set to zero.
+  - **Result:** 5,474 positions on 60 dates won 35.40% at a 35.16¢ mean fill: −1.12¢ a contract after costs (t −1.65
+    by date), −310.17% a month on $250 (−$775.43 a month). Before costs (the fill minute's midpoint, no fee) +2.10¢
+    (t 3.08). The half quote cost 1.85¢ and the fee 1.36¢. The gate `lag` passed: the midpoint moved +1.81¢ toward
+    the position in the 5 minutes after the fill (t 7.84). Placebo −0.27¢ before costs.
+  - **Lessons:**
+    - **A lag at the midpoint is not a lag at the ask.** The midpoint lagged the perp: +2.10¢ a contract at the fill
+      minute's midpoint and +1.81¢ of catch-up in 5 minutes, both far from luck. But the ask sat 1.85¢ above the
+      midpoint and the fee took 1.36¢, so at the ask the positions made +0.25¢ before the fee. Measure a lag where the
+      taker trades. A gate on the midpoint's move can pass while the trade loses.
+    - **A taker a minute late is adversely selected.**
+      - 43.6% of signals found the quote more than 1¢ worse a minute later and were missed.
+      - The fills came a mean 4.47¢ cheaper than the decision price: the ladder had moved away from the model.
+      - At the decision minute's midpoint the fills lost 2.41¢ a contract.
+      - "At most 1¢ worse" admits every cheaper fill, which is the case where the market disagrees. Report the fill
+        against the decision price in every next-minute rule.
+    - **Anchoring on the market's own price does not make a model's sizes right.** The model gave the side 50.43% on
+      average; the side won 35.40%. Its edges of 20¢ or more won 20.9% against 59.8%. The direction carried
+      information (rule +2.10¢ against placebo −0.27¢ at the midpoint); the size of the shift did not.
+    - **High turnover makes the money gate easy and puts the weight on luck and costs.** At about 91 positions a day on
+      a $250 bank, +20% a month needed only about +0.07¢ a contract after costs. The 3.2¢ cost of crossing decided it.
+  - **Ops (Kalshi price ladders, probe and phases of 12-07):**
+    - **Series** (all `quadratic`, multiplier 1):
+      - crypto hourly ladders: KXBTCD (188 strikes, $100 apart), KXETHD (300, $5), KXSOLD (300, $0.25), KXXRPD (72,
+        $0.02), KXBNBD (75, $5), KXHYPED (300, $0.25). KXDOGED (45) has `strike_type` `custom` with no
+        `floor_strike`; its strike is in the ticker (`-T0.0949999`) and its rule reads "above";
+      - commodity hourly ladders: KXGOLDH (114, $2), KXSILVERH (98, $0.05), KXWTIH (42, $0.10), plus platinum and
+        palladium;
+      - hourly FX (20 strikes) and Treasury-yield (35) series also exist, as do KXINXU (90 strikes, $5) and
+        KXNASDAQ100U (400, $10).
+    - **Open windows:**
+      - crypto events open 60 minutes before the close, except the 5 p.m. ET event (21:00 UTC before 11-02, 22:00
+        after): 25 hours ahead from Saturday to Thursday, and about 7 days ahead on Fridays (the weekly)
+        (`screens/2026-12-07-notes-screen41-ops/open_windows.py`, listing times only);
+      - commodity events open 120 minutes ahead (119 of 2,726 in 60 days opened 60 minutes ahead), about 22 a
+        weekday;
+      - 60 days (10-08..12-06) held 12,555 events and 1,924,223 strikes.
+    - **Historical cutoff** on 12-07: `market_settled_ts` 2026-10-08. Settled markets from then are on the live routes.
+    - **Download times** (`lab/state/screens.jsonl`):
+      - listing: 556.6 s for 600 series-day slices of `/markets?series_ticker&status=settled&min_close_ts&max_close_ts`
+        (about 2-3 KB a market row, pages of 1,000) at 4 requests a second, 4 threads;
+      - candles: 4,076 batch requests of 1-minute candles (217,305 strikes, about 17 an event under a 4σ band) in
+        1,021.3 s plus 2.0 s, about 4 a second, 0 failed;
+      - sim with 1,500 trade-tape reads: 404.2 s.
+    - **Windows longer than the cap:** a ticker whose window from its open is more than 10,000 minutes (the weekly
+      events) cannot be read in one batch request, since the cap counts tickers × minutes. Split such windows in time
+      (`chunk_plan` in screen 41's `screen.py`). Read the open-window lengths from the listing before planning
+      candles.
+    - **Binance's TradFi perps:** XAUUSDT, XAGUSDT and CLUSDT had complete 1-minute archive bars for 10-07..12-06.
+      CLUSDT had 58 minutes without a trade and XAGUSDT 64.
+    - **`--run` of a phase that stops at its own deadline is logged with exit 3** in `lab/state/screens.jsonl`, even
+      when the background task reports exit 0. The verdict counts only the later run with exit 0.
 
 ## Method rules that worked (reuse them)
 

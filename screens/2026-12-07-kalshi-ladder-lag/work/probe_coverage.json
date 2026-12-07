@@ -1,0 +1,1973 @@
+{
+ "cutoff": {
+  "market_positions_last_updated_ts": "2026-10-08T00:00:00Z",
+  "market_settled_ts": "2026-10-08T00:00:00Z",
+  "orders_updated_ts": "2026-11-23T00:00:00Z",
+  "trades_created_ts": "2026-10-08T00:00:00Z"
+ },
+ "hourly_series": [
+  {
+   "ticker": "KXNEAR",
+   "title": "NEAR range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXNEARH",
+   "title": "NEAR Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXBTC",
+   "title": "Bitcoin range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXZECH",
+   "title": "Zcash Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXBTCD",
+   "title": "Bitcoin price Above/below",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXBNB",
+   "title": "BNB",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXXRPD",
+   "title": "XRP Price above/below",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXZEC",
+   "title": "Zcash Range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXSOLD",
+   "title": "SOL Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXHYPE",
+   "title": "Hype ",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXHYPED",
+   "title": "Hype Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXTON",
+   "title": "TON range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXRIPPLE",
+   "title": "Ripple range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXETH",
+   "title": "Ethereum range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXBNBD",
+   "title": "BNB Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXXRP",
+   "title": "XRP Range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXETHD",
+   "title": "Ethereum price Above/below",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXSOLE",
+   "title": "SOL Range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXTOND",
+   "title": "TON Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXZECD",
+   "title": "Zcash Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXTONH",
+   "title": "TON Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXNEARD",
+   "title": "NEAR Directional",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXDOGED",
+   "title": "Dogecoin price Above/below",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXSOL",
+   "title": "Solana range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXDOGE",
+   "title": "Dogecoin range",
+   "category": "Crypto",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXPALLADIUMH",
+   "title": "Palladium Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXPLATINUMH",
+   "title": "Platinum Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXWTIH",
+   "title": "WTI Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXCOFFEEH",
+   "title": "Coffee Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXSILVERH",
+   "title": "Silver Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXGOLDH",
+   "title": "Gold Hourly",
+   "category": "Commodities",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXDJI",
+   "title": "DJI Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXGBPUSDH",
+   "title": "GBP/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDCZKAH",
+   "title": "USDCZK Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXDJIAH",
+   "title": "Dow Jones hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDIDRAH",
+   "title": "USDIDR Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDZARAH",
+   "title": "USDZAR Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "INXI",
+   "title": "S&P500 hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDPHPAH",
+   "title": "USDPHP Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDJPYH",
+   "title": "USD/JPY daily over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXGBPUSD",
+   "title": "GBP/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDKRWAH",
+   "title": "USDKRW Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDMXNAH",
+   "title": "USDMXN Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXINXI",
+   "title": "S&P500 hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "NASDAQ100I",
+   "title": "Nasdaq-100 hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDBRLAH",
+   "title": "SDBRL Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXAUDUSDAH",
+   "title": "AUDUSD Daily",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDHUFAH",
+   "title": "USDHUF Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXNZDUSDAH",
+   "title": "NZDUSD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDTRYAH",
+   "title": "USDTRY Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDCADAH",
+   "title": "USDCAD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDHKDAH",
+   "title": "USDHKD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDCNYAH",
+   "title": "USDCNY Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX7YRRATEH",
+   "title": "US 7Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDSGDAH",
+   "title": "USDSGD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDINRAH",
+   "title": "USDINR Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXEURUSDH",
+   "title": "EUR/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDTHBAH",
+   "title": "USDTHB Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXNASDAQ100U",
+   "title": "Nasdaq above/below",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDMYRAH",
+   "title": "USDMYR Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXINXU",
+   "title": "S&P 500 above/below",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXKR200",
+   "title": "KOSPI",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXGBPUSDAH",
+   "title": "GBPUSD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDNOKAH",
+   "title": "USDNOK Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDCNHAH",
+   "title": "USDCNH Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX5YRRATEH",
+   "title": "US 5Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "WTIH",
+   "title": "WTI oil over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXAUDUSDH",
+   "title": "AUD/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX10YRRATEH",
+   "title": "US 10Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXEURUSDAH",
+   "title": "EURUSD hourly ",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDCHFAH",
+   "title": "USDCHF Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "GBPUSDH",
+   "title": "GBP/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDPLNAH",
+   "title": "USDPLN Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "AUDUSDH",
+   "title": "AUD/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXEURUSDHA",
+   "title": "EURUSD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX30YRRATEH",
+   "title": "US 30Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXNKY",
+   "title": "NKY Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "GBPUSD",
+   "title": "GBP/USD over/under",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KXUSDTWDAH",
+   "title": "USDTWD Hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX2YRRATEH",
+   "title": "US 2Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  },
+  {
+   "ticker": "KX20YRRATEH",
+   "title": "US 20Y Treasury yield hourly",
+   "category": "Financials",
+   "fee_type": "quadratic",
+   "fee_multiplier": 1
+  }
+ ],
+ "series_sample": [
+  {
+   "series": "KXNEAR",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXNEARH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXBTC",
+   "events_settled_1205": 70,
+   "sample_event": "KXBTC-26DEC0607",
+   "markets": 188,
+   "bytes": 376002,
+   "bytes_per_market": 2000,
+   "strike_types": {
+    "between": 186,
+    "less": 1,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     100.0,
+     185
+    ],
+    [
+     99.99,
+     1
+    ]
+   ],
+   "strike_min": 34700.0,
+   "strike_max": 53299.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXBTC-26DEC0607-B51050",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 7 AM EST is between 51000-51099.99 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXZECH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXBTCD",
+   "events_settled_1205": 70,
+   "sample_event": "KXBTCD-26DEC0607",
+   "markets": 188,
+   "bytes": 368839,
+   "bytes_per_market": 1962,
+   "strike_types": {
+    "greater": 188
+   },
+   "strike_gap_top": [
+    [
+     100.0,
+     187
+    ]
+   ],
+   "strike_min": 34599.99,
+   "strike_max": 53299.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXBTCD-26DEC0607-T38499.99",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Bitcoin Real-Time Index (BRTI) before 7 AM EST is above 38499.99 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXBNB",
+   "events_settled_1205": 70,
+   "sample_event": "KXBNB-26DEC0607",
+   "markets": 75,
+   "bytes": 143452,
+   "bytes_per_market": 1913,
+   "strike_types": {
+    "less": 1,
+    "between": 73,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     72
+    ],
+    [
+     4.99,
+     1
+    ]
+   ],
+   "strike_min": 255.0,
+   "strike_max": 619.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXBNB-26DEC0607-T255",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' BNBUSD_RTI before 7 AM EST is below $255 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXXRPD",
+   "events_settled_1205": 69,
+   "sample_event": "KXXRPD-26DEC0606",
+   "markets": 72,
+   "bytes": 151133,
+   "bytes_per_market": 2099,
+   "strike_types": {
+    "greater": 72
+   },
+   "strike_gap_top": [
+    [
+     0.02,
+     71
+    ]
+   ],
+   "strike_min": 0.0199,
+   "strike_max": 1.4399,
+   "open_time": [
+    "2026-12-06T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "ticker_example": "KXXRPD-26DEC0606-T0.0199",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Ripple-Dollar Real Time Index (XRPUSD_RTI) before 6 AM EST is above 0.0199 at 6 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXZEC",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXSOLD",
+   "events_settled_1205": 70,
+   "sample_event": "KXSOLD-26DEC0607",
+   "markets": 300,
+   "bytes": 569342,
+   "bytes_per_market": 1898,
+   "strike_types": {
+    "greater": 300
+   },
+   "strike_gap_top": [
+    [
+     0.25,
+     299
+    ]
+   ],
+   "strike_min": 17.4999,
+   "strike_max": 92.2499,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXSOLD-26DEC0607-T47.9999",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' SOLUSD_RTI before 7 AM EST is above $47.9999 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHYPE",
+   "events_settled_1205": 70,
+   "sample_event": "KXHYPE-26DEC0607",
+   "markets": 300,
+   "bytes": 578664,
+   "bytes_per_market": 1929,
+   "strike_types": {
+    "between": 298,
+    "less": 1,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     0.25,
+     297
+    ],
+    [
+     0.2499,
+     1
+    ]
+   ],
+   "strike_min": 20.75,
+   "strike_max": 95.2499,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXHYPE-26DEC0607-B51.625",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' HYPEUSD_RTI before 7 AM EST is between $51.50-51.7499 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHYPED",
+   "events_settled_1205": 70,
+   "sample_event": "KXHYPED-26DEC0607",
+   "markets": 300,
+   "bytes": 570515,
+   "bytes_per_market": 1902,
+   "strike_types": {
+    "greater": 300
+   },
+   "strike_gap_top": [
+    [
+     0.25,
+     299
+    ]
+   ],
+   "strike_min": 20.4999,
+   "strike_max": 95.2499,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXHYPED-26DEC0607-T29.4999",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' HYPEUSD_RTI before 7 AM EST is above $29.4999 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXTON",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXRIPPLE",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXETH",
+   "events_settled_1205": 70,
+   "sample_event": "KXETH-26DEC0607",
+   "markets": 300,
+   "bytes": 597129,
+   "bytes_per_market": 1990,
+   "strike_types": {
+    "between": 298,
+    "less": 1,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     297
+    ],
+    [
+     4.99,
+     1
+    ]
+   ],
+   "strike_min": 605.0,
+   "strike_max": 2094.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXETH-26DEC0607-B957",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Ethereum Real-Time Index (ERTI) before 7 AM EST is between 955-959.99 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXBNBD",
+   "events_settled_1205": 70,
+   "sample_event": "KXBNBD-26DEC0607",
+   "markets": 75,
+   "bytes": 141970,
+   "bytes_per_market": 1893,
+   "strike_types": {
+    "greater": 75
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     74
+    ]
+   ],
+   "strike_min": 249.99,
+   "strike_max": 619.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXBNBD-26DEC0607-T339.99",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' BNBUSD_RTI before 7 AM EST is above $339.99 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXXRP",
+   "events_settled_1205": 69,
+   "sample_event": "KXXRP-26DEC0606",
+   "markets": 72,
+   "bytes": 152784,
+   "bytes_per_market": 2122,
+   "strike_types": {
+    "between": 70,
+    "less": 1,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     0.02,
+     69
+    ],
+    [
+     0.0199,
+     1
+    ]
+   ],
+   "strike_min": 0.04,
+   "strike_max": 1.4399,
+   "open_time": [
+    "2026-12-06T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "ticker_example": "KXXRP-26DEC0606-B0.6699500",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Ripple-Dollar Real Time Index (XRPUSD_RTI) before 6 AM EST is between 0.66000-0.6799 at 6 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXETHD",
+   "events_settled_1205": 70,
+   "sample_event": "KXETHD-26DEC0607",
+   "markets": 300,
+   "bytes": 589433,
+   "bytes_per_market": 1965,
+   "strike_types": {
+    "greater": 300
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     299
+    ]
+   ],
+   "strike_min": 599.99,
+   "strike_max": 2094.99,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXETHD-26DEC0607-T659.99",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' Ethereum Real-Time Index (ERTI) before 7 AM EST is above 659.99 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXSOLE",
+   "events_settled_1205": 70,
+   "sample_event": "KXSOLE-26DEC0607",
+   "markets": 300,
+   "bytes": 578388,
+   "bytes_per_market": 1928,
+   "strike_types": {
+    "between": 298,
+    "less": 1,
+    "greater": 1
+   },
+   "strike_gap_top": [
+    [
+     0.25,
+     297
+    ],
+    [
+     0.2499,
+     1
+    ]
+   ],
+   "strike_min": 17.75,
+   "strike_max": 92.2499,
+   "open_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T12:00:00Z"
+   ],
+   "ticker_example": "KXSOLE-26DEC0607-B65.125",
+   "rules_example": "If the simple average of the sixty seconds of CF Benchmarks' SOLUSD_RTI before 7 AM EST is between $65.00-65.2499 at 7 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXTOND",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXZECD",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXTONH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXNEARD",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXDOGED",
+   "events_settled_1205": 69,
+   "sample_event": "KXDOGED-26DEC0606",
+   "markets": 45,
+   "bytes": 83103,
+   "bytes_per_market": 1847,
+   "strike_types": {
+    "custom": 45
+   },
+   "strike_gap_top": [],
+   "strike_min": null,
+   "strike_max": null,
+   "open_time": [
+    "2026-12-06T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "ticker_example": "KXDOGED-26DEC0606-T0.0949999",
+   "rules_example": "If there is a 60 second average of CF Benchmarks' Dogecoin Real-Time Index (DOGEUSD_RTI) before 6 AM EST is above 0.0949999 at 6 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXSOL",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXDOGE",
+   "events_settled_1205": 69,
+   "sample_event": "KXDOGE-26DEC0606",
+   "markets": 45,
+   "bytes": 84354,
+   "bytes_per_market": 1875,
+   "strike_types": {
+    "custom": 45
+   },
+   "strike_gap_top": [],
+   "strike_min": null,
+   "strike_max": null,
+   "open_time": [
+    "2026-12-06T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-06T11:00:00Z"
+   ],
+   "ticker_example": "KXDOGE-26DEC0606-B0.137",
+   "rules_example": "If there is a 60 second average of CF Benchmarks' Dogecoin Real-Time Index (DOGEUSD_RTI) before 6 AM EST is between 0.1350000-0.1399999 at 6 AM EST on Dec 6, 2026, then the market resolves to Yes."
+  },
+  {
+   "series": "KXPALLADIUMH",
+   "events_settled_1205": 23,
+   "sample_event": "KXPALLADIUMH-26DEC0706",
+   "markets": 125,
+   "bytes": 271360,
+   "bytes_per_market": 2171,
+   "strike_types": {
+    "greater": 125
+   },
+   "strike_gap_top": [
+    [
+     0.5,
+     124
+    ]
+   ],
+   "strike_min": 929.99,
+   "strike_max": 991.99,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T11:00:00Z"
+   ],
+   "ticker_example": "KXPALLADIUMH-26DEC0706-T931.99",
+   "rules_example": "If the close price of the 1-minute candlestick for palladium on December 07, 2026 at 6:00 AM EST is above 931.99 USD/ounce, then the market resolves to Yes."
+  },
+  {
+   "series": "KXPLATINUMH",
+   "events_settled_1205": 23,
+   "sample_event": "KXPLATINUMH-26DEC0706",
+   "markets": 185,
+   "bytes": 402160,
+   "bytes_per_market": 2174,
+   "strike_types": {
+    "greater": 185
+   },
+   "strike_gap_top": [
+    [
+     0.5,
+     184
+    ]
+   ],
+   "strike_min": 1314.99,
+   "strike_max": 1406.99,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T11:00:00Z"
+   ],
+   "ticker_example": "KXPLATINUMH-26DEC0706-T1316.49",
+   "rules_example": "If the close price of the 1-minute candlestick for platinum on December 07, 2026 at 6:00 AM EST is above 1316.49 USD/ounce, then the market resolves to Yes."
+  },
+  {
+   "series": "KXWTIH",
+   "events_settled_1205": 23,
+   "sample_event": "KXWTIH-26DEC0706",
+   "markets": 42,
+   "bytes": 90337,
+   "bytes_per_market": 2151,
+   "strike_types": {
+    "greater": 42
+   },
+   "strike_gap_top": [
+    [
+     0.1,
+     41
+    ]
+   ],
+   "strike_min": 80.89,
+   "strike_max": 84.99,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T11:00:00Z"
+   ],
+   "ticker_example": "KXWTIH-26DEC0706-T81.79",
+   "rules_example": "If the close price of the 1-minute candlestick for WTI Oil on December 07, 2026 at 6:00 AM EST is above 81.79 USD/barrel, then the market resolves to Yes."
+  },
+  {
+   "series": "KXCOFFEEH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXSILVERH",
+   "events_settled_1205": 22,
+   "sample_event": "KXSILVERH-26DEC0706",
+   "markets": 98,
+   "bytes": 211497,
+   "bytes_per_market": 2158,
+   "strike_types": {
+    "greater": 98
+   },
+   "strike_gap_top": [
+    [
+     0.05,
+     97
+    ]
+   ],
+   "strike_min": 42.499,
+   "strike_max": 47.349,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T11:00:00Z"
+   ],
+   "ticker_example": "KXSILVERH-26DEC0706-T43.049",
+   "rules_example": "If the close price of the 1-minute candlestick for silver on December 07, 2026 at 6:00 AM EST is above 43.049 USD/ounce, then the market resolves to Yes."
+  },
+  {
+   "series": "KXGOLDH",
+   "events_settled_1205": 22,
+   "sample_event": "KXGOLDH-26DEC0706",
+   "markets": 114,
+   "bytes": 246095,
+   "bytes_per_market": 2159,
+   "strike_types": {
+    "greater": 114
+   },
+   "strike_gap_top": [
+    [
+     2.0,
+     113
+    ]
+   ],
+   "strike_min": 3599.99,
+   "strike_max": 3825.99,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T11:00:00Z"
+   ],
+   "ticker_example": "KXGOLDH-26DEC0706-T3625.99",
+   "rules_example": "If the close price of the 1-minute candlestick for gold on December 07, 2026 at 6:00 AM EST is above 3625.99 USD/ounce, then the market resolves to Yes."
+  },
+  {
+   "series": "KXDJI",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXGBPUSDH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDCZKAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDCZKAH-26DEC071100",
+   "markets": 20,
+   "bytes": 57191,
+   "bytes_per_market": 2860,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     19
+    ]
+   ],
+   "strike_min": 22.4,
+   "strike_max": 22.59,
+   "open_time": [
+    "2026-12-07T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T10:59:00Z"
+   ],
+   "ticker_example": "KXUSDCZKAH-26DEC071100-22.5200",
+   "rules_example": "If the USD/CZK spot rate at 6:00 AM ET on December 7, 2026 is strictly above 22.5200, the market resolves to Yes."
+  },
+  {
+   "series": "KXDJIAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDIDRAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDIDRAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59916,
+   "bytes_per_market": 2996,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     19
+    ]
+   ],
+   "strike_min": 18335.0,
+   "strike_max": 18430.0,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDIDRAH-26DEC071000-18425.00",
+   "rules_example": "If the USD/IDR spot rate at 5:00 AM ET on December 7, 2026 is strictly above 18425.00, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDZARAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDZARAH-26DEC071100",
+   "markets": 20,
+   "bytes": 59874,
+   "bytes_per_market": 2994,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     19
+    ]
+   ],
+   "strike_min": 17.28,
+   "strike_max": 17.47,
+   "open_time": [
+    "2026-12-07T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T10:59:00Z"
+   ],
+   "ticker_example": "KXUSDZARAH-26DEC071100-17.3500",
+   "rules_example": "If the USD/ZAR spot rate at 6:00 AM ET on December 7, 2026 is strictly above 17.3500, the market resolves to Yes."
+  },
+  {
+   "series": "INXI",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDPHPAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDPHPAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59830,
+   "bytes_per_market": 2992,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.02,
+     19
+    ]
+   ],
+   "strike_min": 63.98,
+   "strike_max": 64.36,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDPHPAH-26DEC071000-63.9800",
+   "rules_example": "If the USD/PHP spot rate at 5:00 AM ET on December 7, 2026 is strictly above 63.9800, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDJPYH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXGBPUSD",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDKRWAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDKRWAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59737,
+   "bytes_per_market": 2987,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     1.0,
+     19
+    ]
+   ],
+   "strike_min": 1301.0,
+   "strike_max": 1320.0,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDKRWAH-26DEC071000-1316.00",
+   "rules_example": "If the USD/KRW spot rate at 5:00 AM ET on December 7, 2026 is strictly above 1316.00, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDMXNAH",
+   "events_settled_1205": 7,
+   "sample_event": "KXUSDMXNAH-07DEC2612",
+   "markets": 20,
+   "bytes": 54962,
+   "bytes_per_market": 2748,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.002,
+     19
+    ]
+   ],
+   "strike_min": 19.742,
+   "strike_max": 19.78,
+   "open_time": [
+    "2026-12-07T16:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T16:59:00Z"
+   ],
+   "ticker_example": "KXUSDMXNAH-07DEC2612-T197440",
+   "rules_example": "If the Pyth Network USD/MXN spot exchange rate is above 19.7440 Mexican pesos per U.S. dollar at 12PM ET on Dec 7, 2026, the market resolves to Yes."
+  },
+  {
+   "series": "KXINXI",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "NASDAQ100I",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDBRLAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXAUDUSDAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDHUFAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDHUFAH-26DEC071100",
+   "markets": 20,
+   "bytes": 57097,
+   "bytes_per_market": 2855,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.5,
+     19
+    ]
+   ],
+   "strike_min": 335.0,
+   "strike_max": 344.5,
+   "open_time": [
+    "2026-12-07T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T10:59:00Z"
+   ],
+   "ticker_example": "KXUSDHUFAH-26DEC071100-342.00",
+   "rules_example": "If the USD/HUF spot rate at 6:00 AM ET on December 7, 2026 is strictly above 342.00, the market resolves to Yes."
+  },
+  {
+   "series": "KXNZDUSDAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDTRYAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDTRYAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59633,
+   "bytes_per_market": 2982,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     19
+    ]
+   ],
+   "strike_min": 50.92,
+   "strike_max": 51.11,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDTRYAH-26DEC071000-50.9200",
+   "rules_example": "If the USD/TRY spot rate at 5:00 AM ET on December 7, 2026 is strictly above 50.9200, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDCADAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDHKDAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDHKDAH-26DEC071000",
+   "markets": 20,
+   "bytes": 57147,
+   "bytes_per_market": 2857,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.0002,
+     19
+    ]
+   ],
+   "strike_min": 7.8328,
+   "strike_max": 7.8366,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDHKDAH-26DEC071000-7.8328",
+   "rules_example": "If the USD/HKD spot rate at 5:00 AM ET on December 7, 2026 is strictly above 7.8328, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDCNYAH",
+   "events_settled_1205": 13,
+   "sample_event": "KXUSDCNYAH-26DEC070900",
+   "markets": 20,
+   "bytes": 59165,
+   "bytes_per_market": 2958,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.0005,
+     19
+    ]
+   ],
+   "strike_min": 6.6635,
+   "strike_max": 6.673,
+   "open_time": [
+    "2026-12-07T08:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T08:59:00Z"
+   ],
+   "ticker_example": "KXUSDCNYAH-26DEC070900-6.6670",
+   "rules_example": "If the onshore USD/CNY spot rate at 4:00 AM ET on December 7, 2026 is strictly above 6.6670, the market resolves to Yes."
+  },
+  {
+   "series": "KX7YRRATEH",
+   "events_settled_1205": 13,
+   "sample_event": "KX7YRRATEH-07DEC2610",
+   "markets": 35,
+   "bytes": 79628,
+   "bytes_per_market": 2275,
+   "strike_types": {
+    "greater": 35
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     34
+    ]
+   ],
+   "strike_min": 4.71,
+   "strike_max": 5.05,
+   "open_time": [
+    "2026-12-07T14:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T14:59:00Z"
+   ],
+   "ticker_example": "KX7YRRATEH-07DEC2610-T491",
+   "rules_example": "If the Pyth security yield for the 7-Year U.S. Treasury Note is above 4.91% at Dec 7, 2026 at 10:00am ET, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDSGDAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDSGDAH-26DEC071000",
+   "markets": 20,
+   "bytes": 57312,
+   "bytes_per_market": 2866,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.0002,
+     19
+    ]
+   ],
+   "strike_min": 1.2912,
+   "strike_max": 1.295,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDSGDAH-26DEC071000-1.2912",
+   "rules_example": "If the USD/SGD spot rate at 5:00 AM ET on December 7, 2026 is strictly above 1.2912, the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDINRAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXEURUSDH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDTHBAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDTHBAH-26DEC071000",
+   "markets": 20,
+   "bytes": 57210,
+   "bytes_per_market": 2860,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.02,
+     19
+    ]
+   ],
+   "strike_min": 33.64,
+   "strike_max": 34.02,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDTHBAH-26DEC071000-33.6400",
+   "rules_example": "If the USD/THB spot rate at 5:00 AM ET on December 7, 2026 is strictly above 33.6400, the market resolves to Yes."
+  },
+  {
+   "series": "KXNASDAQ100U",
+   "events_settled_1205": 7,
+   "sample_event": "KXNASDAQ100U-26DEC07H1300",
+   "markets": 400,
+   "bytes": 759827,
+   "bytes_per_market": 1900,
+   "strike_types": {
+    "greater_or_equal": 400
+   },
+   "strike_gap_top": [
+    [
+     10.0,
+     399
+    ]
+   ],
+   "strike_min": 25600.0,
+   "strike_max": 29590.0,
+   "open_time": [
+    "2026-12-04T21:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T18:00:00Z"
+   ],
+   "ticker_example": "KXNASDAQ100U-26DEC07H1300-T26909.99",
+   "rules_example": "If the Nasdaq 100 index value on Dec 7, 2026 at 1pm EST is above 26909.99, then the market resolves to Yes."
+  },
+  {
+   "series": "KXUSDMYRAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDMYRAH-26DEC071000",
+   "markets": 20,
+   "bytes": 57114,
+   "bytes_per_market": 2856,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.001,
+     19
+    ]
+   ],
+   "strike_min": 4.153,
+   "strike_max": 4.172,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDMYRAH-26DEC071000-4.1610",
+   "rules_example": "If the USD/MYR spot rate at 5:00 AM ET on December 7, 2026 is strictly above 4.1610, the market resolves to Yes."
+  },
+  {
+   "series": "KXINXU",
+   "events_settled_1205": 7,
+   "sample_event": "KXINXU-26DEC07H1300",
+   "markets": 90,
+   "bytes": 168458,
+   "bytes_per_market": 1872,
+   "strike_types": {
+    "greater_or_equal": 90
+   },
+   "strike_gap_top": [
+    [
+     5.0,
+     89
+    ]
+   ],
+   "strike_min": 7100.0,
+   "strike_max": 7545.0,
+   "open_time": [
+    "2026-12-04T21:00:00Z",
+    "2026-12-04T21:13:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T18:00:00Z"
+   ],
+   "ticker_example": "KXINXU-26DEC07H1300-T7129.9999",
+   "rules_example": "If the S&P 500 index value on Dec 7, 2026 at 1pm EST is above 7129.9999, then the market resolves to Yes."
+  },
+  {
+   "series": "KXKR200",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXGBPUSDAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDNOKAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDCNHAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDCNHAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59894,
+   "bytes_per_market": 2995,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.001,
+     19
+    ]
+   ],
+   "strike_min": 6.656,
+   "strike_max": 6.675,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDCNHAH-26DEC071000-6.6560",
+   "rules_example": "If the offshore USD/CNH spot rate at 5:00 AM ET on December 7, 2026 is strictly above 6.6560, the market resolves to Yes."
+  },
+  {
+   "series": "KX5YRRATEH",
+   "events_settled_1205": 13,
+   "sample_event": "KX5YRRATEH-07DEC2610",
+   "markets": 35,
+   "bytes": 79563,
+   "bytes_per_market": 2273,
+   "strike_types": {
+    "greater": 35
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     34
+    ]
+   ],
+   "strike_min": 4.64,
+   "strike_max": 4.98,
+   "open_time": [
+    "2026-12-07T14:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T14:59:00Z"
+   ],
+   "ticker_example": "KX5YRRATEH-07DEC2610-T484",
+   "rules_example": "If the Pyth security yield for the 5-Year U.S. Treasury Note is above 4.84% at Dec 7, 2026 at 10:00am ET, the market resolves to Yes."
+  },
+  {
+   "series": "WTIH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXAUDUSDH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KX10YRRATEH",
+   "events_settled_1205": 13,
+   "sample_event": "KX10YRRATEH-07DEC2610",
+   "markets": 35,
+   "bytes": 79745,
+   "bytes_per_market": 2278,
+   "strike_types": {
+    "greater": 35
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     34
+    ]
+   ],
+   "strike_min": 4.79,
+   "strike_max": 5.13,
+   "open_time": [
+    "2026-12-07T14:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T14:59:00Z"
+   ],
+   "ticker_example": "KX10YRRATEH-07DEC2610-T499",
+   "rules_example": "If the Pyth security yield for the 10-Year U.S. Treasury Note is above 4.99% at Dec 7, 2026 at 10:00am ET, the market resolves to Yes."
+  },
+  {
+   "series": "KXEURUSDAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDCHFAH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "GBPUSDH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDPLNAH",
+   "events_settled_1205": 22,
+   "sample_event": "KXUSDPLNAH-26DEC071100",
+   "markets": 20,
+   "bytes": 57067,
+   "bytes_per_market": 2853,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.002,
+     19
+    ]
+   ],
+   "strike_min": 4.074,
+   "strike_max": 4.112,
+   "open_time": [
+    "2026-12-07T10:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T10:59:00Z"
+   ],
+   "ticker_example": "KXUSDPLNAH-26DEC071100-4.1020",
+   "rules_example": "If the USD/PLN spot rate at 6:00 AM ET on December 7, 2026 is strictly above 4.1020, the market resolves to Yes."
+  },
+  {
+   "series": "AUDUSDH",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXEURUSDHA",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KX30YRRATEH",
+   "events_settled_1205": 13,
+   "sample_event": "KX30YRRATEH-07DEC2610",
+   "markets": 35,
+   "bytes": 79774,
+   "bytes_per_market": 2279,
+   "strike_types": {
+    "greater": 35
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     34
+    ]
+   ],
+   "strike_min": 5.13,
+   "strike_max": 5.47,
+   "open_time": [
+    "2026-12-07T14:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T14:59:00Z"
+   ],
+   "ticker_example": "KX30YRRATEH-07DEC2610-T542",
+   "rules_example": "If the Pyth security yield for the 30-Year U.S. Treasury Bond is above 5.42% at Dec 7, 2026 at 10:00am ET, the market resolves to Yes."
+  },
+  {
+   "series": "KXNKY",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "GBPUSD",
+   "events_settled_1205": 0
+  },
+  {
+   "series": "KXUSDTWDAH",
+   "events_settled_1205": 21,
+   "sample_event": "KXUSDTWDAH-26DEC071000",
+   "markets": 20,
+   "bytes": 59473,
+   "bytes_per_market": 2974,
+   "strike_types": {
+    "greater": 20
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     19
+    ]
+   ],
+   "strike_min": 32.86,
+   "strike_max": 33.05,
+   "open_time": [
+    "2026-12-07T09:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T09:59:00Z"
+   ],
+   "ticker_example": "KXUSDTWDAH-26DEC071000-32.930",
+   "rules_example": "If the USD/TWD spot rate at 5:00 AM ET on December 7, 2026 is strictly above 32.930, the market resolves to Yes."
+  },
+  {
+   "series": "KX2YRRATEH",
+   "events_settled_1205": 13,
+   "sample_event": "KX2YRRATEH-07DEC2610",
+   "markets": 35,
+   "bytes": 79634,
+   "bytes_per_market": 2275,
+   "strike_types": {
+    "greater": 35
+   },
+   "strike_gap_top": [
+    [
+     0.01,
+     34
+    ]
+   ],
+   "strike_min": 4.59,
+   "strike_max": 4.93,
+   "open_time": [
+    "2026-12-07T14:00:00Z"
+   ],
+   "close_time": [
+    "2026-12-07T14:59:00Z"
+   ],
+   "ticker_example": "KX2YRRATEH-07DEC2610-T480",
+   "rules_example": "If the Pyth security yield for the 2-Year U.S. Treasury Note is above 4.80% at Dec 7, 2026 at 10:00am ET, the market resolves to Yes."
+  },
+  {
+   "series": "KX20YRRATEH",
+   "events_settled_1205": 0
+  }
+ ],
+ "binance": {
+  "BTCUSDT": {
+   "monthly_1m_files": 83,
+   "first": "2020-01",
+   "last": "2026-11"
+  },
+  "ETHUSDT": {
+   "monthly_1m_files": 83,
+   "first": "2020-01",
+   "last": "2026-11"
+  },
+  "SOLUSDT": {
+   "monthly_1m_files": 75,
+   "first": "2020-09",
+   "last": "2026-11"
+  },
+  "XRPUSDT": {
+   "monthly_1m_files": 83,
+   "first": "2020-01",
+   "last": "2026-11"
+  },
+  "DOGEUSDT": {
+   "monthly_1m_files": 77,
+   "first": "2020-07",
+   "last": "2026-11"
+  },
+  "BNBUSDT": {
+   "monthly_1m_files": 82,
+   "first": "2020-02",
+   "last": "2026-11"
+  },
+  "HYPEUSDT": {
+   "monthly_1m_files": 19,
+   "first": "2025-05",
+   "last": "2026-11"
+  },
+  "XAUUSDT": {
+   "monthly_1m_files": 12,
+   "first": "2025-12",
+   "last": "2026-11"
+  },
+  "XAGUSDT": {
+   "monthly_1m_files": 11,
+   "first": "2026-01",
+   "last": "2026-11"
+  },
+  "CLUSDT": {
+   "monthly_1m_files": 8,
+   "first": "2026-04",
+   "last": "2026-11"
+  },
+  "BZUSDT": {
+   "monthly_1m_files": 8,
+   "first": "2026-04",
+   "last": "2026-11"
+  },
+  "NATGASUSDT": {
+   "monthly_1m_files": 8,
+   "first": "2026-04",
+   "last": "2026-11"
+  },
+  "COPPERUSDT": {
+   "monthly_1m_files": 9,
+   "first": "2026-03",
+   "last": "2026-11"
+  },
+  "XPTUSDT": {
+   "monthly_1m_files": 11,
+   "first": "2026-01",
+   "last": "2026-11"
+  },
+  "XPDUSDT": {
+   "monthly_1m_files": 11,
+   "first": "2026-01",
+   "last": "2026-11"
+  }
+ }
+}
