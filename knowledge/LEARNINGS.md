@@ -796,6 +796,61 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Binance's TradFi perps** (SPYUSDT, QQQUSDT, IWMUSDT) have archive bars only from the 2026-06 monthly file
       (404 for 2025-12 and 2026-03). An index-perp history screen cannot start before June 2026.
     - The index perps are thin: their entry minute traded a median $57,768, against $3.77M on BTC/ETH.
+- **Dev screen, family Z, 2026-12-07 (strategy 57): price flows around funding settlements on liquid Binance perps
+  (lead directive 6, item 3a, kind (a)). FAIL on luck, stress, money and one_bet, class `costs`. The paying side
+  recovered a little after the settlement, about a taker's round trip, and 26 squeezes took more than the rest made.**
+  - **Run:** director, screen S = 40 (bar t ≥ 2.72; `screens/2026-12-07-funding-settlement/`). Frozen 16:38:04 UTC,
+    verdict 16:53:56 UTC, no `--fix`.
+  - **The rule:** the 50 USDT perps with the most quote volume the month before (re-ranked monthly, stablecoins and
+    metals excluded). At each settlement with a rate of 0.10% or more in size, take the paying side at the taker
+    VWAP of the minute after the settlement minute, capped at a tenth of the settlement minute's taker flow on that
+    side and $1,000; exit at the other side's VWAP of the minute 30 minutes after the settlement; 0.05% a leg; at
+    most 5 positions a settlement time; $1,000 bank at 5×, liquidations simulated, unlevered first. Placebo: the
+    same trade at mid-interval (gate `settlement`). Settlements 2024-01..2026-11.
+  - **Result:** 7,253 book positions on 741 dates: −0.073% a position after costs (t −2.04), +0.051% before; at
+    leverage 1 −2.92% a month on $1,000 (−$29.18 a month), stress −30.24%. The half hour after the settlement beat
+    mid-interval by +0.16 points (t 2.77, 3,956 pairs). The drift into the settlement −0.013% (t −0.31).
+  - **Lessons:**
+    - **A real effect can be exactly a taker's size.** The settlement did move the price toward the paying side
+      (the placebo gate passed), but the move before costs (+0.051% a position) was under half of the about 0.12% a
+      taker pays to cross twice and in fees. A mechanism whose who-pays flow is itself made of takers paying a round
+      trip (here, payers stepping out and back in) is unlikely to leave more than that round trip to a later taker.
+    - **The side that pays a large negative rate is the side that gets squeezed.** 6,670 of 7,253 positions were
+      shorts (shorts paid). 26 positions (0.36%) met a move of 19% or more against them within the half hour and
+      lost −$1,183.93; the other 7,227 made +$162.95 (+0.009% a position after costs, t 0.27). Price the squeeze tail
+      before the mean on any rule that sides with a crowded, paying side.
+    - **Large rates are a 2025-26 phenomenon.** Over all symbols, settlements with a rate of 0.10% or more numbered
+      4,105 in 2024, 20,160 in 2025 and 30,534 in 2026 to November; settlements on 1-hour intervals held 13,330 of
+      the 54,799, and in the book they lost most (−0.119% a position on 3,180). Split every funding screen by year
+      and by interval.
+    - **A positive slice of a cut variable is not a refinement.** Rates of 0.50% or more made +0.32% a position
+      (1,026, t 2.01), but that is a higher threshold on the variable the screen cut on, read after the data, and at
+      about 29 positions a month a stage would need about 46 months.
+  - **Ops (data.binance.vision):**
+    - **Funding files** (`data/futures/um/monthly/fundingRate/<SYM>/<SYM>-fundingRate-<YYYY-MM>.zip`) have the
+      columns `calc_time`, `funding_interval_hours`, `last_funding_rate`, so each settlement carries its own
+      interval. The probe read 936 USDT symbols, 16,822 symbol-month files and 2,442,014 rows; the 2026-11 files were
+      there on 12-07.
+    - **Two steps sat near `--run`'s 20 minutes:** the coverage probe over all 16,822 funding files took 852.5 s and
+      the universe ranking (the `1d` files of 926 listed symbols) 822.3 s, both at 40 requests a second on the S3 host.
+      The later 1-minute bars came mostly from the shared `logs/` cache (42.6 s). Plan each step to stay under the
+      limit, and run long steps in the background with a waiting script (`screens/2026-12-07-notes-screen40-ops/
+      wait.py`: it blocks until a file exists, at most 1,080 s, and prints only names, sizes and counts).
+- **Measurement, family D, 2026-12-07 (lead directive 9; `screens/2026-12-07-llm-price-drift/`, kind
+  `measurement`, outside S; frozen 16:41:21 UTC, before any price path was read). Do E4's and E5's forecasts predict
+  the midpoint's move? Verdict due after about 12-17 06:03 UTC.**
+  - **Design:** a row is a forecast market with a stored probability and a two-sided S1 book; the gap is the
+    forecast minus S1's midpoint, and move_k the last CLOB `prices-history` point (fidelity 10) at or before t0 + k
+    days minus that midpoint, k = 1, 3, 7. The window is the first 100 events by first forecast time. GO needs the
+    7-day slope's t ≥ 2.0 by event and, on gaps of 6¢ or more, a mean move toward the forecast larger than the
+    round-trip spread at 3 or 7 days.
+  - **Reusable pattern:** a frozen measurement with two runs, `interim` (information only, any time, writes
+    `work/interim-<stamp>.json` and projects when the window completes) and `final` (exits 3 until the window is
+    complete, then reads paths only up to that time). It lets a weekly review read progress without touching the
+    verdict's numbers.
+  - **First interim reading (12-07 16:41):** 62 events, none with 7 days of path. At 1 day, slope 0.23 (t 1.32, 51
+    events); on gaps of 6¢ or more the midpoint moved +1.07¢ toward the forecast against a 3.16¢ spread. 46 of 62
+    forecasts led to no bet (44 with no 6¢ edge inside the 35-92¢ band, 2 missed because the price moved).
 
 ## Method rules that worked (reuse them)
 

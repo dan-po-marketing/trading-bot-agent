@@ -1,0 +1,7149 @@
+{
+ "symbols_listed": 926,
+ "rank_months": {
+  "2024-01": "2023-12",
+  "2024-02": "2024-01",
+  "2024-03": "2024-02",
+  "2024-04": "2024-03",
+  "2024-05": "2024-04",
+  "2024-06": "2024-05",
+  "2024-07": "2024-06",
+  "2024-08": "2024-07",
+  "2024-09": "2024-08",
+  "2024-10": "2024-09",
+  "2024-11": "2024-10",
+  "2024-12": "2024-11",
+  "2025-01": "2024-12",
+  "2025-02": "2025-01",
+  "2025-03": "2025-02",
+  "2025-04": "2025-03",
+  "2025-05": "2025-04",
+  "2025-06": "2025-05",
+  "2025-07": "2025-06",
+  "2025-08": "2025-07",
+  "2025-09": "2025-08",
+  "2025-10": "2025-09",
+  "2025-11": "2025-10",
+  "2025-12": "2025-11",
+  "2026-01": "2025-12",
+  "2026-02": "2026-01",
+  "2026-03": "2026-02",
+  "2026-04": "2026-03",
+  "2026-05": "2026-04",
+  "2026-06": "2026-05",
+  "2026-07": "2026-06",
+  "2026-08": "2026-07",
+  "2026-09": "2026-08",
+  "2026-10": "2026-09",
+  "2026-11": "2026-10"
+ },
+ "symbols_with_bar": {
+  "2023-12": 248,
+  "2024-01": 256,
+  "2024-02": 265,
+  "2024-03": 273,
+  "2024-04": 280,
+  "2024-05": 283,
+  "2024-06": 280,
+  "2024-07": 281,
+  "2024-08": 294,
+  "2024-09": 313,
+  "2024-10": 320,
+  "2024-11": 341,
+  "2024-12": 367,
+  "2025-01": 388,
+  "2025-02": 397,
+  "2025-03": 418,
+  "2025-04": 439,
+  "2025-05": 462,
+  "2025-06": 480,
+  "2025-07": 500,
+  "2025-08": 519,
+  "2025-09": 551,
+  "2025-10": 580,
+  "2025-11": 593,
+  "2025-12": 606,
+  "2026-01": 623,
+  "2026-02": 635,
+  "2026-03": 649,
+  "2026-04": 665,
+  "2026-05": 697,
+  "2026-06": 754,
+  "2026-07": 794,
+  "2026-08": 826,
+  "2026-09": 862,
+  "2026-10": 885
+ },
+ "universe": {
+  "2024-01": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 391762798521
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 202041738948
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 93176240845
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 48802959985
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 32751702215
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 21361624703
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 20234138271
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 19634710044
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 19359534903
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 19283311054
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 17187433317
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 16980152207
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 16513685848
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 16165385498
+   },
+   {
+    "symbol": "BIGTIMEUSDT",
+    "quote_volume_prev_month": 14911250768
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 14858188538
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 14114797305
+   },
+   {
+    "symbol": "1000LUNCUSDT",
+    "quote_volume_prev_month": 12690247611
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 12642602672
+   },
+   {
+    "symbol": "BAKEUSDT",
+    "quote_volume_prev_month": 12152241117
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 11474033153
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 11152035323
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 10949493207
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 10393161063
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 10145612061
+   },
+   {
+    "symbol": "JTOUSDT",
+    "quote_volume_prev_month": 9667039907
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 9044393520
+   },
+   {
+    "symbol": "MEMEUSDT",
+    "quote_volume_prev_month": 8758606925
+   },
+   {
+    "symbol": "ICPUSDT",
+    "quote_volume_prev_month": 8586261758
+   },
+   {
+    "symbol": "ATOMUSDT",
+    "quote_volume_prev_month": 8396548873
+   },
+   {
+    "symbol": "STXUSDT",
+    "quote_volume_prev_month": 7981008349
+   },
+   {
+    "symbol": "DYDXUSDT",
+    "quote_volume_prev_month": 7897722568
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 7687930147
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 7666007944
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 7117548514
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6803635578
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 6729742071
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 6603244517
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 6567503108
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 6515554685
+   },
+   {
+    "symbol": "BLURUSDT",
+    "quote_volume_prev_month": 5854737935
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 4716243184
+   },
+   {
+    "symbol": "STORJUSDT",
+    "quote_volume_prev_month": 4666655212
+   },
+   {
+    "symbol": "USTCUSDT",
+    "quote_volume_prev_month": 4519622101
+   },
+   {
+    "symbol": "MINAUSDT",
+    "quote_volume_prev_month": 4499331577
+   },
+   {
+    "symbol": "GMTUSDT",
+    "quote_volume_prev_month": 4488490669
+   },
+   {
+    "symbol": "ACEUSDT",
+    "quote_volume_prev_month": 4383636788
+   },
+   {
+    "symbol": "APEUSDT",
+    "quote_volume_prev_month": 4316661592
+   },
+   {
+    "symbol": "SANDUSDT",
+    "quote_volume_prev_month": 4310469371
+   },
+   {
+    "symbol": "IMXUSDT",
+    "quote_volume_prev_month": 4290839543
+   }
+  ],
+  "2024-02": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 431450209979
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 209559031450
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 87008937399
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 27343190937
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 22324060993
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 19201445403
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 18019608464
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 16572600631
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 16111939777
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 15086828905
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 14803208281
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 13093319482
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 13051631230
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 12652683976
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 12629848102
+   },
+   {
+    "symbol": "UMAUSDT",
+    "quote_volume_prev_month": 12358963281
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 12194375548
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 11124328265
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 10933222252
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 10677901344
+   },
+   {
+    "symbol": "XAIUSDT",
+    "quote_volume_prev_month": 10155434117
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 9289349549
+   },
+   {
+    "symbol": "MANTAUSDT",
+    "quote_volume_prev_month": 9158632456
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 9114708674
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 8846455621
+   },
+   {
+    "symbol": "GMTUSDT",
+    "quote_volume_prev_month": 7619525974
+   },
+   {
+    "symbol": "BLURUSDT",
+    "quote_volume_prev_month": 7344625779
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 6843324688
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 6799182023
+   },
+   {
+    "symbol": "ICPUSDT",
+    "quote_volume_prev_month": 6640124721
+   },
+   {
+    "symbol": "POWRUSDT",
+    "quote_volume_prev_month": 6563574333
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 6540705062
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 6422118484
+   },
+   {
+    "symbol": "STXUSDT",
+    "quote_volume_prev_month": 6397288777
+   },
+   {
+    "symbol": "API3USDT",
+    "quote_volume_prev_month": 6347206184
+   },
+   {
+    "symbol": "MASKUSDT",
+    "quote_volume_prev_month": 6120059910
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 6071641651
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 6054247086
+   },
+   {
+    "symbol": "JTOUSDT",
+    "quote_volume_prev_month": 5785433527
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5582680926
+   },
+   {
+    "symbol": "LDOUSDT",
+    "quote_volume_prev_month": 5409822868
+   },
+   {
+    "symbol": "DYDXUSDT",
+    "quote_volume_prev_month": 5227654694
+   },
+   {
+    "symbol": "CFXUSDT",
+    "quote_volume_prev_month": 4889015293
+   },
+   {
+    "symbol": "ATOMUSDT",
+    "quote_volume_prev_month": 4295365041
+   },
+   {
+    "symbol": "ALTUSDT",
+    "quote_volume_prev_month": 3957311456
+   },
+   {
+    "symbol": "EOSUSDT",
+    "quote_volume_prev_month": 3761711661
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 3719238420
+   },
+   {
+    "symbol": "PERPUSDT",
+    "quote_volume_prev_month": 3629064559
+   },
+   {
+    "symbol": "APEUSDT",
+    "quote_volume_prev_month": 3607165874
+   },
+   {
+    "symbol": "BAKEUSDT",
+    "quote_volume_prev_month": 3574110125
+   }
+  ],
+  "2024-03": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 460195490321
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 226759467406
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 72726221953
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 24249866559
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 16993178936
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 16477908534
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 15809809721
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 15081992165
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 13881297824
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 12269728842
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 12141172115
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 11579697998
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 11371792068
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 10853322495
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 10084518348
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 9547488381
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 8656276990
+   },
+   {
+    "symbol": "CKBUSDT",
+    "quote_volume_prev_month": 8510169623
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 8353593455
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 8309458219
+   },
+   {
+    "symbol": "MANTAUSDT",
+    "quote_volume_prev_month": 7927244893
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 7769718664
+   },
+   {
+    "symbol": "JASMYUSDT",
+    "quote_volume_prev_month": 7710086821
+   },
+   {
+    "symbol": "LPTUSDT",
+    "quote_volume_prev_month": 7625766795
+   },
+   {
+    "symbol": "COTIUSDT",
+    "quote_volume_prev_month": 7045729777
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 6822146863
+   },
+   {
+    "symbol": "ALTUSDT",
+    "quote_volume_prev_month": 6681777310
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 6594861337
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6320023983
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 6282495772
+   },
+   {
+    "symbol": "STXUSDT",
+    "quote_volume_prev_month": 6229577877
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 5983035191
+   },
+   {
+    "symbol": "API3USDT",
+    "quote_volume_prev_month": 5965712055
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 5929532476
+   },
+   {
+    "symbol": "XAIUSDT",
+    "quote_volume_prev_month": 5915918645
+   },
+   {
+    "symbol": "DYMUSDT",
+    "quote_volume_prev_month": 5795231089
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 5774315157
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 5586293305
+   },
+   {
+    "symbol": "JUPUSDT",
+    "quote_volume_prev_month": 5513154473
+   },
+   {
+    "symbol": "PYTHUSDT",
+    "quote_volume_prev_month": 5377064367
+   },
+   {
+    "symbol": "AIUSDT",
+    "quote_volume_prev_month": 5326826388
+   },
+   {
+    "symbol": "IDUSDT",
+    "quote_volume_prev_month": 5287012129
+   },
+   {
+    "symbol": "DYDXUSDT",
+    "quote_volume_prev_month": 5254001615
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 5057920702
+   },
+   {
+    "symbol": "BLURUSDT",
+    "quote_volume_prev_month": 4565106970
+   },
+   {
+    "symbol": "AGIXUSDT",
+    "quote_volume_prev_month": 4537604482
+   },
+   {
+    "symbol": "RNDRUSDT",
+    "quote_volume_prev_month": 4516317017
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 4367564317
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 4320624235
+   },
+   {
+    "symbol": "ZETAUSDT",
+    "quote_volume_prev_month": 4299062837
+   }
+  ],
+  "2024-04": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 788206370767
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 354966312616
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 151389677709
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 71967186089
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 64270890694
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 58336881503
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 38103370163
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 37757442886
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 31577029008
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 27383493373
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 26961195571
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 22845073757
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 21266845087
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 20017910059
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 20013146581
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 19635924076
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 19403159339
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 16688349186
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 16142871250
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 15700465634
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 15670093415
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 15160696167
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 15017934493
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 14519847713
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 14518184140
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 13913885757
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 13440761658
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 12865810923
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 12731156087
+   },
+   {
+    "symbol": "JUPUSDT",
+    "quote_volume_prev_month": 12047988989
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 11851221895
+   },
+   {
+    "symbol": "POLYXUSDT",
+    "quote_volume_prev_month": 11838194527
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 11466564573
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 9372027976
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 9257377375
+   },
+   {
+    "symbol": "RNDRUSDT",
+    "quote_volume_prev_month": 9175296135
+   },
+   {
+    "symbol": "PIXELUSDT",
+    "quote_volume_prev_month": 8987790691
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 8238107433
+   },
+   {
+    "symbol": "IDUSDT",
+    "quote_volume_prev_month": 8143188945
+   },
+   {
+    "symbol": "ZRXUSDT",
+    "quote_volume_prev_month": 8064966799
+   },
+   {
+    "symbol": "MEMEUSDT",
+    "quote_volume_prev_month": 7675646514
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 7660717746
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 7649878927
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 7565414527
+   },
+   {
+    "symbol": "GMTUSDT",
+    "quote_volume_prev_month": 7559573115
+   },
+   {
+    "symbol": "AGIXUSDT",
+    "quote_volume_prev_month": 7486935709
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 7429728142
+   },
+   {
+    "symbol": "FRONTUSDT",
+    "quote_volume_prev_month": 7348613339
+   },
+   {
+    "symbol": "CFXUSDT",
+    "quote_volume_prev_month": 6957740511
+   },
+   {
+    "symbol": "ATOMUSDT",
+    "quote_volume_prev_month": 6613172854
+   }
+  ],
+  "2024-05": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 602372049628
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 271036245768
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 102841375137
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 44108083051
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 32595128008
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 26458588962
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 25693900131
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 21425244442
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 21016283983
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 18940569104
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 18299922344
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 15646231292
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 13633116388
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 13362585125
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 12136672089
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 11730759053
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 11159576059
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 10776701472
+   },
+   {
+    "symbol": "NEOUSDT",
+    "quote_volume_prev_month": 10612468290
+   },
+   {
+    "symbol": "ONGUSDT",
+    "quote_volume_prev_month": 9937697571
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 9531043102
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 9417994222
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 9359275775
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 9056433148
+   },
+   {
+    "symbol": "JTOUSDT",
+    "quote_volume_prev_month": 8671049669
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 8592619986
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 8516106507
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 7816158452
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 7636817714
+   },
+   {
+    "symbol": "WUSDT",
+    "quote_volume_prev_month": 7545283441
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 7422939440
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 7407138750
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 7285060673
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 7155408805
+   },
+   {
+    "symbol": "CKBUSDT",
+    "quote_volume_prev_month": 7053292573
+   },
+   {
+    "symbol": "PENDLEUSDT",
+    "quote_volume_prev_month": 7007699663
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 6823695718
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 6753209784
+   },
+   {
+    "symbol": "AEVOUSDT",
+    "quote_volume_prev_month": 6699239930
+   },
+   {
+    "symbol": "ONTUSDT",
+    "quote_volume_prev_month": 6558710422
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 6534695320
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 6396078987
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 6335528789
+   },
+   {
+    "symbol": "SAGAUSDT",
+    "quote_volume_prev_month": 6247785522
+   },
+   {
+    "symbol": "BELUSDT",
+    "quote_volume_prev_month": 5784135341
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 5547984905
+   },
+   {
+    "symbol": "JUPUSDT",
+    "quote_volume_prev_month": 5527778727
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 4928305305
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 4891180954
+   },
+   {
+    "symbol": "YGGUSDT",
+    "quote_volume_prev_month": 4879207730
+   }
+  ],
+  "2024-06": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 462523662801
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 271066465945
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 76918778324
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 52510258681
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 30475354275
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 24129785051
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 23832044584
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 19122757603
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 13476895650
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 13466298534
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 13390823084
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 12623809246
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 12163311406
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 12071525943
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 11882442199
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 11863596927
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 10447218754
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 10194740940
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 8842186658
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 8565711225
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 8535420077
+   },
+   {
+    "symbol": "FRONTUSDT",
+    "quote_volume_prev_month": 8487261274
+   },
+   {
+    "symbol": "BBUSDT",
+    "quote_volume_prev_month": 7809544139
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 7309791587
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 7258873496
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 7117547182
+   },
+   {
+    "symbol": "RNDRUSDT",
+    "quote_volume_prev_month": 7065206666
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 6833193901
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 6715443737
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6190300220
+   },
+   {
+    "symbol": "JTOUSDT",
+    "quote_volume_prev_month": 6116244166
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 6010950047
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5898323586
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5862427233
+   },
+   {
+    "symbol": "UMAUSDT",
+    "quote_volume_prev_month": 5586102088
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 5473390426
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 5343420173
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 5315063302
+   },
+   {
+    "symbol": "WUSDT",
+    "quote_volume_prev_month": 5196550139
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 5173735103
+   },
+   {
+    "symbol": "AEVOUSDT",
+    "quote_volume_prev_month": 5166607411
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 4593882205
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 4588964783
+   },
+   {
+    "symbol": "ARUSDT",
+    "quote_volume_prev_month": 4370749612
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 4146834163
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 4104402893
+   },
+   {
+    "symbol": "LDOUSDT",
+    "quote_volume_prev_month": 4019223566
+   },
+   {
+    "symbol": "REZUSDT",
+    "quote_volume_prev_month": 3955261067
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3923545098
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 3691351600
+   }
+  ],
+  "2024-07": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 366431984983
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 206048301951
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 53725619567
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 40956281461
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 31418939698
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 18617049262
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 16690914818
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 16477642328
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 15802318144
+   },
+   {
+    "symbol": "IOUSDT",
+    "quote_volume_prev_month": 13685144213
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 13422822608
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 9471203283
+   },
+   {
+    "symbol": "HIGHUSDT",
+    "quote_volume_prev_month": 8722919631
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 7747750079
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 7570100435
+   },
+   {
+    "symbol": "JASMYUSDT",
+    "quote_volume_prev_month": 7367010423
+   },
+   {
+    "symbol": "BBUSDT",
+    "quote_volume_prev_month": 7156423193
+   },
+   {
+    "symbol": "1000RATSUSDT",
+    "quote_volume_prev_month": 6878252340
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 6866542573
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 6796720561
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 6307295086
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 5766273825
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 5753996251
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 5646779053
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 5580244398
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5521115390
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 5450363091
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 5263935333
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 5192565993
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 5185803842
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 5072219568
+   },
+   {
+    "symbol": "LDOUSDT",
+    "quote_volume_prev_month": 5015587026
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 4931774391
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 4907055684
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 4823550496
+   },
+   {
+    "symbol": "LISTAUSDT",
+    "quote_volume_prev_month": 4794447147
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 4742673053
+   },
+   {
+    "symbol": "BAKEUSDT",
+    "quote_volume_prev_month": 4707682191
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 4376381145
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 4344596469
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 4250891421
+   },
+   {
+    "symbol": "WUSDT",
+    "quote_volume_prev_month": 4204393519
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 4141499626
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 3757874619
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3740808149
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 3731074463
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 3728281522
+   },
+   {
+    "symbol": "STXUSDT",
+    "quote_volume_prev_month": 3667327563
+   },
+   {
+    "symbol": "TURBOUSDT",
+    "quote_volume_prev_month": 3555209109
+   },
+   {
+    "symbol": "ZKUSDT",
+    "quote_volume_prev_month": 3478770148
+   }
+  ],
+  "2024-08": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 519332189286
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 241412732112
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 79261066530
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 33045213975
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 23747740756
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 21698715774
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 18943832298
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 15904678426
+   },
+   {
+    "symbol": "ZROUSDT",
+    "quote_volume_prev_month": 15632808009
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 14437193699
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 13699064689
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 11175497366
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 10951278002
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 10646531122
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 8324716043
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 8013193924
+   },
+   {
+    "symbol": "MEWUSDT",
+    "quote_volume_prev_month": 7245792057
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 7041993954
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 6935820367
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 6353805324
+   },
+   {
+    "symbol": "IOUSDT",
+    "quote_volume_prev_month": 6050006782
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 5801958976
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5710105580
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 5606516023
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5553489971
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 5517532226
+   },
+   {
+    "symbol": "1000RATSUSDT",
+    "quote_volume_prev_month": 5475455843
+   },
+   {
+    "symbol": "TURBOUSDT",
+    "quote_volume_prev_month": 5324871267
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 5297469176
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 5250375883
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 5107380406
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4804859337
+   },
+   {
+    "symbol": "BNXUSDT",
+    "quote_volume_prev_month": 4640705112
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 4329134262
+   },
+   {
+    "symbol": "STMXUSDT",
+    "quote_volume_prev_month": 4218567766
+   },
+   {
+    "symbol": "BONDUSDT",
+    "quote_volume_prev_month": 4103710569
+   },
+   {
+    "symbol": "ZKUSDT",
+    "quote_volume_prev_month": 4062218016
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 3991493848
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 3884906660
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 3715803352
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 3693108635
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 3666987960
+   },
+   {
+    "symbol": "LISTAUSDT",
+    "quote_volume_prev_month": 3566881057
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 3447045917
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 3419215919
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 3384228447
+   },
+   {
+    "symbol": "ZENUSDT",
+    "quote_volume_prev_month": 3373041514
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 3200660059
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 3123618866
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 3073436163
+   }
+  ],
+  "2024-09": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 556536827985
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 250999602961
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 102598537277
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 29778759933
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 21412563412
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 20935647615
+   },
+   {
+    "symbol": "RAREUSDT",
+    "quote_volume_prev_month": 15239598295
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 13098307798
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 13029393367
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 12029710196
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 10900538686
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 10754307930
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 10138950916
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 9058691930
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 8013253291
+   },
+   {
+    "symbol": "DOGSUSDT",
+    "quote_volume_prev_month": 6904585418
+   },
+   {
+    "symbol": "SUNUSDT",
+    "quote_volume_prev_month": 6839195246
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 6751119945
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 6227001127
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 6224884349
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 6051043315
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 5907814375
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 5348530695
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 5333959564
+   },
+   {
+    "symbol": "MEWUSDT",
+    "quote_volume_prev_month": 5170000149
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 5039116300
+   },
+   {
+    "symbol": "MATICUSDT",
+    "quote_volume_prev_month": 4862989516
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 4834487310
+   },
+   {
+    "symbol": "SAGAUSDT",
+    "quote_volume_prev_month": 4731597879
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 4723060842
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 4624870477
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 4592471688
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 4539214495
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4470228994
+   },
+   {
+    "symbol": "IOUSDT",
+    "quote_volume_prev_month": 4384276507
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4362530817
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 4206897664
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 4197873896
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 4118395962
+   },
+   {
+    "symbol": "ZROUSDT",
+    "quote_volume_prev_month": 3968159072
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 3910579335
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 3750067783
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 3561794799
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 3481356385
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 3312563032
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3159990108
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 3100695385
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 3076047969
+   },
+   {
+    "symbol": "PENDLEUSDT",
+    "quote_volume_prev_month": 2691294823
+   },
+   {
+    "symbol": "EOSUSDT",
+    "quote_volume_prev_month": 2666273990
+   }
+  ],
+  "2024-10": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 423481029958
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 180459176064
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 68646141780
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 24976932712
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 20184078309
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 18036961640
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 17113322863
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 13115398825
+   },
+   {
+    "symbol": "REEFUSDT",
+    "quote_volume_prev_month": 12994149024
+   },
+   {
+    "symbol": "DOGSUSDT",
+    "quote_volume_prev_month": 12703697892
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 11520704524
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 11342927767
+   },
+   {
+    "symbol": "NEIROETHUSDT",
+    "quote_volume_prev_month": 9137302040
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 8855894533
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 8609657474
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 8518530697
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 7067255164
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 6920831917
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 6905977055
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 6600285869
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 6590415231
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 5953946854
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 5891671213
+   },
+   {
+    "symbol": "CKBUSDT",
+    "quote_volume_prev_month": 5798714414
+   },
+   {
+    "symbol": "SAGAUSDT",
+    "quote_volume_prev_month": 5703282232
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 5661085780
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 5436586948
+   },
+   {
+    "symbol": "BIGTIMEUSDT",
+    "quote_volume_prev_month": 5410901517
+   },
+   {
+    "symbol": "UXLINKUSDT",
+    "quote_volume_prev_month": 4829887229
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 4642692231
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4603928743
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 4591413919
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 4497124674
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 4495384535
+   },
+   {
+    "symbol": "CATIUSDT",
+    "quote_volume_prev_month": 4191593178
+   },
+   {
+    "symbol": "1MBABYDOGEUSDT",
+    "quote_volume_prev_month": 4137386873
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 3898668381
+   },
+   {
+    "symbol": "SUNUSDT",
+    "quote_volume_prev_month": 3858191279
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3677279629
+   },
+   {
+    "symbol": "ZROUSDT",
+    "quote_volume_prev_month": 3644001081
+   },
+   {
+    "symbol": "RAREUSDT",
+    "quote_volume_prev_month": 3547245058
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 3536194612
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 3493195511
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 3475602000
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 3310424247
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 3205045367
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3176882188
+   },
+   {
+    "symbol": "TURBOUSDT",
+    "quote_volume_prev_month": 3164803749
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 3138119704
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 3103825467
+   }
+  ],
+  "2024-11": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 471242126515
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 197467343412
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 74658263361
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 42954746148
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 34199824513
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 33282854599
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 28338613245
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 23300884435
+   },
+   {
+    "symbol": "APEUSDT",
+    "quote_volume_prev_month": 16262740464
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 13304365224
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 11672703827
+   },
+   {
+    "symbol": "NEIROETHUSDT",
+    "quote_volume_prev_month": 11077172560
+   },
+   {
+    "symbol": "REEFUSDT",
+    "quote_volume_prev_month": 10586417041
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 10377490955
+   },
+   {
+    "symbol": "TURBOUSDT",
+    "quote_volume_prev_month": 10122754987
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 9723194740
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 9702501961
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 9616532155
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 9275232649
+   },
+   {
+    "symbol": "1MBABYDOGEUSDT",
+    "quote_volume_prev_month": 8582575754
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 8490136578
+   },
+   {
+    "symbol": "EIGENUSDT",
+    "quote_volume_prev_month": 7917847177
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 7798353264
+   },
+   {
+    "symbol": "MEWUSDT",
+    "quote_volume_prev_month": 7774600651
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 7548400276
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 6980253019
+   },
+   {
+    "symbol": "SAGAUSDT",
+    "quote_volume_prev_month": 6970961739
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 6963251169
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 6306361340
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 6219381147
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 6120633202
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 6096795100
+   },
+   {
+    "symbol": "DIAUSDT",
+    "quote_volume_prev_month": 6092935956
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 5426259519
+   },
+   {
+    "symbol": "BIGTIMEUSDT",
+    "quote_volume_prev_month": 5351322253
+   },
+   {
+    "symbol": "DOGSUSDT",
+    "quote_volume_prev_month": 5297920514
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 4902737109
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 4720477906
+   },
+   {
+    "symbol": "CATIUSDT",
+    "quote_volume_prev_month": 4422721374
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4362808994
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 4318035370
+   },
+   {
+    "symbol": "NOTUSDT",
+    "quote_volume_prev_month": 4207586425
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 4059444932
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 4009392461
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3848849559
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 3598424756
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 3517609424
+   },
+   {
+    "symbol": "GOATUSDT",
+    "quote_volume_prev_month": 3421986033
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 3355725484
+   },
+   {
+    "symbol": "HMSTRUSDT",
+    "quote_volume_prev_month": 3224159921
+   }
+  ],
+  "2024-12": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 767304426520
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 380603348440
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 191355993739
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 130049128002
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 96200545723
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 69505487241
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 38224385887
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 36872428849
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 32398302463
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 32193836019
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 30547746897
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 28612525472
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 26134383097
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 22585363599
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 20790307684
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 20674385336
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 16636617890
+   },
+   {
+    "symbol": "ACTUSDT",
+    "quote_volume_prev_month": 16524463277
+   },
+   {
+    "symbol": "GOATUSDT",
+    "quote_volume_prev_month": 14813226506
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 13955026851
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 13619543715
+   },
+   {
+    "symbol": "SANDUSDT",
+    "quote_volume_prev_month": 11652693709
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 11437272032
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 11356183766
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 11187580074
+   },
+   {
+    "symbol": "1000FLOKIUSDT",
+    "quote_volume_prev_month": 11181721409
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 10955970087
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 10795876313
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 10517708497
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 9981226328
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 9927833546
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 9844044611
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 9770872960
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 9769395217
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "quote_volume_prev_month": 9319500882
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 9233778593
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 9144320282
+   },
+   {
+    "symbol": "TROYUSDT",
+    "quote_volume_prev_month": 8712625098
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 8550468969
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 8191713871
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 7990809518
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 7883342375
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 7632330766
+   },
+   {
+    "symbol": "APEUSDT",
+    "quote_volume_prev_month": 7571402226
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 7558247446
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 7376289064
+   },
+   {
+    "symbol": "HMSTRUSDT",
+    "quote_volume_prev_month": 6507073177
+   },
+   {
+    "symbol": "DOGSUSDT",
+    "quote_volume_prev_month": 6381674728
+   },
+   {
+    "symbol": "NEIROETHUSDT",
+    "quote_volume_prev_month": 6331987935
+   },
+   {
+    "symbol": "1000SATSUSDT",
+    "quote_volume_prev_month": 6228670220
+   }
+  ],
+  "2025-01": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 671800072319
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 404078270627
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 170014017980
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 110072581734
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 109211283397
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 66393307593
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 36819660477
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 31804606299
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 29687128035
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 27937862835
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 26267434139
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 24768196849
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 20737597181
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 20596490957
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 20245685070
+   },
+   {
+    "symbol": "UXLINKUSDT",
+    "quote_volume_prev_month": 19738963905
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 18951744055
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 18622555025
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 17511113047
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 17341554783
+   },
+   {
+    "symbol": "1MBABYDOGEUSDT",
+    "quote_volume_prev_month": 16998168913
+   },
+   {
+    "symbol": "MOVEUSDT",
+    "quote_volume_prev_month": 16733413919
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 16643701292
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 16061196921
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 15314045304
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 13879318523
+   },
+   {
+    "symbol": "USUALUSDT",
+    "quote_volume_prev_month": 13799842618
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 13246151187
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 12143131561
+   },
+   {
+    "symbol": "SANDUSDT",
+    "quote_volume_prev_month": 11972436513
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 11712611149
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 11585792130
+   },
+   {
+    "symbol": "ENSUSDT",
+    "quote_volume_prev_month": 11067524242
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 10990764862
+   },
+   {
+    "symbol": "GOATUSDT",
+    "quote_volume_prev_month": 10129208767
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 10034549049
+   },
+   {
+    "symbol": "ACTUSDT",
+    "quote_volume_prev_month": 10025476840
+   },
+   {
+    "symbol": "FTMUSDT",
+    "quote_volume_prev_month": 10019025230
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 9926608645
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 9440402404
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 9383887263
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 9277702034
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 9273399203
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 9044727782
+   },
+   {
+    "symbol": "COWUSDT",
+    "quote_volume_prev_month": 8679700825
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 8678337781
+   },
+   {
+    "symbol": "ZENUSDT",
+    "quote_volume_prev_month": 8461002057
+   },
+   {
+    "symbol": "ALGOUSDT",
+    "quote_volume_prev_month": 8254193876
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 8222839470
+   },
+   {
+    "symbol": "MEUSDT",
+    "quote_volume_prev_month": 8052286808
+   }
+  ],
+  "2025-02": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 630691795268
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 319209222083
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 151501119727
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 113493580520
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 97595896572
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 77341547551
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 35186214989
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 32963943493
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 24455815482
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 20532037250
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 19364353912
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 16910868368
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 16290853961
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 15246631798
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 14902527223
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 13838810667
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 13624248342
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 12851428894
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 12502326977
+   },
+   {
+    "symbol": "JUPUSDT",
+    "quote_volume_prev_month": 11580751387
+   },
+   {
+    "symbol": "AIXBTUSDT",
+    "quote_volume_prev_month": 11389454498
+   },
+   {
+    "symbol": "AI16ZUSDT",
+    "quote_volume_prev_month": 10836191117
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 10589324478
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 10434464277
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 10086608781
+   },
+   {
+    "symbol": "ACTUSDT",
+    "quote_volume_prev_month": 10003623009
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 9887043556
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 9735489764
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 9676972246
+   },
+   {
+    "symbol": "USUALUSDT",
+    "quote_volume_prev_month": 9554935980
+   },
+   {
+    "symbol": "VINEUSDT",
+    "quote_volume_prev_month": 9430541313
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 8180875114
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 7843529046
+   },
+   {
+    "symbol": "MELANIAUSDT",
+    "quote_volume_prev_month": 7768176205
+   },
+   {
+    "symbol": "MOVEUSDT",
+    "quote_volume_prev_month": 7416015575
+   },
+   {
+    "symbol": "SWARMSUSDT",
+    "quote_volume_prev_month": 7330726722
+   },
+   {
+    "symbol": "HIVEUSDT",
+    "quote_volume_prev_month": 7302506244
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 6779922669
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 6329553651
+   },
+   {
+    "symbol": "AGLDUSDT",
+    "quote_volume_prev_month": 6233678106
+   },
+   {
+    "symbol": "GOATUSDT",
+    "quote_volume_prev_month": 6203432682
+   },
+   {
+    "symbol": "SPELLUSDT",
+    "quote_volume_prev_month": 6114223654
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 6069602579
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 5771887749
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 5408012956
+   },
+   {
+    "symbol": "BIOUSDT",
+    "quote_volume_prev_month": 5378873256
+   },
+   {
+    "symbol": "GALAUSDT",
+    "quote_volume_prev_month": 5290408825
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 5171980024
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 5127244152
+   },
+   {
+    "symbol": "CGPTUSDT",
+    "quote_volume_prev_month": 5069458272
+   }
+  ],
+  "2025-03": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 508743813152
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 322956140974
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 110551568015
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 79537016041
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 41275312028
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 40223758859
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 25118861359
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 24638153540
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 22305623716
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 20370672906
+   },
+   {
+    "symbol": "KAITOUSDT",
+    "quote_volume_prev_month": 18420976331
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 16825059509
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 14839310942
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 13053972936
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 12738805741
+   },
+   {
+    "symbol": "TSTUSDT",
+    "quote_volume_prev_month": 12412498941
+   },
+   {
+    "symbol": "BERAUSDT",
+    "quote_volume_prev_month": 12052469060
+   },
+   {
+    "symbol": "IPUSDT",
+    "quote_volume_prev_month": 11938230594
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 11664030424
+   },
+   {
+    "symbol": "BNXUSDT",
+    "quote_volume_prev_month": 11297347672
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 10189619254
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 8993580838
+   },
+   {
+    "symbol": "ARCUSDT",
+    "quote_volume_prev_month": 8730212386
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 7602339127
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 7517894033
+   },
+   {
+    "symbol": "VINEUSDT",
+    "quote_volume_prev_month": 7324468260
+   },
+   {
+    "symbol": "RUNEUSDT",
+    "quote_volume_prev_month": 7149833078
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 6919415491
+   },
+   {
+    "symbol": "LAYERUSDT",
+    "quote_volume_prev_month": 6627643559
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 6458638410
+   },
+   {
+    "symbol": "JUPUSDT",
+    "quote_volume_prev_month": 6340401017
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 6273741921
+   },
+   {
+    "symbol": "VVVUSDT",
+    "quote_volume_prev_month": 5877205374
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 5797965144
+   },
+   {
+    "symbol": "AI16ZUSDT",
+    "quote_volume_prev_month": 5571210042
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 5557998063
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 5187173044
+   },
+   {
+    "symbol": "SWARMSUSDT",
+    "quote_volume_prev_month": 5131129563
+   },
+   {
+    "symbol": "LDOUSDT",
+    "quote_volume_prev_month": 4999533495
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 4929231651
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 4701862552
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 4609653750
+   },
+   {
+    "symbol": "SUSDT",
+    "quote_volume_prev_month": 4560561896
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 4553737696
+   },
+   {
+    "symbol": "ACHUSDT",
+    "quote_volume_prev_month": 4520877077
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4497881238
+   },
+   {
+    "symbol": "CAKEUSDT",
+    "quote_volume_prev_month": 4360936897
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 4316283032
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 4112661476
+   },
+   {
+    "symbol": "ACTUSDT",
+    "quote_volume_prev_month": 4042775674
+   }
+  ],
+  "2025-04": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 608876531774
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 302218452080
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 104239916144
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 74961638790
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 38383233895
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 31583177728
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 23642318554
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 19303431913
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 18527896249
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 18162349551
+   },
+   {
+    "symbol": "AUCTIONUSDT",
+    "quote_volume_prev_month": 14413659141
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 12333169546
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 11145979957
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 10684452174
+   },
+   {
+    "symbol": "KAITOUSDT",
+    "quote_volume_prev_month": 10331379955
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 10185677468
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 9945980299
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 8679365479
+   },
+   {
+    "symbol": "RAREUSDT",
+    "quote_volume_prev_month": 8252753546
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 8014428090
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 7115498498
+   },
+   {
+    "symbol": "LAYERUSDT",
+    "quote_volume_prev_month": 6719065997
+   },
+   {
+    "symbol": "REDUSDT",
+    "quote_volume_prev_month": 6644366157
+   },
+   {
+    "symbol": "MUBARAKUSDT",
+    "quote_volume_prev_month": 6592192078
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 6497139862
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6066081166
+   },
+   {
+    "symbol": "ALCHUSDT",
+    "quote_volume_prev_month": 5750161770
+   },
+   {
+    "symbol": "CAKEUSDT",
+    "quote_volume_prev_month": 5562002911
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 5127930712
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5064679908
+   },
+   {
+    "symbol": "IPUSDT",
+    "quote_volume_prev_month": 4948273630
+   },
+   {
+    "symbol": "ARCUSDT",
+    "quote_volume_prev_month": 4677050290
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 4499099564
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 4301784755
+   },
+   {
+    "symbol": "MOVEUSDT",
+    "quote_volume_prev_month": 4170795863
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3990601455
+   },
+   {
+    "symbol": "ORCAUSDT",
+    "quote_volume_prev_month": 3946436165
+   },
+   {
+    "symbol": "BERAUSDT",
+    "quote_volume_prev_month": 3933404093
+   },
+   {
+    "symbol": "API3USDT",
+    "quote_volume_prev_month": 3887495701
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 3872944218
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 3780119765
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 3729279174
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3725775882
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 3680635790
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 3673505153
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 3659684548
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3655939172
+   },
+   {
+    "symbol": "ZROUSDT",
+    "quote_volume_prev_month": 3564132106
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 3525974839
+   },
+   {
+    "symbol": "REZUSDT",
+    "quote_volume_prev_month": 3448542553
+   }
+  ],
+  "2025-05": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 582172015272
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 333742989110
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 105958407316
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 59508636658
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 30761171289
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 28895026338
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 23362926891
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 22889598950
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 20056662327
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 14511680701
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 12378462973
+   },
+   {
+    "symbol": "ALPACAUSDT",
+    "quote_volume_prev_month": 11940432588
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 9443346120
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 8210036725
+   },
+   {
+    "symbol": "BABYUSDT",
+    "quote_volume_prev_month": 7985363180
+   },
+   {
+    "symbol": "EOSUSDT",
+    "quote_volume_prev_month": 7619798927
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 7578000985
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 7183188520
+   },
+   {
+    "symbol": "VOXELUSDT",
+    "quote_volume_prev_month": 6994838157
+   },
+   {
+    "symbol": "GUNUSDT",
+    "quote_volume_prev_month": 6908580795
+   },
+   {
+    "symbol": "LAYERUSDT",
+    "quote_volume_prev_month": 6495809209
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 6349248323
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 6203899318
+   },
+   {
+    "symbol": "FUNUSDT",
+    "quote_volume_prev_month": 6021582336
+   },
+   {
+    "symbol": "WCTUSDT",
+    "quote_volume_prev_month": 6016414882
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 5666175459
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5102323077
+   },
+   {
+    "symbol": "AERGOUSDT",
+    "quote_volume_prev_month": 4866169502
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 4853062372
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 4749533486
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 4622067157
+   },
+   {
+    "symbol": "MAGICUSDT",
+    "quote_volume_prev_month": 4460891087
+   },
+   {
+    "symbol": "PROMPTUSDT",
+    "quote_volume_prev_month": 4430451342
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4316421718
+   },
+   {
+    "symbol": "ZEREBROUSDT",
+    "quote_volume_prev_month": 4057714297
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3858055475
+   },
+   {
+    "symbol": "ORCAUSDT",
+    "quote_volume_prev_month": 3652828421
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3607103393
+   },
+   {
+    "symbol": "POPCATUSDT",
+    "quote_volume_prev_month": 3604217264
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 3538228264
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 3503973634
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 3493173916
+   },
+   {
+    "symbol": "MUBARAKUSDT",
+    "quote_volume_prev_month": 3327682563
+   },
+   {
+    "symbol": "ACTUSDT",
+    "quote_volume_prev_month": 3218520126
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 3184067642
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 3165043622
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 3149435571
+   },
+   {
+    "symbol": "ALCHUSDT",
+    "quote_volume_prev_month": 3050844963
+   },
+   {
+    "symbol": "GASUSDT",
+    "quote_volume_prev_month": 3014141484
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 2944319071
+   }
+  ],
+  "2025-06": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 587559621911
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 502782060215
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 111515770673
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 48727737181
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 48276346470
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 44173555334
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 37397311011
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 24667101376
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 24211490703
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 15636049943
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 15135918190
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 14821452562
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 13208747924
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 12099345834
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 11699177641
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 10683713170
+   },
+   {
+    "symbol": "KAITOUSDT",
+    "quote_volume_prev_month": 10098928402
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 9904265416
+   },
+   {
+    "symbol": "WCTUSDT",
+    "quote_volume_prev_month": 9897615033
+   },
+   {
+    "symbol": "NXPCUSDT",
+    "quote_volume_prev_month": 9875608817
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 9706571587
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 9331175114
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 8991044238
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 8630129183
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 7209519572
+   },
+   {
+    "symbol": "LAYERUSDT",
+    "quote_volume_prev_month": 6655373449
+   },
+   {
+    "symbol": "LPTUSDT",
+    "quote_volume_prev_month": 6369623724
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 6094321730
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 6059379970
+   },
+   {
+    "symbol": "ETHFIUSDT",
+    "quote_volume_prev_month": 5813576724
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5296984365
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 5190431149
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "quote_volume_prev_month": 5163484712
+   },
+   {
+    "symbol": "INITUSDT",
+    "quote_volume_prev_month": 5114036855
+   },
+   {
+    "symbol": "HAEDALUSDT",
+    "quote_volume_prev_month": 5059472817
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 5035866246
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 4761265099
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 4669074172
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 4582020370
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 4541062787
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 4456109884
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4425368383
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 4420073185
+   },
+   {
+    "symbol": "OMUSDT",
+    "quote_volume_prev_month": 4332503049
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4319419998
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 4227204920
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 4213341464
+   },
+   {
+    "symbol": "MUBARAKUSDT",
+    "quote_volume_prev_month": 3977953056
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 3847051596
+   },
+   {
+    "symbol": "COOKIEUSDT",
+    "quote_volume_prev_month": 3783187663
+   }
+  ],
+  "2025-07": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 472260562054
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 448074810409
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 97538344437
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 36643163871
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 36478634963
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 27801028754
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 19472556454
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 17655625099
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 11009556833
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 10743306725
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 10724289907
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 10511464436
+   },
+   {
+    "symbol": "FUNUSDT",
+    "quote_volume_prev_month": 10311772405
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 9892836888
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 9102233786
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 8884826720
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 8374417650
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 7617527521
+   },
+   {
+    "symbol": "MASKUSDT",
+    "quote_volume_prev_month": 7447139922
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 7156855881
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 7054544728
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 6286981947
+   },
+   {
+    "symbol": "RVNUSDT",
+    "quote_volume_prev_month": 6285236913
+   },
+   {
+    "symbol": "LPTUSDT",
+    "quote_volume_prev_month": 6194198642
+   },
+   {
+    "symbol": "RESOLVUSDT",
+    "quote_volume_prev_month": 5932890604
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 5646695453
+   },
+   {
+    "symbol": "TRBUSDT",
+    "quote_volume_prev_month": 5440548780
+   },
+   {
+    "symbol": "ANIMEUSDT",
+    "quote_volume_prev_month": 5250206932
+   },
+   {
+    "symbol": "SAHARAUSDT",
+    "quote_volume_prev_month": 4867582004
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 4609950436
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 4527893613
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 4509493911
+   },
+   {
+    "symbol": "SPXUSDT",
+    "quote_volume_prev_month": 4451791924
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 4378739621
+   },
+   {
+    "symbol": "BANANAS31USDT",
+    "quote_volume_prev_month": 4285816764
+   },
+   {
+    "symbol": "WCTUSDT",
+    "quote_volume_prev_month": 4212641803
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 4020991965
+   },
+   {
+    "symbol": "SOPHUSDT",
+    "quote_volume_prev_month": 3978659009
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3907476289
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3898043069
+   },
+   {
+    "symbol": "LAUSDT",
+    "quote_volume_prev_month": 3849609297
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 3813209276
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3801933729
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 3749403228
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 3710265422
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 3657427553
+   },
+   {
+    "symbol": "BIDUSDT",
+    "quote_volume_prev_month": 3568350775
+   },
+   {
+    "symbol": "ZKJUSDT",
+    "quote_volume_prev_month": 3559374853
+   },
+   {
+    "symbol": "NXPCUSDT",
+    "quote_volume_prev_month": 3495641149
+   },
+   {
+    "symbol": "HOMEUSDT",
+    "quote_volume_prev_month": 3477933792
+   }
+  ],
+  "2025-08": [
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 616200581888
+   },
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 487332550826
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 128755971087
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 103786731223
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 63273960221
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 40209261729
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 30338279083
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 23764602887
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 22325068494
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 21702254189
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 21004392750
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 18476748813
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 17231583138
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 16824072173
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 15583026729
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 12909173805
+   },
+   {
+    "symbol": "HYPERUSDT",
+    "quote_volume_prev_month": 12771203929
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 12221261879
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 11723941073
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 11697290209
+   },
+   {
+    "symbol": "SPKUSDT",
+    "quote_volume_prev_month": 11681937277
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 11255269824
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 11130795118
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 10901663981
+   },
+   {
+    "symbol": "HUSDT",
+    "quote_volume_prev_month": 9750010848
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 8260419348
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 8125223553
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 8014375832
+   },
+   {
+    "symbol": "CFXUSDT",
+    "quote_volume_prev_month": 7338912197
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 7287745676
+   },
+   {
+    "symbol": "CUSDT",
+    "quote_volume_prev_month": 6959956768
+   },
+   {
+    "symbol": "VINEUSDT",
+    "quote_volume_prev_month": 6660585047
+   },
+   {
+    "symbol": "BANANAS31USDT",
+    "quote_volume_prev_month": 6510349841
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 6458125723
+   },
+   {
+    "symbol": "MUSDT",
+    "quote_volume_prev_month": 6279344681
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 6215246834
+   },
+   {
+    "symbol": "SAHARAUSDT",
+    "quote_volume_prev_month": 6186183254
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 6072796807
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 5879771129
+   },
+   {
+    "symbol": "ERAUSDT",
+    "quote_volume_prev_month": 5773154411
+   },
+   {
+    "symbol": "SEIUSDT",
+    "quote_volume_prev_month": 5744598938
+   },
+   {
+    "symbol": "MOODENGUSDT",
+    "quote_volume_prev_month": 5711391224
+   },
+   {
+    "symbol": "PNUTUSDT",
+    "quote_volume_prev_month": 5590913871
+   },
+   {
+    "symbol": "TIAUSDT",
+    "quote_volume_prev_month": 5479391205
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 5381935035
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 5149497940
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 5130022165
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 5045476707
+   },
+   {
+    "symbol": "FUNUSDT",
+    "quote_volume_prev_month": 4975147729
+   },
+   {
+    "symbol": "NEIROUSDT",
+    "quote_volume_prev_month": 4930929384
+   }
+  ],
+  "2025-09": [
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 832172390216
+   },
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 452787170617
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 180456787345
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 74486830385
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 53779053080
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 31456428548
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 28594633976
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 28227493858
+   },
+   {
+    "symbol": "MYXUSDT",
+    "quote_volume_prev_month": 25694033633
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 25673200222
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 25610123149
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 19853502630
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 16835049769
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 13950843688
+   },
+   {
+    "symbol": "BIOUSDT",
+    "quote_volume_prev_month": 13833821681
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 13099323887
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 11687121338
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 11669975255
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 10943817676
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 9930531369
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 9499491039
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 9123828011
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 8982442326
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 8548322509
+   },
+   {
+    "symbol": "PROVEUSDT",
+    "quote_volume_prev_month": 8366260510
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 8297508243
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 6863455276
+   },
+   {
+    "symbol": "SOONUSDT",
+    "quote_volume_prev_month": 6366910842
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5953471251
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 5775266297
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 5711765967
+   },
+   {
+    "symbol": "NMRUSDT",
+    "quote_volume_prev_month": 5684557737
+   },
+   {
+    "symbol": "MAGICUSDT",
+    "quote_volume_prev_month": 5658141637
+   },
+   {
+    "symbol": "LDOUSDT",
+    "quote_volume_prev_month": 5612260962
+   },
+   {
+    "symbol": "SPKUSDT",
+    "quote_volume_prev_month": 5327216736
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 5303642906
+   },
+   {
+    "symbol": "SKLUSDT",
+    "quote_volume_prev_month": 5155572365
+   },
+   {
+    "symbol": "PYTHUSDT",
+    "quote_volume_prev_month": 5153904041
+   },
+   {
+    "symbol": "CRVUSDT",
+    "quote_volume_prev_month": 5127695247
+   },
+   {
+    "symbol": "MEMEUSDT",
+    "quote_volume_prev_month": 4915579548
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 4820351814
+   },
+   {
+    "symbol": "HBARUSDT",
+    "quote_volume_prev_month": 4775550151
+   },
+   {
+    "symbol": "API3USDT",
+    "quote_volume_prev_month": 4775304389
+   },
+   {
+    "symbol": "ZORAUSDT",
+    "quote_volume_prev_month": 4751754534
+   },
+   {
+    "symbol": "ETCUSDT",
+    "quote_volume_prev_month": 4564768845
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 4540317062
+   },
+   {
+    "symbol": "XNYUSDT",
+    "quote_volume_prev_month": 4479417856
+   },
+   {
+    "symbol": "TREEUSDT",
+    "quote_volume_prev_month": 4417623700
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4381258880
+   },
+   {
+    "symbol": "1000SHIBUSDT",
+    "quote_volume_prev_month": 4329363758
+   }
+  ],
+  "2025-10": [
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 495561415820
+   },
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 363884873852
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 164638813930
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 59241331023
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 44636917065
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 36191765113
+   },
+   {
+    "symbol": "MYXUSDT",
+    "quote_volume_prev_month": 30348231280
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 26650896909
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 26162119514
+   },
+   {
+    "symbol": "XPLUSDT",
+    "quote_volume_prev_month": 24863412530
+   },
+   {
+    "symbol": "AVNTUSDT",
+    "quote_volume_prev_month": 24341023463
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 21412534846
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 20903174982
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 19752749559
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 18166960466
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 18120959744
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 17337231648
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 14605073152
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 14335019574
+   },
+   {
+    "symbol": "SOMIUSDT",
+    "quote_volume_prev_month": 13511748435
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 13290414505
+   },
+   {
+    "symbol": "0GUSDT",
+    "quote_volume_prev_month": 9946484190
+   },
+   {
+    "symbol": "LINEAUSDT",
+    "quote_volume_prev_month": 9450804871
+   },
+   {
+    "symbol": "HIFIUSDT",
+    "quote_volume_prev_month": 8763387739
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 8472639071
+   },
+   {
+    "symbol": "MUSDT",
+    "quote_volume_prev_month": 7968397960
+   },
+   {
+    "symbol": "STBLUSDT",
+    "quote_volume_prev_month": 7602309466
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 7487902306
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 6822226621
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 6231101864
+   },
+   {
+    "symbol": "HEMIUSDT",
+    "quote_volume_prev_month": 6171956863
+   },
+   {
+    "symbol": "OPENUSDT",
+    "quote_volume_prev_month": 5996319093
+   },
+   {
+    "symbol": "TAUSDT",
+    "quote_volume_prev_month": 5865706108
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 5862173947
+   },
+   {
+    "symbol": "IPUSDT",
+    "quote_volume_prev_month": 5443062669
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5388999887
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 5371199621
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 5282368023
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 5107785593
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 5034415669
+   },
+   {
+    "symbol": "BIOUSDT",
+    "quote_volume_prev_month": 4942087429
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 4802205706
+   },
+   {
+    "symbol": "BAKEUSDT",
+    "quote_volume_prev_month": 4766339915
+   },
+   {
+    "symbol": "BARDUSDT",
+    "quote_volume_prev_month": 4718146374
+   },
+   {
+    "symbol": "NMRUSDT",
+    "quote_volume_prev_month": 4549893852
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 4448712191
+   },
+   {
+    "symbol": "ALPINEUSDT",
+    "quote_volume_prev_month": 4426174544
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4027321361
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 3971038049
+   },
+   {
+    "symbol": "UBUSDT",
+    "quote_volume_prev_month": 3950940954
+   }
+  ],
+  "2025-11": [
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 624169910519
+   },
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 572681271944
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 178035921857
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 75273524850
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 66119377416
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 60342164414
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 33332691235
+   },
+   {
+    "symbol": "COAIUSDT",
+    "quote_volume_prev_month": 31880418491
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 26915906213
+   },
+   {
+    "symbol": "XPLUSDT",
+    "quote_volume_prev_month": 22312138706
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 19691720469
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 17648671755
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 17206493974
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 15499220786
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 15163620115
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 15049840866
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 14937649163
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 14276956821
+   },
+   {
+    "symbol": "AIAUSDT",
+    "quote_volume_prev_month": 14142520731
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 11712141068
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 9494811081
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 9122768373
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 8101714805
+   },
+   {
+    "symbol": "GIGGLEUSDT",
+    "quote_volume_prev_month": 7522346499
+   },
+   {
+    "symbol": "4USDT",
+    "quote_volume_prev_month": 7229176273
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 7135481024
+   },
+   {
+    "symbol": "EVAAUSDT",
+    "quote_volume_prev_month": 7111820398
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 6777929600
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 6708902935
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "quote_volume_prev_month": 6368139338
+   },
+   {
+    "symbol": "AVNTUSDT",
+    "quote_volume_prev_month": 6165177999
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 6048323895
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 6020400424
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 5996591395
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 5867541438
+   },
+   {
+    "symbol": "FFUSDT",
+    "quote_volume_prev_month": 5842822972
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5757146961
+   },
+   {
+    "symbol": "KGENUSDT",
+    "quote_volume_prev_month": 5756846261
+   },
+   {
+    "symbol": "BASUSDT",
+    "quote_volume_prev_month": 5552353111
+   },
+   {
+    "symbol": "APTUSDT",
+    "quote_volume_prev_month": 5304271656
+   },
+   {
+    "symbol": "CAKEUSDT",
+    "quote_volume_prev_month": 5248734275
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 5078616516
+   },
+   {
+    "symbol": "HUSDT",
+    "quote_volume_prev_month": 5056527253
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 4888199306
+   },
+   {
+    "symbol": "XPINUSDT",
+    "quote_volume_prev_month": 4883429978
+   },
+   {
+    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "quote_volume_prev_month": 4721018009
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4699129609
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 4549737808
+   },
+   {
+    "symbol": "2ZUSDT",
+    "quote_volume_prev_month": 4433638249
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 4324869119
+   }
+  ],
+  "2025-12": [
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 477464232710
+   },
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 462251677263
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 116753865908
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 80289841353
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 49887692269
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 30088096283
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 26335999329
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 21636143097
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 13840299356
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 13791315425
+   },
+   {
+    "symbol": "GIGGLEUSDT",
+    "quote_volume_prev_month": 13760858064
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 13299029843
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 11641893116
+   },
+   {
+    "symbol": "MMTUSDT",
+    "quote_volume_prev_month": 11211481328
+   },
+   {
+    "symbol": "AIAUSDT",
+    "quote_volume_prev_month": 11038079862
+   },
+   {
+    "symbol": "DASHUSDT",
+    "quote_volume_prev_month": 10937103289
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 9783019882
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 9750478461
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 9542157986
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 9498333768
+   },
+   {
+    "symbol": "TNSRUSDT",
+    "quote_volume_prev_month": 9444237147
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 8873905594
+   },
+   {
+    "symbol": "ZENUSDT",
+    "quote_volume_prev_month": 8820266841
+   },
+   {
+    "symbol": "ICPUSDT",
+    "quote_volume_prev_month": 8722610208
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 8528648778
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 8006278878
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 7787590739
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 7576702075
+   },
+   {
+    "symbol": "JELLYJELLYUSDT",
+    "quote_volume_prev_month": 7362710559
+   },
+   {
+    "symbol": "STRKUSDT",
+    "quote_volume_prev_month": 6933442477
+   },
+   {
+    "symbol": "XPLUSDT",
+    "quote_volume_prev_month": 6919254371
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 6749285098
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 6640810955
+   },
+   {
+    "symbol": "ZKUSDT",
+    "quote_volume_prev_month": 5918109107
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 5633340764
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5590117207
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 5414755290
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 4831197993
+   },
+   {
+    "symbol": "RESOLVUSDT",
+    "quote_volume_prev_month": 4818971689
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 4812697468
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 4805624306
+   },
+   {
+    "symbol": "0GUSDT",
+    "quote_volume_prev_month": 4801094598
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "quote_volume_prev_month": 4736606925
+   },
+   {
+    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "quote_volume_prev_month": 4428909027
+   },
+   {
+    "symbol": "SOONUSDT",
+    "quote_volume_prev_month": 4405266004
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 4373908047
+   },
+   {
+    "symbol": "KITEUSDT",
+    "quote_volume_prev_month": 4211506113
+   },
+   {
+    "symbol": "MONUSDT",
+    "quote_volume_prev_month": 4197897591
+   },
+   {
+    "symbol": "TRUSTUSDT",
+    "quote_volume_prev_month": 4183498562
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 3832456182
+   }
+  ],
+  "2026-01": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 383962524044
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 368213912010
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 86556540590
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 40473856196
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 28487707268
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 20048907325
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 17113865768
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 16860876994
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 14576053048
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 10876889635
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 9743823106
+   },
+   {
+    "symbol": "LIGHTUSDT",
+    "quote_volume_prev_month": 9165855300
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 8709342766
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 8022448860
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 7644500296
+   },
+   {
+    "symbol": "FOLKSUSDT",
+    "quote_volume_prev_month": 7163942690
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 7014054134
+   },
+   {
+    "symbol": "1000LUNCUSDT",
+    "quote_volume_prev_month": 6900527584
+   },
+   {
+    "symbol": "NIGHTUSDT",
+    "quote_volume_prev_month": 6821672424
+   },
+   {
+    "symbol": "LUNA2USDT",
+    "quote_volume_prev_month": 6743840984
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 6442658244
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 6294492571
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 5256085889
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 5182210732
+   },
+   {
+    "symbol": "RAVEUSDT",
+    "quote_volume_prev_month": 4424283847
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "quote_volume_prev_month": 4189195476
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 3899734192
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3875921824
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 3865480101
+   },
+   {
+    "symbol": "ZBTUSDT",
+    "quote_volume_prev_month": 3740250577
+   },
+   {
+    "symbol": "JELLYJELLYUSDT",
+    "quote_volume_prev_month": 3622057057
+   },
+   {
+    "symbol": "FHEUSDT",
+    "quote_volume_prev_month": 3417717893
+   },
+   {
+    "symbol": "HUSDT",
+    "quote_volume_prev_month": 3393682882
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3373298720
+   },
+   {
+    "symbol": "XPLUSDT",
+    "quote_volume_prev_month": 3287523444
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3234903293
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 3232210314
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "quote_volume_prev_month": 3202229207
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3059234230
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 2952858939
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 2925140694
+   },
+   {
+    "symbol": "MONUSDT",
+    "quote_volume_prev_month": 2904220352
+   },
+   {
+    "symbol": "POWERUSDT",
+    "quote_volume_prev_month": 2821724206
+   },
+   {
+    "symbol": "TRADOORUSDT",
+    "quote_volume_prev_month": 2701333008
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 2666743984
+   },
+   {
+    "symbol": "GIGGLEUSDT",
+    "quote_volume_prev_month": 2628409969
+   },
+   {
+    "symbol": "ATUSDT",
+    "quote_volume_prev_month": 2597706369
+   },
+   {
+    "symbol": "STABLEUSDT",
+    "quote_volume_prev_month": 2512234385
+   },
+   {
+    "symbol": "TRUTHUSDT",
+    "quote_volume_prev_month": 2430361313
+   },
+   {
+    "symbol": "WETUSDT",
+    "quote_volume_prev_month": 2424749784
+   }
+  ],
+  "2026-02": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 375794505850
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 355924619217
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 86884139929
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 36484310198
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "quote_volume_prev_month": 31073471730
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 23593088825
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 21716772414
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 19171398650
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 14648321007
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 12394006947
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 10671107938
+   },
+   {
+    "symbol": "DASHUSDT",
+    "quote_volume_prev_month": 10341123804
+   },
+   {
+    "symbol": "AXSUSDT",
+    "quote_volume_prev_month": 9715304568
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 8354172200
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6917747486
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 6301955555
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 6069991883
+   },
+   {
+    "symbol": "XMRUSDT",
+    "quote_volume_prev_month": 6021703777
+   },
+   {
+    "symbol": "IPUSDT",
+    "quote_volume_prev_month": 5850988471
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 5776321218
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 5574466252
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 5558817234
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 5236360365
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 5102180035
+   },
+   {
+    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "quote_volume_prev_month": 5077832138
+   },
+   {
+    "symbol": "DUSKUSDT",
+    "quote_volume_prev_month": 4787837137
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4673550855
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 4359354819
+   },
+   {
+    "symbol": "ENSOUSDT",
+    "quote_volume_prev_month": 4274843609
+   },
+   {
+    "symbol": "1000BONKUSDT",
+    "quote_volume_prev_month": 3745638763
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 3563159782
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 3467319427
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3417888065
+   },
+   {
+    "symbol": "BREVUSDT",
+    "quote_volume_prev_month": 3321776176
+   },
+   {
+    "symbol": "LIGHTUSDT",
+    "quote_volume_prev_month": 3183755974
+   },
+   {
+    "symbol": "LITUSDT",
+    "quote_volume_prev_month": 3177554003
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3142631878
+   },
+   {
+    "symbol": "CLOUSDT",
+    "quote_volume_prev_month": 3078334252
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3051324920
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 3044919537
+   },
+   {
+    "symbol": "SENTUSDT",
+    "quote_volume_prev_month": 3024925206
+   },
+   {
+    "symbol": "BERAUSDT",
+    "quote_volume_prev_month": 2935976985
+   },
+   {
+    "symbol": "XPLUSDT",
+    "quote_volume_prev_month": 2896216888
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 2801457627
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 2801252440
+   },
+   {
+    "symbol": "FHEUSDT",
+    "quote_volume_prev_month": 2798595842
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 2790239292
+   },
+   {
+    "symbol": "BROCCOLI714USDT",
+    "quote_volume_prev_month": 2751241502
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 2738253064
+   },
+   {
+    "symbol": "VIRTUALUSDT",
+    "quote_volume_prev_month": 2700473759
+   }
+  ],
+  "2026-03": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 444887379468
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 373941094685
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 78920848514
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 40345598851
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 18494048794
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 16439586127
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 14847964883
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 12744784504
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "quote_volume_prev_month": 11799614207
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 11435413531
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 11317486534
+   },
+   {
+    "symbol": "POWERUSDT",
+    "quote_volume_prev_month": 6769979017
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 6723634678
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 6622885184
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 6014277172
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 4908012603
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 4875302218
+   },
+   {
+    "symbol": "SIRENUSDT",
+    "quote_volume_prev_month": 4784036471
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 4539790803
+   },
+   {
+    "symbol": "BERAUSDT",
+    "quote_volume_prev_month": 4284815281
+   },
+   {
+    "symbol": "ENSOUSDT",
+    "quote_volume_prev_month": 4224193927
+   },
+   {
+    "symbol": "WLFIUSDT",
+    "quote_volume_prev_month": 3734928593
+   },
+   {
+    "symbol": "ESPUSDT",
+    "quote_volume_prev_month": 3701509100
+   },
+   {
+    "symbol": "BULLAUSDT",
+    "quote_volume_prev_month": 3593173573
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3488277559
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3436779098
+   },
+   {
+    "symbol": "SPACEUSDT",
+    "quote_volume_prev_month": 3371792230
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 3347921799
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3174682728
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3173816129
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 3171657510
+   },
+   {
+    "symbol": "ARCUSDT",
+    "quote_volume_prev_month": 3153026198
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 3146067297
+   },
+   {
+    "symbol": "AXSUSDT",
+    "quote_volume_prev_month": 2896259145
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 2820250582
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 2634766484
+   },
+   {
+    "symbol": "ZROUSDT",
+    "quote_volume_prev_month": 2618269168
+   },
+   {
+    "symbol": "VVVUSDT",
+    "quote_volume_prev_month": 2377933999
+   },
+   {
+    "symbol": "BIRBUSDT",
+    "quote_volume_prev_month": 2210831433
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 2136288260
+   },
+   {
+    "symbol": "KITEUSDT",
+    "quote_volume_prev_month": 2110422677
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 2066329923
+   },
+   {
+    "symbol": "ZILUSDT",
+    "quote_volume_prev_month": 2062690365
+   },
+   {
+    "symbol": "\u6211\u8e0f\u9a6c\u6765\u4e86USDT",
+    "quote_volume_prev_month": 2046968815
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 2042132889
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 1975441511
+   },
+   {
+    "symbol": "OPUSDT",
+    "quote_volume_prev_month": 1896780473
+   },
+   {
+    "symbol": "AZTECUSDT",
+    "quote_volume_prev_month": 1882493107
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 1846443702
+   },
+   {
+    "symbol": "INITUSDT",
+    "quote_volume_prev_month": 1755850381
+   }
+  ],
+  "2026-04": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 432744422294
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 346427693272
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 67325804029
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 24682476826
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 18597575252
+   },
+   {
+    "symbol": "SIRENUSDT",
+    "quote_volume_prev_month": 14641736976
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "quote_volume_prev_month": 13396520526
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 12781593658
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 12239287110
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 11660793729
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 11428176691
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 10055780635
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 6130450627
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 6038327960
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 5834390120
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 5294224537
+   },
+   {
+    "symbol": "PIXELUSDT",
+    "quote_volume_prev_month": 4551061747
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 4179155735
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3894417759
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3857118137
+   },
+   {
+    "symbol": "LYNUSDT",
+    "quote_volume_prev_month": 3787980112
+   },
+   {
+    "symbol": "POWERUSDT",
+    "quote_volume_prev_month": 3768067070
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 3585501398
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 3556721262
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3529639223
+   },
+   {
+    "symbol": "DEGOUSDT",
+    "quote_volume_prev_month": 2870125915
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 2818979213
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 2627578772
+   },
+   {
+    "symbol": "SIGNUSDT",
+    "quote_volume_prev_month": 2555247903
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 2550127504
+   },
+   {
+    "symbol": "KITEUSDT",
+    "quote_volume_prev_month": 2468041435
+   },
+   {
+    "symbol": "BARDUSDT",
+    "quote_volume_prev_month": 2426734961
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 2354319347
+   },
+   {
+    "symbol": "ROBOUSDT",
+    "quote_volume_prev_month": 2348382593
+   },
+   {
+    "symbol": "ONTUSDT",
+    "quote_volume_prev_month": 2289920158
+   },
+   {
+    "symbol": "SAHARAUSDT",
+    "quote_volume_prev_month": 2282227521
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 2271685771
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 2222444374
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 2181869851
+   },
+   {
+    "symbol": "BANANAS31USDT",
+    "quote_volume_prev_month": 2015510616
+   },
+   {
+    "symbol": "VVVUSDT",
+    "quote_volume_prev_month": 1970862113
+   },
+   {
+    "symbol": "TSLAUSDT",
+    "quote_volume_prev_month": 1958477807
+   },
+   {
+    "symbol": "FETUSDT",
+    "quote_volume_prev_month": 1834609129
+   },
+   {
+    "symbol": "WIFUSDT",
+    "quote_volume_prev_month": 1814772784
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 1793177604
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 1781401050
+   },
+   {
+    "symbol": "TRXUSDT",
+    "quote_volume_prev_month": 1763485438
+   },
+   {
+    "symbol": "UAIUSDT",
+    "quote_volume_prev_month": 1735389032
+   },
+   {
+    "symbol": "OPNUSDT",
+    "quote_volume_prev_month": 1710117580
+   },
+   {
+    "symbol": "ENSOUSDT",
+    "quote_volume_prev_month": 1669214193
+   }
+  ],
+  "2026-05": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 322250315513
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 270940028446
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 51329913162
+   },
+   {
+    "symbol": "RAVEUSDT",
+    "quote_volume_prev_month": 32124810238
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 24077229259
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 17234027636
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 17173552642
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 16228809631
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 9444897482
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 9300341064
+   },
+   {
+    "symbol": "STOUSDT",
+    "quote_volume_prev_month": 8588170332
+   },
+   {
+    "symbol": "SIRENUSDT",
+    "quote_volume_prev_month": 8448786726
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 8263278122
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 7485816809
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 7384372020
+   },
+   {
+    "symbol": "CHIPUSDT",
+    "quote_volume_prev_month": 6808947999
+   },
+   {
+    "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+    "quote_volume_prev_month": 6619698838
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5166213433
+   },
+   {
+    "symbol": "ORDIUSDT",
+    "quote_volume_prev_month": 4988617177
+   },
+   {
+    "symbol": "ARIAUSDT",
+    "quote_volume_prev_month": 4777639522
+   },
+   {
+    "symbol": "ENJUSDT",
+    "quote_volume_prev_month": 4243194194
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 4056901557
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 4034090673
+   },
+   {
+    "symbol": "RIVERUSDT",
+    "quote_volume_prev_month": 3746254944
+   },
+   {
+    "symbol": "BSBUSDT",
+    "quote_volume_prev_month": 3727807926
+   },
+   {
+    "symbol": "BASEDUSDT",
+    "quote_volume_prev_month": 3561410658
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 3282209724
+   },
+   {
+    "symbol": "AIOTUSDT",
+    "quote_volume_prev_month": 3269791193
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 3140628695
+   },
+   {
+    "symbol": "EDGEUSDT",
+    "quote_volume_prev_month": 3126119390
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3082758248
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 2925586301
+   },
+   {
+    "symbol": "ORCAUSDT",
+    "quote_volume_prev_month": 2819213951
+   },
+   {
+    "symbol": "PIEVERSEUSDT",
+    "quote_volume_prev_month": 2806102614
+   },
+   {
+    "symbol": "APEUSDT",
+    "quote_volume_prev_month": 2743523144
+   },
+   {
+    "symbol": "NOMUSDT",
+    "quote_volume_prev_month": 2671838234
+   },
+   {
+    "symbol": "KATUSDT",
+    "quote_volume_prev_month": 2659877564
+   },
+   {
+    "symbol": "DOTUSDT",
+    "quote_volume_prev_month": 2627054728
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 2609020122
+   },
+   {
+    "symbol": "SKYAIUSDT",
+    "quote_volume_prev_month": 2565625537
+   },
+   {
+    "symbol": "HIGHUSDT",
+    "quote_volume_prev_month": 2505856860
+   },
+   {
+    "symbol": "PIPPINUSDT",
+    "quote_volume_prev_month": 2493351760
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 2402218052
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 2358475452
+   },
+   {
+    "symbol": "BIOUSDT",
+    "quote_volume_prev_month": 2343533144
+   },
+   {
+    "symbol": "BULLAUSDT",
+    "quote_volume_prev_month": 2264015003
+   },
+   {
+    "symbol": "TSLAUSDT",
+    "quote_volume_prev_month": 2235656295
+   },
+   {
+    "symbol": "ZBTUSDT",
+    "quote_volume_prev_month": 2173551899
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 2123845932
+   },
+   {
+    "symbol": "FARTCOINUSDT",
+    "quote_volume_prev_month": 2096711671
+   }
+  ],
+  "2026-06": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 300895586096
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 233543520556
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 51500518949
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 36565567146
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 30289317202
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 24854732997
+   },
+   {
+    "symbol": "LABUSDT",
+    "quote_volume_prev_month": 20632067270
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 19436283961
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 17610907663
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 12360525185
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 9811338973
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 9788578313
+   },
+   {
+    "symbol": "TONUSDT",
+    "quote_volume_prev_month": 9638943603
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 9075710224
+   },
+   {
+    "symbol": "BSBUSDT",
+    "quote_volume_prev_month": 8168828774
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 7295006065
+   },
+   {
+    "symbol": "BILLUSDT",
+    "quote_volume_prev_month": 6501985016
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 6401244402
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 5693997759
+   },
+   {
+    "symbol": "SKYAIUSDT",
+    "quote_volume_prev_month": 5571143223
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 5555619378
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 5093017778
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5072765365
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 5051546706
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 4966599614
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4402790514
+   },
+   {
+    "symbol": "UBUSDT",
+    "quote_volume_prev_month": 4190197251
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3737196507
+   },
+   {
+    "symbol": "BUSDT",
+    "quote_volume_prev_month": 3729524754
+   },
+   {
+    "symbol": "EDENUSDT",
+    "quote_volume_prev_month": 3691405369
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 3519034588
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 3375018370
+   },
+   {
+    "symbol": "PLAYUSDT",
+    "quote_volume_prev_month": 3246634760
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 2981355840
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 2975842842
+   },
+   {
+    "symbol": "INJUSDT",
+    "quote_volume_prev_month": 2886382072
+   },
+   {
+    "symbol": "ALLOUSDT",
+    "quote_volume_prev_month": 2813379362
+   },
+   {
+    "symbol": "VVVUSDT",
+    "quote_volume_prev_month": 2699723380
+   },
+   {
+    "symbol": "DOGSUSDT",
+    "quote_volume_prev_month": 2565774129
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 2564605678
+   },
+   {
+    "symbol": "SAGAUSDT",
+    "quote_volume_prev_month": 2448068872
+   },
+   {
+    "symbol": "ASTERUSDT",
+    "quote_volume_prev_month": 2434987319
+   },
+   {
+    "symbol": "DASHUSDT",
+    "quote_volume_prev_month": 2415039810
+   },
+   {
+    "symbol": "FIDAUSDT",
+    "quote_volume_prev_month": 2409687566
+   },
+   {
+    "symbol": "AIGENSYNUSDT",
+    "quote_volume_prev_month": 2265869339
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 2213629253
+   },
+   {
+    "symbol": "PENGUUSDT",
+    "quote_volume_prev_month": 2167713716
+   },
+   {
+    "symbol": "NILUSDT",
+    "quote_volume_prev_month": 2152530767
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 2072093810
+   },
+   {
+    "symbol": "BIOUSDT",
+    "quote_volume_prev_month": 2056903117
+   }
+  ],
+  "2026-07": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 384080889731
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 270937613766
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 56351307574
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 39388171337
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 38443801916
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "quote_volume_prev_month": 36420559897
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 23554254337
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 19018397720
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 18385603160
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "quote_volume_prev_month": 17574727286
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 16347033719
+   },
+   {
+    "symbol": "LABUSDT",
+    "quote_volume_prev_month": 15643337160
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 15270373295
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 13179677267
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 11834975504
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 9285099899
+   },
+   {
+    "symbol": "VELVETUSDT",
+    "quote_volume_prev_month": 9038430518
+   },
+   {
+    "symbol": "MRVLUSDT",
+    "quote_volume_prev_month": 8417456684
+   },
+   {
+    "symbol": "SKHYNIXUSDT",
+    "quote_volume_prev_month": 8150979644
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 7371591101
+   },
+   {
+    "symbol": "HUSDT",
+    "quote_volume_prev_month": 7140487661
+   },
+   {
+    "symbol": "REUSDT",
+    "quote_volume_prev_month": 5992921530
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 5976594132
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5887202765
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 5566469084
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 5143611615
+   },
+   {
+    "symbol": "INTCUSDT",
+    "quote_volume_prev_month": 5119138265
+   },
+   {
+    "symbol": "XLMUSDT",
+    "quote_volume_prev_month": 5118835616
+   },
+   {
+    "symbol": "SYNUSDT",
+    "quote_volume_prev_month": 4891915867
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 4857743481
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 4707149554
+   },
+   {
+    "symbol": "ALLOUSDT",
+    "quote_volume_prev_month": 4672828643
+   },
+   {
+    "symbol": "ESPORTSUSDT",
+    "quote_volume_prev_month": 4137689698
+   },
+   {
+    "symbol": "BTWUSDT",
+    "quote_volume_prev_month": 4040605062
+   },
+   {
+    "symbol": "MSTRUSDT",
+    "quote_volume_prev_month": 3700548876
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 3501030254
+   },
+   {
+    "symbol": "DRAMUSDT",
+    "quote_volume_prev_month": 3424425069
+   },
+   {
+    "symbol": "QQQUSDT",
+    "quote_volume_prev_month": 3380963343
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 3256089734
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 3217129313
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 3173495733
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3056244152
+   },
+   {
+    "symbol": "EWYUSDT",
+    "quote_volume_prev_month": 3055634202
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 3027094573
+   },
+   {
+    "symbol": "SLXUSDT",
+    "quote_volume_prev_month": 2974258357
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 2842537902
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 2817965629
+   },
+   {
+    "symbol": "HOMEUSDT",
+    "quote_volume_prev_month": 2698900655
+   },
+   {
+    "symbol": "SIRENUSDT",
+    "quote_volume_prev_month": 2627943006
+   },
+   {
+    "symbol": "BSBUSDT",
+    "quote_volume_prev_month": 2468198917
+   }
+  ],
+  "2026-08": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 272771097996
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 214632981392
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 74943748700
+   },
+   {
+    "symbol": "SKHYNIXUSDT",
+    "quote_volume_prev_month": 54519840375
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "quote_volume_prev_month": 47707320461
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 39274719704
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 36599384635
+   },
+   {
+    "symbol": "KORUUSDT",
+    "quote_volume_prev_month": 27540877099
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "quote_volume_prev_month": 21511361022
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 20243964810
+   },
+   {
+    "symbol": "SKHYUSDT",
+    "quote_volume_prev_month": 18509233340
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 15841031816
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 15413118058
+   },
+   {
+    "symbol": "BANKUSDT",
+    "quote_volume_prev_month": 15030183300
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 13427489648
+   },
+   {
+    "symbol": "LABUSDT",
+    "quote_volume_prev_month": 12542887815
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 8070200334
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 8054819036
+   },
+   {
+    "symbol": "AKEUSDT",
+    "quote_volume_prev_month": 7827119195
+   },
+   {
+    "symbol": "DRAMUSDT",
+    "quote_volume_prev_month": 7684548713
+   },
+   {
+    "symbol": "DEXEUSDT",
+    "quote_volume_prev_month": 6855691059
+   },
+   {
+    "symbol": "EWYUSDT",
+    "quote_volume_prev_month": 6821952683
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 6650364559
+   },
+   {
+    "symbol": "EVAAUSDT",
+    "quote_volume_prev_month": 4981093095
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 4826119374
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 4703910613
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 4622626679
+   },
+   {
+    "symbol": "SNXXUSDT",
+    "quote_volume_prev_month": 4213146653
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "quote_volume_prev_month": 4177381478
+   },
+   {
+    "symbol": "INTCUSDT",
+    "quote_volume_prev_month": 3984020146
+   },
+   {
+    "symbol": "QQQUSDT",
+    "quote_volume_prev_month": 3968269828
+   },
+   {
+    "symbol": "MSTRUSDT",
+    "quote_volume_prev_month": 3640386632
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3605246699
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 3265258234
+   },
+   {
+    "symbol": "MRVLUSDT",
+    "quote_volume_prev_month": 3211697918
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 3063132283
+   },
+   {
+    "symbol": "ESPORTSUSDT",
+    "quote_volume_prev_month": 2927921525
+   },
+   {
+    "symbol": "TLMUSDT",
+    "quote_volume_prev_month": 2827290449
+   },
+   {
+    "symbol": "VANRYUSDT",
+    "quote_volume_prev_month": 2713329155
+   },
+   {
+    "symbol": "SOXSUSDT",
+    "quote_volume_prev_month": 2583874515
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 2577943251
+   },
+   {
+    "symbol": "NVDAUSDT",
+    "quote_volume_prev_month": 2539539189
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 2370073914
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 2349529211
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 2336275562
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 2307724210
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 2246012286
+   },
+   {
+    "symbol": "RIFUSDT",
+    "quote_volume_prev_month": 2245887919
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 2181464021
+   },
+   {
+    "symbol": "COTIUSDT",
+    "quote_volume_prev_month": 2175557264
+   }
+  ],
+  "2026-09": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 308118807114
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 236750172916
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 86526002828
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 52640717112
+   },
+   {
+    "symbol": "SKHYNIXUSDT",
+    "quote_volume_prev_month": 38587662129
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "quote_volume_prev_month": 32336760836
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 31304600432
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "quote_volume_prev_month": 29149905471
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 26019411035
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 23168343835
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 21592812613
+   },
+   {
+    "symbol": "KORUUSDT",
+    "quote_volume_prev_month": 20206272735
+   },
+   {
+    "symbol": "SKHYUSDT",
+    "quote_volume_prev_month": 16063542940
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 15316934037
+   },
+   {
+    "symbol": "SNXXUSDT",
+    "quote_volume_prev_month": 14624964470
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 11662306976
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 9456742706
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 9143731774
+   },
+   {
+    "symbol": "TUTUSDT",
+    "quote_volume_prev_month": 8400557760
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 7928258030
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 7012114227
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 6546958924
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 6315701755
+   },
+   {
+    "symbol": "DRAMUSDT",
+    "quote_volume_prev_month": 6307498108
+   },
+   {
+    "symbol": "ACEUSDT",
+    "quote_volume_prev_month": 5724617293
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "quote_volume_prev_month": 5387796738
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 5223080002
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5119883993
+   },
+   {
+    "symbol": "SOXSUSDT",
+    "quote_volume_prev_month": 5073602347
+   },
+   {
+    "symbol": "CYSUSDT",
+    "quote_volume_prev_month": 4934435851
+   },
+   {
+    "symbol": "AKEUSDT",
+    "quote_volume_prev_month": 4776439430
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 4530899833
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 4433084855
+   },
+   {
+    "symbol": "BTWUSDT",
+    "quote_volume_prev_month": 4317041986
+   },
+   {
+    "symbol": "BLESSUSDT",
+    "quote_volume_prev_month": 4209451312
+   },
+   {
+    "symbol": "MSTRUSDT",
+    "quote_volume_prev_month": 4048219582
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 4009427052
+   },
+   {
+    "symbol": "NVDAUSDT",
+    "quote_volume_prev_month": 4009058287
+   },
+   {
+    "symbol": "ONGUSDT",
+    "quote_volume_prev_month": 3753924815
+   },
+   {
+    "symbol": "BEATUSDT",
+    "quote_volume_prev_month": 3581085078
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 3369054468
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 3230624198
+   },
+   {
+    "symbol": "BTRUSDT",
+    "quote_volume_prev_month": 3195221828
+   },
+   {
+    "symbol": "EWYUSDT",
+    "quote_volume_prev_month": 3194035606
+   },
+   {
+    "symbol": "QQQUSDT",
+    "quote_volume_prev_month": 3134197442
+   },
+   {
+    "symbol": "MRVLUSDT",
+    "quote_volume_prev_month": 3089434039
+   },
+   {
+    "symbol": "HEIUSDT",
+    "quote_volume_prev_month": 3073920696
+   },
+   {
+    "symbol": "PROMUSDT",
+    "quote_volume_prev_month": 3018152280
+   },
+   {
+    "symbol": "BICOUSDT",
+    "quote_volume_prev_month": 2979297957
+   },
+   {
+    "symbol": "MUUUSDT",
+    "quote_volume_prev_month": 2962860646
+   }
+  ],
+  "2026-10": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 343507350451
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 270277701585
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 72270193396
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 62882822592
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 43066800874
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 38175582115
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 28872035169
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "quote_volume_prev_month": 27903021237
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "quote_volume_prev_month": 25667437671
+   },
+   {
+    "symbol": "SKHYNIXUSDT",
+    "quote_volume_prev_month": 22106264616
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 21267511241
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 17266140428
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 17032481235
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 13581688359
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 13445599074
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 12302051282
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 12145366195
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 11646700185
+   },
+   {
+    "symbol": "KORUUSDT",
+    "quote_volume_prev_month": 10778620207
+   },
+   {
+    "symbol": "LSKUSDT",
+    "quote_volume_prev_month": 10063086541
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 9640344896
+   },
+   {
+    "symbol": "SKHYUSDT",
+    "quote_volume_prev_month": 9370604609
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 9140553527
+   },
+   {
+    "symbol": "QNTUSDT",
+    "quote_volume_prev_month": 8256520066
+   },
+   {
+    "symbol": "SNXXUSDT",
+    "quote_volume_prev_month": 8240313769
+   },
+   {
+    "symbol": "AKEUSDT",
+    "quote_volume_prev_month": 7847664259
+   },
+   {
+    "symbol": "ARBUSDT",
+    "quote_volume_prev_month": 7828973085
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 7125560910
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 6580821144
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 6520926671
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 6471100783
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 6441147869
+   },
+   {
+    "symbol": "MSTRUSDT",
+    "quote_volume_prev_month": 6084625550
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 5989444223
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 5769066482
+   },
+   {
+    "symbol": "USELESSUSDT",
+    "quote_volume_prev_month": 5677097267
+   },
+   {
+    "symbol": "MARSCOINUSDT",
+    "quote_volume_prev_month": 5254607615
+   },
+   {
+    "symbol": "BCHUSDT",
+    "quote_volume_prev_month": 5105094658
+   },
+   {
+    "symbol": "ONDOUSDT",
+    "quote_volume_prev_month": 5088824313
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4714628452
+   },
+   {
+    "symbol": "\u9f99\u867eUSDT",
+    "quote_volume_prev_month": 4408263888
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "quote_volume_prev_month": 4393124491
+   },
+   {
+    "symbol": "NVDAUSDT",
+    "quote_volume_prev_month": 4334552164
+   },
+   {
+    "symbol": "\u725b\u6765USDT",
+    "quote_volume_prev_month": 4312265753
+   },
+   {
+    "symbol": "LTCUSDT",
+    "quote_volume_prev_month": 4205495789
+   },
+   {
+    "symbol": "SOXSUSDT",
+    "quote_volume_prev_month": 4146366627
+   },
+   {
+    "symbol": "BRUSDT",
+    "quote_volume_prev_month": 4108288573
+   },
+   {
+    "symbol": "INTCUSDT",
+    "quote_volume_prev_month": 3886406688
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "quote_volume_prev_month": 3865277015
+   },
+   {
+    "symbol": "DASHUSDT",
+    "quote_volume_prev_month": 3860523766
+   }
+  ],
+  "2026-11": [
+   {
+    "symbol": "BTCUSDT",
+    "quote_volume_prev_month": 334909016258
+   },
+   {
+    "symbol": "ETHUSDT",
+    "quote_volume_prev_month": 236189251060
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "quote_volume_prev_month": 59344072386
+   },
+   {
+    "symbol": "ZECUSDT",
+    "quote_volume_prev_month": 51419755930
+   },
+   {
+    "symbol": "SOLUSDT",
+    "quote_volume_prev_month": 49415661421
+   },
+   {
+    "symbol": "SNDKUSDT",
+    "quote_volume_prev_month": 45014591877
+   },
+   {
+    "symbol": "SKHYNIXUSDT",
+    "quote_volume_prev_month": 29434801097
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "quote_volume_prev_month": 29180268240
+   },
+   {
+    "symbol": "CLUSDT",
+    "quote_volume_prev_month": 26218402645
+   },
+   {
+    "symbol": "NEARUSDT",
+    "quote_volume_prev_month": 22151528686
+   },
+   {
+    "symbol": "KORUUSDT",
+    "quote_volume_prev_month": 21461951308
+   },
+   {
+    "symbol": "XRPUSDT",
+    "quote_volume_prev_month": 21084418963
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "quote_volume_prev_month": 19571892034
+   },
+   {
+    "symbol": "MUUSDT",
+    "quote_volume_prev_month": 14406900804
+   },
+   {
+    "symbol": "BZUSDT",
+    "quote_volume_prev_month": 14058000514
+   },
+   {
+    "symbol": "SKHYUSDT",
+    "quote_volume_prev_month": 11886868019
+   },
+   {
+    "symbol": "BNBUSDT",
+    "quote_volume_prev_month": 10964965367
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "quote_volume_prev_month": 10879107469
+   },
+   {
+    "symbol": "SOXSUSDT",
+    "quote_volume_prev_month": 9607961141
+   },
+   {
+    "symbol": "1000PEPEUSDT",
+    "quote_volume_prev_month": 9559000750
+   },
+   {
+    "symbol": "SNXXUSDT",
+    "quote_volume_prev_month": 9473268086
+   },
+   {
+    "symbol": "WLDUSDT",
+    "quote_volume_prev_month": 8597164233
+   },
+   {
+    "symbol": "ENAUSDT",
+    "quote_volume_prev_month": 8473010604
+   },
+   {
+    "symbol": "SUIUSDT",
+    "quote_volume_prev_month": 8176336310
+   },
+   {
+    "symbol": "QUSDT",
+    "quote_volume_prev_month": 7241118396
+   },
+   {
+    "symbol": "PUMPUSDT",
+    "quote_volume_prev_month": 7156213013
+   },
+   {
+    "symbol": "UNIUSDT",
+    "quote_volume_prev_month": 7017424600
+   },
+   {
+    "symbol": "MSTRUSDT",
+    "quote_volume_prev_month": 6810601287
+   },
+   {
+    "symbol": "INTCUSDT",
+    "quote_volume_prev_month": 6347941642
+   },
+   {
+    "symbol": "STRKUSDT",
+    "quote_volume_prev_month": 6298476810
+   },
+   {
+    "symbol": "CRCLUSDT",
+    "quote_volume_prev_month": 6191573477
+   },
+   {
+    "symbol": "QNTUSDT",
+    "quote_volume_prev_month": 5775190013
+   },
+   {
+    "symbol": "BTWUSDT",
+    "quote_volume_prev_month": 5613130891
+   },
+   {
+    "symbol": "ADAUSDT",
+    "quote_volume_prev_month": 5570117427
+   },
+   {
+    "symbol": "NVDAUSDT",
+    "quote_volume_prev_month": 5306347466
+   },
+   {
+    "symbol": "GOOGLUSDT",
+    "quote_volume_prev_month": 4864235255
+   },
+   {
+    "symbol": "IRYSUSDT",
+    "quote_volume_prev_month": 4671504119
+   },
+   {
+    "symbol": "SANDUSDT",
+    "quote_volume_prev_month": 4571872473
+   },
+   {
+    "symbol": "TSLAUSDT",
+    "quote_volume_prev_month": 4292496373
+   },
+   {
+    "symbol": "AVAXUSDT",
+    "quote_volume_prev_month": 4279799862
+   },
+   {
+    "symbol": "SAMSUNGUSDT",
+    "quote_volume_prev_month": 4263562397
+   },
+   {
+    "symbol": "FILUSDT",
+    "quote_volume_prev_month": 4185212403
+   },
+   {
+    "symbol": "QQQUSDT",
+    "quote_volume_prev_month": 4075718727
+   },
+   {
+    "symbol": "LINKUSDT",
+    "quote_volume_prev_month": 3951340457
+   },
+   {
+    "symbol": "TAOUSDT",
+    "quote_volume_prev_month": 3858576899
+   },
+   {
+    "symbol": "RLCUSDT",
+    "quote_volume_prev_month": 3835352477
+   },
+   {
+    "symbol": "AAVEUSDT",
+    "quote_volume_prev_month": 3648160828
+   },
+   {
+    "symbol": "\u9f99\u867eUSDT",
+    "quote_volume_prev_month": 3398664517
+   },
+   {
+    "symbol": "JCTUSDT",
+    "quote_volume_prev_month": 3394129773
+   },
+   {
+    "symbol": "DRAMUSDT",
+    "quote_volume_prev_month": 3381876215
+   }
+  ]
+ }
+}

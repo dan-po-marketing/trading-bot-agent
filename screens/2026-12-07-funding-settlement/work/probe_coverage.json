@@ -1,0 +1,39 @@
+{
+ "fund_symbols": 936,
+ "files": 16822,
+ "late": 0,
+ "headers": [
+  [
+   "calc_time",
+   "funding_interval_hours",
+   "last_funding_rate"
+  ]
+ ],
+ "rows": 2442014,
+ "rows_by_interval_2024on": {
+  "4": 1723850,
+  "1": 85225,
+  "8": 601795,
+  "2": 3210
+ },
+ "events_all_symbols_2024on": 54799,
+ "events_by_year": {
+  "2025": 20160,
+  "2026": 30534,
+  "2024": 4105
+ },
+ "events_by_interval_year": {
+  "4h 2025": 13104,
+  "1h 2025": 5099,
+  "4h 2026": 17550,
+  "1h 2026": 8231,
+  "4h 2024": 2087,
+  "8h 2024": 2018,
+  "8h 2025": 1649,
+  "8h 2026": 4753,
+  "2h 2025": 308
+ },
+ "settlement_times_with_event": 12105,
+ "dates_with_event": 1057,
+ "symbol_months_with_event": 5438
+}
