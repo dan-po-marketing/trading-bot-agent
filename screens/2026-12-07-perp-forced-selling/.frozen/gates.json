@@ -1,0 +1,9 @@
+{"kind": "screen",
+ "unit": "UTC date of entry",
+ "runs": ["screen.py universe", "screen.py klines", "screen.py signals", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.70},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0},
+          {"name": "forced", "metric": "gap_vs_reversal", "op": ">", "value": 0}]}
