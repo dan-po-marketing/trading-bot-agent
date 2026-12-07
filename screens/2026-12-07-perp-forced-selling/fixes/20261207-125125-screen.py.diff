@@ -1,0 +1,16 @@
+# reason: signals phase: its per-symbol checkpoints (work/syms/) were written by the code before the sigma fix and would be reused by the rerun. Checkpoints now live in work/syms-<first 12 hex of screen.py's sha256>/, so a fixed script recomputes every symbol. No rule, number or threshold changed.
+# old sha256: d37bc9657763b75e6e1844cc0691022433ef4016bf2e4b0aed4e10eb1dbffceb
+# new sha256: f71860c47db04e4e26336b14baee51835bb59b613bdf9295cd4b32dec936181c
+--- a/screen.py
++++ b/screen.py
+@@ -372,8 +372,9 @@
+              for k, q in enumerate(P["quarter_starts"])}
+     sigs, breadth, expo = [], Counter(), {"n": 0, "sum": 0.0}
+     coverage = {}
++    code = c.sha256(HERE / "screen.py")[:12]   # checkpoints written by another version of this script are not reused
+     for s in sorted(by_sym):
+-        ck = f"syms/{s}.json.gz"
++        ck = f"syms-{code}/{s}.json.gz"
+         if (WORK / ck).exists():      # this symbol was finished by an earlier run of this phase
+             done = rgz(ck)
+             sigs += done["signals"]

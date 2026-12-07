@@ -372,8 +372,9 @@ def phase_signals() -> None:
              for k, q in enumerate(P["quarter_starts"])}
     sigs, breadth, expo = [], Counter(), {"n": 0, "sum": 0.0}
     coverage = {}
+    code = c.sha256(HERE / "screen.py")[:12]   # checkpoints written by another version of this script are not reused
     for s in sorted(by_sym):
-        ck = f"syms/{s}.json.gz"
+        ck = f"syms-{code}/{s}.json.gz"
         if (WORK / ck).exists():      # this symbol was finished by an earlier run of this phase
             done = rgz(ck)
             sigs += done["signals"]
