@@ -678,6 +678,23 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Ops:** reusing a pinned download set needed no download: the run woke at 01:01 UTC and froze at 01:27:16, the
       sim's results were recorded at 01:27:18 and the verdict at 01:27:22. A synthetic self-test (`probe_selftest.py`)
       failed three times before the freeze, each time on a wrong expectation in the test, none in `screen.py`.
+- **E7, late-game leader on Polymarket (family T), killed 2026-12-07 on its falsifier** (observer,
+  `reports/observer-20261207-0701.md`, whose "E7 review text" stands in for the review file its run could not write
+  in the experiment's folder; strategies #53).
+  - **Rule:** final period or overtime, ≤ 5:00 on the clock, a lead, leader's best ask 95-98.5¢; $100 walked through
+    the next recorded minute's asks at or under 98.5¢ (no floor at the fill); taker fee; held to the result.
+  - **Result:** 39 positions in 1.2 processed days, all resolved, 3 lost (falsifier: ≥ 3 of the first 60).
+    −$68.88 on $1,000 (−6.89%), stress −$108.24; 92.3% won at a 93.7¢ mean fill against a 6.0% pooled break-even loss
+    rate; t −0.82 (binomial z). The flow was plentiful: 32.3 fills a day, median depth under the limit $11,974.
+  - **Lessons:**
+    - **A fill without a floor buys what the minute changed.** 8 of 39 fills came in under 95¢ (as low as 52¢) because the
+      leader's price had fallen in the minute between signal and fill. 2 of those 8 lost (−$64.38). The 31 fills at
+      95¢ or more lost 1 (−$4.50). Post-hoc split, not a result. A rule acting a minute late needs a price floor at the
+      fill as well as at the signal.
+    - **All 3 losses were men's college basketball** (29 positions, −$184.34; the other leagues +$115.46 on 10). Post-hoc.
+    - **The falsifier did its job cheaply:** a pre-registered loss count stopped a rule whose break-even needs about 1
+      loss in 40 after about one day, at a cost of $69 on paper. With #48 (Kalshi, −0.6¢ on 837 games), both venues
+      say a buyer a minute or more behind the score gets no discount on the late leader.
 
 ## Method rules that worked (reuse them)
 

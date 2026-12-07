@@ -183,7 +183,7 @@
    "slug": "E7-late-game-leader",
    "family": "T",
    "title": "\u041b\u0438\u0434\u0435\u0440 \u043c\u0430\u0442\u0447\u0430 \u0437\u0430 5 \u043c\u0438\u043d\u0443\u0442 \u0434\u043e \u043a\u043e\u043d\u0446\u0430",
-   "status": "active",
+   "status": "killed",
    "registered_at": "2026-12-05T23:32:37Z",
    "frozen": {
     "protocol.md": "3ef4afaa65872cd74f5e879fcb11a0f9f00d896e27b66776f4adda2350a50ca8",
@@ -204,6 +204,11 @@
      "at": "2026-12-05T23:32:37Z",
      "status": "active",
      "reason": "registered"
+    },
+    {
+     "at": "2026-12-07T07:03:36Z",
+     "status": "killed",
+     "reason": "kill: falsifier fired (protocol: >= 3 of the first 60 positions lost): 3 of 39 positions lost (7247133 Rider, 7247105 James Madison, 7247088 Tennessee; payout 0, two checked on Gamma), all 39 resolved. Net -$68.88 (-6.89% on the $1,000 bank) in 1.2 processed days, stress -$108.24; won 36 of 39 (92.3%) at a 93.7c mean fill, loss rate 7.7% vs pooled break-even 6.0%; t -0.82 (binomial z; classic t -0.34), bar 2.0; without the best game (6908289, +$89.91) -$158.79. Largest stake $100; 32.3 fills a d"
     }
    ]
   }

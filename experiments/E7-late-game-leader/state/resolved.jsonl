@@ -35,3 +35,5 @@
 {"key": "7247083", "payout": 1.0, "published_ts": 1796605044, "published_from": "gamma_closedTime", "cid": "0x6d8806f9da4f9c7973b1bb827ed246426db1388040c44b7d9f879d4d6e81b314", "gamma_price": 1.0, "at": "2026-12-07T01:01:06Z"}
 {"key": "7247105", "payout": 0.0, "published_ts": 1796605704, "published_from": "gamma_closedTime", "cid": "0xb7796453f45d2f7f5221d79479b03a0911dbe8cc9a1b65c9da0731310263c812", "gamma_price": 0.0, "at": "2026-12-07T03:56:44Z"}
 {"key": "6908289", "payout": 1.0, "published_ts": 1796605634, "published_from": "gamma_closedTime", "cid": "0xd94911a234b891fb67d75b1d100b051f71a605a424ba8bf8d113caac6e6ee700", "gamma_price": 1.0, "at": "2026-12-07T03:56:44Z"}
+{"key": "7247088", "payout": 0.0, "published_ts": 1796617100, "published_from": "gamma_closedTime", "cid": "0x3fd30316a438aa4cde7f64aa741c3a590f7358c0ccd515908b482b6fce51c1c5", "gamma_price": 0.0, "at": "2026-12-07T07:01:33Z"}
+{"key": "6908298", "payout": 1.0, "published_ts": 1796612534, "published_from": "gamma_closedTime", "cid": "0xb2b679f591d30dee73bf4d1537583297df9cff52b9960bbb84b1f78de96e3df6", "gamma_price": 1.0, "at": "2026-12-07T07:01:33Z"}
