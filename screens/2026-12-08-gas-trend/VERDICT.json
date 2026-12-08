@@ -1,0 +1,108 @@
+{
+ "folder": "2026-12-08-gas-trend",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 220.0,
+  "list_failed_routes": 0.0,
+  "candles_failed_share": 0.0,
+  "value_missing_share": 0.0,
+  "t": -0.855273849924705,
+  "stress_pct_month": -92.88946549773746,
+  "pct_month": -61.171111425339305,
+  "pct_month_without_best": -74.20690045248863
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "event date D (AAA's date)",
+  "runs": [
+   "screen.py list",
+   "screen.py candles",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   },
+   {
+    "metric": "list_failed_routes",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "metric": "candles_failed_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "value_missing_share",
+    "op": ">",
+    "value": 0.1
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.75
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "1e0dfc80fae16e5ed9d59c4d538fdace0021970c5679fa53728a92e81ccc5f2e",
+ "gates_sha256": "3a5961ff3ef5c315c793fe598b1ed420c8a860c0900202823ef6b7cbfac528bb",
+ "results_sha256": "97b998e8eb7a551b6bf2b208f889aef0c9ac39b15217c356db26b164a4ec5e96",
+ "results_run": {
+  "at": "2026-12-08T10:53:29Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py list",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py candles",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 43,
+ "bar_t": 2.7427,
+ "frozen_at": "2026-12-08T10:38:35Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-08-gas-trend 1e0dfc80fae1",
+ "at": "2026-12-08T10:55:19Z"
+}

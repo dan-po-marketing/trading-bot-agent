@@ -945,6 +945,60 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Cost:** 868 monthly 1-minute premium files and the signal search over 180 symbols ran in one `premium` run
       under `--run`'s limit; 284 kline and funding files took about 20 s. The large intermediate files went to the
       git-ignored `logs/` (`CK` in the screen), and `work/` kept only the book.
+- **Dev screen, family R (a second sub-family), 2026-12-08 (strategy 60): the 7-day trend of AAA's national gas
+  average against Kalshi's daily ladder `KXAAAGASD` (kind other: a slow public number against the market that settles
+  on it). FAIL on luck, stress, money and one_bet, class `costs`. The index trends, but the ladder prices the trend
+  and more.**
+  - **Run:** director, screen S = 43 (bar t ≥ 2.75; `screens/2026-12-08-gas-trend/`). Frozen 10:38:35 UTC,
+    verdict 10:55:19 UTC, no `--fix`.
+  - **The rule:**
+    - F(D) = A(D−1) + (A(D−1) − A(D−8)) ÷ 7, where A(d) is the event's `expiration_value`.
+    - P(K) comes from the last 42 forecast errors (at least 28), with half a count of smoothing.
+    - Each whole UTC hour, from 30 minutes after the previous date's expected expiration to an hour before the close,
+      the rule took the largest edge of 8¢ or more at the ask (YES) or 1 − bid (NO). It filled at the quote a minute
+      later if that was at most 1¢ worse.
+    - 20 contracts, one position a date, $20 bank.
+  - **Result:** 220 positions on 220 dates.
+    - After costs: −2.02¢ a contract (t −0.86), −61.17% a month on $20 (−$12.23 a month), stress −92.89%.
+    - Before costs, at the fill minute's midpoint: +0.76¢ (t 0.32). The no-trend placebo made the same +$33.60 before
+      costs.
+    - The half quote cost 1.88¢ a contract and the fee 0.90¢.
+  - **Lessons:**
+    - **A trending public index is not a mispriced one.** AAA's average moves in runs: the trend's correlation with
+      the next day's change was 0.64, and the 7-day trend cut the next-day RMSE from 2.06¢ to 1.62¢. But an hour
+      after AAA's number the ladder's implied median was off by only 0.89¢. The quotes carry the trend
+      (`price_trend_slope` 0.81) and information beyond the published path. Before modelling a published series
+      against its ladder, compare the model's forecast error with the ladder's implied median. Here that one
+      comparison (0.89¢ against 1.62¢) would have answered the screen.
+    - **An error distribution set against a calibrated ladder buys longshots.** The model gave the bought side 58.5%
+      on average; the midpoint said 15.2%, and the side won 15.9%. 196 of 220 positions showed a model edge of 20¢ or
+      more. An edge that large against a calibrated ladder is a model error, not a gift.
+    - **Cheap sides cost the most to cross.** At a 17¢ mean fill, the half quote was 1.88¢ a contract (about 11% of
+      the price) and the fee 0.90¢.
+  - **Ops (Kalshi):**
+    - **Kalshi's daily series outside sports, weather, mentions and crypto.** The notes folder
+      `2026-12-08-notes-screen43-survey/` (`probe_daily.py`, 12-08) counted settled events on both routes:
+      - `KXAAAGASD`: 282 events, one continuous run 2026-03-26..12-07;
+      - `KXYTVIEWSD`: 173;
+      - `KXTRUEV`: 140;
+      - `KXDIESELD`: 127, settling 7 days after its date;
+      - `KXTXERCOTPEAKD`: 100;
+      - `KXSOFRD`: 84;
+      - the state gas series (CA, TX, NY and others) ran from August-September to November 10-14, then stopped;
+      - the Spotify daily series ended 2026-07-02, and `KXAPPRANKFREE` in 2025-11;
+      - FX, index and commodity daily ranges also exist.
+    - **`KXAAAGASD`:**
+      - one event per date D, about 17 `greater` strikes 0.5¢ apart;
+      - it opens 12:00/13:00 UTC on D−1 (08:00 ET), closes 03:59/04:59 UTC on D (midnight ET), and its expected
+        expiration is 14:00/15:00 UTC on D (10:00 ET);
+      - all 4,602 markets carry `expiration_value`;
+      - fee type `quadratic`, multiplier 1.
+    - **Historical candles come one market a request:**
+      `/historical/markets/{ticker}/candlesticks?start_ts&end_ts&period_interval=1`, answer key `candlesticks`. The
+      live route takes batches. 3,523 requests (historical per market, live in batches) took 880.8 s, about 4 a
+      second, 0 failed. The listing took 1.7 s, and the sim with 220 trade-tape reads 105.8 s.
+    - **Historical trades:** `/historical/trades?ticker&min_ts&max_ts` answered all 200 tape reads that fell back to
+      it (trades cutoff 2026-10-09).
 
 ## Method rules that worked (reuse them)
 

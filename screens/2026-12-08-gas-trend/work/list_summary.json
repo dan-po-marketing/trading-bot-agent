@@ -1,0 +1,11 @@
+{
+ "markets": 4602,
+ "events": 282,
+ "failed_routes": [],
+ "by_route": {
+  "historical/markets": 3408,
+  "markets": 1194
+ },
+ "fee_type": "quadratic",
+ "fee_multiplier": 1
+}
