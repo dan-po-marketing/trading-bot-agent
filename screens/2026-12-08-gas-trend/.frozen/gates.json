@@ -1,0 +1,11 @@
+{"kind": "screen",
+ "unit": "event date D (AAA's date)",
+ "runs": ["screen.py list", "screen.py candles", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30},
+          {"metric": "list_failed_routes", "op": ">", "value": 0},
+          {"metric": "candles_failed_share", "op": ">", "value": 0.05},
+          {"metric": "value_missing_share", "op": ">", "value": 0.10}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.75},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0}]}
