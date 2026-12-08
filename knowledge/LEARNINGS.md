@@ -999,6 +999,43 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       second, 0 failed. The listing took 1.7 s, and the sim with 220 trade-tape reads 105.8 s.
     - **Historical trades:** `/historical/trades?ticker&min_ts&max_ts` answered all 200 tape reads that fell back to
       it (trades cutoff 2026-10-09).
+- **Dev screen, family Q (a fourth sub-family), 2026-12-08 (strategy 61): Binance's leveraged-ETF perps against L times
+  their underlying's perp while the US exchange is shut (lead directive 6, item 3b, kind (b)). VOID: units 17 < 30,
+  class `no_answer`. The stray is real and closes, but the night flow is too thin to trade it.**
+  - **Run:** director, screen S = 44 (bar t ≥ 2.76; `screens/2026-12-08-letf-perp-gap/`). Frozen 16:39:09 UTC,
+    verdict 16:39:33 UTC, no `--fix`.
+  - **The rule:**
+    - **Pairs:** TQQQ (3×) and SQQQ (−3×) against QQQ, TZA (−3×) against IWM, TSLL, NVDL and MSTU (2×) against TSLA,
+      NVDA and MSTR. The 98 nights 07-13..11-27; each pair from 14 days after its later listing.
+    - **Stray:** d = C_L ÷ [C_L at the close × (1 + L × the underlying perp's move since the close)] − 1.
+    - **Entry:** from 16:15 to 09:00 ET, when d stood beyond 0.2% × (1 + |L|) at two closes, take the cheap side of
+      the leveraged perp and hedge on the underlying's perp, both at taker VWAPs a minute later. Each leg is capped at
+      a tenth of its side's recent taker flow, $100-1,000.
+    - **Exit:** two minutes after d is back within 0.10%, else 5 minutes after the open.
+    - **Book:** 3 slots, $1,200 at 10× pair margin, unlevered first.
+  - **Result:** 38 positions on 17 nights. +0.584% a position before costs (36 of 38 won), +0.167% after (t 1.62), stress
+    −0.173%; +0.82% a month on $1,200 (+$9.86 a month), stress −0.48%. The strays closed by +0.59% a position, and the
+    leveraged perp's own price made 126% of that.
+  - **Lessons:**
+    - **Thin books make the stray and cap the trade.** 6,935 of 670,654 decision minutes (1.03%) held a stray beyond
+      θ at two closes. But 3,032 of the 3,081 signals that reached the size check could not take $100 at a tenth of
+      the side's taker flow. The leveraged perps traded in 45-60% of their minutes (TZA, TSLL, NVDL), against 99% or
+      more for the underlyings. Unlike #59, the slow leg here does move back (126% of the closure), so the mechanism
+      holds; the capacity does not. Before a kind (b) screen on a thin venue, count the minutes whose taker flow
+      allows the minimum size (a coverage count that reads no price).
+    - **Long nights carried it.** 32 of 38 positions came on 13 weekend or holiday nights (+0.259% each, 29 won).
+      The 6 weeknight positions all lost (−0.319%), and so did the 5 that waited for the open (−0.368%). A guess,
+      not measured here: the paying strays may build while the overnight venue that feeds Binance's index is shut
+      (item "Binance stock perpetuals": Friday 20:00 ET to Sunday 20:00 ET).
+    - **Funding on a thin leveraged perp can be large.** The worst position, an MSTU sale over the weekend of 11-13,
+      lost $17.87, of which $11.60 was funding (MSTU's rates summed −2.39% over the hold).
+  - **Ops (data.binance.vision):**
+    - **1-minute klines carry every minute, traded or not.** All 670,654 decision minutes had a bar on both legs.
+      A minute without trades repeats the last price with volume 0. The taker VWAP fill (NaN when nobody took that
+      side) is what keeps a stale close from becoming a fill.
+    - **Cost** (`lab/state/screens.jsonl`): the `klines` run fetched the 82 monthly kline and funding files of 11
+      symbols in 7.1 s. The `sim` run parsed 41 symbol-months of 1-minute bars and computed the strays and the book
+      in 6.0 s.
 
 ## Method rules that worked (reuse them)
 

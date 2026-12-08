@@ -1,0 +1,89 @@
+{
+ "folder": "2026-12-08-letf-perp-gap",
+ "kind": "screen",
+ "verdict": "VOID",
+ "failed": [],
+ "void_because": [
+  "units 17 < 30"
+ ],
+ "metrics": {
+  "units": 17,
+  "t": 1.618633,
+  "stress_pct_month": -0.479723,
+  "pct_month": 0.821513,
+  "pct_month_without_best": 0.317852,
+  "closure_pct": 0.590015
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "night (ET date of the close that starts it) with at least one book position",
+  "runs": [
+   "screen.py klines",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.76
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   },
+   {
+    "name": "closure",
+    "metric": "closure_pct",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ },
+ "protocol_sha256": "eff72c595b3e5ccba308c088094b1e45a93ff9112f0edecef9e14a856daab7ea",
+ "gates_sha256": "714051fe8bc27f011e9203a27131e37b600c9d133f4d788f5eaa9f91151aca9c",
+ "results_sha256": "a01e264c500e2d7e61aa253fa38c25582b9b35640737c6ef52be84c57377a736",
+ "results_run": {
+  "at": "2026-12-08T16:39:20Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py klines",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 44,
+ "bar_t": 2.7511,
+ "frozen_at": "2026-12-08T16:39:09Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-08-letf-perp-gap eff72c595b3e",
+ "at": "2026-12-08T16:39:33Z"
+}
