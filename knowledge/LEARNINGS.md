@@ -912,6 +912,39 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       CLUSDT had 58 minutes without a trade and XAGUSDT 64.
     - **`--run` of a phase that stops at its own deadline is logged with exit 3** in `lab/state/screens.jsonl`, even
       when the background task reports exit 0. The verdict counts only the later run with exit 0.
+- **Dev screen, family Q (a third sub-family), 2026-12-08 (strategy 59): Binance's stock perps against their own stock
+  during US hours (lead directive 6, item 3b, kind (b)). FAIL on luck, stress, money and one_bet, class `no_signal`.
+  The perp is tied to its stock, and when a gap opens the perp's own price does not close it.**
+  - **Run:** director, screen S = 42 (bar t ≥ 2.74; `screens/2026-12-08-stock-perp-gap/`). Frozen 04:46:33 UTC,
+    verdict 04:49:36 UTC, no `--fix`.
+  - **The rule:** 180 TradFi perps of US stocks and ETFs, 10:00 ET to 45 minutes before the close, 2026-06..11. When
+    the 1-minute premium index (impact price for 4,000 USDT against the index) stood 0.30% beyond zero at two
+    consecutive closes and 0.30% beyond its median over the previous 390 US-hours minutes, take the perp's cheap side
+    at the taker VWAP a minute after the decision (a tenth of the recent taker flow, $100-1,000). Exit at the other
+    side's VWAP two minutes after the premium is back at the median, or 30 minutes after the entry. 5 slots,
+    $1,000 bank at 5×, unlevered first. Gate `closure`: the perp's own move from the decision to the exit.
+  - **Result:** 310 positions on 81 dates: −0.213% a position after costs (t −3.64), −0.013% before; at leverage 1
+    −2.06% a month on $1,000 (−$20.55 a month), stress −6.19%. `closure` passed at +0.024%, while the premium closed
+    +0.305% a position: the perp's price made 7.9% of the closure.
+  - **Lessons:**
+    - **Stock perps sit on their stock during exchange hours.** Of 4,367,940 decision minutes with both premium
+      closes, 5,320 (0.12%) stood 0.30% or more away at two consecutive closes, and half of the 3,403 signals were
+      too thin for $100. Same answer as #37 for two perp venues at weekends: market makers tie the perp to its
+      reference.
+    - **A premium-index gap closes from the other side.** The premium is the perp's impact price against the index,
+      so it can close by the index moving or by the perp's book refilling. Here 92% of the closure came that way, so
+      a taker on the perp collected nothing. Before trading a "lagging" leg, measure which leg moves after the gap
+      (the `closure` split), not only whether the gap closes.
+    - **The most liquid names lost most.** Full $1,000 positions (the deep books) lost −0.338% a position (167),
+      positions under $500 −0.047% (105). Exits after 5, 10 and 60 minutes lost −0.163%, −0.203% and −0.362%:
+      holding longer did not help.
+  - **Ops (data.binance.vision):**
+    - **TradFi premium-index archives:** `data/futures/um/monthly/premiumIndexKlines/<S>/1m/` exists for all 213
+      TradFi perps from their onboard month (the S3 listing on 12-08). MDTUSDT, NUUSDT and ANTUSDT also hold older
+      files from crypto tokens of the same name: read only from the onboard month. EWYUSDT's 2026-05 file was absent.
+    - **Cost:** 868 monthly 1-minute premium files and the signal search over 180 symbols ran in one `premium` run
+      under `--run`'s limit; 284 kline and funding files took about 20 s. The large intermediate files went to the
+      git-ignored `logs/` (`CK` in the screen), and `work/` kept only the book.
 
 ## Method rules that worked (reuse them)
 
@@ -1287,6 +1320,9 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     Monday. From July on, about half of the listed US single stocks had under $1M of perp volume over a weekend.
   - **Cost:** 137 symbols' hourly klines (up to 7 monthly and 24 daily files each) took about 13 minutes at the lab's
     5/s with 8 threads, with no missing file; 81 symbols' funding and premium files about 1.5 minutes.
+  - **During US hours** (screen 42, #59): the 1-minute premium index stood 0.30% or more from zero at two consecutive
+    closes in 0.12% of 4,367,940 decision minutes on 180 symbols (2026-06..11). 1-minute premium files exist for
+    all 213 TradFi perps from their onboard month (old crypto files under MDTUSDT, NUUSDT and ANTUSDT predate it).
 - **Polymarket Perps** (director, 2026-11-27, `screens/2026-11-27-pm-perps-probe/probe.py`,
   `screens/2026-11-27-pm-perps-carry/screen.py`):
   - **API:** `https://api.perpetuals.polymarket.com/v1/info/...` answers keyless from a US runner: `instruments`

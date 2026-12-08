@@ -1,0 +1,102 @@
+{
+ "folder": "2026-12-08-stock-perp-gap",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 81,
+  "t": -3.64086,
+  "stress_pct_month": -6.189798,
+  "pct_month": -2.055144,
+  "pct_month_without_best": -2.179423,
+  "closure_pct": 0.02414
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "US trading date (ET) of the decision",
+  "runs": [
+   "screen.py premium",
+   "screen.py klines",
+   "screen.py trades",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.74
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   },
+   {
+    "name": "closure",
+    "metric": "closure_pct",
+    "op": ">",
+    "value": 0
+   }
+  ]
+ },
+ "protocol_sha256": "ea7148cd3880101ef3bdbcaf4d7b9ab35b487ffa1d0cb72438cb4cb50ff7bb6c",
+ "gates_sha256": "697b3d894d44fc1dfb8fd2073ae00eccb7a4b8f3aab410430e976e8b13089730",
+ "results_sha256": "cff76e51ea1a78e9e2426111c387dd80ee978d9f70a5d4827f9053597150c922",
+ "results_run": {
+  "at": "2026-12-08T04:49:31Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py premium",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py klines",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py trades",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 42,
+ "bar_t": 2.7341,
+ "frozen_at": "2026-12-08T04:46:33Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-08-stock-perp-gap ea7148cd3880",
+ "at": "2026-12-08T04:49:36Z"
+}
