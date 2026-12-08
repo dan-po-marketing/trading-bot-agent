@@ -1,0 +1,9 @@
+{"kind": "screen",
+ "unit": "US trading date (ET) of the decision",
+ "runs": ["screen.py premium", "screen.py klines", "screen.py trades", "screen.py sim"],
+ "void": [{"metric": "units", "op": "<", "value": 30}],
+ "pass": [{"name": "luck", "metric": "t", "op": ">=", "value": 2.74},
+          {"name": "stress", "metric": "stress_pct_month", "op": ">", "value": 0},
+          {"name": "money", "metric": "pct_month", "op": ">=", "value": 20.0},
+          {"name": "one_bet", "metric": "pct_month_without_best", "op": ">=", "value": 10.0},
+          {"name": "closure", "metric": "closure_pct", "op": ">", "value": 0}]}
