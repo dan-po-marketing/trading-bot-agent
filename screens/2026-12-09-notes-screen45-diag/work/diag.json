@@ -1,0 +1,91 @@
+{
+ "positions": 554,
+ "two_sided_at_fill": 554,
+ "before_costs_at_mid_usd": 404.1,
+ "before_costs_at_mid_c_per_contract": 3.6471,
+ "half_quote_usd": 338.1,
+ "fees_two_sided_usd": 12.02,
+ "after_costs_two_sided_usd": 53.98,
+ "one_sided_at_fill": 0,
+ "one_sided_before_fee_usd": 0,
+ "one_sided_fees_usd": 0,
+ "one_sided_after_costs_usd": 0,
+ "mean_mid_two_sided": 0.95811,
+ "mean_fill_two_sided": 0.98863,
+ "win_rate_two_sided": 0.99458,
+ "flips": 3,
+ "flips_perp_crossed": 3,
+ "flips_perp_still_on_side": 0,
+ "flips_perp_missing": 0,
+ "flip_usd": -58.71,
+ "flip_dates": {
+  "2026-11-05": {
+   "KXBTCD": 1
+  },
+  "2026-11-27": {
+   "KXBTCD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "move_toward_loss_sd": {
+  "n": 554,
+  "share_ge_2": 0.03069,
+  "share_ge_3": 0.01264,
+  "share_ge_4": 0.00903,
+  "share_ge_6": 0.00181,
+  "median": 0.04416202095348571
+ },
+ "flip_rows": [
+  {
+   "date": "2026-11-05",
+   "series": "KXBTCD",
+   "side": "yes",
+   "ticker": "KXBTCD-26NOV0510-T78399.99",
+   "tau": 24,
+   "z": 4.0409,
+   "fill": 0.96,
+   "win": 0.0,
+   "fee": 0.06,
+   "pnl": -19.26,
+   "mid": 0.95,
+   "bid": 0.94,
+   "ask": 0.96,
+   "perp_side_at_close": "no",
+   "move_toward_loss_sd": 4.999885611350576
+  },
+  {
+   "date": "2026-11-27",
+   "series": "KXBTCD",
+   "side": "yes",
+   "ticker": "KXBTCD-26NOV2710-T59999.99",
+   "tau": 29,
+   "z": 4.1638,
+   "fill": 0.98,
+   "win": 0.0,
+   "fee": 0.03,
+   "pnl": -19.63,
+   "mid": 0.975,
+   "bid": 0.97,
+   "ask": 0.98,
+   "perp_side_at_close": "no",
+   "move_toward_loss_sd": 7.630757735438218
+  },
+  {
+   "date": "2026-11-27",
+   "series": "KXXRPD",
+   "side": "yes",
+   "ticker": "KXXRPD-26NOV2710-T0.9399",
+   "tau": 29,
+   "z": 4.3146,
+   "fill": 0.99,
+   "win": 0.0,
+   "fee": 0.02,
+   "pnl": -19.82,
+   "mid": 0.98,
+   "bid": 0.97,
+   "ask": 0.99,
+   "perp_side_at_close": "no",
+   "move_toward_loss_sd": 4.912946937274491
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "requests": 2735,
+ "left": 0,
+ "errors_this_run": 0,
+ "events": 9436,
+ "events_selected": 9436,
+ "no_ref": {},
+ "strikes_read": 196923,
+ "strikes_read_by_series": {
+  "KXBNBD": 10371,
+  "KXBTCD": 52791,
+  "KXDOGED": 5402,
+  "KXETHD": 41525,
+  "KXHYPED": 41276,
+  "KXSOLD": 38978,
+  "KXXRPD": 6580
+ }
+}

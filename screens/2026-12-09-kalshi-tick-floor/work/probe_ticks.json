@@ -1,0 +1,423 @@
+{
+ "cutoff": {
+  "market_positions_last_updated_ts": "2026-10-09T00:00:00Z",
+  "market_settled_ts": "2026-10-09T00:00:00Z",
+  "orders_updated_ts": "2026-11-24T00:00:00Z",
+  "trades_created_ts": "2026-10-09T00:00:00Z"
+ },
+ "series": {
+  "KXBTCD": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 752,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 188,
+      "median": 188.0,
+      "max": 188
+     },
+     "median_relative_strike_spacing": 0.0011976049338449021,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 752,
+      "price_level_structure=\"linear_cent\"": 752,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 752,
+      "response_price_units=null": 752,
+      "strike_type=\"greater\"": 752,
+      "fractional_trading_enabled=null": 752,
+      "risk_limit_cents=null": 752,
+      "notional_value=null": 752,
+      "notional_value_dollars=\"1.0000\"": 752
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 752,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 188,
+      "median": 188.0,
+      "max": 188
+     },
+     "median_relative_strike_spacing": 0.0022727277892563157,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 752,
+      "price_level_structure=\"linear_cent\"": 752,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 752,
+      "response_price_units=null": 752,
+      "strike_type=\"greater\"": 752,
+      "fractional_trading_enabled=null": 752,
+      "risk_limit_cents=null": 752,
+      "notional_value=null": 752,
+      "notional_value_dollars=\"1.0000\"": 752
+     }
+    }
+   ]
+  },
+  "KXETHD": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.0019230843195550754,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.003703731138749176,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    }
+   ]
+  },
+  "KXSOLD": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.002173914933839073,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.004545462809932382,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    }
+   ]
+  },
+  "KXXRPD": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 300,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 75,
+      "median": 75.0,
+      "max": 75
+     },
+     "median_relative_strike_spacing": 0.014286734766769069,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 300,
+      "price_level_structure=\"linear_cent\"": 300,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 300,
+      "response_price_units=null": 300,
+      "strike_type=\"greater\"": 300,
+      "fractional_trading_enabled=null": 300,
+      "risk_limit_cents=null": 300,
+      "notional_value=null": 300,
+      "notional_value_dollars=\"1.0000\"": 300
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 288,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 72,
+      "median": 72.0,
+      "max": 72
+     },
+     "median_relative_strike_spacing": 0.02703067982159754,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 288,
+      "price_level_structure=\"linear_cent\"": 288,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 288,
+      "response_price_units=null": 288,
+      "strike_type=\"greater\"": 288,
+      "fractional_trading_enabled=null": 288,
+      "risk_limit_cents=null": 288,
+      "notional_value=null": 288,
+      "notional_value_dollars=\"1.0000\"": 288
+     }
+    }
+   ]
+  },
+  "KXDOGED": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 220,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 55,
+      "median": 55.0,
+      "max": 55
+     },
+     "median_relative_strike_spacing": 0.03571431122450805,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 220,
+      "price_level_structure=\"linear_cent\"": 220,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 220,
+      "response_price_units=null": 220,
+      "strike_type=\"custom\"": 220,
+      "fractional_trading_enabled=null": 220,
+      "risk_limit_cents=null": 220,
+      "notional_value=null": 220,
+      "notional_value_dollars=\"1.0000\"": 220
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 180,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 45,
+      "median": 45.0,
+      "max": 45
+     },
+     "median_relative_strike_spacing": 0.0434782986767815,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 180,
+      "price_level_structure=\"linear_cent\"": 180,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 180,
+      "response_price_units=null": 180,
+      "strike_type=\"custom\"": 180,
+      "fractional_trading_enabled=null": 180,
+      "risk_limit_cents=null": 180,
+      "notional_value=null": 180,
+      "notional_value_dollars=\"1.0000\"": 180
+     }
+    }
+   ]
+  },
+  "KXBNBD": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 300,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 75,
+      "median": 75.0,
+      "max": 75
+     },
+     "median_relative_strike_spacing": 0.0064935908258548815,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 300,
+      "price_level_structure=\"linear_cent\"": 300,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 300,
+      "response_price_units=null": 300,
+      "strike_type=\"greater\"": 300,
+      "fractional_trading_enabled=null": 300,
+      "risk_limit_cents=null": 300,
+      "notional_value=null": 300,
+      "notional_value_dollars=\"1.0000\"": 300
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 300,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 75,
+      "median": 75.0,
+      "max": 75
+     },
+     "median_relative_strike_spacing": 0.011494517115335985,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 300,
+      "price_level_structure=\"linear_cent\"": 300,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 300,
+      "response_price_units=null": 300,
+      "strike_type=\"greater\"": 300,
+      "fractional_trading_enabled=null": 300,
+      "risk_limit_cents=null": 300,
+      "notional_value=null": 300,
+      "notional_value_dollars=\"1.0000\"": 300
+     }
+    }
+   ]
+  },
+  "KXHYPED": {
+   "fee_type": "quadratic",
+   "fee_multiplier": 1,
+   "frequency": "hourly",
+   "windows": [
+    {
+     "from": "2026-10-09T00:00:00Z",
+     "to": "2026-10-09T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.0027777808642009605,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    },
+    {
+     "from": "2026-12-07T00:00:00Z",
+     "to": "2026-12-07T03:00:00Z",
+     "markets": 1200,
+     "events": 4,
+     "strikes_per_event": {
+      "min": 300,
+      "median": 300.0,
+      "max": 300
+     },
+     "median_relative_strike_spacing": 0.004310352259228033,
+     "window_minutes": {
+      "60": 4
+     },
+     "metadata_values": {
+      "tick_size=null": 1200,
+      "price_level_structure=\"linear_cent\"": 1200,
+      "price_ranges=[{\"end\": \"1.0000\", \"start\": \"0.0000\", \"step\": \"0.0100\"}]": 1200,
+      "response_price_units=null": 1200,
+      "strike_type=\"greater\"": 1200,
+      "fractional_trading_enabled=null": 1200,
+      "risk_limit_cents=null": 1200,
+      "notional_value=null": 1200,
+      "notional_value_dollars=\"1.0000\"": 1200
+     }
+    }
+   ]
+  }
+ }
+}

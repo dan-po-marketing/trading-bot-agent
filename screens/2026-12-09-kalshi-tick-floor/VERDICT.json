@@ -1,0 +1,112 @@
+{
+ "folder": "2026-12-09-kalshi-tick-floor",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 53,
+  "list_failed_slices": 0,
+  "candles_failed_share": 0.0,
+  "perp_absent_share": 0.0,
+  "t": 1.0302812431170398,
+  "stress_pct_month": 0.6848437499999942,
+  "pct_month": 9.77985863095237,
+  "pct_month_without_best": 4.333720238095217
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "UTC date of the event close",
+  "runs": [
+   "screen.py klines",
+   "screen.py list",
+   "screen.py candles",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   },
+   {
+    "metric": "list_failed_slices",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "metric": "candles_failed_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "perp_absent_share",
+    "op": ">",
+    "value": 0.05
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.76
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "8fe7ffa35ab57ec3f221309f870dee256dc1f8a45c50c61a92f968fe4c197d1e",
+ "gates_sha256": "36fc6241e84166d16dd0c2369c98fcccf2defd0ee513b9a96f37f13530f202b3",
+ "results_sha256": "43c796fb3bd35bd47b02b52221ffef87cdef1a22a51715573b9ff37e3e8b5714",
+ "results_run": {
+  "at": "2026-12-09T02:05:41Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py klines",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py list",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py candles",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 45,
+ "bar_t": 2.7592,
+ "frozen_at": "2026-12-09T01:43:39Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-09-kalshi-tick-floor 8fe7ffa35ab5",
+ "at": "2026-12-09T02:15:38Z"
+}

@@ -1,0 +1,51 @@
+{
+ "BNBUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "BTCUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "DOGEUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "ETHUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "HYPEUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "SOLUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ },
+ "XRPUSDT": {
+  "files": 9,
+  "missing_files": [],
+  "minutes": 89280,
+  "absent": 0,
+  "zero_trade": 0
+ }
+}

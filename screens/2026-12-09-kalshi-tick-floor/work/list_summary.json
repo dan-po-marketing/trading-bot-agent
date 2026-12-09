@@ -1,0 +1,60 @@
+{
+ "events": 9436,
+ "by_series": {
+  "KXBNBD": 1348,
+  "KXBTCD": 1348,
+  "KXDOGED": 1348,
+  "KXETHD": 1348,
+  "KXHYPED": 1348,
+  "KXSOLD": 1348,
+  "KXXRPD": 1348
+ },
+ "long_window_events_dropped": {
+  "KXBTCD": 61,
+  "KXETHD": 60,
+  "KXSOLD": 60,
+  "KXXRPD": 60,
+  "KXDOGED": 60,
+  "KXBNBD": 60,
+  "KXHYPED": 60
+ },
+ "open_minutes_by_series": {
+  "KXBNBD 60": 1348,
+  "KXBTCD 60": 1348,
+  "KXDOGED 60": 1348,
+  "KXETHD 60": 1348,
+  "KXHYPED 60": 1348,
+  "KXSOLD 60": 1348,
+  "KXXRPD 60": 1348
+ },
+ "strikes": 1736576,
+ "strike_types": {
+  "KXBTCD greater": 258876,
+  "KXETHD greater": 406890,
+  "KXSOLD greater": 408675,
+  "KXXRPD greater": 103500,
+  "KXDOGED custom": 68999,
+  "KXBNBD greater": 103770,
+  "KXHYPED greater": 407030
+ },
+ "results": {
+  "KXBTCD no": 135536,
+  "KXBTCD yes": 123340,
+  "KXETHD no": 203739,
+  "KXETHD yes": 203151,
+  "KXSOLD yes": 210511,
+  "KXSOLD no": 198164,
+  "KXXRPD no": 49153,
+  "KXXRPD yes": 54347,
+  "KXDOGED no": 50369,
+  "KXDOGED yes": 18630,
+  "KXBNBD no": 53109,
+  "KXBNBD yes": 50661,
+  "KXHYPED no": 202444,
+  "KXHYPED yes": 204586
+ },
+ "dropped": {},
+ "complete": true,
+ "slices": 420,
+ "errors_retried": {}
+}

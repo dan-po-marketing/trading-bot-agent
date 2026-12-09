@@ -1,0 +1,643 @@
+{
+ "2026-10-09": {
+  "positions": 4,
+  "offered_minutes": 27,
+  "certain_minutes": 9012,
+  "floor_share": 0.003,
+  "by_series": {
+   "KXBNBD": 2,
+   "KXDOGED": 1,
+   "KXSOLD": 1
+  }
+ },
+ "2026-10-10": {
+  "positions": 1,
+  "offered_minutes": 3,
+  "certain_minutes": 8984,
+  "floor_share": 0.00033,
+  "by_series": {
+   "KXBNBD": 1
+  }
+ },
+ "2026-10-11": {
+  "positions": 13,
+  "offered_minutes": 100,
+  "certain_minutes": 8940,
+  "floor_share": 0.01119,
+  "by_series": {
+   "KXXRPD": 4,
+   "KXDOGED": 2,
+   "KXSOLD": 1,
+   "KXHYPED": 1,
+   "KXBNBD": 5
+  }
+ },
+ "2026-10-12": {
+  "positions": 17,
+  "offered_minutes": 124,
+  "certain_minutes": 8938,
+  "floor_share": 0.01387,
+  "by_series": {
+   "KXBNBD": 14,
+   "KXBTCD": 1,
+   "KXETHD": 1,
+   "KXHYPED": 1
+  }
+ },
+ "2026-10-13": {
+  "positions": 15,
+  "offered_minutes": 149,
+  "certain_minutes": 9000,
+  "floor_share": 0.01656,
+  "by_series": {
+   "KXBNBD": 11,
+   "KXDOGED": 2,
+   "KXBTCD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-10-14": {
+  "positions": 13,
+  "offered_minutes": 112,
+  "certain_minutes": 8779,
+  "floor_share": 0.01276,
+  "by_series": {
+   "KXHYPED": 1,
+   "KXSOLD": 5,
+   "KXBNBD": 3,
+   "KXDOGED": 1,
+   "KXBTCD": 1,
+   "KXXRPD": 1,
+   "KXETHD": 1
+  }
+ },
+ "2026-10-15": {
+  "positions": 9,
+  "offered_minutes": 47,
+  "certain_minutes": 7396,
+  "floor_share": 0.00635,
+  "by_series": {
+   "KXBNBD": 2,
+   "KXSOLD": 1,
+   "KXBTCD": 3,
+   "KXXRPD": 1,
+   "KXETHD": 1,
+   "KXHYPED": 1
+  }
+ },
+ "2026-10-16": {
+  "positions": 13,
+  "offered_minutes": 116,
+  "certain_minutes": 9008,
+  "floor_share": 0.01288,
+  "by_series": {
+   "KXSOLD": 7,
+   "KXDOGED": 1,
+   "KXXRPD": 1,
+   "KXBTCD": 1,
+   "KXETHD": 1,
+   "KXBNBD": 1,
+   "KXHYPED": 1
+  }
+ },
+ "2026-10-17": {
+  "positions": 16,
+  "offered_minutes": 246,
+  "certain_minutes": 8877,
+  "floor_share": 0.02771,
+  "by_series": {
+   "KXSOLD": 12,
+   "KXXRPD": 1,
+   "KXBNBD": 2,
+   "KXDOGED": 1
+  }
+ },
+ "2026-10-18": {
+  "positions": 3,
+  "offered_minutes": 22,
+  "certain_minutes": 8966,
+  "floor_share": 0.00245,
+  "by_series": {
+   "KXBNBD": 2,
+   "KXSOLD": 1
+  }
+ },
+ "2026-10-19": {
+  "positions": 10,
+  "offered_minutes": 39,
+  "certain_minutes": 8977,
+  "floor_share": 0.00434,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXDOGED": 6,
+   "KXHYPED": 1,
+   "KXBNBD": 1
+  }
+ },
+ "2026-10-20": {
+  "positions": 2,
+  "offered_minutes": 10,
+  "certain_minutes": 9006,
+  "floor_share": 0.00111,
+  "by_series": {
+   "KXXRPD": 1,
+   "KXBTCD": 1
+  }
+ },
+ "2026-10-21": {
+  "positions": 7,
+  "offered_minutes": 54,
+  "certain_minutes": 8996,
+  "floor_share": 0.006,
+  "by_series": {
+   "KXSOLD": 5,
+   "KXXRPD": 2
+  }
+ },
+ "2026-10-22": {
+  "positions": 5,
+  "offered_minutes": 18,
+  "certain_minutes": 7389,
+  "floor_share": 0.00244,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXXRPD": 2,
+   "KXDOGED": 1
+  }
+ },
+ "2026-10-23": {
+  "positions": 4,
+  "offered_minutes": 18,
+  "certain_minutes": 8961,
+  "floor_share": 0.00201,
+  "by_series": {
+   "KXXRPD": 1,
+   "KXBTCD": 1,
+   "KXETHD": 1,
+   "KXDOGED": 1
+  }
+ },
+ "2026-10-24": {
+  "positions": 4,
+  "offered_minutes": 32,
+  "certain_minutes": 9011,
+  "floor_share": 0.00355,
+  "by_series": {
+   "KXXRPD": 2,
+   "KXETHD": 1,
+   "KXHYPED": 1
+  }
+ },
+ "2026-10-25": {
+  "positions": 1,
+  "offered_minutes": 6,
+  "certain_minutes": 8980,
+  "floor_share": 0.00067,
+  "by_series": {
+   "KXBNBD": 1
+  }
+ },
+ "2026-10-26": {
+  "positions": 6,
+  "offered_minutes": 36,
+  "certain_minutes": 8968,
+  "floor_share": 0.00401,
+  "by_series": {
+   "KXSOLD": 1,
+   "KXXRPD": 1,
+   "KXBTCD": 2,
+   "KXETHD": 1,
+   "KXHYPED": 1
+  }
+ },
+ "2026-10-27": {
+  "positions": 5,
+  "offered_minutes": 38,
+  "certain_minutes": 8899,
+  "floor_share": 0.00427,
+  "by_series": {
+   "KXXRPD": 2,
+   "KXBNBD": 1,
+   "KXBTCD": 1,
+   "KXSOLD": 1
+  }
+ },
+ "2026-10-28": {
+  "positions": 7,
+  "offered_minutes": 30,
+  "certain_minutes": 8997,
+  "floor_share": 0.00333,
+  "by_series": {
+   "KXXRPD": 4,
+   "KXBNBD": 1,
+   "KXDOGED": 2
+  }
+ },
+ "2026-10-29": {
+  "positions": 0,
+  "offered_minutes": 4,
+  "certain_minutes": 7319,
+  "floor_share": 0.00055,
+  "by_series": {}
+ },
+ "2026-10-30": {
+  "positions": 5,
+  "offered_minutes": 40,
+  "certain_minutes": 9016,
+  "floor_share": 0.00444,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXSOLD": 2,
+   "KXETHD": 1
+  }
+ },
+ "2026-10-31": {
+  "positions": 13,
+  "offered_minutes": 184,
+  "certain_minutes": 9010,
+  "floor_share": 0.02042,
+  "by_series": {
+   "KXXRPD": 9,
+   "KXHYPED": 1,
+   "KXDOGED": 1,
+   "KXBNBD": 2
+  }
+ },
+ "2026-11-01": {
+  "positions": 27,
+  "offered_minutes": 264,
+  "certain_minutes": 8955,
+  "floor_share": 0.02948,
+  "by_series": {
+   "KXBNBD": 18,
+   "KXXRPD": 7,
+   "KXSOLD": 1,
+   "KXBTCD": 1
+  }
+ },
+ "2026-11-02": {
+  "positions": 12,
+  "offered_minutes": 164,
+  "certain_minutes": 8961,
+  "floor_share": 0.0183,
+  "by_series": {
+   "KXBNBD": 5,
+   "KXXRPD": 6,
+   "KXDOGED": 1
+  }
+ },
+ "2026-11-03": {
+  "positions": 2,
+  "offered_minutes": 29,
+  "certain_minutes": 9004,
+  "floor_share": 0.00322,
+  "by_series": {
+   "KXDOGED": 1,
+   "KXETHD": 1
+  }
+ },
+ "2026-11-04": {
+  "positions": 14,
+  "offered_minutes": 131,
+  "certain_minutes": 8915,
+  "floor_share": 0.01469,
+  "by_series": {
+   "KXBNBD": 7,
+   "KXHYPED": 4,
+   "KXETHD": 1,
+   "KXSOLD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-11-05": {
+  "positions": 26,
+  "offered_minutes": 213,
+  "certain_minutes": 7400,
+  "floor_share": 0.02878,
+  "by_series": {
+   "KXHYPED": 3,
+   "KXBNBD": 21,
+   "KXBTCD": 1,
+   "KXSOLD": 1
+  }
+ },
+ "2026-11-06": {
+  "positions": 3,
+  "offered_minutes": 25,
+  "certain_minutes": 9012,
+  "floor_share": 0.00277,
+  "by_series": {
+   "KXBNBD": 1,
+   "KXBTCD": 1,
+   "KXDOGED": 1
+  }
+ },
+ "2026-11-07": {
+  "positions": 0,
+  "offered_minutes": 0,
+  "certain_minutes": 9013,
+  "floor_share": 0.0,
+  "by_series": {}
+ },
+ "2026-11-08": {
+  "positions": 1,
+  "offered_minutes": 5,
+  "certain_minutes": 8912,
+  "floor_share": 0.00056,
+  "by_series": {
+   "KXETHD": 1
+  }
+ },
+ "2026-11-09": {
+  "positions": 0,
+  "offered_minutes": 1,
+  "certain_minutes": 9016,
+  "floor_share": 0.00011,
+  "by_series": {}
+ },
+ "2026-11-10": {
+  "positions": 2,
+  "offered_minutes": 14,
+  "certain_minutes": 8841,
+  "floor_share": 0.00158,
+  "by_series": {
+   "KXBTCD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-11-11": {
+  "positions": 2,
+  "offered_minutes": 14,
+  "certain_minutes": 8995,
+  "floor_share": 0.00156,
+  "by_series": {
+   "KXXRPD": 1,
+   "KXBTCD": 1
+  }
+ },
+ "2026-11-12": {
+  "positions": 2,
+  "offered_minutes": 11,
+  "certain_minutes": 7417,
+  "floor_share": 0.00148,
+  "by_series": {
+   "KXBTCD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-11-13": {
+  "positions": 0,
+  "offered_minutes": 3,
+  "certain_minutes": 8973,
+  "floor_share": 0.00033,
+  "by_series": {}
+ },
+ "2026-11-14": {
+  "positions": 1,
+  "offered_minutes": 10,
+  "certain_minutes": 8998,
+  "floor_share": 0.00111,
+  "by_series": {
+   "KXDOGED": 1
+  }
+ },
+ "2026-11-15": {
+  "positions": 0,
+  "offered_minutes": 1,
+  "certain_minutes": 9006,
+  "floor_share": 0.00011,
+  "by_series": {}
+ },
+ "2026-11-16": {
+  "positions": 3,
+  "offered_minutes": 7,
+  "certain_minutes": 8953,
+  "floor_share": 0.00078,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXXRPD": 1
+  }
+ },
+ "2026-11-17": {
+  "positions": 4,
+  "offered_minutes": 25,
+  "certain_minutes": 8977,
+  "floor_share": 0.00278,
+  "by_series": {
+   "KXBTCD": 3,
+   "KXDOGED": 1
+  }
+ },
+ "2026-11-18": {
+  "positions": 3,
+  "offered_minutes": 18,
+  "certain_minutes": 8959,
+  "floor_share": 0.00201,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXETHD": 1
+  }
+ },
+ "2026-11-19": {
+  "positions": 4,
+  "offered_minutes": 31,
+  "certain_minutes": 7428,
+  "floor_share": 0.00417,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXDOGED": 2
+  }
+ },
+ "2026-11-20": {
+  "positions": 2,
+  "offered_minutes": 17,
+  "certain_minutes": 8985,
+  "floor_share": 0.00189,
+  "by_series": {
+   "KXBTCD": 2
+  }
+ },
+ "2026-11-21": {
+  "positions": 4,
+  "offered_minutes": 14,
+  "certain_minutes": 8844,
+  "floor_share": 0.00158,
+  "by_series": {
+   "KXDOGED": 2,
+   "KXHYPED": 1,
+   "KXBTCD": 1
+  }
+ },
+ "2026-11-22": {
+  "positions": 1,
+  "offered_minutes": 8,
+  "certain_minutes": 9011,
+  "floor_share": 0.00089,
+  "by_series": {
+   "KXHYPED": 1
+  }
+ },
+ "2026-11-23": {
+  "positions": 4,
+  "offered_minutes": 18,
+  "certain_minutes": 8915,
+  "floor_share": 0.00202,
+  "by_series": {
+   "KXDOGED": 2,
+   "KXETHD": 1,
+   "KXSOLD": 1
+  }
+ },
+ "2026-11-24": {
+  "positions": 3,
+  "offered_minutes": 16,
+  "certain_minutes": 8991,
+  "floor_share": 0.00178,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXETHD": 1
+  }
+ },
+ "2026-11-25": {
+  "positions": 4,
+  "offered_minutes": 13,
+  "certain_minutes": 8982,
+  "floor_share": 0.00145,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXXRPD": 1,
+   "KXETHD": 1
+  }
+ },
+ "2026-11-26": {
+  "positions": 0,
+  "offered_minutes": 1,
+  "certain_minutes": 7439,
+  "floor_share": 0.00013,
+  "by_series": {}
+ },
+ "2026-11-27": {
+  "positions": 5,
+  "offered_minutes": 42,
+  "certain_minutes": 8873,
+  "floor_share": 0.00473,
+  "by_series": {
+   "KXBTCD": 1,
+   "KXDOGED": 1,
+   "KXETHD": 1,
+   "KXHYPED": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-11-28": {
+  "positions": 0,
+  "offered_minutes": 2,
+  "certain_minutes": 9013,
+  "floor_share": 0.00022,
+  "by_series": {}
+ },
+ "2026-11-29": {
+  "positions": 1,
+  "offered_minutes": 6,
+  "certain_minutes": 9010,
+  "floor_share": 0.00067,
+  "by_series": {
+   "KXDOGED": 1
+  }
+ },
+ "2026-11-30": {
+  "positions": 4,
+  "offered_minutes": 22,
+  "certain_minutes": 8946,
+  "floor_share": 0.00246,
+  "by_series": {
+   "KXBTCD": 3,
+   "KXDOGED": 1
+  }
+ },
+ "2026-12-01": {
+  "positions": 3,
+  "offered_minutes": 16,
+  "certain_minutes": 9001,
+  "floor_share": 0.00178,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXDOGED": 1
+  }
+ },
+ "2026-12-02": {
+  "positions": 4,
+  "offered_minutes": 20,
+  "certain_minutes": 9016,
+  "floor_share": 0.00222,
+  "by_series": {
+   "KXXRPD": 1,
+   "KXBTCD": 2,
+   "KXDOGED": 1
+  }
+ },
+ "2026-12-03": {
+  "positions": 5,
+  "offered_minutes": 24,
+  "certain_minutes": 7280,
+  "floor_share": 0.0033,
+  "by_series": {
+   "KXXRPD": 1,
+   "KXBTCD": 3,
+   "KXHYPED": 1
+  }
+ },
+ "2026-12-04": {
+  "positions": 8,
+  "offered_minutes": 36,
+  "certain_minutes": 8905,
+  "floor_share": 0.00404,
+  "by_series": {
+   "KXBTCD": 2,
+   "KXSOLD": 2,
+   "KXETHD": 1,
+   "KXHYPED": 1,
+   "KXXRPD": 2
+  }
+ },
+ "2026-12-05": {
+  "positions": 2,
+  "offered_minutes": 25,
+  "certain_minutes": 8585,
+  "floor_share": 0.00291,
+  "by_series": {
+   "KXSOLD": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-12-06": {
+  "positions": 102,
+  "offered_minutes": 1432,
+  "certain_minutes": 8989,
+  "floor_share": 0.15931,
+  "by_series": {
+   "KXETHD": 13,
+   "KXHYPED": 32,
+   "KXSOLD": 32,
+   "KXBNBD": 15,
+   "KXBTCD": 8,
+   "KXDOGED": 1,
+   "KXXRPD": 1
+  }
+ },
+ "2026-12-07": {
+  "positions": 123,
+  "offered_minutes": 1755,
+  "certain_minutes": 8965,
+  "floor_share": 0.19576,
+  "by_series": {
+   "KXBNBD": 26,
+   "KXHYPED": 42,
+   "KXSOLD": 42,
+   "KXXRPD": 4,
+   "KXETHD": 6,
+   "KXBTCD": 2,
+   "KXDOGED": 1
+  }
+ }
+}

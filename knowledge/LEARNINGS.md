@@ -1036,6 +1036,43 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Cost** (`lab/state/screens.jsonl`): the `klines` run fetched the 82 monthly kline and funding files of 11
       symbols in 7.1 s. The `sim` run parsed 41 symbol-months of 1-minute bars and computed the strays and the book
       in 6.0 s.
+- **Dev screen, family E (a new sub-family), 2026-12-09 (strategy 62): the 1¢ tick floor on Kalshi's hourly crypto
+  ladders (lead directive 6, item 4, kind other; E's revive test). FAIL: luck t 1.03 < 2.76; money pct_month 9.78 <
+  20; one_bet pct_month_without_best 4.33 < 10 (stress passed), class `no_answer`. The floor's cent was there after
+  costs, but within luck: three jumps decide its sign, and the floor was rarely offered until 12-06.**
+  - **Run:** director, screen S = 45 (bar t ≥ 2.76; `screens/2026-12-09-kalshi-tick-floor/`). Frozen 01:43:39 UTC,
+    verdict 02:15:38 UTC, no `--fix`.
+  - **The rule:**
+    - **Ladders:** the hourly "above $K" events of KXBTCD, KXETHD, KXSOLD, KXXRPD, KXDOGED, KXBNBD and KXHYPED, closing
+      10-09..12-07. They are priced in whole cents (`linear_cent`), so a near-impossible side cannot trade below 1¢.
+    - **Near-certain:** z = (±(x_t − ln K) − 0.001) ÷ (σ √(τ − 2/3)) ≥ 4, with x_t the Binance perp's log close and σ
+      the larger of its 60- and 1,440-minute sd of 1-minute log returns.
+    - **Entry:** at each minute 30 to 3 minutes before the close, the near-certain side with the smallest z offered at
+      95-99¢, at the quote standing a minute later if still 95-99¢. 20 contracts, one position an event and side, held
+      to settlement; $280 bank.
+  - **Result:** 554 positions on 53 dates; 551 won and 3 flipped (0.54%, against a 1.03% break-even). +0.49¢ a contract
+    after costs, +9.78% a month on $280 (+$27.38 a month), stress +0.68% (+$1.92 a month), t 1.03 by date. At the fill
+    minute's midpoint +3.65¢ a contract; the half quote took 3.05¢ and the fee 0.11¢.
+  - **Lessons:**
+    - **Near-certain is not normal.** With σ the larger of the last hour's and the last day's, the perp still moved
+      4σ or more toward a loss on 0.90% of positions within 3-30 minutes, against the normal law's 0.003%. All three
+      flips were real moves across the strike (BTC on 11-05; BTC and XRP in one hour on 11-27), not the gap between the
+      perp and CF Benchmarks' index. Price a near-certain side with fat tails (at least a Student t), or count on about
+      1% of 4σ positions flipping.
+    - **The floor's offers come and go.** A near-certain side was offered at 95-99¢ in 0.53% of near-certain minutes
+      through 12-05, then in 15.93% on 12-06 and 19.58% on 12-07 (102 and 123 positions, mostly KXSOLD, KXHYPED and
+      KXBNBD). A guess, not measured here: someone started resting 1-5¢ bids on the unlikely sides, or stopped taking
+      them. A screen of a floor should report its offer rate by date, since the last days can carry half the
+      positions (225 of 554 here, on 2 of 53 dates).
+    - **The tape rarely confirms a floor fill.** 18.6% of the 554 fills had at least 20 same-side taker contracts at
+      or under the fill price within 60 s (median 0); 427 of 981 signals were gone a minute later.
+  - **Ops (Kalshi and the director's shell):**
+    - **Cost** (`lab/state/screens.jsonl`): the `list` run read 420 series-day slices (9,436 hourly events, 1,736,576
+      markets) in 479.7 s, the `candles` run 2,735 batch requests (196,923 strikes) in 688.0 s at 4 a second, 0
+      failed, and the `sim` run with 554 trade-tape reads took 152.3 s.
+    - **Waiting on a background run:** `timeout 590 tail -f <the task's output file>` blocks until the run prints its
+      summary or the timeout ends, without polling. `--run` prints only when the script exits, so a progress count of
+      the files under `logs/` is the only interim reading.
 
 ## Method rules that worked (reuse them)
 
