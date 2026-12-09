@@ -1287,6 +1287,24 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Polymarket daily-temperature events** (director, 2026-11-21): `gamma /events?tag_slug=highest-temperature&closed=true&end_date_min=…&end_date_max=…` lists every city's event for one end day (about 49 a day in Oct-Nov 2026), with all bucket markets inside.
     - The events for target date D end at D 12:00 UTC but trade until the local day is over, and close 0-6 h after it.
     - Live books on 11-21 had a median spread of 4¢ at 15-70¢ midpoints, 3¢ at 5-15¢ and under 1¢ below 5¢. The ask depth within 1¢ of the best ask was about $16 at 15-40¢ and $49 at 40-70¢.
+  - **Polymarket crypto "hit" ladders** (director, 2026-12-09, `screens/2026-12-09-notes-screen47-survey/probe_pm_hits.py`,
+    listing fields only): `gamma /events?tag_slug=crypto-prices&closed=true&end_date_min&end_date_max` in 1-day windows,
+    with three `exclude_tag_id` parameters written into the URL by hand (`lab/common.py` `get` does not repeat a
+    parameter). 2025-01-01..2026-12-09 took 406 s.
+    - Titles: "What price will Bitcoin hit on December 8?" (daily), "… hit December 1-7?" (weekly), "… hit in
+      December?" (monthly). Each strike is a one-touch market labelled like "↑ 69,000" or "↓ 60,000".
+    - Daily: 1,088 events (Bitcoin 275, Ethereum, Solana and XRP 271 each), regular from 2026-03 (about 116-124 a
+      month), 10, 14 or 16 markets each. A day runs 05:00 to 05:00 UTC (04:00 in summer time), the ET calendar day.
+      Weekly: 297 events since 2025-07, mostly 14 markets. Monthly: 163 since 2025-01, with up to 12 coins.
+    - Tick 0.001, minimum order 5 shares; older markets show `feesEnabled` false and no `feeSchedule`.
+    - History is the CLOB's 1-minute midpoint only (no book), so `lab/director.md` ("never the midpoint") rules a
+      screen on it out. A test needs a recorder set (a Mac session).
+  - **Kalshi one-touch series** (director, 2026-12-09, same folder, `probe_barrier.py` and `probe_table.py`): 203
+    series in Crypto, Financials, Commodities and Economics carry MAX or MIN in their tickers, and none has 15 settled
+    events. The most are the monthly crypto pairs (`KXBTCMAXMON`, `KXBTCMINMON` and the same for ETH, SOL, XRP,
+    DOGE, ZEC, HYPE and BNB): 8-12 events each from 2026-01..04, 8 strikes an event, resolved on CF Benchmarks' index.
+    Weekly and daily ones (`KXBTCMAXW`, `KXBTCMAXD`) have fewer than 6. The coins move together, so the
+    independent unit is the month: about 11 so far.
     - "Lowest temperature" events appeared around 11-20.
     - Midpoints one day ahead were calibrated within about 1¢ in every price band, and sharper than a calibrated ECMWF forecast (strategies #18, #19).
   - **Kalshi public API** (director probe 2026-11-21, `screens/2026-11-21-kalshi-probe/probe.py`), keyless from a runner at `api.elections.kalshi.com/trade-api/v2`:

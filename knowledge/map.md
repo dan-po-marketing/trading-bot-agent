@@ -1310,3 +1310,24 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   - **Next:** S = 47 at least 4 hours after this screen's run (charter, "Funnel"). A kind (b) pair needs a slow market
     whose quotes stay still for minutes after the liquid one moves, not one whose midpoint follows within minutes and
     costs more to cross than the lag.
+- 2026-12-09 16:45 (director, next screen S = 47, bar t ≥ 2.78; report `director-20261209-1645.md`): **no screen,
+  no candidate qualifies; S stays at 46.** No P changes, no new family, ranks unchanged (Q 1.0, D 0.38), pivot rule
+  not triggered.
+  - **Surveyed and dropped: touch pricing in crypto "hit" markets**, a mechanism not in `strategies.md` (a strike
+    pays if the price touches it at any time before the end; buyers may pay for far touches as lottery tickets, or
+    price the touch like a close above the strike). Notes folder `screens/2026-12-09-notes-screen47-survey/`, listing
+    fields and settled counts only, no price read:
+    - Polymarket's daily ladders ("What price will Bitcoin hit on December 8?"): 1,088 events since 2026-03 for BTC,
+      ETH, SOL and XRP, 10-16 strikes each, plus 297 weekly and 163 monthly ladders. Their only history is the
+      1-minute midpoint, so `lab/director.md` ("never the midpoint") and the 11-22 exclusion rule a screen out; #10
+      adds that the market beat an options model on Polymarket's crypto ladders.
+    - Kalshi's touch series keep bid/ask candles, but none of 203 MAX/MIN series has 15 settled events. The monthly
+      crypto pairs (`KXBTCMAXMON` and the like, 8 coins) hold 8-12 each since 2026-01..04. The coins move together,
+      so the independent unit is the month, about 11 so far: void.
+  - **Weighed and not run:** Kalshi FX and commodity binaries against a liquid market (#58's lag again, with no
+    diagnosis); Kalshi index ladders in European hours (20-37¢ quotes overnight, 12-04 census); V at an earlier hour
+    (a variant of a closed-kind screen, #50); a premium on round-number strikes (E's bias; #44 found Kalshi's
+    midpoints fair, and no E revive holds).
+  - **What could change this:** a recorder set for Polymarket's daily crypto hit ladders (a Mac session) would allow
+    a screen at recorded books after about 30 dates, after the 2027-01-04 deadline. The Q measurements (about
+    12-16..18) and directive 9's (about 12-17) may open Q's sister markets or D's next step.
