@@ -1,0 +1,748 @@
+{
+ "series": {
+  "ticker": "KXCRYPTOLEAD15M",
+  "title": "Coin Race 15 minutes",
+  "frequency": "fifteen_min",
+  "category": "Crypto",
+  "fee_type": "quadratic",
+  "fee_multiplier": 1,
+  "settlement_sources": [
+   {
+    "name": "CF Benchmarks",
+    "url": "https://www.cfbenchmarks.com/"
+   }
+  ],
+  "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CRYPTORETURNCOMPARE.pdf",
+  "contract_terms_url": "https://assets.kalshi.com/contract_terms/CRYPTORETURNCOMPARE.pdf",
+  "tags": [
+   "15 min",
+   "Crypto"
+  ]
+ },
+ "events": [
+  {
+   "window": [
+    "2026-10-05T12:00:00Z",
+    "2026-10-05T12:20:00Z"
+   ],
+   "markets": [
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050815-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050815",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 8:00AM EDT to 8:15AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-10-05T12:00:00Z",
+     "close_time": "2026-10-05T12:15:00Z",
+     "expected_expiration_time": "2026-10-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:15:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 8:00AM EDT to 8:15AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050815-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050815",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 8:00AM EDT to 8:15AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-10-05T12:00:00Z",
+     "close_time": "2026-10-05T12:15:00Z",
+     "expected_expiration_time": "2026-10-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:15:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 8:00AM EDT to 8:15AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050815-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050815",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 8:00AM EDT to 8:15AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-10-05T12:00:00Z",
+     "close_time": "2026-10-05T12:15:00Z",
+     "expected_expiration_time": "2026-10-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:15:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 8:00AM EDT to 8:15AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050815-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050815",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 8:00AM EDT to 8:15AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-10-05T12:00:00Z",
+     "close_time": "2026-10-05T12:15:00Z",
+     "expected_expiration_time": "2026-10-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:15:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 8:00AM EDT to 8:15AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050815-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050815",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 8:00AM EDT to 8:15AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-10-05T12:00:00Z",
+     "close_time": "2026-10-05T12:15:00Z",
+     "expected_expiration_time": "2026-10-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:15:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 8:00AM EDT to 8:15AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050800-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050800",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 7:45AM EDT to 8:00AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-10-05T11:45:00Z",
+     "close_time": "2026-10-05T12:00:00Z",
+     "expected_expiration_time": "2026-10-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:00:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 7:45AM EDT to 8:00AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050800-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050800",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 7:45AM EDT to 8:00AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-10-05T11:45:00Z",
+     "close_time": "2026-10-05T12:00:00Z",
+     "expected_expiration_time": "2026-10-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:00:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 7:45AM EDT to 8:00AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050800-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050800",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 7:45AM EDT to 8:00AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-10-05T11:45:00Z",
+     "close_time": "2026-10-05T12:00:00Z",
+     "expected_expiration_time": "2026-10-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:00:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 7:45AM EDT to 8:00AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050800-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050800",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 7:45AM EDT to 8:00AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-10-05T11:45:00Z",
+     "close_time": "2026-10-05T12:00:00Z",
+     "expected_expiration_time": "2026-10-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:00:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 7:45AM EDT to 8:00AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26OCT050800-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26OCT050800",
+     "title": "Which of these cryptocurrencies will have the highest return from Oct 5 - 7:45AM EDT to 8:00AM EDT?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-10-05T11:45:00Z",
+     "close_time": "2026-10-05T12:00:00Z",
+     "expected_expiration_time": "2026-10-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-10-12T12:00:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) in from Oct 5 - 7:45AM EDT to 8:00AM EDT, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    }
+   ]
+  },
+  {
+   "window": [
+    "2026-11-05T12:00:00Z",
+    "2026-11-05T12:20:00Z"
+   ],
+   "markets": [
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050715-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050715",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-11-05T12:00:00Z",
+     "close_time": "2026-11-05T12:15:00Z",
+     "expected_expiration_time": "2026-11-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:15:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050715-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050715",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-11-05T12:00:00Z",
+     "close_time": "2026-11-05T12:15:00Z",
+     "expected_expiration_time": "2026-11-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:15:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050715-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050715",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-11-05T12:00:00Z",
+     "close_time": "2026-11-05T12:15:00Z",
+     "expected_expiration_time": "2026-11-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:15:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050715-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050715",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-11-05T12:00:00Z",
+     "close_time": "2026-11-05T12:15:00Z",
+     "expected_expiration_time": "2026-11-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:15:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050715-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050715",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-11-05T12:00:00Z",
+     "close_time": "2026-11-05T12:15:00Z",
+     "expected_expiration_time": "2026-11-05T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:15:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050700-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050700",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-11-05T11:45:00Z",
+     "close_time": "2026-11-05T12:00:00Z",
+     "expected_expiration_time": "2026-11-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:00:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050700-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050700",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-11-05T11:45:00Z",
+     "close_time": "2026-11-05T12:00:00Z",
+     "expected_expiration_time": "2026-11-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:00:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050700-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050700",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-11-05T11:45:00Z",
+     "close_time": "2026-11-05T12:00:00Z",
+     "expected_expiration_time": "2026-11-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:00:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050700-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050700",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-11-05T11:45:00Z",
+     "close_time": "2026-11-05T12:00:00Z",
+     "expected_expiration_time": "2026-11-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:00:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26NOV050700-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26NOV050700",
+     "title": "Which of these cryptocurrencies will have the highest return from Nov 5 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-11-05T11:45:00Z",
+     "close_time": "2026-11-05T12:00:00Z",
+     "expected_expiration_time": "2026-11-05T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-11-12T12:00:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Nov 5 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    }
+   ]
+  },
+  {
+   "window": [
+    "2026-12-07T12:00:00Z",
+    "2026-12-07T12:20:00Z"
+   ],
+   "markets": [
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070715-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-12-07T12:00:00Z",
+     "close_time": "2026-12-07T12:15:00Z",
+     "expected_expiration_time": "2026-12-07T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:15:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070715-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-12-07T12:00:00Z",
+     "close_time": "2026-12-07T12:15:00Z",
+     "expected_expiration_time": "2026-12-07T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:15:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070715-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-12-07T12:00:00Z",
+     "close_time": "2026-12-07T12:15:00Z",
+     "expected_expiration_time": "2026-12-07T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:15:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070715-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-12-07T12:00:00Z",
+     "close_time": "2026-12-07T12:15:00Z",
+     "expected_expiration_time": "2026-12-07T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:15:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070715-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 7:00AM EST to 7:15AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-12-07T12:00:00Z",
+     "close_time": "2026-12-07T12:15:00Z",
+     "expected_expiration_time": "2026-12-07T12:20:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:15:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 7:00AM EST to 7:15AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070700-XRP",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070700",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "XRP",
+     "no_sub_title": "XRP",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "XRP"
+     },
+     "open_time": "2026-12-07T11:45:00Z",
+     "close_time": "2026-12-07T12:00:00Z",
+     "expected_expiration_time": "2026-12-07T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:00:00Z",
+     "rules_primary": "If Ripple has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070700-SOL",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070700",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "SOL",
+     "no_sub_title": "SOL",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "SOL"
+     },
+     "open_time": "2026-12-07T11:45:00Z",
+     "close_time": "2026-12-07T12:00:00Z",
+     "expected_expiration_time": "2026-12-07T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:00:00Z",
+     "rules_primary": "If Solana has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070700-HYPE",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070700",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "HYPE",
+     "no_sub_title": "HYPE",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "HYPE"
+     },
+     "open_time": "2026-12-07T11:45:00Z",
+     "close_time": "2026-12-07T12:00:00Z",
+     "expected_expiration_time": "2026-12-07T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:00:00Z",
+     "rules_primary": "If Hyperliquid has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070700-ETH",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070700",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "ETH",
+     "no_sub_title": "ETH",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "ETH"
+     },
+     "open_time": "2026-12-07T11:45:00Z",
+     "close_time": "2026-12-07T12:00:00Z",
+     "expected_expiration_time": "2026-12-07T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:00:00Z",
+     "rules_primary": "If Ethereum has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    },
+    {
+     "ticker": "KXCRYPTOLEAD15M-26DEC070700-BTC",
+     "event_ticker": "KXCRYPTOLEAD15M-26DEC070700",
+     "title": "Which of these cryptocurrencies will have the highest return from Dec 7 - 6:45AM EST to 7:00AM EST?",
+     "subtitle": null,
+     "yes_sub_title": "BTC",
+     "no_sub_title": "BTC",
+     "strike_type": "custom",
+     "custom_strike": {
+      "Cryptocurrency": "BTC"
+     },
+     "open_time": "2026-12-07T11:45:00Z",
+     "close_time": "2026-12-07T12:00:00Z",
+     "expected_expiration_time": "2026-12-07T12:05:00Z",
+     "expiration_time": null,
+     "latest_expiration_time": "2026-12-14T12:00:00Z",
+     "rules_primary": "If Bitcoin has the highest return out of BTC (Bitcoin), ETH (Ethereum), SOL (Solana), XRP (Ripple), and HYPE (Hyperliquid) from Dec 7 - 6:45AM EST to 7:00AM EST, then the market resolves to Yes.",
+     "rules_secondary": "The return for each cryptocurrency in the specified set is calculated independently over the given time period using the formula: Return = (Ending Price \u2212 Starting Price) / Starting Price \u00d7 100. The Starting Price and Ending Price are defined as the time-weighted average of the Spot Rate values published by CFBenchmarks during the 60-second intervals immediately preceding the start and end of the time period, respectively. Final returns are calculated on an identical basis for every cryptocurrency in the set and rounded to three decimal places (as a percentage).\n\nIf two or more cryptocurrencies report an identical return (rounded to three decimal places) such that they are tied for the highest\nposition, each tied cryptocurrency's Contract will resolve to \"Yes\" with a value equal to $1 divided by the number of cryptocurrencies tied for the highest position,\nrounded down to the nearest cent, and each remaining (non-tied) cryptocurrency's\nContract will resolve to \"No.\"",
+     "market_type": "binary",
+     "price_level_structure": "linear_cent",
+     "can_close_early": true,
+     "settlement_timer_seconds": 1
+    }
+   ]
+  }
+ ],
+ "event_record": {
+  "event_ticker": "KXCRYPTOLEAD15M-26DEC070715",
+  "series_ticker": "KXCRYPTOLEAD15M",
+  "title": "Crypto Leader - 15 minutes",
+  "sub_title": "Dec 7 - 7:00AM EST to 7:15AM EST",
+  "mutually_exclusive": true,
+  "category": "Crypto",
+  "strike_date": "2026-12-07T12:15:00Z",
+  "strike_period": ""
+ }
+}

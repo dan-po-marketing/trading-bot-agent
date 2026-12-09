@@ -1,0 +1,21 @@
+{
+ "events": 5392,
+ "events_listed": 5408,
+ "dropped": {
+  "result": 16
+ },
+ "ties": {
+  "1": 5392
+ },
+ "wins_by_coin": {
+  "BTC": 996,
+  "ETH": 731,
+  "SOL": 930,
+  "XRP": 1042,
+  "HYPE": 1693
+ },
+ "dates": 57,
+ "complete": true,
+ "slices": 57,
+ "errors_retried": {}
+}

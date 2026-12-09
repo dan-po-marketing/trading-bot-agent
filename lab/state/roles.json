@@ -12,10 +12,11 @@
  },
  "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-09T06:23:13Z",
+ "screen_next_after": "2026-12-09T14:44:34Z",
  "director_backoff_until": "2026-12-04T20:41:43Z",
  "observer_fails": 0,
  "spend_marks": {
-  "50": "2026-12-07T13:10:04Z"
+  "50": "2026-12-07T13:10:04Z",
+  "75": "2026-12-09T10:44:34Z"
  }
 }

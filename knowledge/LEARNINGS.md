@@ -1073,6 +1073,45 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Waiting on a background run:** `timeout 590 tail -f <the task's output file>` blocks until the run prints its
       summary or the timeout ends, without polling. `--run` prints only when the script exits, so a progress count of
       the files under `logs/` is the only interim reading.
+- **Dev screen, family Q (a fifth sub-family), 2026-12-09 (strategy 63): Kalshi's 15-minute coin race against a
+  five-coin model from the Binance perps (lead directive 6, item 3b, kind (b)). FAIL: luck t -2.97 < 2.77; stress
+  stress_pct_month -1032.78 <= 0; money pct_month -754.99 < 20; one_bet pct_month_without_best -824.35 < 10, class
+  `costs`. The race is priced by someone who knows the five coins' joint law; only a small lag of the midpoint is
+  left, and it costs more to reach than it pays.**
+  - **Run:** director, screen S = 46 (bar t ≥ 2.77; `screens/2026-12-09-kalshi-15m-floor/`). Frozen 10:34:36 UTC,
+    verdict 10:39:23 UTC, no `--fix`. The folder's name is from the first idea (below), dropped before the freeze.
+  - **The rule:** on `KXCRYPTOLEAD15M` (of BTC, ETH, SOL, XRP and HYPE, the coin with the highest return between CF
+    Benchmarks' 60-second averages before a 15-minute window's start and end pays $1), 1-5 minutes after the start, a
+    Monte Carlo of the five final moves (the perps' moves since the start plus the 240-minute covariance of their
+    1-minute returns, variance τ − 1/3 minutes); buy a side the model beat by ≥ 5¢ after the fee, at the next minute's
+    quote if at most 1¢ worse; 20 contracts, one position a coin an event, $100 bank.
+  - **Result:** 2,551 positions on 57 dates won 33.63% at a 35.14¢ mean fill (the model said 49.58%): −2.77¢ a
+    contract after costs, −754.99% a month on $100 (−$754.99 a month). Before costs, at the fill minute's midpoint,
+    +$896.40 (t 1.92 by date); the half quote took $1,623.40 and fees $647.67.
+  - **Lessons:**
+    - **No variance neglect on Kalshi's race.** At the first minute the midpoints matched the share won by coin
+      within 0.65¢ (HYPE 30.83¢ against 31.48% won, ETH 14.20¢ against 13.89%), and over all coins and minutes they
+      forecast better than the model (Brier t 3.88 by date). A new product is not a naive product: check a market's
+      calibration by outcome type before assuming that its bettors price by name.
+    - **Model edges against a calibrated market are mostly model error.** Positions the model rated 49.58% won
+      33.63%; the larger the model's edge, the worse (15¢ or more: −7.75¢ a contract on 41).
+    - **The quotes are wide.** The five asks summed to a mean $1.21 at the first minute (the midpoints $1.00): about
+      4¢ of half quote a coin. The midpoint then drifted +1.43¢ toward the position in 3 minutes (t 3.88), the same
+      lag as #58 on the hourly ladders (+1.81¢), and again too small for a taker.
+    - **The first idea died on the probe, before any freeze.** Kalshi's 15-minute crypto up/down series (KXBTC15M,
+      KXETH15M, KXSOL15M, KXXRP15M, KXDOGE15M, KXBNB15M, KXHYPE15M, KXZEC15M, KXNEAR15M; 6,360 settled markets each,
+      closes 10-03..12-08) use `price_level_structure` `tapered_deci_cent`: 0.1¢ steps on 0-10¢ and 90-100¢. They
+      have no 1¢ floor, so #62's revive cannot use them. Read the tick structure first.
+  - **Ops (Kalshi and the director's shell):**
+    - **Coverage:** the live route listed 15-minute markets from 10-03 while the historical cutoff stood at
+      `market_settled_ts` 2026-10-10; this screen started at closes from 10-12 and every candle request answered.
+      `probe_series.py` (all crypto series, settled counts a UTC day for 9 series) took 276.6 s. KXTON15M, KXADA15M,
+      KXBCH15M and KXCRYPTOCOMP15M held 0 settled markets.
+    - **numpy is not installed** in `.venv` (`requirements.txt`: certifi, tenacity). A 5-coin Monte Carlo of 4,000
+      antithetic draws with unrolled Cholesky products ran 26,960 decisions inside the 106.1 s `sim` run.
+    - **Cost** (`lab/state/screens.jsonl`): `klines` 28.1 s (45 archive files), `list` 14.4 s (57 day slices),
+      `candles` 123.3 s (493 batch requests of up to 11 consecutive events, at most 55 tickers × 165 minutes, at 4 a
+      second, 0 failed).
 
 ## Method rules that worked (reuse them)
 
