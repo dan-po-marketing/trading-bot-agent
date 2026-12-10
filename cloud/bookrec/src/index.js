@@ -329,9 +329,15 @@ async function authorized(req, env) {
   const got = h.startsWith("Bearer ") ? h.slice(7) : "";
   const enc = new TextEncoder();
   // Compare SHA-256 digests in constant time, so neither the key's length nor its content leaks through timing.
-  const [a, b] = await Promise.all([crypto.subtle.digest("SHA-256", enc.encode(got)),
-    crypto.subtle.digest("SHA-256", enc.encode(env.EXPORT_KEY))]);
-  return crypto.subtle.timingSafeEqual(a, b) && got.length > 0;
+  // EXPORT_KEY is the GitHub runner's key; EXPORT_KEY2 (optional) is the lead session's, so either can be rotated alone.
+  const a = await crypto.subtle.digest("SHA-256", enc.encode(got));
+  let ok = false;
+  for (const k of [env.EXPORT_KEY, env.EXPORT_KEY2]) {
+    if (!k) continue;
+    const b = await crypto.subtle.digest("SHA-256", enc.encode(k));
+    if (crypto.subtle.timingSafeEqual(a, b)) ok = true;
+  }
+  return ok && got.length > 0;
 }
 
 function intParam(url, name, dflt, lo, hi) {
