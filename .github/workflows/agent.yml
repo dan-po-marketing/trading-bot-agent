@@ -2,6 +2,7 @@ name: lab
 # The lab's heartbeat (lab/tick.py). GitHub starts scheduled runs far less often than asked (3-5 a day were observed
 # for an hourly cron in Nov 2026), so every experiment catches up from point-in-time history. Zero tokens unless the
 # observer or director is due; they run on Daniel's subscription token within the lab's weekly budget.
+# Schedule re-registered 2026-12-10 after the repo went public (no cron runs fired after the switch).
 on:
   schedule:
     - cron: "17 * * * *"
