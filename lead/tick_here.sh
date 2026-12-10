@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 exec 9>/tmp/lab-tick.lock; flock -n 9 || { echo "another tick is running"; exit 0; }
 git pull -q --rebase --autostash origin main || { echo "pull failed"; exit 1; }
 [ -d .venv ] || { python3 -m venv .venv && .venv/bin/pip -q install -r requirements.txt; }
-K=/tmp/claude-0/s/223964932425/scratchpad/bookrec/export_key2
+K="${BOOKREC_KEY_FILE:-$HOME/.lab-keys/bookrec_key2}"
 [ -s "$K" ] && export BOOKREC_KEY="$(cat "$K")"
 .venv/bin/python -I lab/tick.py "$@"; rc=$?
 for p in experiments screens knowledge reports lab/state lab/registry.json lab/status.json lab/widget.json lab/tracker.json lab/macfetch.json lab/bookdata; do
