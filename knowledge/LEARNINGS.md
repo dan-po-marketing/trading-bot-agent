@@ -1133,6 +1133,8 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
 13. **The harness freezes, the harness judges** (2026-12-01). The model writes the protocol, the gates and the code. A harness command commits them before any data run, refuses changed files, and turns the numbers into the verdict by the frozen gates. A model that reads its own numbers and names the verdict drifts: 14 of 43 labels did not match their primary records.
 14. **A quote, not a midpoint** (2026-12-01). On thin books, price every fill from a recorded ask or bid with its size, decided on one snapshot and filled on the next. Ten screens found a gain at the midpoint that was gone at the ask. History rarely holds quotes, so record them forward before an idea needs them.
 15. **Power sets the stage length, and a date ends rule changes** (2026-12-01). Units needed = ((bar + 0.84) × sd ÷ mean)² at stress costs; an idea that cannot reach that in 180 days is not registered. When rules change after results, write down the date on which the answer under the new rules is recorded, and loosen nothing after it.
+16. **Wait for the sister screen** (2026-12-10, observer). Do not register a forward test while a screen of the same rule on another venue is still running: E7 was registered 68 minutes before #48 (the same rule on Kalshi) returned FAIL, and E7 died on day 1.2.
+17. **A `--fix` line names a bug** (2026-12-10, observer). Five post-verdict exploration scripts were logged as fixes. Put exploration after a verdict in a `notes-` folder that reads the screen's `work/` files; every `--fix` reason must name the bug it fixes.
 
 ## Ops and cost rules (GitHub Actions, Mac, Claude Code)
 
