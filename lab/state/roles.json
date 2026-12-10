@@ -5,15 +5,15 @@
   "E1:flag:falsified": "2026-11-26T00:45:12Z",
   "E7:flag:falsified": "2026-12-07T07:05:45Z"
  },
- "last_digest_day": "2026-12-09",
+ "last_digest_day": "2026-12-10",
  "requests": {
   "director": [],
   "observer": []
  },
- "director_fails": 0,
+ "director_fails": 1,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
  "screen_next_after": "2026-12-10T05:06:25Z",
- "director_backoff_until": "2026-12-04T20:41:43Z",
+ "director_backoff_until": "2026-12-10T10:30:06Z",
  "observer_fails": 0,
  "spend_marks": {
   "50": "2026-12-07T13:10:04Z",
