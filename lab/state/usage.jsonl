@@ -1854,3 +1854,5 @@
 {"at": "2026-12-13T00:38:27Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 35, "cost_usd_notional": 0.13536340000000002, "input": 8, "output": 1962, "turns": 4}
 {"at": "2026-12-13T02:56:40Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 47, "cost_usd_notional": 0.1695045, "input": 10, "output": 2667, "turns": 6}
 {"at": "2026-12-13T02:59:04Z", "role": "director", "ok": true, "error": "", "reasons": ["weekly map review"], "seconds": 168, "cost_usd_notional": 1.5773612000000004, "input": 56, "output": 14500, "cache_read": 2015160, "cache_write": 107516, "turns": 36}
+{"at": "2026-12-13T13:56:57Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 65, "cost_usd_notional": 0.24778529999999999, "input": 12, "output": 3319, "turns": 9}
+{"at": "2026-12-13T14:03:39Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 45, "cost_usd_notional": 0.1421602, "input": 10, "output": 2952, "turns": 5}
