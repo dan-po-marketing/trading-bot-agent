@@ -8,7 +8,7 @@
   "E5:cp:2026-12-12T00:00:00Z": "2026-12-12T08:38:40Z",
   "E6:cp:2026-12-13T00:00:00Z": "2026-12-13T00:40:41Z"
  },
- "last_digest_day": "2026-12-13",
+ "last_digest_day": "2026-12-14",
  "requests": {
   "director": [],
   "observer": []
@@ -18,8 +18,6 @@
  "screen_next_after": "2026-12-16T00:00:00Z",
  "director_backoff_until": "2026-12-10T10:30:06Z",
  "observer_fails": 0,
- "spend_marks": {
-  "50": "2026-12-07T13:10:04Z"
- },
+ "spend_marks": {},
  "observer_backoff_until": "2026-12-10T21:40:52Z"
 }
