@@ -216,13 +216,7 @@ def build_windows() -> tuple[dict, dict]:
             b = by_close.get(a["open"]) if a else None        # k - 2
             w["prev1_tie"] = bool(a and a["strike"] == w["strike"])
             w["prev2_tie"] = bool(a and b and a["strike"] == w["strike"] and b["strike"] == a["strike"])
-            nxt = by_close.get(w["close"] + W)                # information: did this window tie itself?
-            nk = next((x for x in [None] if False), None)
-            nx = None
-            for cand in (ws_by_open := None,):
-                pass
-            w["next_strike"] = None
-        opens = {w["open"]: w for w in ws}
+        opens = {w["open"]: w for w in ws}                    # information: did this window tie itself?
         for w in ws:
             n = opens.get(w["close"])
             w["next_strike"] = n["strike"] if n else None
