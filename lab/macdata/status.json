@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:39:55Z",
+ "updated": "2026-12-16T22:09:58Z",
  "entries": {
   "binance-options-mark": {
    "last_ok": "2026-12-16T19:09:28Z",
@@ -18,7 +18,5 @@
   }
  },
  "refused": {},
- "errors": [
-  "git fetch: fatal: unable to access 'https://github.com/dan-po-marketing/trading-bot-agent.git/': Could not resolve host: github.com"
- ]
+ "errors": []
 }
