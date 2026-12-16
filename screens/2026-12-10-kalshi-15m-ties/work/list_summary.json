@@ -1,0 +1,112 @@
+{
+ "dropped": {
+  "strike_type": 5
+ },
+ "price_level_structure": {
+  "tapered_deci_cent": 11918,
+  "linear_cent": 48962
+ },
+ "complete": true,
+ "slices": 228,
+ "errors_retried": {},
+ "per_series": {
+  "KXWTI15M": {
+   "windows": 4254,
+   "prev1_tie": 104,
+   "prev2_tie": 0
+  },
+  "KXGOLD15M": {
+   "windows": 3827,
+   "prev1_tie": 4,
+   "prev2_tie": 0
+  },
+  "KXSILVER15M": {
+   "windows": 3832,
+   "prev1_tie": 14,
+   "prev2_tie": 0
+  },
+  "KXNATGAS15M": {
+   "windows": 4254,
+   "prev1_tie": 7,
+   "prev2_tie": 0
+  },
+  "KXCOPPER15M": {
+   "windows": 3832,
+   "prev1_tie": 18,
+   "prev2_tie": 0
+  },
+  "KXPLATINUM15M": {
+   "windows": 3832,
+   "prev1_tie": 0,
+   "prev2_tie": 0
+  },
+  "KXPALLADIUM15M": {
+   "windows": 3832,
+   "prev1_tie": 1,
+   "prev2_tie": 0
+  },
+  "KXBRENT15M": {
+   "windows": 3482,
+   "prev1_tie": 92,
+   "prev2_tie": 4
+  },
+  "KXGBPUSD15M": {
+   "windows": 4062,
+   "prev1_tie": 71,
+   "prev2_tie": 2
+  },
+  "KXEURUSD15M": {
+   "windows": 4062,
+   "prev1_tie": 53,
+   "prev2_tie": 1
+  },
+  "KXUSDJPY15M": {
+   "windows": 4062,
+   "prev1_tie": 50,
+   "prev2_tie": 0
+  },
+  "KXAUDUSD15M": {
+   "windows": 4062,
+   "prev1_tie": 87,
+   "prev2_tie": 4
+  },
+  "KXUSDCAD15M": {
+   "windows": 4062,
+   "prev1_tie": 75,
+   "prev2_tie": 1
+  },
+  "KXUSDMXN15M": {
+   "windows": 1146,
+   "prev1_tie": 0,
+   "prev2_tie": 0
+  },
+  "KX2YRRATE15M": {
+   "windows": 1925,
+   "prev1_tie": 77,
+   "prev2_tie": 6
+  },
+  "KX5YRRATE15M": {
+   "windows": 1925,
+   "prev1_tie": 31,
+   "prev2_tie": 1
+  },
+  "KX10YRRATE15M": {
+   "windows": 1925,
+   "prev1_tie": 8,
+   "prev2_tie": 0
+  },
+  "KX30YRRATE15M": {
+   "windows": 1925,
+   "prev1_tie": 17,
+   "prev2_tie": 0
+  },
+  "KXINX15M": {
+   "windows": 574,
+   "prev1_tie": 0,
+   "prev2_tie": 0
+  }
+ },
+ "windows": 60875,
+ "qualifying": 19,
+ "one_tie_windows": 709
+}

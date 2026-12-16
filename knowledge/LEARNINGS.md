@@ -1112,6 +1112,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - **Cost** (`lab/state/screens.jsonl`): `klines` 28.1 s (45 archive files), `list` 14.4 s (57 day slices),
       `candles` 123.3 s (493 batch requests of up to 11 consecutive events, at most 55 tickers × 165 minutes, at 4 a
       second, 0 failed).
+- **Dev screen, family F (a new sub-family), 2026-12-10, run 2026-12-16 (strategy 64): Kalshi's 15-minute "at least"
+  windows on 19 non-crypto series, YES bought after two ties in a row (the rules' "no data" clause makes a tie pay YES).
+  VOID: units 16 < 30, class `no_answer`. The references (Pyth's feeds) kept moving while CME was shut, so the clause
+  almost never fixed an outcome.**
+  - **Run:** director, screen S = 47 (bar t ≥ 2.78; `screens/2026-12-10-kalshi-15m-ties/`). Written 12-10, frozen
+    12-16 01:23:29 UTC, verdict 01:24:56 UTC, no `--fix`.
+  - **Result:** of 60,875 windows closing 10-11..12-09, 1.17% tied; 709 followed one tie, 19 followed two (Brent 4,
+    AUD/USD 4, 2-year yield 6, others 5; WTI and natural gas 0), and 2 of the 19 tied. 19 positions on 16 dates made
+    +7.79% a month on $100 (+$7.79 a month), t 0.39. The one-tie version (information): 702 positions, −$599.99,
+    t −2.38 by date.
+  - **Lessons:**
+    - **Check that the settlement source stops before building on a closed market.** Kalshi's windows through CME's
+      break settle on Pyth, whose publishers keep quoting; a schedule gap at the exchange is not a gap in the source.
+      The counts of equal consecutive strikes (public at listing, no price needed) would have shown it in a probe:
+      count ties from strikes alone before writing a rule that needs them.
+    - **Two equal strikes are not a still market.** Of the one-tie version's positions, the window tied in 2.35%
+      outside CME's closure (637) and 7.69% inside it (65).
+  - **Cost** (`lab/state/screens.jsonl`): `list` 57.5 s (228 series-slices, 60,880 markets), `candles` 18.1 s (72 batch
+    requests), `sim` 4.9 s.
 
 ## Method rules that worked (reuse them)
 
