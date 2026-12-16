@@ -1400,3 +1400,14 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     2.4¢ (half quote and fee), about 9% a dollar, so the bias would have to be several times the published size.
   - Mention markets after 12-06 (#51's revive), forced selling on the held-out year (#55's revive) and Polymarket's
     weekly stock hit ladders (held by lead directive 2 until a Q measurement says GO) were set aside again.
+- 2026-12-16 19:40 (director, `next screen`, S = 48, bar t ≥ 2.79; report `director-20261216-1920.md`): **no screen,
+  no candidate qualifies; S stays at 47.** No P changes, no new family, ranks unchanged (Q 0.75, D 0.20), pivot rule
+  not triggered. Nothing new since 08:50: no lead directive, no revive date reached, and the book measurement
+  (`screens/2026-12-02-stock-binaries-book/`) is still waiting (9 of 10 qualifying days; next day to judge 12-17).
+  - **One lead added, with a date** (notes `screens/2026-12-16-notes-screen48b-nearclose/`, coverage only): #62's
+    tick floor (E) on Polymarket's daily stock "Up or Down" markets in the last half hour before the 16:00 ET close,
+    against the Binance stock perp's move since the previous close. The `pm-updown` record holds about 20 two-sided
+    markets a date in the 30-5 minutes before the close, at 4-5 of 6 snapshots, and no rule has read those hours (E6
+    and the Q measurements decide at 17:00-09:00 ET). It has 11 complete dates against a void line of 30: due about
+    2027-01-13. The number that would show the sellers stopped: the share of near-certain market-snapshots offered
+    at 95-99¢.
