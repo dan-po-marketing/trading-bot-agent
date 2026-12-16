@@ -1320,7 +1320,13 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     - Tick 0.001, minimum order 5 shares; older markets show `feesEnabled` false and no `feeSchedule`.
     - History is the CLOB's 1-minute midpoint only (no book), so `lab/director.md` ("never the midpoint") rules a
       screen on it out. A test needs a recorder set (a Mac session).
-  - **Kalshi one-touch series** (director, 2026-12-09, same folder, `probe_barrier.py` and `probe_table.py`): 203
+  - **Kalshi quarterly report ladders** (director, 2026-12-16, `screens/2026-12-16-notes-screen48-survey/
+    probe_earnings.py`, listing fields only): `KX<TICKER>EPS` (GAAP diluted EPS) and `KX<TICKER>REV` (total revenue)
+    for Oracle, Costco, Broadcom, Adobe, Salesforce and Marvell, frequency `quarterly`, one settled event each
+    (closes 12-01..12-14), 9-21 "above $X" strikes an event; the rules name no consensus. All other series with
+    "earnings" in the title are mention markets (`KXEARNINGSMENTION*`, `KXMENTIONEARN*`, 1-8 settled events each).
+    The `/series` walk plus both settled routes for about 500 matching series took 5.2 minutes at 3.5 a second.
+  - **Kalshi one-touch series** (director, 2026-12-09, `screens/2026-12-09-notes-screen47-survey/`, `probe_barrier.py` and `probe_table.py`): 203
     series in Crypto, Financials, Commodities and Economics carry MAX or MIN in their tickers, and none has 15 settled
     events. The most are the monthly crypto pairs (`KXBTCMAXMON`, `KXBTCMINMON` and the same for ETH, SOL, XRP,
     DOGE, ZEC, HYPE and BNB): 8-12 events each from 2026-01..04, 8 strikes an event, resolved on CF Benchmarks' index.

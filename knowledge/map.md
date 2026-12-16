@@ -1387,3 +1387,16 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   failed on the mechanism's own number: Pyth's feeds kept moving while CME was shut (1.17% of 60,875 windows tied; 19
   followed two ties, 2 of them tied; none on WTI or natural gas). **F unchanged at 0.1%, closed (small)**; the new
   sub-family revives only on a reference that really stops publishing. No other P changes.
+- 2026-12-16 08:50 (director, `next screen`, S = 48, bar t ≥ 2.79; report `director-20261216-0820.md`): **no screen,
+  no candidate qualifies; S stays at 47.** No P changes, no new family, ranks unchanged (Q 0.75, D 0.20), pivot rule
+  not triggered. No revive condition holds (the soonest: #62's 30 dates from 12-08, about 01-06; G's lasting crosses,
+  about 12-29). Weighed (notes `screens/2026-12-16-notes-screen48-survey/`, coverage only):
+  - **The earnings "beat" base rate** (companies beat the consensus most quarters): Kalshi's quarterly report ladders
+    (`KXORCLEPS`, `KXCOSTREV` and 10 more) hold one settled event each, all from 12-01..12-14, with no consensus in the
+    rules; every other "earnings" series is a mention market that #51 read. A lead for after the January-February
+    2027 season, if a point-in-time consensus can be found keyless.
+  - **The draw bias in three-way soccer markets** (bettors back a team, not the draw): the literature found draws
+    paying more than home or away bets at bookmakers but short of the margin; on Kalshi a draw near 27¢ costs about
+    2.4¢ (half quote and fee), about 9% a dollar, so the bias would have to be several times the published size.
+  - Mention markets after 12-06 (#51's revive), forced selling on the held-out year (#55's revive) and Polymarket's
+    weekly stock hit ladders (held by lead directive 2 until a Q measurement says GO) were set aside again.
