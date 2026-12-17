@@ -1,0 +1,33 @@
+name: model-replay-collect
+# Model-replay pilot (Daniel's go, 2026-12-17): free public data only, keyless GETs to Kalshi, GDELT DOC and
+# Google News RSS. Lives only on branch pilot/model-replay-data; nothing on main, no secrets, no lab state.
+on:
+  push:
+    branches: [pilot/model-replay-data]
+    paths: ["pilot/model-replay/**", ".github/workflows/model-replay-collect.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: model-replay-collect
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Collect
+        run: python -I pilot/model-replay/collect.py
+      - name: Save to this branch
+        if: always()
+        run: |
+          git config user.name "model-replay-pilot"
+          git config user.email "model-replay-pilot@users.noreply.github.com"
+          git add pilot/model-replay/out 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "model-replay: collected data $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:pilot/model-replay-data
+          fi
