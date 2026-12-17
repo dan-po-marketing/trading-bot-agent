@@ -1922,3 +1922,10 @@
 {"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
 {"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
 {"at": "2026-12-17T07:50:36Z", "role": "director", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "reasons": ["next screen: S = 48, bar t >= 2.79"], "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "cache_read": 0, "cache_write": 0, "turns": 1}
+{"at": "2026-12-17T09:52:24Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 78, "cost_usd_notional": 0.24720429999999996, "input": 14, "output": 4065, "turns": 10}
+{"at": "2026-12-17T09:52:24Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 84, "cost_usd_notional": 0.2909447, "input": 18, "output": 3606, "turns": 11}
+{"at": "2026-12-17T09:52:24Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 118, "cost_usd_notional": 0.3394773000000001, "input": 24, "output": 6539, "turns": 15}
+{"at": "2026-12-17T09:52:24Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 135, "cost_usd_notional": 0.35750899999999997, "input": 24, "output": 5250, "turns": 16}
+{"at": "2026-12-17T09:58:20Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 53, "cost_usd_notional": 0.1708574, "input": 12, "output": 2901, "turns": 7}
+{"at": "2026-12-17T09:58:20Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 60, "cost_usd_notional": 0.22859590000000002, "input": 14, "output": 2904, "turns": 9}
+{"at": "2026-12-17T09:58:20Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 71, "cost_usd_notional": 0.28427440000000004, "input": 14, "output": 3324, "turns": 10}
