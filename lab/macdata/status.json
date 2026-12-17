@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:40:52Z",
+ "updated": "2026-12-17T15:11:13Z",
  "entries": {
   "binance-options-mark": {
    "last_ok": "2026-12-17T13:09:29Z",
@@ -18,7 +18,5 @@
   }
  },
  "refused": {},
- "errors": [
-  "git fetch: fatal: unable to access 'https://github.com/dan-po-marketing/trading-bot-agent.git/': Failed to connect to github.com port 443 after 75006 ms: Couldn't connect to server"
- ]
+ "errors": []
 }
