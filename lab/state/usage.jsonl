@@ -1913,3 +1913,12 @@
 {"at": "2026-12-17T02:28:49Z", "role": "exp:E5", "ok": false, "error": "You've hit your 5-hour limit \u00b7 resets 5:20am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
 {"at": "2026-12-17T02:28:49Z", "role": "exp:E5", "ok": false, "error": "You've hit your 5-hour limit \u00b7 resets 5:20am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
 {"at": "2026-12-17T02:28:49Z", "role": "exp:E5", "ok": false, "error": "You've hit your 5-hour limit \u00b7 resets 5:20am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:49:34Z", "role": "exp:E4", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:49:34Z", "role": "exp:E4", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:49:34Z", "role": "exp:E4", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:49:34Z", "role": "exp:E4", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 2, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:50:28Z", "role": "exp:E5", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "turns": 1}
+{"at": "2026-12-17T07:50:36Z", "role": "director", "ok": false, "error": "You've hit your weekly limit \u00b7 resets 9am (UTC)", "reasons": ["next screen: S = 48, bar t >= 2.79"], "seconds": 1, "cost_usd_notional": 0, "input": 0, "output": 0, "cache_read": 0, "cache_write": 0, "turns": 1}

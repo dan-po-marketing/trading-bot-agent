@@ -8,15 +8,15 @@
   "E5:cp:2026-12-12T00:00:00Z": "2026-12-12T08:38:40Z",
   "E6:cp:2026-12-13T00:00:00Z": "2026-12-13T00:40:41Z"
  },
- "last_digest_day": "2026-12-16",
+ "last_digest_day": "2026-12-17",
  "requests": {
   "director": [],
   "observer": []
  },
- "director_fails": 1,
+ "director_fails": 2,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
  "screen_next_after": "2026-12-16T23:24:34Z",
- "director_backoff_until": "2026-12-17T04:15:53Z",
+ "director_backoff_until": "2026-12-17T10:50:37Z",
  "observer_fails": 0,
  "spend_marks": {},
  "observer_backoff_until": "2026-12-10T21:40:52Z"
