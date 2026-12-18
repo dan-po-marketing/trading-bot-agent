@@ -1,0 +1,30 @@
+# reason: measure.py fetched CLOB /prices-history, which answers 410 Gone for every request since 2026-12-11 (Polymarket changelog); all 375 interim rows and all 182 final rows failed and the final wrote units 0. Rule 3's point (last history point at or before t0 + k days, never before t0) is now read from its replacement, Data API v2 /prices-history with as_of, one call per horizon. Rules, gates and window unchanged. The 12-18 00:03 results.json (units 0) was the broken run.
+# old sha256: none (script added)
+# new sha256: bc94873e426c8c8ab8caa4d819f9f492c7698156226910ef38ece8571bd1da48
+--- a/probe_fetch.py
++++ b/probe_fetch.py
+@@ -0,0 +1,24 @@
++"""Probe (director, 2026-12-18): why every /prices-history fetch failed in the 12-18 readings. Coverage only: it prints
++the error text or the NUMBER of history points for one window row at spans of 1, 3, 6 and 7 days. It prints no price,
++midpoint, move or outcome."""
++from __future__ import annotations
++
++import json
++import sys
++
++from lab import common as c
++
++sys.path.insert(0, str(c.ROOT / "screens" / "2026-12-07-llm-price-drift"))
++import measure as m  # noqa: E402
++
++rows, _ = m.rows_now()
++order, done = m.window(rows)
++win = [r for r in rows if r["event"] in set(order)]
++for r in (win[0], win[len(win) // 2], win[-1]):
++    for days in (1, 3, 6, 7):
++        t1 = min(done, r["t0"] + days * m.DAY)
++        try:
++            js = json.loads(c.get_text(m.CLOB, market=r["token"], startTs=r["t0"], endTs=t1, fidelity=10))
++            print(r["market"], days, "points", len(js.get("history", [])), "keys", sorted(js)[:4])
++        except Exception as e:  # noqa: BLE001
++            print(r["market"], days, "error", repr(e)[:300])

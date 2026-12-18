@@ -20,9 +20,10 @@ from lab import common as c
 HERE = c.ROOT / "screens" / "2026-12-07-llm-price-drift"
 WORK = HERE / "work"
 EXPS = {"E4": c.ROOT / "experiments" / "E4-llm-early", "E5": c.ROOT / "experiments" / "E5-llm-short"}
-CLOB = "https://clob.polymarket.com/prices-history"
-c.set_rate("clob.polymarket.com", 9.0)   # no published limit found for this route; the lab ran it at about 13 a
-#                                          second per process without HTTP 429 (LEARNINGS, "Ops"); 9 stays under that
+CLOB = "https://clob.polymarket.com/prices-history"   # 410 Gone since 2026-12-11; kept for the record, not called
+V2 = "https://data-api.polymarket.com/v2/prices-history"
+c.set_rate("data-api.polymarket.com", 9.0)   # no published limit found; the lab ran this host at 25 a second
+#                                              (screens/2026-11-22-wallet-follow/pm.py) without HTTP 429; 9 stays under
 DAY = 86400
 HORIZONS = (1, 3, 7)
 WINDOW_N = 100
@@ -69,38 +70,44 @@ def window(rows: list[dict]) -> tuple[list[str], int | None]:
     return order, done
 
 
-def history(token: str, t0: int, t1: int) -> list[tuple[int, float]]:
-    """Rule 3: the CLOB's price history of the YES token from t0 to t1 (never before t0), 10-minute points."""
-    js = None
+def as_of(token: str, at: int):
+    """Rule 3: the YES token's last price-history point at or before `at`, as (time, price); None when there is none;
+    ("error", text) when the fetch failed. Fix 2026-12-18: the CLOB's /prices-history answers 410 Gone since 2026-12-11
+    (docs.polymarket.com/changelog/predictions); its replacement, Data API v2 /prices-history with `as_of`, returns
+    exactly this point (LEARNINGS, strategy 25's data note)."""
     for attempt in range(3):
         try:
-            js = json.loads(c.get_text(CLOB, market=token, startTs=t0, endTs=t1, fidelity=10))
-            break
+            d = c.get(V2, token_id=token, as_of=at).get("data") or []
+            return (int(d[-1]["timestamp"]), float(d[-1]["price"])) if d else None
         except c.Transient as e:
             if attempt == 2:
-                return [("error", repr(e)[:120])]
+                return ("error", repr(e)[:120])
         except Exception as e:  # noqa: BLE001  a failed fetch leaves the row without a path; it is counted
-            return [("error", repr(e)[:120])]
-    return sorted((int(p["t"]), float(p["p"])) for p in js.get("history", []) if t0 <= int(p["t"]) <= t1)
+            return ("error", repr(e)[:120])
 
 
 def attach_paths(rows: list[dict], now: int) -> None:
     def one(r):
-        t1 = min(now, r["t0"] + max(HORIZONS) * DAY)
-        return history(r["token"], r["t0"], t1)
+        out = {}
+        for k in HORIZONS:
+            tk = r["t0"] + k * DAY
+            if tk <= now:
+                out[k] = as_of(r["token"], tk)
+        return out
 
     with ThreadPoolExecutor(8) as ex:
         paths = list(ex.map(one, rows))
     for r, h in zip(rows, paths):
-        r["fetch_error"] = h[0][1] if h and h[0][0] == "error" else None
-        h = [] if r["fetch_error"] else h
-        r["points"] = len(h)
+        errs = [v[1] for v in h.values() if v and v[0] == "error"]
+        r["fetch_error"] = errs[0] if errs else None
+        # a point counts only inside the path's own window [t0, t0 + k days] (never before t0, rule 3)
+        pts = {k: v for k, v in h.items() if v and v[0] != "error" and r["t0"] <= v[0] <= r["t0"] + k * DAY}
+        r["points"] = len(pts)
         for k in HORIZONS:
             tk = r["t0"] + k * DAY
-            pts = [p for t, p in h if t <= tk]
-            r[f"move{k}"] = (pts[-1] - r["mid0"]) if (tk <= now and pts) else None
+            r[f"move{k}"] = (pts[k][1] - r["mid0"]) if (tk <= now and k in pts and not r["fetch_error"]) else None
             r[f"ended{k}"] = bool(r["end"] is not None and r["end"] <= tk)
-        r["ph0"] = h[0][1] if h else None
+        r["ph0"] = None
 
 
 def ols_clustered(xs: list[float], ys: list[float], gs: list[str]) -> tuple:
