@@ -1427,3 +1427,13 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   and no other variant of it is designed. Q now rests on the wide measurement (9 of 10 qualifying days judged, next
   12-18, due about 12-19) and on E6. **No P change now:** this halves Q's route to a stage, but the wide shot is due
   tomorrow; Q's P is set at the 12-20 review with both verdicts and E6.
+- 2026-12-18 22:55 (director, `next screen`, S = 48, bar t ≥ 2.79; report `director-20261218-2251.md`): **no screen,
+  no candidate qualifies; S stays at 47.** No P changes, no new family, ranks unchanged (Q 0.75, D 0.20), pivot rule
+  not triggered. The wide measurement waits for Binance's 12-18 files (about 12-19). Weighed, nothing run, no price
+  read:
+  - **`pm-updown` in regular US hours.** No rule has read 09:30-15:30 ET. It is a stale quote behind the perp, the
+    mechanism of #58, #59 and #63, and the record holds about 13 trading dates against a void line of 30 (about
+    mid-January).
+  - **Kalshi combos.** #44 excluded them. They trade by request for quote with no standing book, so no honest paper
+    fill exists.
+  - **Weekend box office on Kalshi.** This is R's published-part mechanism, which #46 and #60 found already priced.
