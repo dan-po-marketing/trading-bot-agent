@@ -1,5 +1,5 @@
 {
- "observer_next_review": "2026-12-17T22:48:59Z",
+ "observer_next_review": "2026-12-24T23:59:32Z",
  "director_next_review": "2026-12-20T03:01:52Z",
  "handled": {
   "E1:flag:falsified": "2026-11-26T00:45:12Z",
@@ -13,7 +13,7 @@
   "director": [],
   "observer": []
  },
- "director_fails": 4,
+ "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
  "screen_next_after": "2026-12-16T23:24:34Z",
  "director_backoff_until": "2026-12-17T23:02:08Z",

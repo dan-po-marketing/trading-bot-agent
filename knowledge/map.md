@@ -1411,3 +1411,12 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     and the Q measurements decide at 17:00-09:00 ET). It has 11 complete dates against a void line of 30: due about
     2027-01-13. The number that would show the sellers stopped: the share of near-certain market-snapshots offered
     at 95-99¢.
+- 2026-12-18 00:15 (director, `request` from the observer's 12-17 review; report `director-20261218-0000.md`): **D's
+  measurement (directive 9) is NO-GO** (`screens/2026-12-07-llm-price-drift/VERDICT.json`: slope slope_t_7d 1.88 < 2;
+  `beats_spread` passed, +1.83¢; strategy row #65, class `no_answer`). It first wrote units 0: CLOB `/prices-history`
+  answers 410 since 12-11, fixed once with `--fix` to Data API v2 `as_of`. On 100 events the midpoint moved toward
+  the forecast by about a third of the gap at 3 days (slope 0.33, t 2.31; +5.56¢ on gaps ≥ 6¢ against a 3.73¢ round
+  trip) and less at 7 days. **No P change now:** D's P is weighed at the 12-20 review with E4/E5 and this reading,
+  together with the observer's item on E6 for Q. The 3-day drift is a dated lead only on events from 12-10 on.
+  The two Q measurements wait: book (10 of 10 qualifying days; Binance's 12-17 day files not yet published), wide
+  (next day to judge 12-18).
