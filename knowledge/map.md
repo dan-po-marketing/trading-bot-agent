@@ -73,7 +73,7 @@ contradicts the records. The bank is the protocol's cap on capital at work (char
 | **N** | **+4.86% a month at about 3× for the weekend fade (#35, t 1.00); the overnight drift is negative after #35's 0.2% round trip** | **closed (costs) today: P 0.5% → 0.1%** |
 | O | −15.9% a dollar | closed (no_signal), unchanged |
 | P | +2.5% a month at the leverage run, about +1.4% unlevered (#40) | closed (no_signal), unchanged |
-| Q | **corrected for the bank rule:** the full-sample taker made +25.2% a dollar at stress +21.8% (#41), about 1.1 positions a day at $25. With the bank capped at the capital at work, not $1,000, that is far above +5% (2.8 fills a day × 21 days × $25 × 0.218 ≈ $320 a month). The September-November slice was −5.7% a dollar | open; two measurements are pending |
+| Q | **corrected for the bank rule:** the full-sample taker made +25.2% a dollar at stress +21.8% (#41), about 1.1 positions a day at $25. With the bank capped at the capital at work, not $1,000, that is far above +5% (2.8 fills a day × 21 days × $25 × 0.218 ≈ $320 a month). The September-November slice was −5.7% a dollar. **12-18:** the book measurement found 0.7 fills a day at $25 (#66, NO-GO), about $80 a month at screen 25's stress edge (0.7 × 21 days × $25 × 0.218), with too few units for a stage to confirm it | open; the wide measurement is pending (about 12-19) |
 | R | +0.47% a month, stress −1.31% (#46); the daily gas ladder (#60, 12-08) −61.17% a month on $20 (−$12.23 a month), stress −92.89% | closed (no_signal), unchanged; #60 closed its second sub-family (`costs`) |
 
 Open families with a weeks number after this: **Q** and **D**.
@@ -1420,3 +1420,10 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   together with the observer's item on E6 for Q. The 3-day drift is a dated lead only on events from 12-10 on.
   The two Q measurements wait: book (10 of 10 qualifying days; Binance's 12-17 day files not yet published), wide
   (next day to judge 12-18).
+- **2026-12-18 13:35 (director):** **Q: the book measurement of #41 is NO-GO**
+  (`screens/2026-12-02-stock-binaries-book/VERDICT.json`: capacity fills_per_day 0.70 < 2.80; units 70, 10 qualifying
+  days; strategy row #66, class `no_answer`). 12 signals and 7 fills on target days 12-03..12-17; all 5 misses moved
+  more than 1¢ within 5 minutes; 10 of 17 tickers never signalled. Per its protocol, strategy 41's branch is closed
+  and no other variant of it is designed. Q now rests on the wide measurement (9 of 10 qualifying days judged, next
+  12-18, due about 12-19) and on E6. **No P change now:** this halves Q's route to a stage, but the wide shot is due
+  tomorrow; Q's P is set at the 12-20 review with both verdicts and E6.
