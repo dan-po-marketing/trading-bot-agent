@@ -38,7 +38,7 @@ Checkpoints without a flag are continued mechanically. Be exact and brief: the v
    - each change in `changes.jsonl` since your last review has a `changes.md` entry that is a bug fix, not a parameter change;
    - the decisions in the state rows follow the protocol's Rules;
    - no decision used data timestamped after its decision time;
-   - for an experiment registered from 2026-12-01: every paper fill follows the charter's "Paper fills at executable prices". Check 10 fills chosen by position in the rows (every k-th row, k = number of fills ÷ 10 rounded down, at least 1) against the recorded quotes (`lab/books.py`): the price, the size, and that the fill used the snapshot after the decision's.
+   - for an experiment registered from 2026-12-01: every paper fill follows the charter's "Paper fills at executable prices". Check 10 fills chosen by position in the rows (every k-th row, k = number of fills ÷ 10 rounded down, at least 1) against the recorded quotes (`lab/books.py`; `.venv/bin/python -I lab/tick.py --check-fills EX` runs exactly this check and prints each chosen fill's result): the price, the size, and that the fill used the snapshot after the decision's.
 
    A violation means kill, with the reason "integrity: <exactly what>".
 6. **Weekly lab review**, when it is listed under "This run":

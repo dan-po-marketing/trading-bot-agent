@@ -19,6 +19,7 @@ Costs zero tokens unless a role is due.
   .venv/bin/python -I lab/tick.py --verdict E2 continue|kill|pass|confirmed|done "reason"
   .venv/bin/python -I lab/tick.py --request director|observer "reason"
   .venv/bin/python -I lab/tick.py --set-review observer|director 2026-12-01T12:00:00Z
+  .venv/bin/python -I lab/tick.py --check-fills E6 [--all]   # paper fills vs the order-book record (lab/checkfills.py)
 """
 from __future__ import annotations
 
@@ -393,7 +394,11 @@ ROLE_ALLOWED = {
                  "Bash(.venv/bin/python -I lab/tick.py --register:*)",
                  "Bash(.venv/bin/python -I lab/tick.py --freeze-screen:*)",      # screens from 2026-12-01 cannot
                  "Bash(.venv/bin/python -I lab/tick.py --screen-verdict:*)"],    # run or close without these
-    "observer": ["Write(./experiments/*/review-*.md)", "Bash(.venv/bin/python -I lab/tick.py --verdict:*)"],
+    # Edit(...) too: with Write(...) alone the observer's review writes were refused (E7 12-07, E6 12-19); the CLI
+    # appears to check the Write tool against Edit rules (reports, which have both, were always written).
+    "observer": ["Write(./experiments/*/review-*.md)", "Edit(./experiments/*/review-*.md)",
+                 "Bash(.venv/bin/python -I lab/tick.py --verdict:*)",
+                 "Bash(.venv/bin/python -I lab/tick.py --check-fills:*)"],
 }
 DENIED = ["Read(./local.json)", "Read(./.venv/**)", "Write(./lab/*.py)", "Edit(./lab/*.py)", "Write(./lab/CHARTER.md)",
           "Edit(./lab/CHARTER.md)", "Write(./lab/registry.json)", "Edit(./lab/registry.json)",
@@ -989,6 +994,8 @@ def main() -> None:
         tick(no_llm="--no-llm" in a, dry="--dry-run" in a)
     elif a[0] == "--status":
         cmd_status()
+    elif a[0] == "--check-fills" and len(a) > 1:   # read-only; the observer's fill check against the book record
+        sys.exit(subprocess.run([PY, "-I", str(c.LAB / "checkfills.py"), *a[1:]], cwd=c.ROOT).returncode)
     elif a[0] == "--tracker":
         gaps = write_tracker(registry(), c.read_json(STATUS))
         print(f"wrote {TRACKER.relative_to(c.ROOT)}; gaps: {len(gaps)}" + "".join(f"\n- {g}" for g in gaps))
