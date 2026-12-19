@@ -109,3 +109,4 @@
 {"at": "2026-12-18T18:55:08Z", "resolved_new": 0, "note": "daily cap"}
 {"at": "2026-12-18T22:28:56Z", "resolved_new": 0, "note": "daily cap"}
 {"at": "2026-12-18T22:48:18Z", "resolved_new": 0, "note": "daily cap"}
+{"at": "2026-12-19T01:42:57Z", "resolved_new": 0, "listed": 20026, "yes_no_new": 7303, "excluded_sports": 5354, "excluded_asset_price": 787, "excluded_weather": 830, "excluded_life": 263, "events_eligible": 13, "s1_books": 24, "forecast_missed_price_moved": 1, "forecast_bought": 1, "forecast_no_edge": 2, "llm_cost_usd": 1.4853, "seconds": 397}
