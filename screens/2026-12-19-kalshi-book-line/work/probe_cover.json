@@ -1,0 +1,179 @@
+{
+ "cutoff": {
+  "market_positions_last_updated_ts": "2026-10-24T00:00:00Z",
+  "market_settled_ts": "2026-10-24T00:00:00Z",
+  "orders_updated_ts": "2026-12-05T00:00:00Z",
+  "trades_created_ts": "2026-10-24T00:00:00Z"
+ },
+ "list_KXNCAAMBGAME": {
+  "markets": 4056,
+  "events": 2028
+ },
+ "list_KXNCAAWBGAME": {
+  "markets": 3926,
+  "events": 1963
+ },
+ "list_KXNBAGAME": {
+  "markets": 614,
+  "events": 307
+ },
+ "list_KXNHLGAME": {
+  "markets": 656,
+  "events": 328
+ },
+ "espn_KXNCAAMBGAME_20261115": {
+  "games_listed_sampled": 40,
+  "summaries": 40,
+  "with_pickcenter": 32,
+  "dk_close_both": 32,
+  "dk_open_both": 32,
+  "prov_DraftKings": 32,
+  "with_wallclock": 40,
+  "close_format": {
+   "-999": 16,
+   "+999": 7,
+   "-99999": 1,
+   "OFF": 2,
+   "-9999": 6
+  },
+  "first_play_minus_sched_s": {
+   "median": 158.5,
+   "min": 19,
+   "max": 1167
+  }
+ },
+ "espn_KXNCAAMBGAME_20261206": {
+  "games_listed_sampled": 40,
+  "summaries": 40,
+  "with_pickcenter": 33,
+  "dk_close_both": 33,
+  "dk_open_both": 33,
+  "prov_DraftKings": 33,
+  "with_wallclock": 40,
+  "close_format": {
+   "OFF": 2,
+   "+999": 8,
+   "-999": 16,
+   "-9999": 5,
+   "-99999": 2
+  },
+  "first_play_minus_sched_s": {
+   "median": 154.0,
+   "min": 75,
+   "max": 698
+  }
+ },
+ "espn_KXNCAAWBGAME_20261115": {
+  "games_listed_sampled": 40,
+  "summaries": 40,
+  "with_pickcenter": 11,
+  "dk_close_both": 11,
+  "dk_open_both": 11,
+  "prov_DraftKings": 11,
+  "with_wallclock": 40,
+  "close_format": {
+   "-999": 1,
+   "+999": 3,
+   "OFF": 3,
+   "-9999": 4
+  },
+  "first_play_minus_sched_s": {
+   "median": 165.5,
+   "min": 70,
+   "max": 745
+  }
+ },
+ "espn_KXNCAAWBGAME_20261206": {
+  "games_listed_sampled": 40,
+  "summaries": 40,
+  "with_pickcenter": 13,
+  "dk_close_both": 13,
+  "dk_open_both": 13,
+  "prov_DraftKings": 13,
+  "with_wallclock": 40,
+  "close_format": {
+   "-99999": 1,
+   "OFF": 6,
+   "-999": 1,
+   "-9999": 2,
+   "+999": 2,
+   "-999999": 1
+  },
+  "first_play_minus_sched_s": {
+   "median": 171.5,
+   "min": 5,
+   "max": 547
+  }
+ },
+ "espn_KXNBAGAME_20261115": {
+  "games_listed_sampled": 9,
+  "summaries": 9,
+  "with_pickcenter": 9,
+  "dk_close_both": 9,
+  "dk_open_both": 9,
+  "prov_DraftKings": 9,
+  "with_wallclock": 9,
+  "close_format": {
+   "-999": 3,
+   "+999": 6
+  },
+  "first_play_minus_sched_s": {
+   "median": 649,
+   "min": 609,
+   "max": 748
+  }
+ },
+ "espn_KXNBAGAME_20261206": {
+  "games_listed_sampled": 7,
+  "summaries": 7,
+  "with_pickcenter": 7,
+  "dk_close_both": 7,
+  "dk_open_both": 7,
+  "prov_DraftKings": 7,
+  "with_wallclock": 7,
+  "close_format": {
+   "-999": 7
+  },
+  "first_play_minus_sched_s": {
+   "median": 655,
+   "min": 620,
+   "max": 701
+  }
+ },
+ "espn_KXNHLGAME_20261115": {
+  "games_listed_sampled": 5,
+  "summaries": 5,
+  "with_pickcenter": 5,
+  "dk_close_both": 5,
+  "dk_open_both": 5,
+  "prov_DraftKings": 5,
+  "with_wallclock": 5,
+  "close_format": {
+   "+999": 2,
+   "-999": 3
+  },
+  "first_play_minus_sched_s": {
+   "median": 590,
+   "min": 526,
+   "max": 641
+  }
+ },
+ "espn_KXNHLGAME_20261206": {
+  "games_listed_sampled": 6,
+  "summaries": 6,
+  "with_pickcenter": 6,
+  "dk_close_both": 6,
+  "dk_open_both": 6,
+  "prov_DraftKings": 6,
+  "with_wallclock": 6,
+  "close_format": {
+   "-999": 4,
+   "+999": 2
+  },
+  "first_play_minus_sched_s": {
+   "median": 510.0,
+   "min": 487,
+   "max": 741
+  }
+ }
+}

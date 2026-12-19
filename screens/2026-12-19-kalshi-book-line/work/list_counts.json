@@ -1,0 +1,18 @@
+{
+ "phase": "list",
+ "status": "complete",
+ "markets": 5326,
+ "events": 2663,
+ "kept": 2663,
+ "matched": 2625,
+ "unmatched": {
+  "no_match": 33,
+  "espn_not_completed": 5
+ },
+ "scoreboards": 135,
+ "matched_by_series": {
+  "KXNCAAMBGAME": 1990,
+  "KXNHLGAME": 328,
+  "KXNBAGAME": 307
+ }
+}
