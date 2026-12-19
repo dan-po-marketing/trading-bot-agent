@@ -174,7 +174,7 @@
    "slug": "E6-pm-updown-forward",
    "family": "Q",
    "title": "\u041d\u043e\u0447\u043d\u044b\u0435 \u0441\u0442\u0430\u0432\u043a\u0438 \u043d\u0430 \u0430\u043a\u0446\u0438\u0438 \u043f\u043e \u0436\u0438\u0432\u044b\u043c \u0437\u0430\u044f\u0432\u043a\u0430\u043c",
-   "status": "active",
+   "status": "killed",
    "registered_at": "2026-12-05T15:59:15Z",
    "frozen": {
     "protocol.md": "18b8daab5a7623da9485e2cee24a1d59fd4bf7981c841a17ff112d763a20e30a",
@@ -200,6 +200,11 @@
      "at": "2026-12-13T00:40:41Z",
      "status": "active",
      "reason": "checkpoint 2026-12-13: auto-continue, no decision flag; +12.43% (+62 $) \u0437\u0430 7/29 \u0434\u043d; \u0434\u043d\u0435\u0439 \u0441\u043e \u0441\u0442\u0430\u0432\u043a\u0430\u043c\u0438 2, \u0441\u0442\u0430\u0432\u043e\u043a 5"
+    },
+    {
+     "at": "2026-12-19T18:01:10Z",
+     "status": "killed",
+     "reason": "kill: kill: futility verified from rows at the day-14 checkpoint (protocol Early stop). 15 positions on 7 of 10 computed target days, all resolved, 2 won. Net -$584.64 (-116.93% on the $500 bank; -$1,245 a month), stress -$596.34. Daily P&L mean -$83.52, se $66.30, t -1.26 (bar 2.0). Optimistic day -83.52 + 1.3 x 66.30 = +$2.67; projection -584.64 + 2.67 x 8 days left x 0.7 = -$569.69 (-113.94%) < bar +$96.67 (+19.3%). Without best day (12-07, +$269.22) -$853.87; without best cluster (S&P 500, +"
     }
    ]
   },

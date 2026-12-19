@@ -1132,6 +1132,20 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Cost** (`lab/state/screens.jsonl`): `list` 57.5 s (228 series-slices, 60,880 markets), `candles` 18.1 s (72 batch
     requests), `sim` 4.9 s.
 
+- **E6, family Q, killed 2026-12-19 (strategy 68): the overnight stock "Up or Down" rule forward at the recorded ask,
+  futility test verified at the day-14 checkpoint** (observer, `reports/observer-20261219-1758.md`).
+  - 15 positions on 7 of 10 computed target days (12-07..12-18), all resolved, 2 won (SPX and SPY Down on 12-07).
+    Net −$584.64 on the $500 bank (−116.93% in 14 days), stress −$596.34, fees $37.27; daily t −1.26. The optimistic
+    projection (mean + 1.3 se = +$2.67 a day over 8 days left at 0.7 fill days) ends at −$569.69 against +$96.67.
+  - Bought sides cost a mean 28.2¢ at the fill against the model's mean 37.4¢ (both from the rows); 2 of 15 won (13%).
+    The model's Brier score was worse than the decision midpoint's on its own picks (+0.052, t 2.27).
+  - **General lesson:** when a perp-lag model disagrees with an overnight binary quote by 8¢ or more, the quote was
+    right more often than the model on these 15 forward picks, and screen 25's history edge (+25.2% a dollar) did not
+    survive at the ask. Its September-November slice (−5.7% a dollar) was the better guide to the present: weigh the
+    newest slice of a screen over its full-sample mean when the two disagree in sign.
+  - The flow held (1.5 fills a day, 7 of 10 days), so the mechanism's number did not fire; the bets lost. Measurement
+    #67 counted the same 15 fills on the same days, so the forward code and the frozen measurement agree.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
