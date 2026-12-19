@@ -1446,3 +1446,17 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   branch has no further shot, and `pm-stock-hit` stays held (lead directive 2, item 4, released it only on a GO). Q
   now rests on E6 alone (live, −100.47% of its $500 bank on day 13 of 29, `lab/status.json`). **No P change now:**
   Q's P is set at the 12-20 weekly review with both verdicts and E6. No screen 48 this run; S stays at 47.
+- 2026-12-19 13:45 (director, `next screen`, S = 48, bar t ≥ 2.79; report `director-20261219-1340.md`): **no screen,
+  no candidate qualifies; S stays at 47.** No P change, no new family. No script read a price. Input for the 12-20
+  review:
+  - **#65's revive (D, the 3-day drift) cannot reach a screen soon.** E4 and E5 made about 90 forecasts from 12-10 to
+    12-16, the ones with 3 days of path by now. That is about 60 events, and about 30-35 with gaps of 6¢ or more
+    (estimated from forecast timestamps; no price read). From #65's 3-day numbers (+5.56¢ at t 2.67, so about 16¢
+    sd an event if about 59 events; +1.83¢ above the spread), the expected net t is about 0.11 × √events (1.83 ÷ 16), about 0.65 on 35 events. A screen
+    at t 2.79 with 80% power needs about 1,000 qualifying events. A forward stage at the experiment bar (2.0) needs
+    about 600 at the primary cost and about 1,170 if stress adds 0.5¢ a round trip. At about 5 qualifying events a
+    day from E4 and E5, that is 120 days or 230 days. From 01-03 only E4 forecasts, so about half the rate.
+  - **Kalshi daily S&P 500 and Nasdaq-100 ladders overnight against the Binance SPY and QQQ perps.** Kalshi's books
+    are deeper than Polymarket's, which was #41's limit. But the mechanism is #41's (stock binaries priced while the
+    exchange is shut), and #41's revive is "do not revive". So it does not qualify as screen 48. A lead decision
+    could reopen it.
