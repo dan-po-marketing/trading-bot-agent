@@ -1,0 +1,864 @@
+{
+ "metrics": {
+  "units": 531,
+  "qualifying_days": 10,
+  "signals": 19,
+  "fills": 15,
+  "fills_per_day": 1.5,
+  "fill_share": 0.7894736842105263,
+  "power_ratio": 0.32903415674490577,
+  "money_ceiling_pct_month": 184.98399847084409,
+  "bank_usd": 251.03,
+  "usd_month": 464.36533136135995,
+  "markets_in_universe": 158
+ },
+ "info": {
+  "power": {
+   "power_ratio": 0.32903415674490577,
+   "units_needed": 259.5475218890696,
+   "units_available": 85.39999999999999,
+   "share_days_with_fill": 0.7,
+   "mean_stake_per_fill_day": 149.69571428571427,
+   "date_pnl_mean_stress_usd": 32.62519892468571,
+   "date_pnl_sd_stress_usd": 185.07308812660483
+  },
+  "money": {
+   "money_ceiling_pct_month": 184.98399847084409,
+   "bank_usd": 251.03,
+   "usd_month_at_screen_edge": 464.36533136135995,
+   "stake_per_trading_day": 104.78699999999999,
+   "trading_days_per_month": 20.333333333333332
+  },
+  "stage_trading_days": 122,
+  "day_sums": {
+   "2026-12-07": {
+    "W": 224.3,
+    "C": 40590.49
+   },
+   "2026-12-08": {
+    "W": 200.0,
+    "C": 40000.0
+   },
+   "2026-12-14": {
+    "W": 105.3,
+    "C": 10028.09
+   },
+   "2026-12-15": {
+    "W": 17.22,
+    "C": 296.5284
+   },
+   "2026-12-16": {
+    "W": 251.03,
+    "C": 22604.0609
+   },
+   "2026-12-17": {
+    "W": 171.16,
+    "C": 15063.745599999998
+   },
+   "2026-12-18": {
+    "W": 78.86,
+    "C": 3287.2996
+   }
+  },
+  "power_ratio_if_all_index_products_one_cluster": 0.32903415674490577,
+  "index_products_share_of_filled_stake": 0.3817267409125178,
+  "skips": {
+   "proxy_ex_dividend": 34
+  },
+  "fill_status": {
+   "fill": 15,
+   "moved": 4
+  },
+  "per_day": [
+   {
+    "D": "2026-12-07",
+    "markets": 17,
+    "units": 130,
+    "signals": 3,
+    "fills": 3,
+    "stake_usd": 224.3
+   },
+   {
+    "D": "2026-12-08",
+    "markets": 17,
+    "units": 33,
+    "signals": 4,
+    "fills": 2,
+    "stake_usd": 200.0
+   },
+   {
+    "D": "2026-12-09",
+    "markets": 17,
+    "units": 34,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0
+   },
+   {
+    "D": "2026-12-10",
+    "markets": 17,
+    "units": 34,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0
+   },
+   {
+    "D": "2026-12-11",
+    "markets": 15,
+    "units": 34,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0
+   },
+   {
+    "D": "2026-12-14",
+    "markets": 15,
+    "units": 130,
+    "signals": 3,
+    "fills": 2,
+    "stake_usd": 105.3
+   },
+   {
+    "D": "2026-12-15",
+    "markets": 15,
+    "units": 34,
+    "signals": 1,
+    "fills": 1,
+    "stake_usd": 17.22
+   },
+   {
+    "D": "2026-12-16",
+    "markets": 15,
+    "units": 34,
+    "signals": 4,
+    "fills": 3,
+    "stake_usd": 251.03
+   },
+   {
+    "D": "2026-12-17",
+    "markets": 15,
+    "units": 34,
+    "signals": 2,
+    "fills": 2,
+    "stake_usd": 171.16
+   },
+   {
+    "D": "2026-12-18",
+    "markets": 15,
+    "units": 34,
+    "signals": 2,
+    "fills": 2,
+    "stake_usd": 78.86
+   }
+  ],
+  "by_hour_et": {
+   "0": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "1": {
+    "decision_times": 28,
+    "signals": 2,
+    "fills": 2
+   },
+   "2": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "3": {
+    "decision_times": 28,
+    "signals": 4,
+    "fills": 2
+   },
+   "4": {
+    "decision_times": 28,
+    "signals": 3,
+    "fills": 3
+   },
+   "5": {
+    "decision_times": 28,
+    "signals": 1,
+    "fills": 1
+   },
+   "6": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "7": {
+    "decision_times": 28,
+    "signals": 2,
+    "fills": 2
+   },
+   "8": {
+    "decision_times": 28,
+    "signals": 4,
+    "fills": 3
+   },
+   "9": {
+    "decision_times": 27,
+    "signals": 2,
+    "fills": 2
+   },
+   "10": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "11": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "12": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "13": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "14": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "15": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "16": {
+    "decision_times": 8,
+    "signals": 0,
+    "fills": 0
+   },
+   "17": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "18": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "19": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "20": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "21": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   },
+   "22": {
+    "decision_times": 28,
+    "signals": 1,
+    "fills": 0
+   },
+   "23": {
+    "decision_times": 28,
+    "signals": 0,
+    "fills": 0
+   }
+  },
+  "by_ticker": {
+   "AAPL": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "AMZN": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "COIN": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "EWY": {
+    "markets": 10,
+    "market_decisions": 468,
+    "signals": 4,
+    "fills": 3,
+    "stake_usd": 135.3
+   },
+   "GOOGL": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "HOOD": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "META": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "MSFT": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "MU": {
+    "markets": 10,
+    "market_decisions": 507,
+    "signals": 3,
+    "fills": 3,
+    "stake_usd": 199.8923
+   },
+   "NFLX": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "NVDA": {
+    "markets": 10,
+    "market_decisions": 508,
+    "signals": 4,
+    "fills": 3,
+    "stake_usd": 195.45999999999998
+   },
+   "PLTR": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "RKLB": {
+    "markets": 10,
+    "market_decisions": 531,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "RUT": {
+    "markets": 10,
+    "market_decisions": 497,
+    "signals": 0,
+    "fills": 0,
+    "stake_usd": 0.0
+   },
+   "SPX": {
+    "markets": 4,
+    "market_decisions": 210,
+    "signals": 3,
+    "fills": 2,
+    "stake_usd": 200.0
+   },
+   "SPY": {
+    "markets": 4,
+    "market_decisions": 210,
+    "signals": 3,
+    "fills": 2,
+    "stake_usd": 200.0
+   },
+   "TSLA": {
+    "markets": 10,
+    "market_decisions": 522,
+    "signals": 2,
+    "fills": 2,
+    "stake_usd": 117.21860000000001
+   }
+  },
+  "spread": {
+   "n": 8232,
+   "p25": 0.03999999999999998,
+   "median": 0.06000000000000005,
+   "p75": 0.19
+  },
+  "usd_at_best_ask": {
+   "Up": {
+    "n": 8232,
+    "p25": 5.8,
+    "median": 21.78,
+    "p75": 111.30000000000001
+   },
+   "Down": {
+    "n": 8232,
+    "p25": 5.9,
+    "median": 22.5,
+    "p75": 122.98
+   }
+  },
+  "stake_offered": {
+   "Up": {
+    "n": 7397,
+    "p25": 19.230199999999996,
+    "median": 100.0,
+    "p75": 100.0
+   },
+   "Down": {
+    "n": 7416,
+    "p25": 22.2,
+    "median": 100.0,
+    "p75": 100.0
+   }
+  },
+  "stake_filled": {
+   "n": 15,
+   "p25": 30.0,
+   "median": 100.0,
+   "p75": 100.0
+  },
+  "share_stake_buyable": {
+   "Up": 0.8985665694849369,
+   "Down": 0.9008746355685131
+  },
+  "share_ask_within_1c_of_mid": 0.03571187470465132,
+  "survived_snapshots": {
+   "n": 19,
+   "p25": 1,
+   "median": 4,
+   "p75": 11
+  },
+  "edge_at_signal": {
+   "n": 19,
+   "p25": 0.0825,
+   "median": 0.0864,
+   "p75": 0.0899
+  },
+  "perp_files_missing": []
+ },
+ "signals": [
+  {
+   "D": "2026-12-07",
+   "tk": "SPX",
+   "market": 7574772,
+   "t": 1796635800,
+   "ts_d": 1796635823,
+   "ts_f": 1796636123,
+   "hour_et": 4,
+   "side": "Down",
+   "p": 0.4874,
+   "ask_d": 0.39,
+   "edge": 0.0974,
+   "stake": 100.0,
+   "ask_f": 0.3992,
+   "mid_d": 0.38,
+   "status": "fill",
+   "survived_snapshots": 2
+  },
+  {
+   "D": "2026-12-07",
+   "tk": "SPY",
+   "market": 7574799,
+   "t": 1796635800,
+   "ts_d": 1796635823,
+   "ts_f": 1796636123,
+   "hour_et": 4,
+   "side": "Down",
+   "p": 0.4874,
+   "ask_d": 0.39,
+   "edge": 0.0974,
+   "stake": 100.0,
+   "ask_f": 0.4,
+   "mid_d": 0.385,
+   "status": "fill",
+   "survived_snapshots": 2
+  },
+  {
+   "D": "2026-12-07",
+   "tk": "NVDA",
+   "market": 7574756,
+   "t": 1796644800,
+   "ts_d": 1796644823,
+   "ts_f": 1796645123,
+   "hour_et": 7,
+   "side": "Up",
+   "p": 0.3025,
+   "ask_d": 0.2209,
+   "edge": 0.0816,
+   "stake": 24.3,
+   "ask_f": 0.2,
+   "mid_d": 0.205,
+   "status": "fill",
+   "survived_snapshots": 11
+  },
+  {
+   "D": "2026-12-08",
+   "tk": "SPX",
+   "market": 7654633,
+   "t": 1796716800,
+   "ts_d": 1796716824,
+   "ts_f": 1796717124,
+   "hour_et": 3,
+   "side": "Down",
+   "p": 0.3864,
+   "ask_d": 0.3,
+   "edge": 0.0864,
+   "stake": 100.0,
+   "ask_f": 0.32,
+   "mid_d": 0.29,
+   "status": "moved",
+   "survived_snapshots": 0
+  },
+  {
+   "D": "2026-12-08",
+   "tk": "SPY",
+   "market": 7654662,
+   "t": 1796716800,
+   "ts_d": 1796716824,
+   "ts_f": 1796717124,
+   "hour_et": 3,
+   "side": "Down",
+   "p": 0.3864,
+   "ask_d": 0.3,
+   "edge": 0.0864,
+   "stake": 100.0,
+   "ask_f": 0.33,
+   "mid_d": 0.295,
+   "status": "moved",
+   "survived_snapshots": 0
+  },
+  {
+   "D": "2026-12-08",
+   "tk": "SPX",
+   "market": 7654633,
+   "t": 1796718600,
+   "ts_d": 1796718624,
+   "ts_f": 1796718924,
+   "hour_et": 3,
+   "side": "Down",
+   "p": 0.3937,
+   "ask_d": 0.31,
+   "edge": 0.0837,
+   "stake": 100.0,
+   "ask_f": 0.29,
+   "mid_d": 0.3,
+   "status": "fill",
+   "survived_snapshots": 12
+  },
+  {
+   "D": "2026-12-08",
+   "tk": "SPY",
+   "market": 7654662,
+   "t": 1796718600,
+   "ts_d": 1796718624,
+   "ts_f": 1796718924,
+   "hour_et": 3,
+   "side": "Down",
+   "p": 0.3937,
+   "ask_d": 0.31,
+   "edge": 0.0837,
+   "stake": 100.0,
+   "ask_f": 0.3,
+   "mid_d": 0.3,
+   "status": "fill",
+   "survived_snapshots": 12
+  },
+  {
+   "D": "2026-12-14",
+   "tk": "EWY",
+   "market": 7742814,
+   "t": 1797130800,
+   "ts_d": 1797130823,
+   "ts_f": 1797131123,
+   "hour_et": 22,
+   "side": "Up",
+   "p": 0.5336,
+   "ask_d": 0.4245,
+   "edge": 0.1091,
+   "stake": 9.34,
+   "ask_f": 0.5926,
+   "mid_d": 0.3,
+   "status": "moved",
+   "survived_snapshots": 0
+  },
+  {
+   "D": "2026-12-14",
+   "tk": "EWY",
+   "market": 7742814,
+   "t": 1797168600,
+   "ts_d": 1797168624,
+   "ts_f": 1797169523,
+   "hour_et": 8,
+   "side": "Up",
+   "p": 0.6164,
+   "ask_d": 0.53,
+   "edge": 0.0864,
+   "stake": 5.3,
+   "ask_f": 0.54,
+   "mid_d": 0.325,
+   "status": "fill",
+   "survived_snapshots": 11
+  },
+  {
+   "D": "2026-12-14",
+   "tk": "TSLA",
+   "market": 7742736,
+   "t": 1797256800,
+   "ts_d": 1797257123,
+   "ts_f": 1797257423,
+   "hour_et": 9,
+   "side": "Down",
+   "p": 0.3353,
+   "ask_d": 0.25,
+   "edge": 0.0853,
+   "stake": 100.0,
+   "ask_f": 0.2498,
+   "mid_d": 0.23,
+   "status": "fill",
+   "survived_snapshots": 6
+  },
+  {
+   "D": "2026-12-15",
+   "tk": "TSLA",
+   "market": 7815895,
+   "t": 1797330600,
+   "ts_d": 1797330624,
+   "ts_f": 1797331223,
+   "hour_et": 5,
+   "side": "Down",
+   "p": 0.3394,
+   "ask_d": 0.2585,
+   "edge": 0.0809,
+   "stake": 17.22,
+   "ask_f": 0.2147,
+   "mid_d": 0.22,
+   "status": "fill",
+   "survived_snapshots": 12
+  },
+  {
+   "D": "2026-12-16",
+   "tk": "MU",
+   "market": 7833982,
+   "t": 1797400800,
+   "ts_d": 1797400823,
+   "ts_f": 1797401123,
+   "hour_et": 1,
+   "side": "Down",
+   "p": 0.3298,
+   "ask_d": 0.2406,
+   "edge": 0.0892,
+   "stake": 51.03,
+   "ask_f": 0.24,
+   "mid_d": 0.225,
+   "status": "fill",
+   "survived_snapshots": 1
+  },
+  {
+   "D": "2026-12-16",
+   "tk": "EWY",
+   "market": 7833993,
+   "t": 1797426000,
+   "ts_d": 1797426024,
+   "ts_f": 1797426623,
+   "hour_et": 8,
+   "side": "Down",
+   "p": 0.386,
+   "ask_d": 0.2995,
+   "edge": 0.0864,
+   "stake": 100.0,
+   "ask_f": 0.2882,
+   "mid_d": 0.265,
+   "status": "fill",
+   "survived_snapshots": 2
+  },
+  {
+   "D": "2026-12-16",
+   "tk": "NVDA",
+   "market": 7833946,
+   "t": 1797427800,
+   "ts_d": 1797427823,
+   "ts_f": 1797428123,
+   "hour_et": 8,
+   "side": "Down",
+   "p": 0.3799,
+   "ask_d": 0.29,
+   "edge": 0.0899,
+   "stake": 100.0,
+   "ask_f": 0.32,
+   "mid_d": 0.27,
+   "status": "moved",
+   "survived_snapshots": 0
+  },
+  {
+   "D": "2026-12-16",
+   "tk": "NVDA",
+   "market": 7833946,
+   "t": 1797429600,
+   "ts_d": 1797429624,
+   "ts_f": 1797429924,
+   "hour_et": 9,
+   "side": "Down",
+   "p": 0.3876,
+   "ask_d": 0.3069,
+   "edge": 0.0807,
+   "stake": 100.0,
+   "ask_f": 0.31,
+   "mid_d": 0.275,
+   "status": "fill",
+   "survived_snapshots": 4
+  },
+  {
+   "D": "2026-12-17",
+   "tk": "NVDA",
+   "market": 7860604,
+   "t": 1797487200,
+   "ts_d": 1797487223,
+   "ts_f": 1797487524,
+   "hour_et": 1,
+   "side": "Down",
+   "p": 0.348,
+   "ask_d": 0.2675,
+   "edge": 0.0805,
+   "stake": 71.16,
+   "ask_f": 0.2586,
+   "mid_d": 0.225,
+   "status": "fill",
+   "survived_snapshots": 4
+  },
+  {
+   "D": "2026-12-17",
+   "tk": "MU",
+   "market": 7860638,
+   "t": 1797512400,
+   "ts_d": 1797512424,
+   "ts_f": 1797512724,
+   "hour_et": 8,
+   "side": "Down",
+   "p": 0.3455,
+   "ask_d": 0.26,
+   "edge": 0.0855,
+   "stake": 100.0,
+   "ask_f": 0.26,
+   "mid_d": 0.205,
+   "status": "fill",
+   "survived_snapshots": 2
+  },
+  {
+   "D": "2026-12-18",
+   "tk": "EWY",
+   "market": 7879556,
+   "t": 1797586200,
+   "ts_d": 1797586223,
+   "ts_f": 1797586523,
+   "hour_et": 4,
+   "side": "Up",
+   "p": 0.2325,
+   "ask_d": 0.15,
+   "edge": 0.0825,
+   "stake": 30.0,
+   "ask_f": 0.16,
+   "mid_d": 0.135,
+   "status": "fill",
+   "survived_snapshots": 6
+  },
+  {
+   "D": "2026-12-18",
+   "tk": "MU",
+   "market": 7879545,
+   "t": 1797597000,
+   "ts_d": 1797597023,
+   "ts_f": 1797597323,
+   "hour_et": 7,
+   "side": "Up",
+   "p": 0.2271,
+   "ask_d": 0.1198,
+   "edge": 0.1073,
+   "stake": 48.86,
+   "ask_f": 0.1198,
+   "mid_d": 0.085,
+   "status": "fill",
+   "survived_snapshots": 5
+  }
+ ],
+ "judged": [
+  {
+   "D": "2026-12-07",
+   "decision_times": 130,
+   "with_snapshot": 130,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-08",
+   "decision_times": 34,
+   "with_snapshot": 33,
+   "coverage": 0.9706
+  },
+  {
+   "D": "2026-12-09",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-10",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-11",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-14",
+   "decision_times": 130,
+   "with_snapshot": 130,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-15",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-16",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-17",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  },
+  {
+   "D": "2026-12-18",
+   "decision_times": 34,
+   "with_snapshot": 34,
+   "coverage": 1.0
+  }
+ ],
+ "record_through": "2026-12-19T07:00:24Z",
+ "computed_at": "2026-12-19T09:03:57Z"
+}

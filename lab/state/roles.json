@@ -10,14 +10,14 @@
   "E4:cp:2026-12-18T00:00:00Z": "2026-12-18T00:45:34Z",
   "E5:cp:2026-12-19T00:00:00Z": "2026-12-19T01:51:25Z"
  },
- "last_digest_day": "2026-12-18",
+ "last_digest_day": "2026-12-19",
  "requests": {
   "director": [],
   "observer": []
  },
  "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-19T02:53:21Z",
+ "screen_next_after": "2026-12-19T13:05:48Z",
  "director_backoff_until": "2026-12-17T23:02:08Z",
  "observer_fails": 0,
  "spend_marks": {},

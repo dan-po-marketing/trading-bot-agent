@@ -1,0 +1,72 @@
+{
+ "folder": "2026-12-03-stock-binaries-wide",
+ "kind": "measurement",
+ "verdict": "NO-GO",
+ "failed": [
+  "power"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 531,
+  "qualifying_days": 10,
+  "power_ratio": 0.32903415674490577,
+  "money_ceiling_pct_month": 184.98399847084409
+ },
+ "gates": {
+  "kind": "measurement",
+  "unit": "decision time with a decision snapshot",
+  "runs": [
+   "measure.py selftest",
+   "measure.py"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   },
+   {
+    "metric": "qualifying_days",
+    "op": "<",
+    "value": 10
+   }
+  ],
+  "pass": [
+   {
+    "name": "power",
+    "metric": "power_ratio",
+    "op": ">=",
+    "value": 1.0
+   },
+   {
+    "name": "money",
+    "metric": "money_ceiling_pct_month",
+    "op": ">=",
+    "value": 5.0
+   }
+  ]
+ },
+ "protocol_sha256": "fabef5cf73799dbab02ebaaf9772b283ec3888127029b00d9a3566dc0d64ed6a",
+ "gates_sha256": "2803af2fcfb5857f5f79cef13b04a73622c8512a4647bbd87078224535227e11",
+ "results_sha256": "9193c5cd11e684bf1de6874dd6bbd3a9ea0613b01935785b8574b2328cf213d0",
+ "results_run": {
+  "at": "2026-12-19T09:03:54Z",
+  "script": "measure.py",
+  "args": []
+ },
+ "runs": [
+  {
+   "command": "measure.py selftest",
+   "ok_runs": 2
+  },
+  {
+   "command": "measure.py",
+   "ok_runs": 1
+  }
+ ],
+ "s": 31,
+ "bar_t": 2.6207,
+ "frozen_at": "2026-12-03T23:47:05Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-03-stock-binaries-wide fabef5cf7379",
+ "at": "2026-12-19T09:04:00Z"
+}

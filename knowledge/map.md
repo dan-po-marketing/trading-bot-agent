@@ -73,7 +73,7 @@ contradicts the records. The bank is the protocol's cap on capital at work (char
 | **N** | **+4.86% a month at about 3× for the weekend fade (#35, t 1.00); the overnight drift is negative after #35's 0.2% round trip** | **closed (costs) today: P 0.5% → 0.1%** |
 | O | −15.9% a dollar | closed (no_signal), unchanged |
 | P | +2.5% a month at the leverage run, about +1.4% unlevered (#40) | closed (no_signal), unchanged |
-| Q | **corrected for the bank rule:** the full-sample taker made +25.2% a dollar at stress +21.8% (#41), about 1.1 positions a day at $25. With the bank capped at the capital at work, not $1,000, that is far above +5% (2.8 fills a day × 21 days × $25 × 0.218 ≈ $320 a month). The September-November slice was −5.7% a dollar. **12-18:** the book measurement found 0.7 fills a day at $25 (#66, NO-GO), about $80 a month at screen 25's stress edge (0.7 × 21 days × $25 × 0.218), with too few units for a stage to confirm it | open; the wide measurement is pending (about 12-19) |
+| Q | **corrected for the bank rule:** the full-sample taker made +25.2% a dollar at stress +21.8% (#41), about 1.1 positions a day at $25. With the bank capped at the capital at work, not $1,000, that is far above +5% (2.8 fills a day × 21 days × $25 × 0.218 ≈ $320 a month). The September-November slice was −5.7% a dollar. **12-18:** the book measurement found 0.7 fills a day at $25 (#66, NO-GO), about $80 a month at screen 25's stress edge (0.7 × 21 days × $25 × 0.218), with too few units for a stage to confirm it. **12-19:** the wide measurement found 1.5 fills a day on 7 of 10 days (#67, NO-GO on power 0.33); at screen 25's stress edge that would be $464 a month on a $251 bank, but a stage would hold about a third of the fill days it needs | open only through E6 (live to 2027-01-03); both measurements NO-GO, so no new Q variant is designed |
 | R | +0.47% a month, stress −1.31% (#46); the daily gas ladder (#60, 12-08) −61.17% a month on $20 (−$12.23 a month), stress −92.89% | closed (no_signal), unchanged; #60 closed its second sub-family (`costs`) |
 
 Open families with a weeks number after this: **Q** and **D**.
@@ -1437,3 +1437,12 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   - **Kalshi combos.** #44 excluded them. They trade by request for quote with no standing book, so no honest paper
     fill exists.
   - **Weekend box office on Kalshi.** This is R's published-part mechanism, which #46 and #60 found already priced.
+- **2026-12-19 09:05 (director, `next screen`; report `director-20261219-0709.md`):** **Q: the wide measurement is
+  NO-GO** (`screens/2026-12-03-stock-binaries-wide/VERDICT.json`: power power_ratio 0.33 < 1; the money gate held at
+  184.98% a month; units 531, 10 of 10 qualifying days; strategy row #67, class `no_answer`). 19 signals, 15 fills
+  (1.5 a day) on target days 12-07..12-18, fills on 7 of 10 days, 85.4 fill days available in a 180-day stage
+  against 259.5 needed; signals from 6 of 17 listed tickers, all between 01:00 and 09:00 ET but one. Per its
+  protocol the wider rule is closed and no other variant is designed; with both measurements NO-GO, Q's overnight
+  branch has no further shot, and `pm-stock-hit` stays held (lead directive 2, item 4, released it only on a GO). Q
+  now rests on E6 alone (live, −100.47% of its $500 bank on day 13 of 29, `lab/status.json`). **No P change now:**
+  Q's P is set at the 12-20 weekly review with both verdicts and E6. No screen 48 this run; S stays at 47.
