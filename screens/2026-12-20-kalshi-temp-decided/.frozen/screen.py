@@ -197,14 +197,39 @@ def hist_event(e: dict, a: int, b: int) -> dict:
     return got
 
 
+MAX_TICKER_MINUTES = 10000   # the batch candle route's cap a request (screen 34's PROTOCOL.md, Data)
+
+
+def all_candles() -> dict:
+    """Historical events from `candles`; live events only from `candles_live` (the batch route, fix 2026-12-20)."""
+    evs = {e["event"]: e for e in rgz(WORK / "events.json.gz")}
+    out = {k: v for k, v in load_parts("candles").items() if evs.get(k, {}).get("route") == "hist"}
+    out.update({k: v for k, v in load_parts("candles_live").items() if evs.get(k, {}).get("route") == "live"})
+    return out
+
+
+def chunks(es: list) -> list:
+    """Batches of at most events_per_request events whose ticker-minutes fit MAX_TICKER_MINUTES."""
+    minutes = (int(P["candle_before_s"]) + int(P["candle_after_s"])) // 60 + 1
+    out, cur = [], []
+    for e in es:
+        if cur and (len(cur) >= int(P["events_per_request"])
+                    or (sum(len(x["markets"]) for x in cur) + len(e["markets"])) * minutes > MAX_TICKER_MINUTES):
+            out.append(cur)
+            cur = []
+        cur.append(e)
+    if cur:
+        out.append(cur)
+    return out
+
+
 def cmd_candles() -> int:
     rate()
     t0 = time.monotonic()
     evs = [e for e in rgz(WORK / "events.json.gz") if e["regular"]]
-    done, fail = load_parts("candles"), failures("candles")
+    done, fail = all_candles(), failures("candles")
     todo = [e for e in evs if e["event"] not in done and fail.get(e["event"], 0) < 2]
-    buf, stopped, hist = {}, False, 0
-    per = int(P["events_per_request"])
+    buf, stopped, hist, fallback = {}, False, 0, 0
 
     def window(e):
         return e["T"] - int(P["candle_before_s"]), e["T"] + int(P["candle_after_s"])
@@ -215,12 +240,10 @@ def cmd_candles() -> int:
         if e["route"] == "live":
             groups[e["T"]].append(e)
     for T in sorted(groups):
-        es = groups[T]
-        for i in range(0, len(es), per):
+        for chunk in chunks(groups[T]):
             if time.monotonic() - t0 > T_LIMIT_S:
                 stopped = True
                 break
-            chunk = es[i:i + per]
             a, b = window(chunk[0])
             tks = sorted(tk for e in chunk for tk in e["markets"])
             try:
@@ -233,15 +256,17 @@ def cmd_candles() -> int:
                 for e in chunk:
                     try:
                         buf[e["event"]] = hist_event(e, *window(e))
-                        hist += 1
+                        fallback += 1
                     except Exception:  # noqa: BLE001
                         fail[e["event"]] = fail.get(e["event"], 0) + 1
                 save_failures("candles", fail)
             if len(buf) >= 100:
-                save_part("candles", buf)
+                save_part("candles_live", buf)
                 buf = {}
         if stopped:
             break
+    save_part("candles_live", buf)
+    buf = {}
     # historical route: one request a market
     if not stopped:
         for e in sorted((e for e in todo if e["route"] == "hist"), key=lambda x: (x["T"], x["event"])):
@@ -258,10 +283,15 @@ def cmd_candles() -> int:
                 save_part("candles", buf)
                 buf = {}
     save_part("candles", buf)
-    done = load_parts("candles")
+    done = all_candles()
     left = [e for e in evs if e["event"] not in done and fail.get(e["event"], 0) < 2]
+    route = {e["event"]: e["route"] for e in evs}
+    cover = Counter()
+    for k, v in done.items():   # coverage only: how many events came back with no candle rows at all
+        cover[f"{route.get(k)}_{'empty' if not any(v.values()) else 'with_rows'}"] += 1
     print(json.dumps({"phase": "candles", "status": "complete" if not left else "incomplete", "done": len(done),
                       "left": len(left), "historical_route_events_this_run": hist,
+                      "live_events_by_fallback_this_run": fallback, "coverage": dict(cover),
                       "failed_twice": sum(1 for v in fail.values() if v >= 2)}))
     return 0
 
@@ -318,7 +348,7 @@ def favourite(e: dict, qs: dict, t: int):
 
 def cmd_sim() -> int:
     evs = rgz(WORK / "events.json.gz")
-    cds, fail = load_parts("candles"), failures("candles")
+    cds, fail = all_candles(), failures("candles")
     regular = [e for e in evs if e["regular"]]
     left = [e for e in regular if e["event"] not in cds and fail.get(e["event"], 0) < 2]
     if left:
