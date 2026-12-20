@@ -1158,6 +1158,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     price soccer like the sharp books; on Kalshi a pre-game taker pays about 2¢ a contract (half quote 0.62¢, fee
     1.35¢ at 25.7¢), so a draw bias would need about 2¢ at the midpoint before a screen could pass.
 
+- **Dev screen, family E (a new sub-family), 2026-12-20 (strategy 72): buy the under on Kalshi's game totals about an
+  hour before the start. FAIL on all four gates (luck t -4.48 < 2.81; stress -372.76 <= 0; money -265.58 < 20; one_bet
+  -285.70 < 10), class `no_signal`. Kalshi's midpoint on the line nearest even was fair, with no preference for the over.**
+  - **Run:** director, screen S = 51 (`screens/2026-12-20-kalshi-totals-under/`). Frozen 20:46 UTC, verdict 21:06 UTC,
+    no `--fix`.
+  - **Result:** 7,007 positions on 53 dates (10-27..12-18, 117 series in six sports) won 49.508% at a 50.439¢ mean
+    fill: −$3,468.34, −4.74% a dollar. At the fill minute's midpoint −0.041¢ a contract (t −0.07). The over at its ask
+    on the same positions lost −2.39¢ (t −4.03). Over 8,943 quoted lines the under's win rate minus its midpoint was
+    +0.368¢ (t 0.70); by sport −2.51¢ (NHL) to +1.18¢ (other basketball), no t above 1.
+  - **Lesson:** at 50¢ Kalshi's taker fee is at its largest (1.75¢ a contract for 20), so with a 0.9¢ half quote a
+    near-even line needs about 2.6¢ of bias at the midpoint; a bias reported in sportsbook totals twenty years ago
+    (Paul and Weinbach) is not in Kalshi's 2026 quotes. Kalshi's sports midpoints have now been fair in eight tests.
+  - **Ops (listing fields):** whole-game total series (`KX<LEAGUE>TOTAL`, YES = "Over X", strikes 1 goal, 2 NBA points,
+    3-5 college points apart) list about 200 events a day across 117 series with ≥ 20 settled live-route events in
+    10-25..12-19; the occurrence time is about the start + 4 h in soccer and + 2.7-3.1 h in basketball, hockey and
+    football; events open a median 9-172 h before it. Inside a totals ladder a passed strike closes early, so a close
+    filter selects on the score. 119,013 markets' 1-minute candles took 2,750 batch requests (about 18 minutes at 3.5 a
+    second, windows of 183 minutes, 54 tickers a request).
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
