@@ -50,6 +50,20 @@ def main() -> None:
     for p in sorted((WORK / "candles_live").glob("part-*.json.gz")):
         done |= set(json.loads(gzip.decompress(p.read_bytes())))
     print("live done by date:", sorted({evs[k]["date"] for k in done if k in evs}))
+    from collections import Counter
+    from datetime import datetime, timezone
+    reg = Counter()
+    for e in evs.values():
+        closes = Counter(m["close"] for m in e["markets"].values())
+        why = "regular" if e["regular"] else (
+            "several closes" if len(closes) > 1 else
+            ("close off the hour %s" % datetime.fromtimestamp(e["close"], timezone.utc).strftime("%M")
+             if e["close"] % 3600 else "other"))
+        reg[(e["route"], e["date"][:7] if e["route"] == "hist" else e["date"], why)] += 1
+    for k, v in sorted(reg.items()):
+        print("events", k, v)
+    if "--counts" in __import__("sys").argv:
+        return
     picks = live_failed[:2] + live_failed[-1:] + sorted(done)[:1]
     for k in picks:
         e = evs[k]
