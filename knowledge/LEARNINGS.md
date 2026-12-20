@@ -1241,6 +1241,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       Plays' wall clocks step back a few times a game (up to 12 in 525 NBA plays): use the running maximum.
     - **Cost:** one summary a game at the lab's default 0.4 requests a second (ESPN publishes no limit), so about 2.4
       hours for 3,400 games; split the download over several 17-minute runs.
+  - **Kalshi's routes and daily-high close times** (director, 2026-12-20, `screens/2026-12-20-kalshi-temp-decided/`):
+    - `/historical/cutoff` said 2026-10-24 for settled markets on 12-20, so the historical route moves forward.
+      `/historical/markets?series_ticker=` lists every settled market before it, with `result` and
+      `settlement_value_dollars`, back to 2021-08 for New York and Chicago and 2023-05 for Austin and Miami.
+    - `/historical/markets/{ticker}/candlesticks?period_interval=1` answers about 0.3 s a request. It gives 404 for
+      markets settled after the cutoff, and its candles carry `yes_bid.close` without a `_dollars` field.
+    - The batch route `/markets/candlesticks` refuses a request over 10,000 ticker-minutes. A 6-hour window
+      (364 minutes) fits 4 events of 6 markets, not 9.
+    - **Close times:** every one of the 24 daily-high series has closed at minute :59 (a minute before the hour)
+      since the 12-11 measured date. Seven older series (Austin, Chicago, Denver, Los Angeles, Miami, New York,
+      Philadelphia) also closed at :59 until about mid-August 2026. A rule that needs closes on the hour drops them.
+    - At 21:00 local, favourites bid at 99¢ won 2,619 of 2,619 (#70): these markets are decided by then.
   - **Kalshi's live route lists settled markets only from its historical cutoff** (2026-10-06 on 12-05;
     `/historical/cutoff`); older games are under `/historical/markets`. Asked for closes 09-01..12-04, it returned
     3,531 games of five game series (NBA 392, NHL 459, NFL 133, college football 1,046, men's college basketball
