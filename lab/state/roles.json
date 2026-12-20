@@ -1,6 +1,6 @@
 {
  "observer_next_review": "2026-12-24T23:59:32Z",
- "director_next_review": "2026-12-20T03:01:52Z",
+ "director_next_review": "2026-12-27T05:51:56Z",
  "handled": {
   "E1:flag:falsified": "2026-11-26T00:45:12Z",
   "E7:flag:falsified": "2026-12-07T07:05:45Z",
@@ -11,7 +11,7 @@
   "E5:cp:2026-12-19T00:00:00Z": "2026-12-19T01:51:25Z",
   "E6:flag:futile": "2026-12-19T18:03:25Z"
  },
- "last_digest_day": "2026-12-19",
+ "last_digest_day": "2026-12-20",
  "requests": {
   "director": [],
   "observer": []

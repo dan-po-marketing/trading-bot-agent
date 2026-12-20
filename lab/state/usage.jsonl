@@ -2012,3 +2012,5 @@
 {"at": "2026-12-20T00:14:56Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 66, "cost_usd_notional": 0.19268760000000001, "input": 12, "output": 3024, "turns": 6}
 {"at": "2026-12-20T00:19:56Z", "role": "director", "ok": true, "error": "", "reasons": ["next screen: S = 49, bar t >= 2.79"], "seconds": 1915, "cost_usd_notional": 1.6549952000000003, "input": 90, "output": 18103, "cache_read": 2848796, "cache_write": 90352, "turns": 55}
 {"at": "2026-12-20T01:00:45Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 69, "cost_usd_notional": 0.1673867, "input": 14, "output": 2920, "turns": 8}
+{"at": "2026-12-20T05:44:10Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 53, "cost_usd_notional": 0.19196199999999997, "input": 10, "output": 3251, "turns": 5}
+{"at": "2026-12-20T05:49:10Z", "role": "director", "ok": true, "error": "", "reasons": ["weekly map review"], "seconds": 166, "cost_usd_notional": 1.7523613000000005, "input": 42, "output": 14358, "cache_read": 1785511, "cache_write": 133814, "turns": 30}
