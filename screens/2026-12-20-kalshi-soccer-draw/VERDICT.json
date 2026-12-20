@@ -1,0 +1,102 @@
+{
+ "folder": "2026-12-20-kalshi-soccer-draw",
+ "kind": "screen",
+ "verdict": "FAIL",
+ "failed": [
+  "luck",
+  "stress",
+  "money",
+  "one_bet"
+ ],
+ "void_because": [],
+ "metrics": {
+  "units": 236,
+  "candle_fail_share": 0.0,
+  "unresolved_share": 0.0,
+  "t": -4.6091,
+  "stress_pct_month": -81.9858,
+  "pct_month": -51.7926,
+  "pct_month_without_best": -54.1258
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "decision date (UTC)",
+  "runs": [
+   "screen.py list",
+   "screen.py candles",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   },
+   {
+    "metric": "candle_fail_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "unresolved_share",
+    "op": ">",
+    "value": 0.05
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.8
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "9ab1e01966c427ea125f45df77e754b0fd6867024aa01c6b45795a716ef1772d",
+ "gates_sha256": "6ff64ea70d67e2ffa0befbe179bce0c3bce119883c4f25bf8df0e1755ef1a363",
+ "results_sha256": "1cf80d84ad5a5aae7d2fca9a68aebf813e80ee2f9a06b69ebf6803a08be8aa41",
+ "results_run": {
+  "at": "2026-12-20T14:33:26Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py list",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py candles",
+   "ok_runs": 4
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 50,
+ "bar_t": 2.7971,
+ "frozen_at": "2026-12-20T13:36:28Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-20-kalshi-soccer-draw 9ab1e01966c4",
+ "at": "2026-12-20T14:33:31Z"
+}

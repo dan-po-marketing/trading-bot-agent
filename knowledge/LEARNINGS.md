@@ -1146,6 +1146,18 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - The flow held (1.5 fills a day, 7 of 10 days), so the mechanism's number did not fire; the bets lost. Measurement
     #67 counted the same 15 fills on the same days, so the forward code and the frozen measurement agree.
 
+- **Dev screen, family E (a new sub-family), 2026-12-20 (strategy 71): buy the soccer draw on Kalshi about an hour
+  before kickoff. FAIL on all four gates (luck t -4.61 < 2.80; stress -81.99 <= 0; money -51.79 < 20; one_bet -54.13 <
+  10), class `costs`. Kalshi's Tie midpoint was fair, with no "fear of the draw".**
+  - **Run:** director, screen S = 50 (`screens/2026-12-20-kalshi-soccer-draw/`). Frozen 13:36 UTC, verdict 14:33 UTC,
+    no `--fix`.
+  - **Result:** 12,051 positions on 236 dates won 25.259% at a 25.688¢ mean fill: −$4,271.03, −6.56% a dollar. At the
+    fill minute's midpoint +0.193¢ a contract (t 0.49). Over 14,642 quoted games the draw rate minus the Tie midpoint
+    was +0.085¢ (t 0.24), within ±0.42¢ in every 5¢ band from 10¢ to 35¢.
+  - **Lesson:** a bias reported in bookmaker odds (Lezana 2026, EPL) need not exist on Kalshi, whose market makers
+    price soccer like the sharp books; on Kalshi a pre-game taker pays about 2¢ a contract (half quote 0.62¢, fee
+    1.35¢ at 25.7¢), so a draw bias would need about 2¢ at the midpoint before a screen could pass.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
@@ -1253,6 +1265,21 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
       since the 12-11 measured date. Seven older series (Austin, Chicago, Denver, Los Angeles, Miami, New York,
       Philadelphia) also closed at :59 until about mid-August 2026. A rule that needs closes on the hour drops them.
     - At 21:00 local, favourites bid at 99¢ won 2,619 of 2,619 (#70): these markets are decided by then.
+  - **Kalshi's soccer game markets** (director, 2026-12-20, `screens/2026-12-20-kalshi-soccer-draw/`):
+    - 142 Sports series ending in GAME have rules text naming a soccer game, with 21,518 settled three-way events
+      (two teams and one "Tie" market) from 2025-04 to 2026-12. About 1,800-2,900 a month from 2026-08. eSoccer
+      (`KXESOCCERGAME`, about 119,000 markets) is FIFA video-game matches; the World Cup and Club World Cup series
+      (`KXFIFAGAME`, `KXCLUBWCGAME`) do not say "soccer" in their rules text.
+    - The rules settle on 90 minutes plus stoppage time ("does not include extra time or penalties"), so a cup draw pays
+      the Tie.
+    - `occurrence_datetime` is about kickoff + 2.8-3 hours: the Tie market closed a median 0.75-1.1 hours before it
+      in every large series. Of 23,910 settled events that the two routes listed, 6,653 had no occurrence or open
+      time, and every event with both fell on 2026-04-19 or later.
+    - 14,798 Tie markets' 1-minute candles (6 hours before an hour before kickoff) downloaded in four 17-minute runs
+      at 3.5 requests a second: the live batch route for markets after the cutoff (769 batches), one request a market
+      on the historical route; 0 failed, 11 empty.
+    - Pre-game Tie quotes: 14,642 of 14,798 were two-sided and ≤ 4¢ wide an hour before kickoff. The half quote at the
+      fill averaged about 0.62¢ and the fee about 1.35¢ a contract at 25.7¢ (#71).
   - **Kalshi's live route lists settled markets only from its historical cutoff** (2026-10-06 on 12-05;
     `/historical/cutoff`); older games are under `/historical/markets`. Asked for closes 09-01..12-04, it returned
     3,531 games of five game series (NBA 392, NHL 459, NFL 133, college football 1,046, men's college basketball
