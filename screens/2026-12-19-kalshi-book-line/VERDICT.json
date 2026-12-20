@@ -1,0 +1,116 @@
+{
+ "folder": "2026-12-19-kalshi-book-line",
+ "kind": "screen",
+ "verdict": "VOID",
+ "failed": [],
+ "void_because": [
+  "units 4 < 30"
+ ],
+ "metrics": {
+  "units": 4,
+  "mismatch_share": 0.0,
+  "line_far_share": 0.0,
+  "espn_failed_share": 0.0,
+  "candles_failed_share": 0.0,
+  "t": 0.5064,
+  "stress_pct_month": 2.8408,
+  "pct_month": 3.2114,
+  "pct_month_without_best": -4.023
+ },
+ "gates": {
+  "kind": "screen",
+  "unit": "game",
+  "runs": [
+   "screen.py list",
+   "screen.py espn",
+   "screen.py candles",
+   "screen.py sim"
+  ],
+  "void": [
+   {
+    "metric": "units",
+    "op": "<",
+    "value": 30
+   },
+   {
+    "metric": "mismatch_share",
+    "op": ">",
+    "value": 0.03
+   },
+   {
+    "metric": "line_far_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "espn_failed_share",
+    "op": ">",
+    "value": 0.05
+   },
+   {
+    "metric": "candles_failed_share",
+    "op": ">",
+    "value": 0.05
+   }
+  ],
+  "pass": [
+   {
+    "name": "luck",
+    "metric": "t",
+    "op": ">=",
+    "value": 2.79
+   },
+   {
+    "name": "stress",
+    "metric": "stress_pct_month",
+    "op": ">",
+    "value": 0
+   },
+   {
+    "name": "money",
+    "metric": "pct_month",
+    "op": ">=",
+    "value": 20.0
+   },
+   {
+    "name": "one_bet",
+    "metric": "pct_month_without_best",
+    "op": ">=",
+    "value": 10.0
+   }
+  ]
+ },
+ "protocol_sha256": "0acda54ab28165469457bda706d29b27eebdb3a42ce1e0a13532bae7ebde3fe5",
+ "gates_sha256": "6cb8d87058a08d5d212dfdc98d9e23db4e26c8758e47b9736d8ee1593eb4f263",
+ "results_sha256": "c0e631bd38e42ae3c392d81348404e0642a2a1e2cafd68a92c5e3a0855cda4cb",
+ "results_run": {
+  "at": "2026-12-20T00:49:59Z",
+  "script": "screen.py",
+  "args": [
+   "sim"
+  ]
+ },
+ "runs": [
+  {
+   "command": "screen.py list",
+   "ok_runs": 1
+  },
+  {
+   "command": "screen.py espn",
+   "ok_runs": 7
+  },
+  {
+   "command": "screen.py candles",
+   "ok_runs": 3
+  },
+  {
+   "command": "screen.py sim",
+   "ok_runs": 1
+  }
+ ],
+ "s": 48,
+ "bar_t": 2.7825,
+ "frozen_at": "2026-12-19T18:48:11Z",
+ "freeze_commit_subject": "screen freeze: 2026-12-19-kalshi-book-line 0acda54ab281",
+ "at": "2026-12-20T00:50:08Z"
+}

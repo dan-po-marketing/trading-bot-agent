@@ -1,0 +1,169 @@
+{
+ "metrics": {
+  "units": 4,
+  "t": 0.5064,
+  "pct_month": 3.2114,
+  "stress_pct_month": 2.8408,
+  "pct_month_without_best": -4.023,
+  "usd_month": 4.82,
+  "bank_usd": 150.0,
+  "mismatch_share": 0.0,
+  "line_far_share": 0.0,
+  "espn_failed_share": 0.0,
+  "candles_failed_share": 0.0,
+  "t_iid": 0.3744,
+  "pnl_usd": 7.28,
+  "pnl_stress_usd": 6.44,
+  "signal_share": 0.003,
+  "brier_book": 0.18136,
+  "brier_kalshi": 0.18109,
+  "brier_book_minus_kalshi": 0.00027,
+  "brier_diff_t": 1.025,
+  "brier_games": 1953,
+  "win_rate": 0.25,
+  "mean_fill": 0.15,
+  "win_minus_fill_cents": 10.0,
+  "pnl_mid_usd": 8.6,
+  "placebo_usd": -9.86,
+  "placebo_n": 4,
+  "open_arm_n": 332,
+  "open_arm_mean_per_contract": -0.0179,
+  "max_contracts": 20,
+  "dates": 3
+ },
+ "counts": {
+  "matched": 2625,
+  "with_line": 1997,
+  "with_line_and_quote": 1997,
+  "no_line": 621,
+  "signals": 6,
+  "no_wallclock": 7,
+  "no_size": 2
+ },
+ "mismatch": [
+  0,
+  2625
+ ],
+ "line_far": [
+  0,
+  1953
+ ],
+ "months": 1.51129363449692,
+ "by_league": {
+  "ncaamb": {
+   "n": 4,
+   "pnl": 7.28
+  }
+ },
+ "by_edge_band": {
+  "3-5c": {
+   "n": 1,
+   "pnl": -3.18
+  },
+  "5-10c": {
+   "n": 2,
+   "pnl": 13.22
+  },
+  ">=10c": {
+   "n": 1,
+   "pnl": -2.76
+  }
+ },
+ "by_route": {
+  "yes": {
+   "n": 4,
+   "pnl": 7.28
+  }
+ },
+ "without_best": [
+  -9.12,
+  -5.94,
+  -5.94
+ ],
+ "positions": [
+  {
+   "event": "KXNCAAMBGAME-26NOV14HOWDAV",
+   "league": "ncaamb",
+   "team": "away",
+   "route": "yes",
+   "T": 1794700740,
+   "day": "2026-11-14",
+   "week": "2026-W46",
+   "p_book": 0.2428,
+   "a": 0.17,
+   "q": 0.17,
+   "edge": 0.0628,
+   "n": 20,
+   "evidence": 256.16,
+   "pay": 1.0,
+   "pnl": 16.4,
+   "pnl_stress": 16.19,
+   "pnl_mid": 16.7,
+   "placebo": -16.99,
+   "edge_band": "5-10c"
+  },
+  {
+   "event": "KXNCAAMBGAME-26NOV14UMBCTOWS",
+   "league": "ncaamb",
+   "team": "away",
+   "route": "yes",
+   "T": 1794703740,
+   "day": "2026-11-14",
+   "week": "2026-W46",
+   "p_book": 0.2181,
+   "a": 0.15,
+   "q": 0.15,
+   "edge": 0.0591,
+   "n": 20,
+   "evidence": 87.45,
+   "pay": 0.0,
+   "pnl": -3.18,
+   "pnl_stress": -3.39,
+   "pnl_mid": -2.9,
+   "placebo": 2.63,
+   "edge_band": "5-10c"
+  },
+  {
+   "event": "KXNCAAMBGAME-26NOV18SAMSCUS",
+   "league": "ncaamb",
+   "team": "home",
+   "route": "yes",
+   "T": 1795054140,
+   "day": "2026-11-18",
+   "week": "2026-W47",
+   "p_book": 0.2559,
+   "a": 0.13,
+   "q": 0.13,
+   "edge": 0.1179,
+   "n": 20,
+   "evidence": 523.0899999999999,
+   "pay": 0.0,
+   "pnl": -2.76,
+   "pnl_stress": -2.97,
+   "pnl_mid": -2.3,
+   "placebo": 1.87,
+   "edge_band": ">=10c"
+  },
+  {
+   "event": "KXNCAAMBGAME-26NOV24SJUORE",
+   "league": "ncaamb",
+   "team": "away",
+   "route": "yes",
+   "T": 1795580100,
+   "day": "2026-11-24",
+   "week": "2026-W48",
+   "p_book": 0.1827,
+   "a": 0.14,
+   "q": 0.15,
+   "edge": 0.0342,
+   "n": 20,
+   "evidence": 46799.52999999999,
+   "pay": 0.0,
+   "pnl": -3.18,
+   "pnl_stress": -3.39,
+   "pnl_mid": -2.9,
+   "placebo": 2.63,
+   "edge_band": "3-5c"
+  }
+ ]
+}
