@@ -16,10 +16,10 @@
   "director": [],
   "observer": []
  },
- "director_fails": 0,
+ "director_fails": 1,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
  "screen_next_after": "2026-12-21T01:08:40Z",
- "director_backoff_until": "2026-12-19T23:27:36Z",
+ "director_backoff_until": "2026-12-21T07:07:51Z",
  "observer_fails": 0,
  "spend_marks": {},
  "observer_backoff_until": "2026-12-10T21:40:52Z"
