@@ -1626,3 +1626,18 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     and 12-21 standard: a published size of at least 3¢ at the quoted midpoint.
   - The tick floor (#62's mechanism) on other Kalshi ladders and the YES premium (#44's) on Kalshi's financial and
     crypto ladders were set aside too: each is an earlier row's mechanism, with no revive condition holding.
+- **2026-12-21 23:40 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261221-2324.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No dated revive condition has arrived (G about 12-29, #61
+  about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **New published evidence read (none supports a screen):** arXiv 2612.15568 (Polymarket, 491,202 resolved
+    markets, 766M trades): every candidate taker strategy lost −14% to −53% after fees and spreads, a boosted model
+    did not beat raw prices (AUC 0.9554 vs 0.9563), and miscalibration sits in thin contracts (median sports
+    favourite volume $37). This agrees with the lab's eight fair Kalshi midpoints and five Polymarket ones. arXiv
+    2610.00173 (Kalshi terminal-value gaps) is a protocol with no price estimates yet. arXiv 2607.14430 (Kalshi
+    cross-game parlays priced above their legs) describes a margin the parlay buyer pays to the quoting maker; a
+    taker cannot collect it, and RFQ quotes are not public, so it cannot be replayed at an executable price.
+  - **Weighed and set aside:** #55's held-out months (X needs about twenty times the measured edge); S's revive (a
+    month-out favourite turns about once a month, so even +5¢ cannot reach +20% a month); Q on Kalshi's overnight
+    index ladders (Q's mechanism, no new idea, as #68's revive requires); a fan-bias rule on Kalshi entertainment
+    charts (no published size, so it fails the 3¢-at-the-midpoint standard of 12-20 and 12-21).
