@@ -1861,3 +1861,4 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - Polymarket is formally blocked in Ukraine; Daniel can access it.
   - Python from python.org needs `certifi` for TLS.
 - **Galantra (still open):** Trader v2's monitor may still run there with a Binance key that has Spot trading enabled (`REVOKE.md` #2). Daniel should downgrade or delete that key in the Binance UI.
+- **The runs' checkout is shallow** (2026-12-21, director): `git rev-parse --is-shallow-repository` answers true, and `git log` holds only the newest commit. So a screen cannot read the history of committed state, for example E4/E5's `marks.json` (each open position's recorded bid at every tick). A protocol that needs a past recorded quote must read it from a file that keeps rows (`*.jsonl`) or from a public source with `as_of`.

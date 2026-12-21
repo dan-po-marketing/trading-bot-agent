@@ -1601,3 +1601,28 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     family's claim failed at every hour the lab could test, so the clean answer is no signal.
   - **Ranks unchanged:** D 0.20 is the only open family with a weeks number. **Pivot rule:** not triggered.
     **Registration:** none; the screen failed.
+- **2026-12-21 16:40 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261221-1626.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No revive condition holds (dates unchanged: G about 12-29,
+  #61 about 12-31, #62 no earlier than 01-06, `pm-updown` near the close about 01-13). Weighed:
+  - **#65's 3-day drift, exit before resolution (D; #65's revive "on new questions").** E4 and E5 already made the
+    forecasts forward, so the screen costs no new tokens. Rule: E4/E5's own bets, entry at the recorded fill ask, exit
+    3 days later. Set aside today for three reasons:
+    1. **Units:** about 34 unread bets (decided after #65's 100th event, 12-09 09:59 UTC, with 3 days of path by now),
+       at about 3.8 bets a day.
+    2. **Exit price:** no recorded bid exists 3 days later. The marks' history is in git, but the run's checkout is
+       shallow. So the exit must be Data API v2 `as_of` (about a midpoint) less a cost of at least the S1 spread
+       (charter, executable prices). On #65's bought rows that is about +6.13¢ − 1.5 × spread − 0.5¢ of fees,
+       about zero at the 3.73¢ mean spread.
+    3. **Power:** at about +4.8% a dollar a bet (if bought rows' spreads are near 2¢) with an sd of about 18% a
+       dollar, t ≈ 0.27 × √n, so the 2.82 bar needs about 110 bets. That is about 2027-01-12 at the pace after
+       E5's 01-03 end.
+    - Running it now would spend the unread events on a test with about 20% power. **Dated lead:** about 01-12, at
+      ≥ 100 unread bets with 3-day paths. Ceiling: about 12 open bets of $5 (a $60 bank) need about +2.1% a dollar a
+      bet for +20% a month.
+  - **Kalshi player props, the "under" (E).** Set aside. The published evidence is anecdotal (NFL season-long props,
+    no study at quoted midpoints). A player who never plays settles at the pre-game fair price, so there is no
+    structural edge from players who sit out. Eight Kalshi sports tests found the midpoints fair. That fails the 12-20
+    and 12-21 standard: a published size of at least 3¢ at the quoted midpoint.
+  - The tick floor (#62's mechanism) on other Kalshi ladders and the YES premium (#44's) on Kalshi's financial and
+    crypto ladders were set aside too: each is an earlier row's mechanism, with no revive condition holding.
