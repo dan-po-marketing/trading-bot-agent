@@ -1177,6 +1177,24 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
     filter selects on the score. 119,013 markets' 1-minute candles took 2,750 batch requests (about 18 minutes at 3.5 a
     second, windows of 183 minutes, 54 tickers a request).
 
+- **Dev screen, family V, 2026-12-21 (strategy 73): buy the NO of Kalshi's favoured high-temperature bracket at 14:00
+  local. FAIL on all four gates (luck t -2.22 < 2.82; stress -25.12 <= 0; money -17.82 < 20; one_bet -20.30 < 10),
+  class `no_signal`. At an hour the market has not decided, the favourite was not overconfident.**
+  - **Run:** director, screen S = 52 (`screens/2026-12-21-kalshi-temp-noon/`). Frozen 02:23 UTC by a run that stopped
+    during `candles` and wrote no report; this run (08:57 UTC) ran the last two `candles` passes, `sim` and the verdict
+    (09:30 UTC). No `--fix`.
+  - **Result:** 708 positions on 334 dates (2025-01..2026-04) won 11.582% at a 13.367¢ mean NO fill: −$906.56,
+    −18.1% a dollar, −$57.01 a month on $320. At the fill minute's midpoint −0.456¢ a contract (t −0.40). Over 837
+    quoted 70-96¢ favourites the win rate minus the decision midpoint was +1.472¢ (t 1.28); NOs at 4-10¢ won 2.9% at
+    6.7¢.
+  - **Lesson:** a calibration slope fitted on trade prices (Le 2026: 0.87 at 6-12 h for Kalshi weather) did not carry
+    over to Kalshi's quoted midpoints at 14:00 local, as #70 had already shown for the steeper slopes near the close.
+    Trade prices bounce between bid and ask, which flattens a fitted slope; read a published miscalibration from trade
+    prices as an upper bound on what the quotes hold.
+  - **Ops:** 4,562 events × about 6 markets of 1-minute candles over a 6-hour window took eight `candles` passes of up to
+    17 minutes on the historical route (about 600 events a pass once the pace settled). A run that freezes a screen this
+    size should expect about 2 hours of downloads before `sim`.
+
 ## Method rules that worked (reuse them)
 
 1. **Pre-register before looking.** Write the protocol file (hypothesis, metric, bar, control, hold-out, stop rule) before any result exists. Never loosen a bar after seeing numbers. If a near-miss deserves a look, write a new one-hypothesis protocol and spend the hold-out on it once.
