@@ -2036,3 +2036,8 @@
 {"at": "2026-12-22T08:55:44Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 49, "cost_usd_notional": 0.2217639, "input": 12, "output": 2764, "turns": 6}
 {"at": "2026-12-22T08:57:29Z", "role": "director", "ok": true, "error": "", "reasons": ["next screen: S = 53, bar t >= 2.82"], "seconds": 180, "cost_usd_notional": 1.2864125, "input": 40, "output": 15452, "cache_read": 1197717, "cache_write": 87623, "turns": 26}
 {"at": "2026-12-22T16:48:34Z", "role": "director", "ok": true, "error": "", "reasons": ["next screen: S = 53, bar t >= 2.82"], "seconds": 254, "cost_usd_notional": 1.5781162000000002, "input": 68, "output": 21561, "cache_read": 1898082, "cache_write": 92228, "turns": 41}
+{"at": "2026-12-22T19:41:36Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 21, "cost_usd_notional": 0.0913359, "input": 4, "output": 1532, "turns": 2}
+{"at": "2026-12-22T19:41:36Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 56, "cost_usd_notional": 0.18289550000000002, "input": 10, "output": 3172, "turns": 6}
+{"at": "2026-12-22T19:41:36Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 58, "cost_usd_notional": 0.1826049, "input": 10, "output": 3348, "turns": 5}
+{"at": "2026-12-22T19:41:36Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 75, "cost_usd_notional": 0.2491832, "input": 14, "output": 3644, "turns": 10}
+{"at": "2026-12-22T19:48:03Z", "role": "exp:E5", "ok": true, "error": "", "seconds": 58, "cost_usd_notional": 0.21677399999999997, "input": 14, "output": 3176, "turns": 8}
