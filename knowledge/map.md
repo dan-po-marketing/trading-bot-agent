@@ -1650,3 +1650,21 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     recent midpoints and break-even at the ask. arXiv 2508.03474 ("buy NO" in multi-condition Polymarket markets,
     fees not modelled) and 2608.00666 (the NegRisk adapter makes only some sum-to-one paths executable before
     settlement) are F's locked-basket mechanism (#15, #45). 2612.15568 and 2607.14430 were weighed at 12-21 23:40.
+- **2026-12-22 09:05 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261222-0859.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No dated revive condition has arrived (G about 12-29, #61
+  about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Research (three web searches, in areas the last three runs did not search) found nothing to screen:**
+    - Polymarket's 15-minute crypto Up/Down markets: a blog study of about 23,900 BTC markets (midpoints, no fills)
+      found prices near 56.5¢ resolving Up 57%, a gap under 1¢; Messari puts the profits with 19 fast addresses. This
+      is Q's lag (#58, #63) at a size under the closed kind's 3¢.
+    - Kalshi's index and macro ladders: Kagan and Baiocchi (about 2.24 million resolved Kalshi markets) and Diercks and
+      Katz find them calibrated. Goel reports the macro densities mis-sized, but CPI, payrolls and GDP settle a few
+      times a month, and even weekly jobless claims give about 26 events in a 180-day stage. That needs a Sharpe of
+      about 0.72 an event at the 2.82 bar ((2.82 + 0.84)² ÷ 26 ≈ 0.52 → √0.52 ≈ 0.72), so registration condition 3
+      fails before any screen.
+    - The UMA challenge window (2 hours after a proposal): no published discount. #33 found the winner at 99.8-99.9¢
+      once the outcome was public, and resets run about 20 a day (11-28 probe), so the flip risk is about the size
+      of the discount. Polymarket keeps no historical books, so no fill could be priced honestly. This is F's
+      settlement lag, closed (small).
+    - arXiv 2610.36639 (Polymarket deadline ladders, timing against occurrence): no price gap and no trading test.
