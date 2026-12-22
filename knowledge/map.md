@@ -1687,3 +1687,29 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     - **Polymarket's Elon Musk post-count brackets.** No published calibration study or price gap, only media
       accounts of intraday swings and thin brackets. That fails the 12-20 and 12-21 standard (a published size of at
       least 3¢ at the quoted midpoint).
+- **2026-12-22 22:20 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261222-2206.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No dated revive condition has arrived (G about 12-29, #61
+  about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Polymarket's "beat quarterly earnings" markets, NO side, re-weighed with a power check (closes the lead for the
+    January-February 2027 season).** The 12-04 note read Rabetti, Shao and Zhang (469 contracts, 09-2025..02-2026) as
+    "YES is not cheap; if anything dear". It did not weigh buying NO. Two web searches today give the sizes from
+    summaries only: the markets priced about 81% beats; realized rates were 75.9% (Rabetti et al., per 247wallst) and
+    74% (Gómez-Cram et al.); markets called 68% of reports right a week out and 77% the day before. So NO may sit about
+    5-7¢ cheap at traded prices before costs.
+    - Against that, the census (`knowledge/reviews/2026-12-04-census-price-markets.md`) found a median quote 8¢ wide on
+      the quoted near-money earnings books (6 of 18). A taker pays about 4¢ of half quote plus a fee of
+      0.01 × p(1 − p), which leaves about 1-3¢ a contract.
+    - **The power arithmetic fails registration condition 3 before any screen.** Take a NO at about 20¢ that wins w of
+      the time: one bet's result per dollar has an sd of √(w(1 − w)) ÷ 0.20 ≈ 2.1-2.2, and units needed =
+      ((2.82 + 0.84) × sd ÷ mean)².
+      - At +10% a dollar after costs (about 2¢): about 5,700 bets.
+      - At +25% (5¢, more than the published gap leaves after the quote): about 1,000.
+      - At +40%: about 420.
+    - Polymarket listed about 42 of these markets a week in November (census). A season holds a few hundred, and the
+      rest of the year few, so a 180-day stage holds well under 1,000.
+    - **No honest history screen either.** Polymarket keeps no historical books. The charter allows a midpoint only
+      with a cost at least as large as the measured spread (8¢). A fill at the next taker NO buy would copy the timing
+      of the informed large traders whom the CEPR paper (DP22236) credits with these markets' edge.
+    - Set aside. Revive only with a published or recorded NO underpricing of ≥ 10¢ a contract at the ask, which brings
+      the bets needed to the few hundred a season holds.
