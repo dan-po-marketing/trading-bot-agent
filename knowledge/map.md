@@ -1668,3 +1668,22 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
       of the discount. Polymarket keeps no historical books, so no fill could be priced honestly. This is F's
       settlement lag, closed (small).
     - arXiv 2610.36639 (Polymarket deadline ladders, timing against occurrence): no price gap and no trading test.
+- **2026-12-22 17:10 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261222-1648.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No dated revive condition has arrived (G about 12-29, #61
+  about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Research (two web searches, in areas the earlier runs did not search) found nothing to screen:**
+    - **Crypto "above $K" binaries against option-implied odds.** Portnaya (arXiv 2606.19517, June 2026): Polymarket
+      YES above the Black-Scholes probability from Binance option mids by +6.3 points (three BTC contracts, 287
+      hourly observations, mid-2023) and +11.1 points against Deribit; larger at low probabilities and longer
+      horizons (about +0.08 points an hour to expiry); trade and hourly prices, not executable quotes; a hedged
+      proxy made 16 trades (net alpha 0.067, t 2.10, p 0.053). This is #10's mechanism (Black-Scholes on Deribit DVOL
+      against Polymarket's daily BTC/ETH ladders: 179 days, 214 bets, ROI −1.9%, and the market's Brier 0.0387 beat
+      the model's 0.0390; revive "No"). The new paper adds evidence only on monthly contracts. On daily ladders #10
+      already found the market at least as calibrated as the model, and #62 found the far side's premium on Kalshi's
+      hourly ladders (+3.65¢ at the midpoint) eaten by the half quote (3.05¢). A weekly or monthly Kalshi version
+      holds about 26 or 6 independent units in a 180-day stage, so registration condition 3 fails as for the macro
+      ladders (12-22 09:05). Not a new argument for the daily horizon; set aside.
+    - **Polymarket's Elon Musk post-count brackets.** No published calibration study or price gap, only media
+      accounts of intraday swings and thin brackets. That fails the 12-20 and 12-21 standard (a published size of at
+      least 3¢ at the quoted midpoint).
