@@ -1641,3 +1641,12 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     month-out favourite turns about once a month, so even +5¢ cannot reach +20% a month); Q on Kalshi's overnight
     index ladders (Q's mechanism, no new idea, as #68's revive requires); a fan-bias rule on Kalshi entertainment
     charts (no published size, so it fails the 3¢-at-the-midpoint standard of 12-20 and 12-21).
+- **2026-12-22 04:40 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261222-0425.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. No dated revive condition has arrived (G about 12-29, #61
+  about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Research (two web searches) found nothing new:** Bürgi, Deng and Whelan (Kalshi, about 300,000 contracts;
+    favourite-longshot bias, −20% a contract on average before fees) is E's mechanism, which #21 and #44 found fair at
+    recent midpoints and break-even at the ask. arXiv 2508.03474 ("buy NO" in multi-condition Polymarket markets,
+    fees not modelled) and 2608.00666 (the NegRisk adapter makes only some sum-to-one paths executable before
+    settlement) are F's locked-basket mechanism (#15, #45). 2612.15568 and 2607.14430 were weighed at 12-21 23:40.
