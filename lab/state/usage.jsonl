@@ -2044,3 +2044,4 @@
 {"at": "2026-12-22T21:59:43Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 44, "cost_usd_notional": 0.1894094, "input": 10, "output": 2643, "turns": 6}
 {"at": "2026-12-22T21:59:43Z", "role": "exp:E4", "ok": true, "error": "", "seconds": 71, "cost_usd_notional": 0.2857008, "input": 18, "output": 2471, "turns": 10}
 {"at": "2026-12-22T22:06:19Z", "role": "director", "ok": true, "error": "", "reasons": ["next screen: S = 53, bar t >= 2.82"], "seconds": 236, "cost_usd_notional": 1.3441832999999999, "input": 48, "output": 21242, "cache_read": 1683696, "cache_write": 104661, "turns": 31}
+{"at": "2026-12-23T02:24:23Z", "role": "director", "ok": false, "error": "You've hit your monthly spend limit \u00b7 raise it at clau.de/usage-credits \u00b7 your 5-hour limit resets 3:10am (UTC)", "reasons": ["next screen: S = 53, bar t >= 2.82"], "seconds": 5, "cost_usd_notional": 0, "input": 0, "output": 0, "cache_read": 0, "cache_write": 0, "turns": 1}
