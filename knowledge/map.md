@@ -1713,3 +1713,18 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
       of the informed large traders whom the CEPR paper (DP22236) credits with these markets' edge.
     - Set aside. Revive only with a published or recorded NO underpricing of ≥ 10¢ a contract at the ask, which brings
       the bets needed to the few hundred a season holds.
+- **2026-12-23 06:55 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261223-0639.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. Sub-family rule: the last two dev rows are #72 (E) and #73
+  (V), so it ruled nothing out. No dated revive condition has arrived (G about 12-29, #61 about 12-31, #62 no earlier
+  than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Research (two web searches, in areas the earlier runs did not search) found nothing to screen:**
+    - **Kalshi prices in a market's first hours after listing.** No study isolates the opening hours. Bürgi, Deng and
+      Whelan (accuracy rises toward the close; favourite-longshot bias) is E's mechanism, which #21 and #44 found fair
+      at recent midpoints and break-even at the ask; Bartlett and O'Hara (effective spreads only modestly wider for
+      informed flow) is K's maker side. No published size at the quoted midpoint, so it fails the 12-20 and 12-21
+      standard (at least 3¢).
+    - **Polymarket's short crypto Up/Down markets against their Chainlink resolution.** Since August 2026 they settle on
+      60-second Chainlink averages; the reported oracle-manipulation gain (Dai et al.) faded after that change, and the
+      calibration studies found (a Princeton thesis on 188,509 markets, blog summaries) put crypto near calibrated.
+      What is left is Q's minute lag (#58, #63) at a size under the closed kind's 3¢.

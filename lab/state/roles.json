@@ -11,14 +11,14 @@
   "E5:cp:2026-12-19T00:00:00Z": "2026-12-19T01:51:25Z",
   "E6:flag:futile": "2026-12-19T18:03:25Z"
  },
- "last_digest_day": "2026-12-22",
+ "last_digest_day": "2026-12-23",
  "requests": {
   "director": [],
   "observer": []
  },
- "director_fails": 1,
+ "director_fails": 0,
  "slot_cooldown_until": "2026-12-03T00:34:07Z",
- "screen_next_after": "2026-12-23T02:10:16Z",
+ "screen_next_after": "2026-12-23T10:41:35Z",
  "director_backoff_until": "2026-12-23T05:24:28Z",
  "observer_fails": 0,
  "spend_marks": {},
