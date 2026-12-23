@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T13:31:53Z",
+ "updated": "2026-12-23T14:02:00Z",
  "entries": {
   "binance-options-mark": {
-   "last_ok": "2026-12-23T06:01:05Z",
-   "last_error": "2026-12-23T13:31:53Z <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "last_bytes": 72824
+   "last_ok": "2026-12-23T14:01:57Z",
+   "last_error": null,
+   "last_bytes": 72188
   },
   "binance-options-ticker": {
-   "last_ok": "2026-12-23T06:01:07Z",
+   "last_ok": "2026-12-23T14:01:59Z",
    "last_error": null,
-   "last_bytes": 79019
+   "last_bytes": 77287
   },
   "binance-options-info": {
    "last_ok": "2026-12-23T00:00:42Z",
@@ -18,7 +18,5 @@
   }
  },
  "refused": {},
- "errors": [
-  "git fetch: fatal: unable to access 'https://github.com/dan-po-marketing/trading-bot-agent.git/': Could not resolve host: github.com"
- ]
+ "errors": []
 }
