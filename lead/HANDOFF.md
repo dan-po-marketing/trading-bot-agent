@@ -5,6 +5,17 @@ expensive). Daniel moved to the **Pro plan** on 2026-12-10 and approved a fresh 
 Read this file first; then `lead/README.md` only if you need more. Do not re-read the whole repository: that is what
 burns the limit.
 
+## Update 2026-12-23 (current lead session)
+- Repo is public since 12-10 and the GitHub cron runs the tick again; `lead/tick_here.sh` is not needed.
+- E6 was killed on 12-19 (futility, -$584.64 on the $500 bank; all 15 fills verified against the book record).
+  Live: E4 and E5 only.
+- Periodic director screens are paused until **2026-12-29** (`screen_next_after` in `lab/state/roles.json`): the
+  director itself had no idea ready before the revive dates 12-29, 12-31 and ~01-12. The weekly review (12-27),
+  repairs, requests and slot-free wakes still run.
+- The observer can now check fills (`tick.py --check-fills EX`) and write `experiments/*/review-*.md` (commit 33c79a5).
+- Daily check: scheduled task `trig_01Fq1so5Vgi3HBB4mgcuYVYm` (18:37 UTC) wakes this lead session; about one wake in
+  three arrives a day late.
+
 ## How Daniel wants to be answered
 - **Russian**, plain, short, scannable; he often reads on a phone. One compact table rather than many.
 - Numbers, not epithets, for risk and results. Put every «но» up front, before the recommendation.
