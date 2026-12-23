@@ -1728,3 +1728,18 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
       60-second Chainlink averages; the reported oracle-manipulation gain (Dai et al.) faded after that change, and the
       calibration studies found (a Princeton thesis on 188,509 markets, blog summaries) put crypto near calibrated.
       What is left is Q's minute lag (#58, #63) at a size under the closed kind's 3¢.
+- **2026-12-23 14:45 (director, `next screen`, S = 53, bar t ≥ 2.82; report `director-20261223-1429.md`):** **no
+  screen, no candidate qualifies; S stays at 52.** No P changes, no new family, ranks unchanged (D 0.20 the only open
+  family with a weeks number), pivot rule not triggered. Sub-family rule: the last two dev rows are still #72 (E) and
+  #73 (V). Nothing changed since the 06:55 run: no strategies row, no screen verdict, no revive date (G about 12-29,
+  #61 about 12-31, #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13).
+  - **Weighed without web searches** (the eight runs before this one searched the published record and found nothing
+    with ≥ 3¢ at the quoted midpoint):
+    - **#30's mirror, YES on Polymarket "nothing happens" questions, now that geopolitics has no taker fee.** #30's void
+      sample put YES about 3¢ cheap at the midpoint (NO −4.6% a dollar at the bare midpoint, t −1.01). That is under
+      the 3¢ standard, and with t about 1 it does not clear the noise. Polymarket also keeps no historical books, so
+      no fill can be priced honestly, and #30's own revive (about 10 qualifying positions a day; it found 2.4) does not
+      hold. Set aside.
+    - **#51's mention-market line on events after 12-06.** About 17 days of events (#51's pace: about 47 events) is
+      too few for a screen. Its premium was below zero in October and November (−2.50¢ and −4.28¢), against the ≥ 6¢
+      its revive needs. Not run.
