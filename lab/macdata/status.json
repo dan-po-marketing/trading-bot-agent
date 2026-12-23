@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T10:01:24Z",
+ "updated": "2026-12-23T12:01:32Z",
  "entries": {
   "binance-options-mark": {
    "last_ok": "2026-12-23T06:01:05Z",
-   "last_error": null,
+   "last_error": "2026-12-23T12:01:32Z <urlopen error [Errno 8] nodename nor servname provided, or not known>",
    "last_bytes": 72824
   },
   "binance-options-ticker": {
