@@ -1743,3 +1743,16 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     - **#51's mention-market line on events after 12-06.** About 17 days of events (#51's pace: about 47 events) is
       too few for a screen. Its premium was below zero in October and November (−2.50¢ and −4.28¢), against the ≥ 6¢
       its revive needs. Not run.
+- **2026-12-25 02:30 (director, observer requests of 12-25; report `director-20261225-0205.md`):** **no P changes, no
+  new family, ranks unchanged** (D 0.20 the only open family with a weeks number), pivot rule not triggered.
+  - **Citation in the 12-20 06:10 log checked.** arXiv's abstract page for 2612.15568 (read 12-25) shows the same
+    title and authors (Kampakis, Sun, Firoozye, "How Efficient Are Prediction Markets? Evidence from 766 Million
+    Polymarket Trades") and one version, "v1: 7 Sep 2026". So the log quotes the page correctly. The page's date and
+    the ID's month (2612 = December 2026) still disagree, so the date is arXiv's, not checked further. It changes no
+    P: the paper was weighed as evidence against a screen, and nothing rested on its date.
+  - **End test, Search: P at addition.** For the lead's repair of `end_test()` (it reads current P), the P each recent
+    family had when it was added is now `p_added` in `knowledge/plain.json`, from this log: P 2% (11-28), Q 2%
+    (11-28; it rose to 4% by 12-07), R 0.5% (12-02), S 0.1% (12-05, about 1.5% before its screen), T 5% (12-05),
+    U 0.2%, V 0.2% (12-06), W 0.1%, X 0.1%, Y 0.2%, Z 0.1% (12-07). Y's screen prior was about 3% (12-07 log), and
+    it is `p_prior` there. Which P counts is the lead's call. By the P logged at addition, T (12-05) is the newest at
+    ≥ 2%. By the prior before the screen, Y (12-07) is.
