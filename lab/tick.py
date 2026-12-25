@@ -447,8 +447,14 @@ def run_role(role: str, reasons: list[str]) -> dict:
     except subprocess.TimeoutExpired:
         out, ok, err = {}, False, f"timeout after {ROLE_TIMEOUT_S}s"
     u = out.get("usage") or {}
+    cost, estimated = out.get("total_cost_usd"), out.get("total_cost_usd") is None
+    if estimated:   # a killed run (timeout) prints no cost: count this role's dearest run of the last 7 days instead,
+        cut = c.now() - timedelta(days=7)   # so the 7-day spend and the phone marks do not leave it out
+        cost = max((r.get("cost_usd_notional") or 0 for r in c.read_jsonl(USAGE)
+                    if r.get("role") == role and c.parse(r["at"]) > cut), default=0) or GUARD_USD / 4
     row = {"at": c.iso(started), "role": role, "ok": ok, "error": err, "reasons": reasons,
-           "seconds": round((c.now() - started).total_seconds()), "cost_usd_notional": out.get("total_cost_usd"),
+           "seconds": round((c.now() - started).total_seconds()), "cost_usd_notional": cost,
+           "cost_estimated": estimated,
            "input": u.get("input_tokens"), "output": u.get("output_tokens"),
            "cache_read": u.get("cache_read_input_tokens"), "cache_write": u.get("cache_creation_input_tokens"),
            "turns": out.get("num_turns")}
@@ -649,7 +655,13 @@ def why_not(plain: dict, fams: dict) -> tuple[dict, list[str]]:
         edge.append({"key": k, "name": pf[k].get("name"), "models": ms, "ok": len(ms) >= 2})
     # (c) search: no new family with P >= 2% in the last four weeks, and no cheap revive left untried
     now = c.now()
-    recent = [k for k, f in fams.items() if f["p"] >= 0.02 and pf.get(k, {}).get("added")
+    # The charter counts families *added* with P >= 2%: the P logged at addition (plain.json p_added), or the prior
+    # written before the family's first screen (p_prior) when higher; not today's P, which screens lower. Counting the
+    # prior keeps the end test from firing early (lead 12-25, on director-20261225-0205). No p_added: today's P.
+    def p_at_add(k: str, f: dict) -> float:
+        q = pf.get(k, {})
+        return max(q.get("p_added", f["p"]), q.get("p_prior", 0.0))
+    recent = [k for k, f in fams.items() if p_at_add(k, f) >= 0.02 and pf.get(k, {}).get("added")
               and now - c.parse(pf[k]["added"] + "T00:00:00Z") < timedelta(days=END_SEARCH_DAYS)]
     cheap = [int(n) for n, s in strat.items() if s.get("cheap")]
     last = max((pf[k].get("added") for k in fams if pf.get(k, {}).get("added")), default=None)
