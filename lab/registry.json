@@ -171,6 +171,11 @@
      "at": "2026-12-19T01:51:25Z",
      "status": "active",
      "reason": "checkpoint 2026-12-19: auto-continue, no decision flag; -0.23% (-1 $) \u0437\u0430 14/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 15, \u0440\u0435\u0448\u0435\u043d\u043e 4; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 94"
+    },
+    {
+     "at": "2026-12-26T02:41:16Z",
+     "status": "active",
+     "reason": "checkpoint 2026-12-26: auto-continue, no decision flag; +3.82% (+15 $) \u0437\u0430 21/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 23, \u0440\u0435\u0448\u0435\u043d\u043e 16; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 126"
     }
    ]
   },
