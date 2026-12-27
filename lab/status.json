@@ -152,26 +152,26 @@
   },
   "E4": {
    "fails_in_row": 0,
-   "ok_ticks": 178,
+   "ok_ticks": 179,
    "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7",
-   "last_tick": "2026-12-27T00:09:49Z",
+   "last_tick": "2026-12-27T00:50:33Z",
    "metrics": {
-    "headline": "+0.40% \u0437\u0430 23/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 65, \u0440\u0435\u0448\u0435\u043d\u043e 6; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 185",
+    "headline": "+0.41% \u0437\u0430 23/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 65, \u0440\u0435\u0448\u0435\u043d\u043e 6; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 185",
     "day": 23,
     "days": 180,
     "units": 6,
-    "net_pct": 0.004021923352999998,
-    "monthly_pct": 0.0051542260147993246,
+    "net_pct": 0.004127218869999996,
+    "monthly_pct": 0.005282770883943756,
     "control_net_pct": 0.0,
     "t": 0.7328356394508174,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.001331505357000001,
-    "net_wo_best_pct": -0.0034480766470000013,
+    "net_stress_pct": -0.0012262098399999973,
+    "net_wo_best_pct": -0.003342781130000004,
     "best_event": "1554560",
     "mean_per_usd": 0.32835218941309735,
     "pnl_by_side": {
-     "no": 7.0,
-     "yes": -2.98
+     "no": 7.67,
+     "yes": -3.54
     },
     "positions": 65,
     "resolved": 6,
@@ -222,9 +222,9 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 16241,
-    "yes_no_new": 6366,
-    "excluded_sports": 5231,
+    "listed": 16563,
+    "yes_no_new": 6422,
+    "excluded_sports": 5287,
     "excluded_mention": 61,
     "excluded_asset_price": 213,
     "excluded_life": 34,
@@ -236,20 +236,20 @@
   },
   "E5": {
    "fails_in_row": 0,
-   "ok_ticks": 172,
+   "ok_ticks": 173,
    "exp_sha": "7a55feafbca7068043f332f1dba4d8462f28ef4f1b406d641e1e5201f1c23023",
-   "last_tick": "2026-12-27T00:10:59Z",
+   "last_tick": "2026-12-27T00:51:38Z",
    "metrics": {
     "headline": "+4.08% (+16 $) \u0437\u0430 22/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 23, \u0440\u0435\u0448\u0435\u043d\u043e 17; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 126",
     "day": 22,
     "days": 30,
     "units": 17,
     "net_pct": 0.040786734410000004,
-    "monthly_pct": 0.05465486697692129,
+    "monthly_pct": 0.054585904116894825,
     "bank_usd": 400,
     "stake_usd": 5,
     "net_usd": 16.31,
-    "usd_month": 21.86,
+    "usd_month": 21.83,
     "net_stress_usd": 14.25,
     "money_bar_usd": 80.0,
     "control_net_pct": 0.0,
@@ -313,9 +313,9 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 16241,
-    "yes_no_new": 6366,
-    "excluded_sports": 5231,
+    "listed": 16559,
+    "yes_no_new": 6419,
+    "excluded_sports": 5284,
     "excluded_mention": 61,
     "excluded_asset_price": 213,
     "excluded_life": 31,
@@ -521,5 +521,5 @@
    "error": ""
   }
  },
- "last_tick": "2026-12-27T00:10:59Z"
+ "last_tick": "2026-12-27T00:51:38Z"
 }
