@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-28T15:12:23Z",
+ "updated": "2026-12-28T18:12:43Z",
  "entries": {
   "binance-options-mark": {
-   "last_ok": "2026-12-28T15:12:21Z",
+   "last_ok": "2026-12-28T18:12:40Z",
    "last_error": null,
-   "last_bytes": 76865
+   "last_bytes": 76857
   },
   "binance-options-ticker": {
-   "last_ok": "2026-12-28T15:12:23Z",
+   "last_ok": "2026-12-28T18:12:42Z",
    "last_error": null,
-   "last_bytes": 75691
+   "last_bytes": 76125
   },
   "binance-options-info": {
    "last_ok": "2026-12-28T00:07:28Z",
