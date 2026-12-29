@@ -1,0 +1,272 @@
+{
+ "weeks": {
+  "2026-11-30": {
+   "up": 325,
+   "down": 318
+  },
+  "2026-12-07": {
+   "up": 329,
+   "down": 291
+  },
+  "2026-12-14": {
+   "up": 290,
+   "down": 306
+  },
+  "2026-12-21": {
+   "up": 253,
+   "down": 237
+  },
+  "2026-12-28": {
+   "up": 193,
+   "down": 182
+  }
+ },
+ "tickers": {
+  "2026-11-30": [
+   "AAPL",
+   "ABNB",
+   "AMZN",
+   "COIN",
+   "DXY",
+   "EWY",
+   "GOOGL",
+   "HOOD",
+   "META",
+   "MSFT",
+   "MSTR",
+   "MU",
+   "NFLX",
+   "NG",
+   "NVDA",
+   "OPEN",
+   "PLTR",
+   "RKLB",
+   "SKHY",
+   "SPCX",
+   "SPY",
+   "TSLA",
+   "XAGUSD",
+   "XAUUSD"
+  ],
+  "2026-12-07": [
+   "AAPL",
+   "ABNB",
+   "AMZN",
+   "COIN",
+   "DXY",
+   "EWY",
+   "GOOGL",
+   "HOOD",
+   "META",
+   "MSFT",
+   "MSTR",
+   "MU",
+   "NFLX",
+   "NG",
+   "NVDA",
+   "OPEN",
+   "PLTR",
+   "RKLB",
+   "SKHY",
+   "SPCX",
+   "SPY",
+   "TSLA",
+   "XAGUSD",
+   "XAUUSD"
+  ],
+  "2026-12-14": [
+   "AAPL",
+   "ABNB",
+   "AMZN",
+   "COIN",
+   "DXY",
+   "EWY",
+   "GOOGL",
+   "HOOD",
+   "META",
+   "MSFT",
+   "MSTR",
+   "MU",
+   "NFLX",
+   "NG",
+   "NVDA",
+   "OPEN",
+   "PLTR",
+   "RKLB",
+   "SKHY",
+   "SPCX",
+   "TSLA",
+   "XAGUSD",
+   "XAUUSD"
+  ],
+  "2026-12-21": [
+   "AAPL",
+   "ABNB",
+   "AMZN",
+   "COIN",
+   "DXY",
+   "EWY",
+   "GOOGL",
+   "HOOD",
+   "META",
+   "MSFT",
+   "MSTR",
+   "MU",
+   "NFLX",
+   "NG",
+   "NVDA",
+   "OPEN",
+   "PLTR",
+   "RKLB",
+   "SKHY",
+   "SPCX",
+   "TSLA",
+   "WTI",
+   "XAGUSD",
+   "XAUUSD"
+  ],
+  "2026-12-28": [
+   "AAPL",
+   "ABNB",
+   "AMZN",
+   "COIN",
+   "DXY",
+   "EWY",
+   "GOOGL",
+   "HOOD",
+   "META",
+   "MSFT",
+   "MSTR",
+   "MU",
+   "NFLX",
+   "NG",
+   "NVDA",
+   "OPEN",
+   "PLTR",
+   "RKLB",
+   "SKHY",
+   "SPCX",
+   "TSLA",
+   "WTI",
+   "XAGUSD",
+   "XAUUSD"
+  ]
+ },
+ "rules": {
+  "AAPL": {
+   "description": "What will Apple (AAPL) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.AAPL%2FUSD"
+  },
+  "ABNB": {
+   "description": "What will Airbnb, Inc. (ABNB) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.ABNB%2FUSD"
+  },
+  "AMZN": {
+   "description": "What will Amazon.com, Inc. (AMZN) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.AMZN%2FUSD"
+  },
+  "COIN": {
+   "description": "What will Coinbase Global, Inc. (COIN) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.COIN%2FUSD"
+  },
+  "DXY": {
+   "description": "What will US Dollar Index (DXY) hit Week of November 30 2026?",
+   "resolutionSource": "https://app.pyth.com/explore/FX.USDXY"
+  },
+  "EWY": {
+   "description": "What will South Korea ETF (EWY) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.EWY%2FUSD"
+  },
+  "GOOGL": {
+   "description": "What will Alphabet Inc. (GOOGL) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.GOOGL%2FUSD"
+  },
+  "HOOD": {
+   "description": "What will Robinhood Markets, Inc. (HOOD) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.HOOD%2FUSD"
+  },
+  "META": {
+   "description": "What will Meta Platforms, Inc. (META) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.META%2FUSD"
+  },
+  "MSFT": {
+   "description": "What will Microsoft Corporation (MSFT) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.MSFT%2FUSD"
+  },
+  "MSTR": {
+   "description": "What will MicroStrategy (MSTR) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.MSTR%2FUSD"
+  },
+  "MU": {
+   "description": "What will Micron Technology, Inc. (MU) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.MU%2FUSD"
+  },
+  "NFLX": {
+   "description": "What will Netflix, Inc. (NFLX) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.NFLX%2FUSD"
+  },
+  "NG": {
+   "description": "What will Natural Gas (NG) hit Week of November 30 2026?",
+   "resolutionSource": "https://app.pyth.com/explore?search=Commodities.HN"
+  },
+  "NVDA": {
+   "description": "What will NVIDIA (NVDA) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.NVDA%2FUSD"
+  },
+  "OPEN": {
+   "description": "What will Opendoor Technologies Inc. (OPEN) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.OPEN%2FUSD"
+  },
+  "PLTR": {
+   "description": "What will Palantir Technologies Inc. (PLTR) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.PLTR%2FUSD"
+  },
+  "RKLB": {
+   "description": "What will Rocket Lab USA, Inc. (RKLB) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.RKLB%2FUSD"
+  },
+  "SKHY": {
+   "description": "What will SK hynix (SKHY) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.SKHY%2FUSD"
+  },
+  "SPCX": {
+   "description": "What will SpaceX (SPCX) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.SPCX%2FUSD"
+  },
+  "SPY": {
+   "description": "What will S&P 500 (SPY) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.SPY%2FUSD"
+  },
+  "TSLA": {
+   "description": "What will Tesla, Inc. (TSLA) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Equity.US.TSLA%2FUSD"
+  },
+  "WTI": {
+   "description": "What will WTI Crude Oil (WTI) hit Week of December 21 2026?",
+   "resolutionSource": "https://app.pyth.com/explore/Commodities.Index.UWTI%2FUSD"
+  },
+  "XAGUSD": {
+   "description": "What will Silver (XAGUSD) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Metal.XAG%2FUSD"
+  },
+  "XAUUSD": {
+   "description": "What will Gold (XAUUSD) hit Week of November 30 2026?",
+   "resolutionSource": "https://pythdata.app/explore/Metal.XAU%2FUSD"
+  }
+ },
+ "yahoo": {
+  "AAPL": {
+   "bars": 10610,
+   "first": 1790928000
+  },
+  "ABNB": {
+   "bars": 5578,
+   "first": 1790928000
+  },
+  "AMZN": {
+   "bars": 10624,
+   "first": 1790928000
+  }
+ },
+ "snapshots": 7265
+}

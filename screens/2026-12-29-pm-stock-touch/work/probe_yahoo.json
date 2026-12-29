@@ -1,0 +1,142 @@
+{
+ "AAPL": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "ABNB": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "AMZN": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "COIN": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "EWY": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "GOOGL": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "HOOD": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "META": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "MSFT": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "MSTR": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "MU": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "NFLX": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "NVDA": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "OPEN": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "PLTR": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "RKLB": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "SKHY": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 119,
+  "splits1d": 0
+ },
+ "SPCX": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "SPY": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ },
+ "TSLA": {
+  "bars5": 1213,
+  "first5": 1790947800,
+  "splits5": 0,
+  "bars1d": 127,
+  "splits1d": 0
+ }
+}

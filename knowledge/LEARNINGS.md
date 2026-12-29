@@ -1194,6 +1194,25 @@ The observer adds one item per closed lab experiment, with its numbers. The firs
   - **Ops:** 4,562 events × about 6 markets of 1-minute candles over a 6-hour window took eight `candles` passes of up to
     17 minutes on the historical route (about 600 events a pass once the pace settled). A run that freezes a screen this
     size should expect about 2 hours of downloads before `sim`.
+- **Dev screen, family E (a new sub-family), 2026-12-29 (strategy 74): touch pricing on Polymarket's weekly stock
+  "hit" ladders against a barrier model. FAIL on all four gates (luck t -6.88 < 2.82; stress -268.44 <= 0; money
+  -244.71 < 20; one_bet -264.71 < 10), class `no_signal`. The model over-estimated touches; the market was nearer.**
+  - **Run:** director, screen S = 53 (`screens/2026-12-29-pm-stock-touch/`), on the lab's `pm-stock-hit` book record.
+    Frozen 05:20:53 UTC; the whole run (downloads, `sim`, verdict) took about 2 minutes. One `--fix` after the verdict
+    that only added `probe_summary.py` ("Addition, no bug:").
+  - **Result:** 166 positions in 64 stock-week events (20 equity tickers, weeks 11-30..12-21): −$971.94 on $1,439.94
+    staked, −$921.96 before fees. YES buys won 18 of 157 at a 14.5¢ mean fill where the model said 41.2% and the
+    decision midpoint 22.1¢. Where the model agreed with the midpoint within 8¢, YES finished 2.88¢ below the
+    midpoint (1,670 market-days; rows share the week's moves).
+  - **Lesson:** a reflection-principle touch probability from 20 daily close-to-close returns over-states weekly
+    touches of regular-hours 1-minute highs and lows: close-to-close returns carry the overnight gaps, and the
+    trailing 20 days were stormier than these weeks. The midpoint sat nearer a close-beyond model (8.57¢ against
+    9.03¢). The bias the screen did show (YES dear) is E's long-shot finding, under a taker's half quote plus fee.
+  - **Ops:** the stock ladders settle on Pyth's 1-minute candles in regular hours only (9:30-16:00 ET; pre- and
+    after-market do not count). Commodity and FX ladders (NG, WTI, XAUUSD, XAGUSD, DXY) settle on futures or spot
+    sessions. Yahoo's chart API serves 5-minute regular-hours bars for 60 days (1,213 bars for every ticker in
+    12-03..12-24). Gamma `/events/<id>` gives each market's `closed` and `outcomePrices` in one call per event. The
+    game record `lab/gamedata/` stopped on 2026-12-10 06:56 UTC.
 
 ## Method rules that worked (reuse them)
 
