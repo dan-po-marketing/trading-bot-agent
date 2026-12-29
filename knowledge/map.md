@@ -1856,3 +1856,17 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     (`markets.json` holds only HIGH and LOW touch levels).
   - **Post-earnings drift on Binance stock perps.** N's arithmetic closes it. The published large-cap drift, about
     1% over 10 days, × 3 turns a month × 3× leverage is about 9% a month before costs, under the +20% bar.
+- 2026-12-29 21:50 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261229-2139.md`): **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family, ranks unchanged (D 0.2% ÷ 23 ≈ 0.009,
+  the only open family with a weeks number), pivot rule not triggered. Nothing changed since 14:20: no lead directive,
+  no closed experiment, no new row.
+  - **Date corrected: #61's revive is not due about 12-31.** Its row (`strategies.md` #61) needs ≥ 30 nights *with a
+    position* that no screen has read, from 12-01; at November's 6 such nights a month that is about 5 months (about
+    2027-05), and it also needs about 24 times the night flow. The "about 12-31" carried in the logs since 12-21
+    counted calendar nights. The other dates stand: #62 no earlier than 01-06, the D 3-day drift about 01-12,
+    `pm-updown` near the close about 01-13, #74's NO line about 01-15; G has no date while the game record is stopped.
+  - **Weighed, no price read: #62's tick floor on Kalshi's daily index ladders (`KXINX`, `KXNASDAQ100`) in the last
+    half hour before the 16:00 ET close**, where the cash index has none of the 24-hour one-hour jumps that decided
+    #62's luck gate. Set aside: the mechanism is #62's, on the same venue (one sub-family by the role's definition),
+    and #62's revive names Kalshi crypto dates from 12-08 only, which are not yet 30. A new venue (the `pm-updown`
+    near-close lead, 12-16) is the precedent's limit, not a new series on Kalshi.
