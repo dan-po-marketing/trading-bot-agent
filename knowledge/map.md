@@ -1842,3 +1842,17 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   - **J's revive on the Mac options record** (bids ≥ 9 points above realized for weeks). Not checked: a short 1-day
     straddle is one dated unit a day, and the luck bar needs a daily Sharpe of about (2.83 + 0.84) ÷ √180 ≈ 0.27 (about
     4.4 a year) inside the longest stage, the same arithmetic that set aside the UVXY perp (log 12-10).
+- 2026-12-29 14:20 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261229-1408.md`): **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family. Ranks unchanged: D 0.2% ÷ 23 ≈ 0.009
+  is the only open family with a weeks number. The pivot rule was not triggered. Nothing changed since 09:50: no lead
+  directive, no closed experiment, and no dated revive condition has arrived (#61 about 12-31, #62 no earlier than
+  01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13, #74's NO line about 01-15; G has no
+  date while the game record is stopped). No plain-json revive is marked `cheap`. Weighed, no price read:
+  - **Cross-page implications** (the 12-01 review's idea 4: contract A on one page implies B on another, P(A) ≤ P(B),
+    and the lagging leg is bought at its ask). No row has tested this exact form, but its mechanism is F's crossed
+    linked contracts, which lasted under 10 minutes on Polymarket (#15) and almost never showed at Kalshi's hourly
+    quotes (#45). F's revive needs a process acting within seconds. The one mechanical cross-page pair the lab
+    records, a weekly "hit" level against a close above the same level, has no close ladder in `pm-stock-hit`
+    (`markets.json` holds only HIGH and LOW touch levels).
+  - **Post-earnings drift on Binance stock perps.** N's arithmetic closes it. The published large-cap drift, about
+    1% over 10 days, × 3 turns a month × 3× leverage is about 9% a month before costs, under the +20% bar.
