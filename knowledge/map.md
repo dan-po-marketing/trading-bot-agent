@@ -1821,3 +1821,24 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     than 01-06); the D 3-day drift (about 01-12); `pm-updown` near the close (about 01-13); #74's NO line on weeks from
     12-28 (≥ 30 events in ≥ 3 weeks: about 01-15). G has no revive date while the game record is stopped; restarting
     it needs a Mac session.
+- **2026-12-29 09:50 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261229-0945.md`):** **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family, ranks unchanged (D 0.2% ÷ 23 ≈ 0.009,
+  the only open family with a weeks number), pivot rule not triggered. Sub-family rule: the last two dev rows are #73
+  (V) and #74 (E, Polymarket touch), so it ruled nothing out. No dated revive condition has arrived (#61 about 12-31,
+  #62 no earlier than 01-06, the D 3-day drift about 01-12, `pm-updown` near the close about 01-13, #74's NO line about
+  01-15; G has no date while the game record is stopped). Weighed, no price read:
+  - **The ex-dividend drop in Polymarket's daily "Up or Down" markets** (new; no row). If a market compares raw closes,
+    the ex-dividend day starts the stock about one dividend down: P(up) falls by about φ(0) × dividend ÷ daily σ, about
+    12¢ for a 0.3% dividend at a 1% σ. Who would pay: Up buyers who ignore the date. Set aside before reading the rules
+    text or any price, on power: the `pm-updown` record's 31 tickers (`markets.json`) are mostly zero- or low-dividend
+    stocks (a quarterly AAPL or MSFT dividend near 0.1-0.2% at a 1.5-2% σ moves P(up) about 2-5¢, under a taker's half
+    quote plus fee), index levels and commodities; the material events are a few ETF dates a year (SPY, EWY), so a
+    180-day stage holds far fewer than 30 dated units.
+  - **The favourite-longshot bias in tennis match markets** (E's mechanism in a sport no lab row has read). One web
+    search: the exchange studies found (an Aalto thesis on 7,555 Betfair men's matches, 2010-2013; an Applied Economics
+    Letters test; Forrest and McHale's chapter) report bookmaker bias but cannot reject efficiency on exchanges, with
+    no size at a quoted midpoint. That fails the 12-20 standard (≥ 3¢ at the quoted midpoint), as eight fair Kalshi
+    sports midpoints predict.
+  - **J's revive on the Mac options record** (bids ≥ 9 points above realized for weeks). Not checked: a short 1-day
+    straddle is one dated unit a day, and the luck bar needs a daily Sharpe of about (2.83 + 0.84) ÷ √180 ≈ 0.27 (about
+    4.4 a year) inside the longest stage, the same arithmetic that set aside the UVXY perp (log 12-10).
