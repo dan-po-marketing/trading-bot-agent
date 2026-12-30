@@ -1877,3 +1877,15 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
   (#44 left financials out, but the mechanism is E's YES premium, no E revive holds, Le fitted finance near slope 1,
   one dated unit a day); Kalshi's monthly index touch markets (#74's mechanism on another venue, a handful of
   independent months). Revive dates unchanged (#62 no earlier than 01-06 first).
+- 2026-12-30 06:50 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261230-0636.md`): **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family, ranks unchanged (D 0.2% ÷ 23 ≈ 0.009),
+  pivot rule not triggered. Weighed, no price read:
+  - **Cross-game parlay overpricing on Kalshi** (new mechanism; #44 left parlays out). Moshrefi, arXiv 2607.14430:
+    parlays sit above the product of their legs' prices. Set aside because no fill can be priced: combos are bespoke
+    RFQ markets, the public record holds no RFQ quotes or standing NO ask, and the markup is the maker's margin on
+    YES, so a taker's NO pays the same maker.
+  - **#51's mention line on events after 12-06.** About 66 events; at #51's sd (about 54% of an event's stake) the bar
+    needs about +20% a dollar after costs, about a 13¢ midpoint premium, against +9.81¢ in July and below zero in
+    October-November. Not run.
+  - **#55 on the held-out year.** X needs about +0.3% a position after costs, twenty times #55's. Not run.
+  - Revive dates unchanged: #62 no earlier than 01-06 (22 of 30 dates so far).
