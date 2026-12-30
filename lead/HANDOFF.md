@@ -9,10 +9,15 @@ burns the limit.
 - Repo is public since 12-10 and the GitHub cron runs the tick again; `lead/tick_here.sh` is not needed.
 - E6 was killed on 12-19 (futility, -$584.64 on the $500 bank; all 15 fills verified against the book record).
   Live: E4 and E5 only.
-- Periodic director screens are paused until **2026-12-29** (`screen_next_after` in `lab/state/roles.json`): the
+- Periodic director screens were paused until 2026-12-29, and again until **2027-01-06** (set 12-30, at the director's
+  own suggestion: seven empty wakes in a row, earliest revive 01-06). Before that line, the 12-23 pause: (`screen_next_after` in `lab/state/roles.json`): the
   director itself had no idea ready before the revive dates 12-29, 12-31 and ~01-12. The weekly review (12-27),
   repairs, requests and slot-free wakes still run.
 - The observer can now check fills (`tick.py --check-fills EX`) and write `experiments/*/review-*.md` (commit 33c79a5).
+- The game record `lab-gamerec` never stopped recording (`/health`: 843 snaps/24h on 12-30, 45-day retention); only the
+  pull into `lab/gamedata/` had stopped on 12-10. New `EXPORT_KEY` set 12-30 (any older copy, e.g. on the Mac, is void),
+  key in `~/.lab-keys/gamerec_key`; pull with `GAMEREC_KEY="$(cat ~/.lab-keys/gamerec_key)" .venv/bin/python -m lab.gamepull`.
+  The daily check runs it.
 - Daily check: scheduled task `trig_01Fq1so5Vgi3HBB4mgcuYVYm` (18:37 UTC) wakes this lead session; about one wake in
   three arrives a day late.
 
