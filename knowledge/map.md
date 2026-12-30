@@ -1870,3 +1870,10 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     #62's luck gate. Set aside: the mechanism is #62's, on the same venue (one sub-family by the role's definition),
     and #62's revive names Kalshi crypto dates from 12-08 only, which are not yet 30. A new venue (the `pm-updown`
     near-close lead, 12-16) is the precedent's limit, not a new series on Kalshi.
+- 2026-12-30 02:35 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261230-0226.md`): **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family, ranks unchanged (D 0.2% ÷ 23 ≈ 0.009),
+  pivot rule not triggered; nothing changed since 21:50. Weighed, no price read: shorting new Binance perps (#8, B:
+  power, about 1,000 events needed); longshot strikes on Kalshi's financial ladders against a volatility reference
+  (#44 left financials out, but the mechanism is E's YES premium, no E revive holds, Le fitted finance near slope 1,
+  one dated unit a day); Kalshi's monthly index touch markets (#74's mechanism on another venue, a handful of
+  independent months). Revive dates unchanged (#62 no earlier than 01-06 first).
