@@ -1889,3 +1889,13 @@ Open families after this: **D**, **Q** and **T** (12-05); **D** and **Q** from 1
     October-November. Not run.
   - **#55 on the held-out year.** X needs about +0.3% a position after costs, twenty times #55's. Not run.
   - Revive dates unchanged: #62 no earlier than 01-06 (22 of 30 dates so far).
+- 2026-12-30 15:25 (director, `next screen`, S = 54, bar t ≥ 2.83; report `director-20261230-1513.md`): **no
+  screen, no candidate qualifies; S stays at 53.** No P changes, no new family, ranks unchanged (D 0.2% ÷ 23 ≈ 0.009),
+  pivot rule not triggered. Two web searches found nothing the map lacks:
+  - Portnaya (arXiv 2606.19517, Polymarket BTC thresholds above option-implied odds): #10's mechanism, weighed 11-28,
+    12-09 and 12-22.
+  - Gebele (arXiv 2605.31431, settlement wedge): 3-7% a year, far under the bar (12-06).
+  - Kim and Hansen 2026 (Binance futures quarter-hour boundaries; volume imbalance there leads 4-12 h returns): a
+    single-feature taker rule on liquid crypto perps, an excluded design (11-22); the boundary move itself is about a
+    tenth of the 5 bp taker fee.
+  - Revive dates unchanged: #62 no earlier than 01-06 first.
