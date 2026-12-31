@@ -197,3 +197,4 @@
 {"at": "2026-12-30T15:11:16Z", "resolved_new": 0, "listed": 24171, "yes_no_new": 6097, "excluded_life": 1235, "excluded_asset_price": 334, "excluded_sports": 3721, "excluded_weather": 807, "events_eligible": 0}
 {"at": "2026-12-30T18:07:06Z", "resolved_new": 0, "listed": 17725, "yes_no_new": 5690, "excluded_life": 853, "excluded_sports": 3709, "excluded_asset_price": 321, "excluded_weather": 807, "events_eligible": 0}
 {"at": "2026-12-30T21:24:37Z", "resolved_new": 0, "listed": 16938, "yes_no_new": 5882, "excluded_life": 533, "excluded_sports": 4210, "excluded_asset_price": 315, "excluded_weather": 807, "excluded_mention": 17, "events_eligible": 0}
+{"at": "2026-12-31T00:13:31Z", "resolved_new": 0, "listed": 15770, "yes_no_new": 5293, "excluded_sports": 3735, "excluded_life": 388, "excluded_asset_price": 346, "excluded_weather": 807, "excluded_mention": 17, "events_eligible": 0}
