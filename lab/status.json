@@ -152,32 +152,32 @@
   },
   "E4": {
    "fails_in_row": 0,
-   "ok_ticks": 215,
+   "ok_ticks": 216,
    "exp_sha": "d6e7df051bfe84c32dab9f4f3c332b6e2b1f7d0a219c926a0d9d673c9742e5b7",
-   "last_tick": "2027-01-01T08:26:12Z",
+   "last_tick": "2027-01-01T11:53:37Z",
    "metrics": {
-    "headline": "-1.15% \u0437\u0430 28/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 87, \u0440\u0435\u0448\u0435\u043d\u043e 7; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 244",
+    "headline": "-0.58% \u0437\u0430 28/180 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 87, \u0440\u0435\u0448\u0435\u043d\u043e 8; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 244",
     "day": 28,
     "days": 180,
-    "units": 7,
-    "net_pct": -0.011497455893999992,
-    "monthly_pct": -0.01199690019573219,
+    "units": 8,
+    "net_pct": -0.005832179112999989,
+    "monthly_pct": -0.006054373588859381,
     "control_net_pct": 0.0,
-    "t": 0.327193370932779,
+    "t": 0.6309844017002114,
     "luck_bar_now": 2.0,
-    "net_stress_pct": -0.018474609523999996,
-    "net_wo_best_pct": -0.018967455893999993,
+    "net_stress_pct": -0.012809332742999995,
+    "net_wo_best_pct": -0.01330217911299999,
     "best_event": "1554560",
-    "mean_per_usd": 0.138587590925512,
+    "mean_per_usd": 0.2401670677240682,
     "pnl_by_side": {
-     "no": 1.17,
-     "yes": -12.67
+     "no": 2.65,
+     "yes": -8.48
     },
     "positions": 87,
-    "resolved": 7,
-    "win_rate": 0.5714285714285714,
-    "mean_fill": 0.5385714285714286,
-    "open_usd": 403.41,
+    "resolved": 8,
+    "win_rate": 0.625,
+    "mean_fill": 0.5349999999999999,
+    "open_usd": 398.39,
     "staked_usd": 438.8,
     "forecasts": 244,
     "forecast_status": {
@@ -187,14 +187,14 @@
     },
     "llm_cost_usd": 51.48,
     "brier_vs_mid": {
-     "events": 17,
-     "markets": 24,
-     "mean_diff": 0.015453151260504224,
-     "t": 0.26411439703417405
+     "events": 23,
+     "markets": 30,
+     "mean_diff": 0.008839459627329216,
+     "t": 0.2043478709179047
     },
     "placebo": {
-     "resolved": 13,
-     "mean_per_usd": -0.15791886606887579
+     "resolved": 16,
+     "mean_per_usd": -0.17618278954925398
     },
     "checkpoint": {
      "stage": "2026-12-03T14:18:59Z",
@@ -222,40 +222,26 @@
    },
    "step": {
     "resolved_new": 6,
-    "listed": 11418,
-    "yes_no_new": 4237,
-    "excluded_sports": 2866,
-    "excluded_weather": 814,
-    "excluded_life": 44,
-    "excluded_asset_price": 396,
-    "excluded_mention": 10,
-    "events_eligible": 32,
-    "s1_books": 23,
-    "events_no_book": 7,
-    "forecast_no_edge": 3,
-    "forecast_bought": 1,
-    "forecasts": 4,
-    "bought": 1,
-    "llm_cost_usd": 0.4866
+    "note": "daily forecast cap reached"
    },
    "error": ""
   },
   "E5": {
    "fails_in_row": 0,
-   "ok_ticks": 209,
+   "ok_ticks": 210,
    "exp_sha": "7a55feafbca7068043f332f1dba4d8462f28ef4f1b406d641e1e5201f1c23023",
-   "last_tick": "2027-01-01T08:26:43Z",
+   "last_tick": "2027-01-01T11:54:14Z",
    "metrics": {
     "headline": "+3.88% (+16 $) \u0437\u0430 27/30 \u0434\u043d; \u0441\u0442\u0430\u0432\u043e\u043a 24, \u0440\u0435\u0448\u0435\u043d\u043e 22; \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u043e\u0432 129",
     "day": 27,
     "days": 30,
     "units": 22,
     "net_pct": 0.038788543485,
-    "monthly_pct": 0.041960010406032415,
+    "monthly_pct": 0.041743196509772686,
     "bank_usd": 400,
     "stake_usd": 5,
     "net_usd": 15.52,
-    "usd_month": 16.78,
+    "usd_month": 16.7,
     "net_stress_usd": 13.39,
     "money_bar_usd": 80.0,
     "control_net_pct": 0.0,
@@ -319,12 +305,12 @@
    },
    "step": {
     "resolved_new": 0,
-    "listed": 11420,
-    "yes_no_new": 4241,
-    "excluded_sports": 2870,
+    "listed": 11323,
+    "yes_no_new": 4255,
     "excluded_weather": 814,
-    "excluded_life": 151,
-    "excluded_asset_price": 396,
+    "excluded_sports": 2884,
+    "excluded_life": 153,
+    "excluded_asset_price": 394,
     "excluded_mention": 10,
     "events_eligible": 0,
     "forecasts": 0
@@ -525,5 +511,5 @@
    "error": ""
   }
  },
- "last_tick": "2027-01-01T08:26:43Z"
+ "last_tick": "2027-01-01T11:54:14Z"
 }
