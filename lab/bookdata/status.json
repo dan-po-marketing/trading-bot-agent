@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-31T22:16:53Z",
+ "updated": "2027-01-01T00:35:52Z",
  "sets": {
   "pm-updown": {
-   "cursor": 1798755323,
-   "cursor_iso": "2026-12-31T22:15:23Z",
-   "last_pull": "2026-12-31T22:16:53Z",
-   "snapshots_written": 39,
-   "snapshots_total": 8346,
+   "cursor": 1798763723,
+   "cursor_iso": "2027-01-01T00:35:23Z",
+   "last_pull": "2027-01-01T00:35:52Z",
+   "snapshots_written": 24,
+   "snapshots_total": 8370,
    "caught_up": true,
    "kind": "full",
    "step_s": 300,
-   "coverage_24h": 0.9444,
+   "coverage_24h": 0.934,
    "target_coverage": 0.95,
    "markets_per_slot_median_24h": 28.0,
    "last_error": null
   },
   "pm-stock-hit": {
-   "cursor": 1798755401,
-   "cursor_iso": "2026-12-31T22:16:41Z",
-   "last_pull": "2026-12-31T22:16:53Z",
-   "snapshots_written": 43,
-   "snapshots_total": 8049,
+   "cursor": 1798763502,
+   "cursor_iso": "2027-01-01T00:31:42Z",
+   "last_pull": "2027-01-01T00:35:52Z",
+   "snapshots_written": 27,
+   "snapshots_total": 8076,
    "caught_up": true,
    "kind": "rotating",
    "step_s": 1800,
    "coverage_24h": 1.0,
    "target_coverage": 0.95,
-   "markets_per_slot_median_24h": 339.0,
+   "markets_per_slot_median_24h": 337.5,
    "last_error": null
   }
  }
