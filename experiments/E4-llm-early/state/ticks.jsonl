@@ -218,3 +218,4 @@
 {"at": "2027-01-01T20:32:55Z", "resolved_new": 0, "note": "daily cap"}
 {"at": "2027-01-01T23:38:14Z", "resolved_new": 1, "note": "daily cap"}
 {"at": "2027-01-02T01:43:03Z", "resolved_new": 1, "listed": 19114, "yes_no_new": 6063, "excluded_sports": 4211, "excluded_asset_price": 833, "excluded_weather": 803, "excluded_life": 210, "events_eligible": 4, "s1_books": 6, "events_no_book": 3, "forecast_bought": 1, "llm_cost_usd": 0.2522, "seconds": 396}
+{"at": "2027-01-02T06:16:13Z", "resolved_new": 5, "listed": 20250, "yes_no_new": 5776, "excluded_weather": 803, "excluded_asset_price": 766, "excluded_sports": 3923, "excluded_life": 226, "excluded_mention": 56, "events_eligible": 1, "s1_books": 1, "forecast_no_edge": 1, "llm_cost_usd": 0.2608, "seconds": 185}
